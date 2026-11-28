@@ -1,18 +1,26 @@
 'use client';
 
 import Link from 'next/link';
-import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { useEffect, useId, useRef, useState } from 'react';
 import { whatsAppUrl } from '@/lib/config';
 import Icon from './Icon';
+import styles from './SiteHeader.module.css';
 
 type Locale = 'en' | 'de' | 'ru';
+type GroupId = 'private' | 'health' | 'destinations' | 'guides' | 'about';
+type NavigationLink = { label: string; href: string };
+type NavigationGroup = NavigationLink & {
+  id: GroupId;
+  description: string;
+  overview: string;
+  links: NavigationLink[];
+};
 
 const copy = {
-  en: { travel: 'Explore', health: 'Medical travel', about: 'About us', process: 'Our approach', journal: 'Journal', contact: 'Plan your trip', language: 'Language', navigation: 'Main navigation', open: 'Open menu', close: 'Close menu', menu: 'Explore Türkiye' },
-  de: { travel: 'Entdecken', health: 'Medizinreisen', about: 'Über uns', process: 'Unser Ablauf', journal: 'Ratgeber', contact: 'Reise planen', language: 'Sprache', navigation: 'Hauptnavigation', open: 'Menü öffnen', close: 'Menü schließen', menu: 'Die Türkei entdecken' },
-  ru: { travel: 'Открыть Турцию', health: 'Лечение', about: 'О нас', process: 'Как мы работаем', journal: 'Гид', contact: 'Планировать поездку', language: 'Язык', navigation: 'Основная навигация', open: 'Открыть меню', close: 'Закрыть меню', menu: 'Откройте Турцию' },
+  en: { contact: 'Plan your visit', language: 'Language', navigation: 'Main navigation', open: 'Open menu', close: 'Close menu', menu: 'Your way to Türkiye', browse: 'Find your starting point', mobileIntro: 'Private journeys. Health travel. A clearer way to plan.' },
+  de: { contact: 'Aufenthalt planen', language: 'Sprache', navigation: 'Hauptnavigation', open: 'Menü öffnen', close: 'Menü schließen', menu: 'Ihr Weg in die Türkei', browse: 'Finden Sie Ihren Einstieg', mobileIntro: 'Private Reisen. Gesundheitsreisen. Klarer planen.' },
+  ru: { contact: 'Спланировать визит', language: 'Язык', navigation: 'Основная навигация', open: 'Открыть меню', close: 'Закрыть меню', menu: 'Ваш путь в Турцию', browse: 'С чего начать', mobileIntro: 'Частные поездки. Медицинский туризм. Понятный план.' },
 };
 
 const languages: { locale: Locale; label: string; short: string }[] = [
@@ -21,7 +29,7 @@ const languages: { locale: Locale; label: string; short: string }[] = [
   { locale: 'ru', label: 'Русский', short: 'RU' },
 ];
 
-// Only preserve a subpage when that translation actually exists.
+// Keep a subpage only when the corresponding translation exists.
 const translatedPages: Record<string, Locale[]> = {
   '/': ['en', 'de', 'ru'],
   '/about': ['en', 'de', 'ru'],
@@ -43,26 +51,90 @@ function languageHref(pathname: string, target: Locale) {
   return translatedPage === '/' ? home || '/' : `${home}${translatedPage}`;
 }
 
+function navigationGroups(locale: Locale): NavigationGroup[] {
+  const text = (en: string, de: string, ru: string) => ({ en, de, ru })[locale];
+  const translated = (path: string) => locale !== 'en' && translatedPages[path]?.includes(locale) ? `/${locale}${path}` : path;
+  return [
+    {
+      id: 'private', label: text('Private journeys', 'Private Reisen', 'Частные поездки'), href: '/services/tourism',
+      description: text('A journey shaped around your interests, your time and your pace.', 'Eine Reise nach Ihren Interessen, Ihrer Zeit und Ihrem Tempo.', 'Поездка с учётом ваших интересов, времени и ритма.'),
+      overview: text('Explore private journeys', 'Private Reisen entdecken', 'О частных поездках'),
+      links: [
+        { label: text('Places to explore', 'Reiseziele entdecken', 'Куда поехать'), href: '/all-turkiye-destinations' },
+        { label: text('Culture, food & experiences', 'Kultur, Kulinarik & Erlebnisse', 'Культура, кухня и впечатления'), href: '/blog?topic=experiences' },
+        { label: text('Before you travel', 'Vor der Reise', 'Перед поездкой'), href: '/blog?topic=planning' },
+        { label: text('When to visit', 'Die passende Reisezeit', 'Когда ехать'), href: '/blog?topic=seasons' },
+      ],
+    },
+    {
+      id: 'health', label: text('Health journeys', 'Gesundheitsreisen', 'Поездки для здоровья'), href: '/services/medical-tourism',
+      description: text('Understand your options, prepare your questions and plan the travel around your care.', 'Optionen verstehen, Fragen vorbereiten und die Reise rund um Ihre Behandlung planen.', 'Разберитесь в вариантах, подготовьте вопросы и спланируйте поездку на лечение.'),
+      overview: text('How health travel works', 'So funktionieren Gesundheitsreisen', 'Как устроена поездка на лечение'),
+      links: [
+        { label: text('Check a clinic & provider', 'Klinik und Anbieter prüfen', 'Проверка клиники и специалиста'), href: '/blog?topic=health&focus=verification' },
+        { label: text('Costs & written quotes', 'Kosten & schriftliche Angebote', 'Расходы и письменные сметы'), href: '/blog?topic=health&focus=costs' },
+        { label: text('Recovery & travel planning', 'Erholung & Reiseplanung', 'Восстановление и планирование'), href: '/blog?topic=health&focus=recovery' },
+        { label: text('Patient rights & privacy', 'Patientenrechte & Datenschutz', 'Права пациента и конфиденциальность'), href: '/blog?topic=health&focus=rights' },
+      ],
+    },
+    {
+      id: 'destinations', label: text('Destinations', 'Reiseziele', 'Направления'), href: '/all-turkiye-destinations',
+      description: text('Find the Türkiye that fits you, from a city stay to a quieter coast.', 'Finden Sie Ihre Türkei – vom Stadtaufenthalt bis zur ruhigen Küste.', 'Найдите свою Турцию: от городских прогулок до спокойного побережья.'),
+      overview: text('Explore all destinations', 'Alle Reiseziele entdecken', 'Все направления'),
+      links: [
+        { label: 'Istanbul', href: '/destinations/istanbul' },
+        { label: text('Cappadocia', 'Kappadokien', 'Каппадокия'), href: '/destinations/cappadocia' },
+        { label: text('Ephesus', 'Ephesos', 'Эфес'), href: '/destinations/ephesus' },
+        { label: text('Antalya', 'Antalya', 'Анталья'), href: '/destinations/antalya' },
+        { label: text('Bodrum', 'Bodrum', 'Бодрум'), href: '/destinations/bodrum' },
+      ],
+    },
+    {
+      id: 'guides', label: text('Guides', 'Ratgeber', 'Гид'), href: translated('/blog'),
+      description: text('Useful answers for the decisions that come before the journey.', 'Praktische Antworten auf die Fragen vor Ihrer Reise.', 'Полезные ответы для решений, которые вы принимаете до поездки.'),
+      overview: text('Search all guides', 'Alle Ratgeber durchsuchen', 'Найти нужный материал'),
+      links: [
+        { label: text('Health journeys', 'Gesundheitsreisen', 'Поездки на лечение'), href: '/blog?topic=health' },
+        { label: text('Destinations & itineraries', 'Reiseziele & Routen', 'Направления и маршруты'), href: '/blog?topic=destinations' },
+        { label: text('Stays & experiences', 'Unterkünfte & Erlebnisse', 'Проживание и впечатления'), href: '/blog?topic=experiences' },
+        { label: text('Before you travel', 'Vor der Reise', 'Перед поездкой'), href: '/blog?topic=planning' },
+        { label: text('Seasons & events', 'Jahreszeiten & Veranstaltungen', 'Сезоны и события'), href: '/blog?topic=seasons' },
+        { label: text('Business & living', 'Geschäftsreisen & Leben in der Türkei', 'Бизнес и жизнь в Турции'), href: '/blog?topic=business' },
+      ],
+    },
+    {
+      id: 'about', label: text('About ITO', 'Über ITO', 'Об ITO'), href: translated('/about'),
+      description: text('Get to know ITO, how our service works and the standards behind our content.', 'Lernen Sie ITO, unseren Ablauf und unsere redaktionellen Grundsätze kennen.', 'Узнайте об ITO, порядке работы и принципах наших публикаций.'),
+      overview: text('Meet ITO', 'ITO kennenlernen', 'Знакомство с ITO'),
+      links: [
+        { label: text('How ITO works & service fees', 'Ablauf & Servicegebühren', 'Как работает ITO и стоимость услуг'), href: '/how-we-work' },
+        { label: text('Provider review criteria', 'Kriterien der Anbieterprüfung', 'Критерии проверки поставщиков'), href: '/standard' },
+        { label: text('Editorial policy', 'Redaktionelle Richtlinien', 'Редакционная политика'), href: '/editorial-policy' },
+        { label: text('Company details', 'Unternehmensangaben', 'Информация о компании'), href: '/legal-notice' },
+        { label: text('Contact ITO', 'ITO kontaktieren', 'Связаться с ITO'), href: '/contact' },
+      ],
+    },
+  ];
+}
+
 export default function SiteHeader({ locale = 'en', overlay = false }: { locale?: Locale; overlay?: boolean }) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileGroup, setMobileGroup] = useState<GroupId | null>(null);
+  const [openGroup, setOpenGroup] = useState<GroupId | null>(null);
   const [scrolled, setScrolled] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
+  const desktopButtons = useRef<Partial<Record<GroupId, HTMLButtonElement | null>>>({});
   const dialogRef = useRef<HTMLDialogElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const languageRef = useRef<HTMLDetailsElement>(null);
-  const menuId = useId();
-  const menuTitleId = useId();
+  const id = useId();
   const t = copy[locale];
   const home = locale === 'en' ? '/' : `/${locale}`;
-  const sectionHref = (anchor: string) => pathname === home ? `#${anchor}` : `${home}#${anchor}`;
-  const links = [
-    { label: t.travel, href: sectionHref(locale === 'en' ? 'destinations' : 'tourism') },
-    { label: t.health, href: sectionHref('health') },
-    { label: t.about, href: sectionHref('about') },
-    { label: t.process, href: sectionHref('how-it-works') },
-    { label: t.journal, href: locale === 'en' ? sectionHref('journal') : locale === 'de' ? '/de/blog' : '/blog' },
-  ];
+  const whatsapp = whatsAppUrl();
+  const groups = navigationGroups(locale);
+  const isEnglishLink = (href: string) => locale !== 'en' && !/^\/(de|ru)(\/|$)/.test(href);
 
   useEffect(() => {
     if (!overlay) return;
@@ -73,11 +145,13 @@ export default function SiteHeader({ locale = 'en', overlay = false }: { locale?
   }, [overlay]);
 
   useEffect(() => {
-    const closeLanguage = (event: PointerEvent) => {
-      if (languageRef.current && !languageRef.current.contains(event.target as Node)) languageRef.current.open = false;
+    const onPointerDown = (event: PointerEvent) => {
+      const target = event.target as Node;
+      if (languageRef.current && !languageRef.current.contains(target)) languageRef.current.open = false;
+      if (headerRef.current && !headerRef.current.contains(target)) setOpenGroup(null);
     };
-    document.addEventListener('pointerdown', closeLanguage);
-    return () => document.removeEventListener('pointerdown', closeLanguage);
+    document.addEventListener('pointerdown', onPointerDown);
+    return () => document.removeEventListener('pointerdown', onPointerDown);
   }, []);
 
   useEffect(() => {
@@ -90,7 +164,7 @@ export default function SiteHeader({ locale = 'en', overlay = false }: { locale?
     dialog.showModal();
     closeRef.current?.focus();
     const closeOnDesktop = () => {
-      if (window.matchMedia('(min-width: 1100px)').matches) setMobileOpen(false);
+      if (window.matchMedia('(min-width: 1280px)').matches) setMobileOpen(false);
     };
     window.addEventListener('resize', closeOnDesktop);
     return () => {
@@ -101,90 +175,117 @@ export default function SiteHeader({ locale = 'en', overlay = false }: { locale?
     };
   }, [mobileOpen]);
 
-  const close = () => setMobileOpen(false);
+  const closeNavigation = () => {
+    setOpenGroup(null);
+    setMobileOpen(false);
+    setMobileGroup(null);
+    if (languageRef.current) languageRef.current.open = false;
+  };
+
+  const englishLabel = (href: string) => isEnglishLink(href) ? <span className={styles.english} lang="en">English</span> : null;
+  const navigationLink = (link: NavigationLink, className: string) => (
+    <Link className={className} href={link.href} onClick={closeNavigation} aria-current={pathname === link.href ? 'page' : undefined}>
+      <span>{link.label}</span>{englishLabel(link.href)}
+    </Link>
+  );
 
   return (
-    <header className={`ito-hdr ${overlay ? 'is-overlay' : ''} ${!overlay || scrolled ? 'is-solid' : ''}`}>
-      <style>{`
-        .ito-hdr { z-index: 90; color: #fffaf1; font-family: var(--font-inter), system-ui, sans-serif; }
-        .ito-hdr:not(.is-overlay) { position: sticky; top: 0; }
-        .ito-hdr.is-overlay { position: absolute; inset: 0 0 auto; }
-        .ito-hdr.is-overlay.is-solid { position: fixed; }
-        .ito-hdr .h-full { background: linear-gradient(180deg, rgba(7,23,38,.6), rgba(7,23,38,0)); transition: background .3s ease; }
-        .ito-hdr.is-solid .h-full { background: rgba(7,23,38,.94); backdrop-filter: blur(18px); border-bottom: 1px solid rgba(255,250,241,.1); }
-        .ito-hdr .h-bar { display: flex; align-items: center; justify-content: space-between; gap: 22px; max-width: 1440px; margin: auto; padding: 15px 32px; }
-        .ito-hdr .h-brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; flex-shrink: 0; }
-        .ito-hdr .h-brand img { display: block; width: 52px; height: 52px; object-fit: contain; border-radius: 50%; padding: 3px; background: #fffdf7; }
-        .ito-hdr .h-wm { display: grid; gap: 3px; white-space: nowrap; font-family: var(--font-playfair), Georgia, serif; }
-        .ito-hdr .h-wm .l1 { display: block; color: #fffaf1; font-size: 22px; font-weight: 600; line-height: 1.05; letter-spacing: .015em; }
-        .ito-hdr .h-wm .l2 { display: block; color: #d8b878; font-size: 16px; line-height: 1.05; font-style: italic; }
-        .ito-hdr .h-nav { display: flex; align-items: center; gap: clamp(14px, 1.8vw, 27px); margin-left: auto; }
-        .ito-hdr .h-nav a, .ito-hdr .h-contact { color: #fffaf1; text-decoration: none; white-space: nowrap; font-size: 12px; font-weight: 600; transition: color .2s; }
-        .ito-hdr .h-nav a:hover { color: #d8b878; }
-        .ito-hdr .h-actions { display: flex; align-items: center; gap: 17px; flex-shrink: 0; }
-        .ito-hdr .h-contact { border: 1px solid rgba(216,184,120,.7); padding: 12px 18px; border-radius: 999px; }
-        .ito-hdr .h-contact:hover { background: #d8b878; color: #071726; }
-        .ito-hdr .h-language { position: relative; }
-        .ito-hdr .h-language summary { display: flex; align-items: center; gap: 6px; cursor: pointer; min-height: 44px; padding: 0 3px; list-style: none; font-size: 12px; font-weight: 700; }
-        .ito-hdr .h-language summary::-webkit-details-marker { display: none; }
-        .ito-hdr .h-language summary::after { content: '⌄'; font-size: 13px; margin-top: -4px; }
-        .ito-hdr .h-language-options { position: absolute; right: 0; top: calc(100% + 8px); display: grid; min-width: 150px; padding: 7px; background: #071726; border: 1px solid rgba(216,184,120,.3); border-radius: 12px; box-shadow: 0 12px 32px rgba(0,0,0,.3); }
-        .ito-hdr .h-language-options a { display: block; color: #fffaf1; padding: 11px; font-size: 14px; text-decoration: none; border-radius: 6px; }
-        .ito-hdr .h-language-options a:hover, .ito-hdr .h-language-options a[aria-current] { color: #d8b878; background: rgba(216,184,120,.1); }
-        .ito-hdr .h-toggle, .ito-hdr .h-mobile-close { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,250,241,.3); color: #fffaf1; background: transparent; cursor: pointer; }
-        .ito-hdr .h-toggle { display: none; }
-        .ito-hdr :is(a, button, summary):focus-visible { outline: 2px solid #e8ca91; outline-offset: 5px; }
-        .ito-hdr .h-mobile { position: fixed; inset: 0; width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 25px max(24px, calc((100vw - 650px) / 2)); overflow-y: auto; border: 0; color: #fffaf1; background: #071726; }
-        .ito-hdr .h-mobile::backdrop { background: #071726; }
-        .ito-hdr .h-mobile-top { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 32px; }
-        .ito-hdr .h-mobile-title { font-family: var(--font-playfair), Georgia, serif; font-size: 23px; font-weight: 400; margin: 0; }
-        .ito-hdr .h-mobile nav { display: grid; gap: 3px; }
-        .ito-hdr .h-mobile nav a { padding: 11px 0; color: #fffaf1; font-size: clamp(20px, 5vw, 28px); line-height: 1.35; text-decoration: none; }
-        .ito-hdr .h-mobile nav a:last-child { color: #d8b878; margin-top: 10px; }
-        .ito-hdr .h-mobile-languages { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 26px 0 15px; padding-top: 22px; border-top: 1px solid rgba(255,250,241,.16); }
-        .ito-hdr .h-mobile-languages a { display: inline-flex; align-items: center; min-height: 44px; color: #fffaf1; font-size: 14px; text-decoration: none; }
-        .ito-hdr .h-mobile-languages a[aria-current] { color: #d8b878; text-decoration: underline; text-underline-offset: 6px; }
-        .ito-hdr .h-mobile-wa { display: inline-flex; align-items: center; gap: 8px; color: #8ed8dc; min-height: 44px; text-decoration: none; font-size: 14px; }
-        @media (max-width: 1099px) { .ito-hdr .h-nav, .ito-hdr .h-contact { display: none; } .ito-hdr .h-toggle { display: inline-flex; } .ito-hdr .h-bar { padding: 12px 24px; } }
-        @media (max-width: 420px) { .ito-hdr .h-bar { padding: 12px 16px; gap: 12px; } .ito-hdr .h-brand { gap: 8px; } .ito-hdr .h-brand img { width: 42px; height: 42px; } .ito-hdr .h-wm .l1 { font-size: 18px; } .ito-hdr .h-wm .l2 { font-size: 13px; } .ito-hdr .h-actions { gap: 10px; } .ito-hdr .h-language summary { gap: 4px; } }
-        @media (prefers-reduced-motion: reduce) { .ito-hdr *, .ito-hdr *::after { transition: none !important; } }
-      `}</style>
-      <div className="h-full">
-        <div className="h-bar">
-          <Link className="h-brand" href={sectionHref('top')} aria-label="Itinerary of Türkiye">
-            <Image src="/logo.png" alt="" width={52} height={52} />
-            <span className="h-wm"><span className="l1">Itinerary</span><span className="l2">of Türkiye</span></span>
-          </Link>
-          <nav className="h-nav" aria-label={t.navigation}>
-            {links.map((link) => <Link key={link.label} href={link.href}>{link.label}</Link>)}
-          </nav>
-          <div className="h-actions">
-            <Link className="h-contact" href={sectionHref('contact')}>{t.contact}</Link>
-            <details className="h-language" ref={languageRef} onKeyDown={(event) => {
-              if (event.key === 'Escape') {
-                event.currentTarget.open = false;
-                event.currentTarget.querySelector('summary')?.focus();
-              }
-            }}>
-              <summary aria-label={`${t.language}: ${languages.find((language) => language.locale === locale)?.label}`}><Icon name="globe" size={16} />{locale.toUpperCase()}</summary>
-              <div className="h-language-options">
-                {languages.map((language) => <Link key={language.locale} href={languageHref(pathname, language.locale)} lang={language.locale} hrefLang={language.locale} aria-current={locale === language.locale ? 'true' : undefined} onClick={() => { if (languageRef.current) languageRef.current.open = false; }}>{language.label}</Link>)}
-              </div>
-            </details>
-            <button type="button" ref={toggleRef} className="h-toggle" onClick={() => setMobileOpen(true)} aria-label={t.open} aria-expanded={mobileOpen} aria-controls={menuId} aria-haspopup="dialog"><Icon name="menu" size={22} /></button>
-          </div>
+    <header
+      ref={headerRef}
+      className={`ito-hdr ${styles.header} ${overlay ? styles.overlay : ''} ${!overlay || scrolled || openGroup ? styles.solid : ''}`}
+      onKeyDown={(event) => {
+        if (event.key === 'Escape' && openGroup) {
+          event.preventDefault();
+          setOpenGroup(null);
+          desktopButtons.current[openGroup]?.focus();
+        }
+      }}
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpenGroup(null);
+      }}
+    >
+      <div className={styles.bar}>
+        <Link className={styles.brand} href={home} aria-label="Itinerary of Türkiye" onClick={closeNavigation}>
+          <span className={styles.brandMark} aria-hidden="true">ito.</span>
+          <span className={styles.brandDescriptor} aria-hidden="true">Itinerary of<br />Türkiye</span>
+        </Link>
+        <nav className={styles.desktopNav} aria-label={t.navigation}>
+          {groups.map((group) => (
+            <button
+              key={group.id} type="button"
+              ref={(node) => { desktopButtons.current[group.id] = node; }}
+              className={styles.navButton} aria-expanded={openGroup === group.id} aria-controls={`${id}-desktop-${group.id}`}
+              onClick={() => {
+                setOpenGroup(openGroup === group.id ? null : group.id);
+                if (languageRef.current) languageRef.current.open = false;
+              }}
+            >{group.label}<span className={styles.expander} aria-hidden="true" /></button>
+          ))}
+        </nav>
+        <div className={styles.actions}>
+          <Link className={styles.contact} href="/contact" onClick={closeNavigation}>{t.contact}{englishLabel('/contact')}</Link>
+          <details className={styles.language} ref={languageRef} onToggle={(event) => {
+            if (event.currentTarget.open) setOpenGroup(null);
+          }} onKeyDown={(event) => {
+            if (event.key === 'Escape') {
+              event.preventDefault();
+              event.currentTarget.open = false;
+              event.currentTarget.querySelector('summary')?.focus();
+            }
+          }}>
+            <summary aria-label={`${t.language}: ${languages.find((language) => language.locale === locale)?.label}`}><Icon name="globe" size={17} />{locale.toUpperCase()}</summary>
+            <div className={styles.languageOptions}>
+              {languages.map((language) => <Link key={language.locale} href={languageHref(pathname, language.locale)} lang={language.locale} hrefLang={language.locale} aria-current={locale === language.locale ? 'true' : undefined} onClick={closeNavigation}>{language.label}</Link>)}
+            </div>
+          </details>
+          <button type="button" ref={toggleRef} className={styles.toggle} onClick={() => {
+            setOpenGroup(null);
+            if (languageRef.current) languageRef.current.open = false;
+            setMobileOpen(true);
+          }} aria-label={t.open} aria-expanded={mobileOpen} aria-controls={`${id}-mobile`} aria-haspopup="dialog"><Icon name="menu" size={23} /></button>
         </div>
       </div>
-      <dialog className="h-mobile" id={menuId} ref={dialogRef} aria-labelledby={menuTitleId} onCancel={close}>
-          <div className="h-mobile-top"><h2 className="h-mobile-title" id={menuTitleId}>{t.menu}</h2><button type="button" className="h-mobile-close" ref={closeRef} onClick={close} aria-label={t.close}><Icon name="close" size={22} /></button></div>
-          <nav aria-label={t.navigation}>
-            {links.map((link) => <Link key={link.label} href={link.href} onClick={close}>{link.label}</Link>)}
-            <Link href={sectionHref('contact')} onClick={close}>{t.contact}</Link>
-          </nav>
-          <div className="h-mobile-languages" aria-label={t.language}>
-            {languages.map((language) => <Link key={language.locale} href={languageHref(pathname, language.locale)} lang={language.locale} hrefLang={language.locale} aria-current={locale === language.locale ? 'true' : undefined} onClick={close}>{language.label}</Link>)}
-          </div>
-          <a className="h-mobile-wa" href={whatsAppUrl()} target="_blank" rel="noopener noreferrer" onClick={close}><Icon name="whatsapp" size={19} />WhatsApp</a>
+
+      <div className={styles.desktopPanels}>
+        {groups.map((group) => (
+          <section key={group.id} id={`${id}-desktop-${group.id}`} className={styles.panel} hidden={openGroup !== group.id} aria-label={group.label}>
+            <div className={styles.panelInner}>
+              <div className={styles.panelIntro}>
+                <p className={styles.eyebrow}>{t.browse}</p><h2>{group.label}</h2>
+                <p className={styles.description}>{group.description}</p>
+                {navigationLink({ label: group.overview, href: group.href }, styles.overview)}
+              </div>
+              <ul className={styles.panelLinks}>{group.links.map((link) => <li key={link.href}>{navigationLink(link, styles.panelLink)}</li>)}</ul>
+            </div>
+          </section>
+        ))}
+      </div>
+
+      <dialog className={styles.mobile} id={`${id}-mobile`} ref={dialogRef} aria-labelledby={`${id}-mobile-title`} onCancel={closeNavigation}>
+        <div className={styles.mobileTop}>
+          <h2 id={`${id}-mobile-title`}>{t.menu}</h2>
+          <button type="button" className={styles.close} ref={closeRef} onClick={closeNavigation} aria-label={t.close}><Icon name="close" size={23} /></button>
+        </div>
+        <p className={styles.mobileIntro}>{t.mobileIntro}</p>
+        <nav aria-label={t.navigation}>
+          {groups.map((group) => (
+            <div className={styles.mobileGroup} key={group.id}>
+              <button type="button" className={styles.mobileGroupButton} aria-expanded={mobileGroup === group.id} aria-controls={`${id}-mobile-${group.id}`} onClick={() => setMobileGroup(mobileGroup === group.id ? null : group.id)}>
+                {group.label}<span className={styles.expander} aria-hidden="true" />
+              </button>
+              <div id={`${id}-mobile-${group.id}`} className={styles.mobileGroupLinks} hidden={mobileGroup !== group.id}>
+                <p>{group.description}</p>
+                {navigationLink({ label: group.overview, href: group.href }, styles.mobileOverview)}
+                <ul>{group.links.map((link) => <li key={link.href}>{navigationLink(link, styles.mobileLink)}</li>)}</ul>
+              </div>
+            </div>
+          ))}
+        </nav>
+        <Link className={styles.mobileContact} href="/contact" onClick={closeNavigation}>{t.contact}{englishLabel('/contact')}</Link>
+        <div className={styles.mobileLanguages} aria-label={t.language}>
+          {languages.map((language) => <Link key={language.locale} href={languageHref(pathname, language.locale)} lang={language.locale} hrefLang={language.locale} aria-current={locale === language.locale ? 'true' : undefined} onClick={closeNavigation}>{language.label}</Link>)}
+        </div>
+        {whatsapp.startsWith('https:') && <a className={styles.whatsapp} href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={closeNavigation}><Icon name="whatsapp" size={19} />WhatsApp</a>}
       </dialog>
     </header>
   );

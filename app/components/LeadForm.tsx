@@ -71,7 +71,7 @@ const TIMELINES = ['Within 2 weeks', '1–2 months', '3–6 months', 'Explorator
 const CONTACTS = ['Email', 'WhatsApp', 'Phone call', 'Video meeting'];
 
 /** Shared enquiry form. A sent state requires explicit acceptance by the site. */
-export default function LeadForm({ locale = 'en' }: { locale?: 'en' | 'de' | 'ru' }) {
+export default function LeadForm({ locale = 'en', interestOptions }: { locale?: 'en' | 'de' | 'ru'; interestOptions?: { value: string; label: string }[] }) {
   const copy = COPY[locale];
   const formId = useId();
   const [step, setStep] = useState(1);
@@ -186,7 +186,7 @@ export default function LeadForm({ locale = 'en' }: { locale?: 'en' | 'de' | 'ru
                   <label htmlFor={id('interest')}>{copy.interest} *</label>
                   <select id={id('interest')} name="interest" required {...accessibility('interest')} value={data.interest} onChange={(event) => update('interest', event.target.value)}>
                     <option value="">{copy.interestPlaceholder}</option>
-                    {INTERESTS.map((value, index) => <option key={value} value={value}>{copy.interests[index]}</option>)}
+                    {(interestOptions ?? INTERESTS.map((value, index) => ({ value, label: copy.interests[index] }))).map(option => <option key={option.value} value={option.value}>{option.label}</option>)}
                   </select>
                   {fieldError('interest')}
                 </div>
