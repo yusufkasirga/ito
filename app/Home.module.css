@@ -231,8 +231,8 @@
   .slideCopy > p { font-size: 14px; }
   .home .slideCopy h2 { font-size: 36px; max-width: 280px; }
   .sliderControls { left: 20px; right: 18px; bottom: 15px; gap: 12px; }
-  .slideChoices { gap: 15px; flex: 1; }
-  .slideChoices button { min-width: 0; flex: 1; font-size: 14px; }
+  .slideChoices { gap: 12px; flex: 1; }
+  .slideChoices button { min-width: 0; flex: 0 0 auto; font-size: 14px; white-space: nowrap; }
   .pause { width: 44px; height: 44px; flex-shrink: 0; }
   .belowHero { padding-top: 15px; font-size: 14px; gap: 8px; line-height: 1.55; }
   .section { padding-block: 66px; }
