@@ -22,7 +22,7 @@ export default function FilmGallery() {
   }
 
   return (
-    <section className={styles.films} aria-labelledby="films-title">
+    <section className={styles.films} id="ito-film" aria-labelledby="films-title" tabIndex={-1}>
       <div className={styles.filmInner}>
         <div className={styles.sectionHead}>
           <div>

@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import HomeArrow from './HomeArrow';
 import styles from './HomeFooter.module.css';
@@ -36,25 +35,10 @@ const directory = [
 export default function HomeFooter() {
   return (
     <footer className={styles.footer}>
-      <section className={styles.invitation} id="contact" aria-labelledby="home-contact-title">
-        <div className={styles.backdrop} aria-hidden="true">
-          <Image src="/images/dest/antalya.jpg" alt="" fill sizes="100vw" />
-        </div>
-        <div className={styles.invitationContent}>
-          <div className={styles.invitationCopy}>
-            <h2 id="home-contact-title">A trip to Türkiye<br />shaped around you.</h2>
-            <p>Tell us which parts of your private trip you would like help planning.</p>
-          </div>
-          <Link className={styles.action} href="/services/tourism#enquire" prefetch={false}>
-            Plan my private trip <span aria-hidden="true">→</span>
-          </Link>
-        </div>
-      </section>
-
       <div className={styles.inner}>
         <div className={styles.directory}>
           <div className={styles.brandBlock}>
-            <Link className={styles.brand} href="/" aria-label="Itinerary of Türkiye home">
+            <Link className={styles.brand} href="/" aria-label="ITO. Itinerary of Türkiye home">
               <span className={styles.wordmark} aria-hidden="true">ito.</span>
               <span className={styles.brandName} aria-hidden="true">Itinerary of<br />Türkiye</span>
             </Link>

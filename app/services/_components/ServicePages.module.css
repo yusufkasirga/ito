@@ -93,26 +93,15 @@
 .guideAction { display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; font-size: 15px; color: var(--link); text-decoration: underline; text-underline-offset: 6px; }
 .textGuides .guideCard { padding: 25px; border: 1px solid var(--line); border-radius: 10px; }
 .textGuides .guideTag { margin-top: 0 !important; }
-.enquiry { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px,7vw,100px); padding: 54px; border-radius: 14px; background: #efebe2; scroll-margin-top: 120px; }
+.enquiry { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px,7vw,100px); padding: 54px; border-radius: 14px; background: #efebe2; }
 .enquiryIntro > p:not(.eyebrow) { margin-top: 24px; font-size: 18px; line-height: 1.65; color: var(--muted); }
 .enquiryIntro .enquiryNote { font-size: 16px !important; }
 .enquiryIntro .textLink { margin-top: 18px; }
+.enquiryHealthLink { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; padding: 15px 17px; border: 1px solid #a6c5bc; border-radius: 8px; background: #e5ede7; color: var(--petrol); text-decoration: none; }
+.enquiryHealthLink strong { display: block; font-size: 16px; line-height: 1.4; font-weight: 650; }
+.enquiryHealthLink span span { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.enquiryHealthLink:hover strong { text-decoration: underline; text-underline-offset: 4px; }
 .enquiryForm { align-self: center; min-width: 0; }
-.enquiryForm :global(.lf-scope) { font-family: inherit; }
-.enquiryForm :global(.lf-scope .lf-box) { padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
-.enquiryForm :global(.lf-scope .lf-ttl) { color: var(--ink); font-family: inherit; font-size: 28px; font-weight: 500; letter-spacing: -.04em; }
-.enquiryForm :global(.lf-scope .lf-field label) { color: #40545b; font-size: 15px; letter-spacing: 0; font-weight: 500; text-transform: none; }
-.enquiryForm :global(.lf-scope .lf-field input), .enquiryForm :global(.lf-scope .lf-field select) { background: var(--paper); color: var(--ink); border-color: #9eb1b5; border-radius: 7px; font-size: 16px; }
-.enquiryForm :global(.lf-scope .lf-help) { color: var(--muted); font-size: 14px; }
-.enquiryForm :global(.lf-scope .lf-help a) { color: var(--link); }
-.enquiryForm :global(.lf-scope .lf-prog) { background: #ccd5d0; height: 3px; }
-.enquiryForm :global(.lf-scope .lf-bar) { background: var(--petrol); }
-.enquiryForm :global(.lf-scope .lf-btn-primary) { background: var(--petrol); color: var(--paper); font-weight: 500; }
-.enquiryForm :global(.lf-scope .lf-btn-ghost) { background: #d6dfdc; color: var(--ink); }
-.enquiryForm :global(.lf-scope .lf-err) { color: #9c3333; }
-.enquiryForm :global(.lf-scope .lf-failure) { color: var(--ink); border-color: #b46161; }
-.enquiryForm :global(.lf-scope .lf-success h3) { color: var(--petrol); font-family: inherit; }
-.enquiryForm :global(.lf-scope .lf-success p) { color: var(--muted); }
 .footer { width: min(1280px, calc(100% - 96px)); display: flex; flex-wrap: wrap; align-items: center; gap: 32px; margin: auto; padding-block: 34px; border-top: 1px solid var(--line); color: var(--ink); }
 .footerBrand { font-size: 54px; font-weight: 700; letter-spacing: -.085em; line-height: 1; text-decoration: none; color: inherit; }
 .footer p { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0; }
@@ -177,7 +166,6 @@
   .guidePhoto { height: 260px; }
   .enquiry { padding: 32px 22px; gap: 34px; }
   .enquiryIntro > p:not(.eyebrow) { font-size: 17px; }
-  .enquiryForm :global(.lf-scope .lf-ttl) { font-size: 25px; }
   .footer { gap: 23px; }
 }
 @media (prefers-reduced-motion: reduce) { .primary, .guidePhoto img { transition: none; } }

@@ -43,6 +43,7 @@
 .language { position: relative; }
 .language summary { display: flex; align-items: center; gap: 7px; min-width: 48px; min-height: 44px; padding: 4px; list-style: none; cursor: pointer; font-size: 14px; font-weight: 500; }
 .language summary::-webkit-details-marker { display: none; }
+.visuallyHidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .languageOptions { position: absolute; right: 0; top: calc(100% + 12px); z-index: 3; display: grid; min-width: 160px; padding: 7px; border: 1px solid rgb(204 213 220 / 25%); border-radius: 10px; background: var(--navy); box-shadow: 0 18px 44px rgb(0 0 0 / 20%); }
 .languageOptions a { display: flex; align-items: center; min-height: 44px; padding: 9px 12px; border-radius: 5px; color: var(--ivory); font-size: 14px; text-decoration: none; }
 .languageOptions a:hover, .languageOptions a[aria-current] { color: var(--mint); background: rgb(143 227 212 / 9%); }

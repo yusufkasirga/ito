@@ -86,6 +86,8 @@ Medikal kartlarda stok doktor/hasta yüzü kullanılmaz; ürün ve mekân fotoğ
 
 ## Ana sayfa rota ve rehber görselleri
 
+- `public/images/home/kas-harbour-{480,768,1152}.avif` — [Kaş limanı](https://www.pexels.com/photo/forest-and-town-around-bay-on-sea-shore-19015514/) (Max Renard, Pexels). Mevcut Kaş fotoğrafı mobil açılış için kadrajlanıp yeniden boyutlandırıldı.
+
 - `public/images/home/galata-route.webp` — [Galata Kulesi](https://www.pexels.com/video/33703982/) (Kenan Turguç, Pexels). Mevcut Türkiye filminin 5,4. saniyesinden alınan kare yeniden boyutlandırıldı.
 - `public/images/home/uchisar-guide.webp` — [Uçhisar ve kalesi](https://www.pexels.com/photo/panoramic-view-of-uchisar-with-the-uchisar-castle-in-the-center-17574358/) (Ahmet Çığşar, Pexels). WebP için yeniden boyutlandırıldı.
 - `public/images/home/kadikoy-ferry-pier.webp` — [Kadıköy Eski Vapur İskelesi](https://commons.wikimedia.org/wiki/File:Kad%C4%B1k%C3%B6yOldFerryPier.jpg) (CeeGee). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) kapsamında WebP için yeniden boyutlandırıldı ve sitede ekrana göre kadrajlanıyor.

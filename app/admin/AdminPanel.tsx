@@ -3,10 +3,11 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import type { FormEvent, ReactNode } from 'react';
+import type { LeadData, TripSample } from '@/lib/lead-form.mjs';
 import './admin.css';
 
 type LeadStatus = 'new' | 'contacted' | 'closed';
-type Lead = {
+type Lead = Pick<LeadData, 'groupSize' | 'destination' | 'support' | 'question' | 'tripStyles' | 'tripSample' | 'tripNote'> & {
   id: string;
   created_at: string;
   name: string;
@@ -24,6 +25,23 @@ type Lead = {
 };
 
 const statuses: Record<LeadStatus, string> = { new: 'Yeni', contacted: 'İletişime geçildi', closed: 'Tamamlandı' };
+const destinations: Record<string, string> = {
+  istanbul: 'İstanbul', cappadocia: 'Kapadokya', aegean: 'Ege kıyısı', mediterranean: 'Akdeniz kıyısı',
+  multiple: 'Birden fazla bölge', other: 'Başka bir bölge', undecided: 'Henüz belli değil',
+};
+const tripSupport: Record<string, string> = {
+  route: 'Gezi rotası', stay: 'Konaklama seçenekleri', transport: 'Ulaşım seçenekleri', 'whole-trip': 'Gezinin tamamını planlama',
+};
+const tripStyles: Record<string, string> = {
+  culture: 'Kültür ve şehir hayatı', food: 'Gastronomi ve yerel deneyimler', coast: 'Kıyı ve sakin seyahat', family: 'Aile seyahati',
+};
+const tripSamples: Record<TripSample, string> = {
+  'istanbul-3-days': 'Üç günlük İstanbul rotası',
+  'istanbul-food-days': 'İstanbul’da gastronomi odaklı günler',
+  'kas-3-days': 'Kaş’ta sakin bir üç gün',
+  'turkiye-5-days': 'İstanbul ve Kapadokya’da beş gün',
+  'istanbul-car-free-family': 'Çocuklarla araçsız İstanbul',
+};
 
 function formatDate(value: string, short = false) {
   const date = new Date(value);
@@ -95,7 +113,14 @@ function LeadDetail({ lead, onSave, onExpired }: { lead: Lead; onSave: (lead: Le
       <div><dt>Telefon</dt><dd>{lead.phone || 'Belirtilmedi'}</dd></div>
       <div><dt>Ülke</dt><dd>{lead.country || 'Belirtilmedi'}</dd></div>
       <div><dt>İlgilendiği hizmet</dt><dd>{lead.interest || 'Belirtilmedi'}</dd></div>
-      <div><dt>Planlanan tarih</dt><dd>{lead.timeline || 'Belirtilmedi'}</dd></div>
+      {lead.interest !== 'Other' && <div><dt>Planlanan tarih</dt><dd>{lead.timeline || 'Belirtilmedi'}</dd></div>}
+      {lead.groupSize && <div><dt>Seyahat eden kişi sayısı</dt><dd>{lead.groupSize}</dd></div>}
+      {lead.destination && <div><dt>Düşünülen yer</dt><dd>{destinations[lead.destination] ?? lead.destination}</dd></div>}
+      {lead.support && <div><dt>İstenen destek</dt><dd>{tripSupport[lead.support] ?? lead.support}</dd></div>}
+      {lead.tripStyles && <div><dt>Seyahat ilgi alanları</dt><dd>{lead.tripStyles.split(',').map(style => tripStyles[style] ?? style).join(', ')}</dd></div>}
+      {lead.tripSample && <div><dt>Seçilen örnek rota</dt><dd>{tripSamples[lead.tripSample]}</dd></div>}
+      {lead.tripNote && <div><dt>Seyahat notu</dt><dd className="admin-question" lang={lead.locale} dir="auto">{lead.tripNote}</dd></div>}
+      {lead.question && <div><dt>Genel soru</dt><dd className="admin-question" lang={lead.locale} dir="auto">{lead.question}</dd></div>}
       <div><dt>İletişim tercihi</dt><dd>{lead.contact || 'Belirtilmedi'}</dd></div>
       <div><dt>Form dili</dt><dd>{lead.locale ? lead.locale.toUpperCase() : 'Belirtilmedi'}</dd></div>
       <div><dt>Gönderildiği sayfa</dt><dd>{lead.page || 'Belirtilmedi'}</dd></div>

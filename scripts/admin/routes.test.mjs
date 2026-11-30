@@ -264,12 +264,17 @@ test('new enquiries outside private trips and general interest are declined with
 
 test('private trip enquiries trigger an alert without forwarding enquiry details', async () => {
   const host = harness();
-  const form = { ...validLead, interest: 'Tourism', page: '/services/tourism' };
+  const trip = { groupSize: '3–5', tripStyles: 'coast,family', tripSample: 'kas-3-days', tripNote: 'Leave mornings flexible.' };
+  const form = { ...validLead, interest: 'Tourism', country: '', timeline: '2–4 weeks', page: '/', ...trip };
   const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', form));
   assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { success: true });
   const create = host.calls.find(call => call.operation === 'create');
   assert.equal(create.data.interest, form.interest);
   assert.equal(create.data.email, form.email);
+  assert.equal(create.data.timeline, form.timeline);
+  assert.equal(create.data.country, '');
+  for (const [key, value] of Object.entries(trip)) assert.equal(create.data[key], value);
   assert.equal(host.emails.length, 1);
   assert.deepEqual(JSON.parse(host.emails[0].init.body), {
     access_key: 'test-only-public-form-key',
@@ -278,6 +283,16 @@ test('private trip enquiries trigger an alert without forwarding enquiry details
     message: `An enquiry was saved. Sign in to the ITO inbox to review it: ${origin}/admin`,
   });
   assert.equal(host.calls.at(-1).data.status, 'sent');
+});
+
+test('public intake validates trip details before storage or notification', async () => {
+  for (const fields of [{ tripSample: 'unknown-sample' }, { tripStyles: 'coast,coast' }, { tripNote: ['Invalid type'] }]) {
+    const host = harness();
+    const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', { ...validLead, ...fields }));
+    assert.equal(response.status, 400);
+    assert.equal(host.calls.length, 0);
+    assert.equal(host.emails.length, 0);
+  }
 });
 
 test('saved enquiries remain accepted when secondary email fails and record failed notification', async () => {

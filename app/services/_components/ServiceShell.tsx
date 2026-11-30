@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import Icon from '../../components/Icon';
 import SiteHeader from '../../components/SiteHeader';
 import LeadForm from '../../components/LeadForm';
 import s from './ServicePages.module.css';
@@ -25,13 +26,21 @@ export function ServiceBreadcrumb({ current }: { current: string }) {
 export function ServiceEnquiry() {
   return <section id="enquire" className={s.enquiry} aria-labelledby="enquiry-title">
     <div className={s.enquiryIntro}>
-      <p className={s.eyebrow}>A simple place to begin</p>
-      <h2 id="enquiry-title">Tell us your kind of Türkiye.</h2>
-      <p>Your interests, possible dates and preferred pace are enough to start a conversation. We can work out the planning scope together.</p>
+      <h2 id="enquiry-title">Plan your private trip</h2>
+      <p>Share your approximate dates, the kind of trip you have in mind and anything you want us to consider.</p>
+      <p className={s.enquiryNote}><strong>After you get in touch.</strong> We use your priorities to discuss a route and the kinds of planning support that could suit your trip.</p>
       <p className={s.enquiryNote}>The ITO service fee and scope are agreed in writing before paid work begins. Accommodation, guides and transport are separate provider costs.</p>
       <Link className={s.textLink} href="/how-we-work">Read about our process and fees</Link>
+      <Link className={s.enquiryHealthLink} href="/services/medical-tourism" prefetch={false}
+        aria-labelledby="enquiry-health-title" aria-describedby="enquiry-health-description">
+        <span>
+          <strong id="enquiry-health-title">Health travel guides</strong>
+          <span id="enquiry-health-description">General information on checking providers, reading quotes and preparing for follow-up.</span>
+        </span>
+        <Icon name="arrow-up-right" size={18} />
+      </Link>
     </div>
-    <div className={s.enquiryForm}><LeadForm initialInterest="Tourism" interestOptions={[{ value: 'Tourism', label: 'Private journey planning' }]} /></div>
+    <div className={s.enquiryForm}><LeadForm appearance="light" acceptTripContext initialInterest="Tourism" interestOptions={[{ value: 'Tourism', label: 'Private journey planning' }]} /></div>
   </section>;
 }
 

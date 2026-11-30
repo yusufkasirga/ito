@@ -12,18 +12,27 @@ const componentJs = ts.transpileModule(
   { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX } },
 ).outputText;
 
-function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example', props = {}) {
+function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example', props = {}, search = '') {
   const state = [];
   const events = [];
   let cursor = 0;
   let idCount = 0;
+  let rendering = false;
+  let rerender = false;
   const jsx = (type, props) => ({ type, props: props ?? {} });
   const react = {
     useId: () => 'test-form',
+    useEffect() {},
+    useSyncExternalStore: (_subscribe, getSnapshot) => getSnapshot(),
     useState(initial) {
       const index = cursor++;
       if (!(index in state)) state[index] = initial;
-      return [state[index], (value) => { state[index] = typeof value === 'function' ? value(state[index]) : value; }];
+      return [state[index], (value) => {
+        const next = typeof value === 'function' ? value(state[index]) : value;
+        if (Object.is(next, state[index])) return;
+        state[index] = next;
+        if (rendering) rerender = true;
+      }];
     },
     useRef(initial) {
       const index = cursor++;
@@ -43,12 +52,19 @@ function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example
   vm.runInNewContext(componentJs, {
     exports: evaluated.exports,
     require: (name) => { assert.ok(name in modules, `Unexpected dependency: ${name}`); return modules[name]; },
-    window: { location: { pathname: '/contact' } },
+    window: { location: { pathname: '/contact', search } },
     crypto: { randomUUID: () => { idCount++; return `ef66ce9b-fb98-48a6-807a-${idCount.toString(16).padStart(12, '0')}`; } },
   });
   function render() {
-    cursor = 0;
-    return evaluated.exports.default({ locale, ...props });
+    for (let pass = 0; pass < 25; pass++) {
+      cursor = 0;
+      rerender = false;
+      rendering = true;
+      const tree = evaluated.exports.default({ locale, ...props });
+      rendering = false;
+      if (!rerender) return tree;
+    }
+    assert.fail('Form state did not settle after a prop change');
   }
   function nodes(tree = render()) {
     if (!tree || typeof tree !== 'object') return [];
@@ -68,7 +84,11 @@ function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example
     fill('name', 'Sample Visitor'); fill('country', 'Germany');
     fill('contact', 'Email'); fill('email', 'visitor@example.test');
   }
-  return { nodes, fill, submit, prepare, events, get idCount() { return idCount; } };
+  return {
+    nodes, fill, submit, prepare, events,
+    setProps(nextProps) { props = { ...props, ...nextProps }; },
+    get idCount() { return idCount; },
+  };
 }
 const settle = () => new Promise((resolve) => setImmediate(resolve));
 
@@ -192,4 +212,170 @@ test('editing a failed enquiry allocates a new identity only at the next valid s
   assert.equal(requests[2].name, 'Updated Visitor');
   assert.equal(host.events.length, 1);
   assert.equal(host.nodes().some((node) => node.props.className === 'lf-success'), true);
+});
+
+test('the dedicated private trip form starts at the details and keeps all three trip choices optional', async () => {
+  const requests = [];
+  const host = formHost(async (_url, init) => {
+    requests.push(JSON.parse(init.body));
+    return { ok: true, json: async () => ({ success: true }) };
+  }, 'en', undefined, {
+    initialInterest: 'Tourism',
+    interestOptions: [{ value: 'Tourism', label: 'Private trip' }],
+    acceptTripContext: true,
+  }, '?style=culture&sample=istanbul-3-days');
+  const initial = host.nodes();
+  assert.equal(initial.find(node => node.props.role === 'progressbar').props['aria-label'], 'Step 1 of 2');
+  assert.equal(initial.some(node => node.props.name === 'interest'), false);
+  assert.equal(initial.some(node => node.props.children === 'Back'), false);
+  assert.ok(initial.some(node => node.props.children === 'Starting from the three-day Istanbul itinerary'));
+  assert.equal(initial.find(node => node.props.name === 'tripStyles' && node.props.value === 'culture').props.checked, true);
+  assert.equal(initial.find(node => node.props.name === 'tripNote').props.required, undefined);
+  for (const name of ['groupSize', 'destination', 'support']) {
+    const field = initial.find(node => node.props.name === name);
+    assert.ok(field);
+    assert.equal(field.props.value, '');
+    assert.equal(field.props.required, undefined);
+  }
+  host.fill('timeline', '1–2 months');
+  host.fill('destination', 'cappadocia');
+  host.fill('support', 'stay');
+  initial.find(node => node.props.name === 'tripStyles' && node.props.value === 'food').props.onChange({ target: { checked: true } });
+  host.fill('tripNote', ' We would like to stay near a ferry stop. ');
+  host.submit();
+  assert.equal(host.nodes().find(node => node.props.role === 'progressbar').props['aria-label'], 'Step 2 of 2');
+  host.fill('name', 'Sample Visitor');
+  assert.equal(host.nodes().find(node => node.props.name === 'country').props.required, false);
+  host.fill('contact', 'Email');
+  host.fill('email', 'unused@example.test');
+  host.fill('contact', 'WhatsApp');
+  assert.equal(host.nodes().some(node => node.props.name === 'email'), false);
+  host.fill('phone', '+441234567890');
+  host.submit();
+  await settle();
+  assert.equal(requests.length, 1);
+  assert.equal(requests[0].interest, 'Tourism');
+  assert.equal(requests[0].destination, 'cappadocia');
+  assert.equal(requests[0].support, 'stay');
+  assert.equal(requests[0].tripStyles, 'culture,food');
+  assert.equal(requests[0].tripSample, 'istanbul-3-days');
+  assert.equal(requests[0].tripNote, 'We would like to stay near a ferry stop.');
+  assert.equal(requests[0].email, '');
+  assert.equal(requests[0].country, '');
+  assert.equal(JSON.stringify(host.events).includes(requests[0].tripNote), false);
+  assert.equal(Object.hasOwn(requests[0], 'groupSize'), false);
+  const success = host.nodes().find(node => node.props.className === 'lf-success');
+  assert.ok(success.props.children[1].props.children.includes('We will message you on WhatsApp.'));
+});
+
+test('new itinerary choices supply an editable style and a removable sample', () => {
+  const cases = [
+    ['?sample=turkiye-5-days&style=invalid', 'Five days in Istanbul and Cappadocia', 'culture'],
+    ['?sample=istanbul-car-free-family', 'Car-free Istanbul with kids', 'family'],
+    ['?sample=istanbul-car-free-family&style=coast', 'Car-free Istanbul with kids', 'coast'],
+    ['?sample=istanbul-food-days', 'Food-focused days in Istanbul', 'food'],
+    ['?sample=kas-3-days', 'Three slower days in Kaş', 'coast'],
+  ];
+  for (const [search, label, style] of cases) {
+    const host = formHost(async () => assert.fail('Selecting an example must not send an enquiry'), 'en', undefined, {
+      initialInterest: 'Tourism',
+      interestOptions: [{ value: 'Tourism', label: 'Private trip' }],
+      acceptTripContext: true,
+    }, search);
+    assert.ok(host.nodes().some(node => node.props.children === label));
+    const checkbox = host.nodes().find(node => node.props.name === 'tripStyles' && node.props.value === style);
+    assert.equal(checkbox.props.checked, true);
+    checkbox.props.onChange({ target: { checked: false } });
+    assert.equal(host.nodes().find(node => node.props.name === 'tripStyles' && node.props.value === style).props.checked, false);
+    host.nodes().find(node => node.type === 'button' && node.props.children === 'Remove sample').props.onClick();
+    assert.equal(host.nodes().some(node => node.props.children === label), false);
+  }
+});
+
+test('choosing a sample on the same page keeps the draft and replaces its prior automatic style', async () => {
+  const requests = [];
+  const host = formHost(async (_url, init) => {
+    requests.push(JSON.parse(init.body));
+    return { ok: true, json: async () => ({ success: true }) };
+  }, 'en', undefined, {
+    initialInterest: 'Tourism',
+    interestOptions: [{ value: 'Tourism', label: 'Private trip' }],
+  });
+  const field = name => host.nodes().find(node => node.props.name === name);
+  const style = value => host.nodes().find(node => node.props.name === 'tripStyles' && node.props.value === value);
+  const hasCopy = copy => host.nodes().some(node => node.props.children === copy);
+
+  host.fill('timeline', '1–2 months');
+  host.fill('tripNote', 'A relaxed trip with an easy base.');
+  style('family').props.onChange({ target: { checked: true } });
+  host.submit();
+  host.fill('name', 'Sample Visitor');
+  host.fill('contact', 'Email');
+  host.fill('email', 'visitor@example.test');
+  host.setProps({ tripSelection: { revision: 1, style: 'food', sample: 'istanbul-food-days' } });
+
+  assert.equal(field('timeline').props.value, '1–2 months');
+  assert.equal(field('tripNote').props.value, 'A relaxed trip with an easy base.');
+  assert.equal(style('family').props.checked, true);
+  assert.equal(style('food').props.checked, true);
+  assert.ok(hasCopy('Food-focused days in Istanbul'));
+  host.nodes().find(node => node.type === 'button' && node.props.children === 'Remove sample').props.onClick();
+  host.setProps({ tripSelection: { revision: 1, style: 'food', sample: 'istanbul-food-days' } });
+  assert.equal(hasCopy('Food-focused days in Istanbul'), false);
+
+  host.setProps({ tripSelection: { revision: 2, style: 'coast', sample: 'kas-3-days' } });
+  assert.equal(style('food').props.checked, false);
+  assert.equal(style('coast').props.checked, true);
+  assert.equal(style('family').props.checked, true);
+  assert.ok(hasCopy('Three slower days in Kaş'));
+  host.setProps({ tripSelection: { revision: 3, style: 'culture', sample: 'unsupported-sample' } });
+  assert.ok(hasCopy('Three slower days in Kaş'));
+  assert.equal(style('culture').props.checked, false);
+  assert.equal(requests.length, 0);
+
+  host.submit();
+  assert.equal(field('name').props.value, 'Sample Visitor');
+  assert.equal(field('email').props.value, 'visitor@example.test');
+  host.submit();
+  await settle();
+  assert.equal(requests.length, 1);
+  assert.equal(requests[0].tripSample, 'kas-3-days');
+  assert.equal(requests[0].tripStyles, 'coast,family');
+  assert.equal(requests[0].tripNote, 'A relaxed trip with an easy base.');
+});
+
+test('general questions use a bounded message without a travel timeline and follow the selected contact route', async () => {
+  const cases = {
+    en: ['Your question', 'We will email you to arrange a video call.'],
+    de: ['Ihre Frage', 'Wir schreiben Ihnen per E-Mail, um ein Videogespräch zu vereinbaren.'],
+    ru: ['Ваш вопрос', 'Мы свяжемся с вами по электронной почте, чтобы назначить видеозвонок.'],
+  };
+  for (const [locale, [label, confirmation]] of Object.entries(cases)) {
+    const requests = [];
+    const host = formHost(async (_url, init) => {
+      requests.push(JSON.parse(init.body));
+      return { ok: true, json: async () => ({ success: true }) };
+    }, locale);
+    host.fill('interest', 'Other');
+    host.submit();
+    const nodes = host.nodes();
+    const field = nodes.find(node => node.props.name === 'question');
+    assert.equal(field.type, 'textarea');
+    assert.equal(field.props.required, true);
+    assert.equal(field.props.maxLength, lead.QUESTION_LIMIT);
+    assert.ok(nodes.find(node => node.props.htmlFor === field.props.id).props.children.includes(label));
+    assert.equal(nodes.some(node => node.props.name === 'timeline'), false);
+    host.fill('question', '   '); host.submit();
+    assert.equal(host.nodes().find(node => node.props.name === 'question').props['aria-invalid'], true);
+    host.fill('question', ' Does ITO have a printed route guide? '); host.submit();
+    host.fill('name', 'Sample Visitor'); host.fill('country', 'Germany');
+    host.fill('contact', 'Video meeting'); host.fill('email', 'visitor@example.test');
+    host.submit();
+    await settle();
+    assert.equal(requests.length, 1);
+    assert.equal(requests[0].question, 'Does ITO have a printed route guide?');
+    const success = host.nodes().find(node => node.props.className === 'lf-success');
+    assert.ok(success.props.children[1].props.children.includes(confirmation));
+    assert.equal(JSON.stringify(host.events).includes(requests[0].question), false);
+  }
 });

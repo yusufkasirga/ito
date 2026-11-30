@@ -92,7 +92,7 @@ test('WhatsApp and Phone call require an international phone, with email optiona
 });
 
 test('whitespace, unknown contact methods, and invalid optional email cannot pass validation', async () => {
-  assert.deepEqual(validateLeadStep({ ...valid, name: '  ', country: '\t', contact: '' }, 3), {
+  assert.deepEqual(validateLeadStep({ ...valid, interest: 'Other', name: '  ', country: '\t', contact: '' }, 3), {
     name: 'required', country: 'required', contact: 'select',
   });
   assert.equal(validateLeadStep({ ...valid, contact: 'Unknown method' }, 3).contact, 'select');

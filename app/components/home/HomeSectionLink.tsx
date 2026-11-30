@@ -3,9 +3,10 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 
-export default function HomeSectionLink({ targetId, className, children }: {
+export default function HomeSectionLink({ targetId, className, onNavigate, children }: {
   targetId: string;
   className?: string;
+  onNavigate?: () => void;
   children: ReactNode;
 }) {
   return (
@@ -13,7 +14,12 @@ export default function HomeSectionLink({ targetId, className, children }: {
       href={`#${targetId}`}
       className={className}
       prefetch={false}
-      onNavigate={() => document.getElementById(targetId)?.focus({ preventScroll: true })}
+      onNavigate={() => {
+        onNavigate?.();
+        const target = document.getElementById(targetId);
+        target?.focus({ preventScroll: true });
+        if (location.hash === '#' + targetId) target?.scrollIntoView({ block: 'start' });
+      }}
     >
       {children}
     </Link>
