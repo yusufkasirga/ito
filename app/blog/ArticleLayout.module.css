@@ -38,10 +38,11 @@
 .answer p { font-size: clamp(19px, 1.6vw, 23px); line-height: 1.55; letter-spacing: -.025em; }
 .answer a { color: inherit; text-decoration-color: #7e9e92; }
 .healthScope { margin: 18px 2px 0 !important; color: #64716d; font-size: 14px; line-height: 1.65; }
-.heroPhoto { position: relative; min-height: 340px; aspect-ratio: 16 / 8.5; margin: 34px 0 42px !important; overflow: hidden; border: 6px solid #fffdf7; border-radius: 19px; background: var(--navy); box-shadow: 0 18px 40px -30px #10243a8c; }
-.heroPhoto::after, .bodyPhoto::after { position: absolute; content: ''; inset: 65% 0 0; background: linear-gradient(transparent, #10243a9c); pointer-events: none; }
-.heroPhoto figcaption, .bodyPhoto figcaption { position: absolute; z-index: 1; bottom: 17px; left: 20px; right: 20px; color: var(--ivory); font-size: 14px; line-height: 1.6; }
-.heroPhoto figcaption a { color: inherit; }
+.article .heroPhoto {
+  --editorial-photo-ratio: 16 / 8.5;
+  margin-block: 34px 42px;
+  color: #53666f;
+}
 .prose { color: #3f5262; font-size: 18px; line-height: 1.85; overflow-wrap: anywhere; }
 .prose > p { margin: 0 0 25px; }
 .prose h2, .faq h2, .sources h2 { color: var(--navy); font-size: clamp(29px, 2.7vw, 39px); font-weight: 500; line-height: 1.18; letter-spacing: -.05em; scroll-margin-top: 125px; }
@@ -58,10 +59,17 @@
 .tableWrap table { width: 100%; min-width: 480px; border-collapse: collapse; background: #fffdf8; font-size: 16px; line-height: 1.6; }
 .tableWrap th { padding: 17px 20px; text-align: left; vertical-align: top; color: var(--navy); background: #e7eeea; font-weight: 600; }
 .tableWrap td { padding: 17px 20px; border-top: 1px solid #d9e0dc; vertical-align: top; }
-.inlineFigure { margin: 35px 0 !important; }
-.inlineFigure img { display: block; width: 100%; height: auto; border-radius: 14px; }
-.inlineFigure figcaption { margin-top: 12px; color: #6c787d; font-size: 14px; line-height: 1.6; }
-.bodyPhoto { position: relative; margin: 36px 0 !important; aspect-ratio: 3 / 2; overflow: hidden; border-radius: 15px; background: var(--navy); }
+.prose .inlineFigure, .prose .bodyPhoto { margin-block: 36px; color: #53666f; }
+.inlineFigure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgb(16 36 58 / 18%);
+  border-radius: 7px;
+  box-shadow: 0 8px 22px rgb(16 36 58 / 12%);
+  filter: saturate(.91) contrast(1.035);
+}
+.inlineFigure figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2px 14px; padding-block: 8px 2px; font-size: .79rem; line-height: 1.5; }
 .sidebar { position: sticky; top: 123px; padding-top: 6px; }
 .sidebarInner { display: flex; flex-direction: column; gap: 25px; }
 .eyebrow { color: #56736a; font-size: 14px; font-weight: 550; line-height: 1.6; }
@@ -107,7 +115,7 @@
 .relatedHeading > a { display: inline-flex; align-items: center; min-height: 44px; color: var(--navy); font-size: 14px; }
 .relatedGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
 .relatedCard { min-width: 0; color: var(--navy); text-decoration: none; }
-.relatedPhoto { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border: 1px solid #10243a12; border-radius: 14px; background: var(--navy); box-shadow: 0 12px 30px -25px #10243a70; }
+.relatedPhoto { --editorial-photo-ratio: 4 / 3; }
 .relatedPhoto img { transition: scale .65s ease; }
 .relatedCard:hover img { scale: 1.045; }
 .relatedCard .category { margin-top: 21px; }
@@ -121,7 +129,6 @@
   .wrap { width: calc(100% - 64px); }
   .readingGrid { grid-template-columns: minmax(0, 1fr) 230px; gap: 35px; }
   .opening h1 { font-size: 57px; }
-  .heroPhoto { min-height: 300px; }
   .answer { padding: 26px 28px; }
   .answer p { font-size: 21px; }
   .prose { font-size: 17px; }
@@ -138,7 +145,6 @@
   .mobileToc nav { max-height: 50dvh; overflow-y: auto; margin-top: 15px; scrollbar-width: thin; }
   .mobileToc a { display: block; padding: 9px 0; color: #526d73; font-size: 14px; line-height: 1.55; }
   .mobileToc .tocSubsection a { padding-left: 16px; }
-  .heroPhoto { min-height: 340px; }
   .opening { padding: 33px 0; }
   .opening h1 { max-width: 900px; font-size: clamp(40px, 6vw, 58px); }
 }
@@ -156,8 +162,7 @@
   .answer p { font-size: 20px; line-height: 1.6; }
   .healthScope { margin-top: 16px !important; }
   .mobileToc { margin-top: 23px; padding: 16px 18px; }
-  .heroPhoto { min-height: 0; aspect-ratio: 4 / 3; margin: 26px 0 32px !important; border-width: 4px; border-radius: 14px; }
-  .heroPhoto figcaption { left: 13px; bottom: 12px; font-size: 14px; }
+  .article .heroPhoto { --editorial-photo-ratio: 4 / 3; margin-block: 26px 32px; }
   .prose { font-size: 17px; line-height: 1.85; }
   .prose > p { margin-bottom: 24px; }
   .prose h2 { margin-top: 43px; font-size: 29px; }

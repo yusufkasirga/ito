@@ -1,8 +1,9 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
-import { ServiceBreadcrumb, ServiceShell } from '../services/_components/ServiceShell';
-import s from '../services/_components/ServicePages.module.css';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import { ServiceBreadcrumb, ServiceShell } from '@/app/services/_components/ServiceShell';
+import s from '@/app/services/_components/ServicePages.module.css';
 
 export const metadata: Metadata = {
   title: 'How ITO Works — Planning, Responsibilities & Service Fees',
@@ -14,7 +15,10 @@ export default function HowWeWorkPage() {
   return <ServiceShell>
     <section className={`${s.wrap} ${s.hero}`} aria-labelledby="process-title">
       <ServiceBreadcrumb current="How ITO works" />
-      <div className={s.heroCopy}><p className={s.eyebrow}>A clear agreement before paid work begins</p><h1 id="process-title">How ITO works.<br /><span>What you are paying for.</span></h1><p className={s.lede}>You pay ITO for independent planning and practical coordination for your private trip to Türkiye. We agree the work, responsibilities and service fee with you in writing before paid work starts.</p><div className={s.heroActions}><Link className={s.primary} href="/contact">Ask for scope and fees</Link><a className={s.textLink} href="#service-fee">How the fee is determined</a></div><p className={s.feeLine}>Provider costs are separate from the ITO fee. Health travel articles are available as general information.</p></div>
+      <div className={s.privateHero}>
+        <div className={s.heroCopy}><p className={s.eyebrow}>A clear agreement before paid work begins</p><h1 id="process-title">How ITO works.<br /><span>What you are paying for.</span></h1><p className={s.lede}>You pay ITO for independent planning and practical coordination for your private trip to Türkiye. We agree the work, responsibilities and service fee with you in writing before paid work starts.</p><div className={s.heroActions}><Link className={s.primary} href="/contact">Ask for scope and fees</Link><a className={s.textLink} href="#service-fee">How the fee is determined</a></div><p className={s.feeLine}>Provider costs are separate from the ITO fee. Health travel articles are available as general information.</p></div>
+        <EditorialPhoto className={s.heroPhoto} src="/images/dest/bodrum.jpg" alt="A sailboat with Bodrum Castle beyond" caption="Bodrum harbour, Türkiye" position="50% 72%" sizes="(max-width: 480px) calc(100vw - 40px), (max-width: 760px) calc(100vw - 64px), (max-width: 1380px) 43vw, 552px" priority />
+      </div>
     </section>
 
     <section className={`${s.wrap} ${s.atAGlance}`} aria-label="The service relationship at a glance">

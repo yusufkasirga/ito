@@ -4,14 +4,16 @@ import type { ContentLocale } from '@/lib/blog-content.mjs';
 import { healthGuideBlocks, healthGuideDescription, healthGuideFaq, removePaidHealthOffers } from '@/lib/health-guide-copy.mjs';
 import { getGuideTopic } from '@/lib/guide-topics';
 import SiteHeader from '../components/SiteHeader';
-import CityImage from '../components/CityImage';
+import EditorialPhoto from '../components/EditorialPhoto';
 import { blogPath, getBlogLanguages, type BlogEntry } from './blogCatalog';
 import BlogLanguageLinks from './BlogLanguageLinks';
 import { articleCopy } from './articleCopy';
-import { articleUI, articleOpening, articleOutline, articleSources, articleIllustration, type ArticleSource, type ArticleBlock } from './articlePresentation';
+import { articleUI, articleOpening, articleOutline, articleSources, articleIllustration, articlePhotoDescription, type ArticleSource, type ArticleBlock } from './articlePresentation';
 import styles from './ArticleLayout.module.css';
 
 export type { ArticleBlock } from './articlePresentation';
+
+const articlePhotoSizes = '(max-width: 640px) calc(100vw - 38px), (max-width: 960px) calc(100vw - 64px), (max-width: 1100px) calc(100vw - 329px), 850px';
 
 export type ArticleView = {
   locale: ContentLocale;
@@ -32,6 +34,7 @@ export type ArticleView = {
   places?: string[];
   faq?: { q: string; a: string }[];
   quickAnswer?: string;
+  coverAlt?: string;
   coverCredit?: { name: string; url: string; sourceUrl: string };
   sources?: ArticleSource[];
   guides?: { slug: string; name: string }[];
@@ -107,6 +110,8 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
   const isBlog = section.path === guideIndex;
   const home = locale === 'en' ? '/' : locale === 'de' ? '/de' : null;
   const visual = articleIllustration(view);
+  const coverCredit = view.coverCredit && { label: view.coverCredit.name, href: view.coverCredit.sourceUrl || view.coverCredit.url };
+  const coverCaption = visual.place ? `${ui.illustration} · ${visual.place}` : ui.illustration;
   const languageCount = Object.keys(getBlogLanguages(view.slug)).filter((key) => key !== 'x-default').length;
   const correctionHref = `mailto:info@itineraryofturkiye.com?subject=${encodeURIComponent(`Guide correction: ${view.title}`)}`;
   const toc = [...outline, ...(faq.length ? [{ id: 'article-faq', text: copy.faq, level: 2 }] : []), ...(sources.length ? [{ id: 'article-sources', text: ui.references, level: 2 }] : [])];
@@ -127,12 +132,18 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
     else if (block.type === 'figure') node = <figure key={index} className={styles.inlineFigure}>
       {/* Dynamic editorial images retain their original URLs and intrinsic dimensions. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={block.src} alt={block.alt} loading="lazy" />
-      {block.alt && <figcaption>{block.alt}</figcaption>}
+      <img src={block.src} alt={block.alt} loading="lazy" decoding="async" />
+      {(block.alt || block.credit) && <figcaption>{block.alt}{block.credit && <a href={block.credit.href}>{block.credit.label}</a>}</figcaption>}
     </figure>;
     else node = <p key={index}>{inline(block.text)}</p>;
     const image = imageAfter.get(index);
-    return image ? [node, <figure key={`illustration-${index}`} className={styles.bodyPhoto}><CityImage slug={`${view.slug}-${index}`} accent={view.accent} primary={image} alt={`${ui.illustration}: ${view.title}`} sizes="(max-width: 900px) 100vw, 800px" /><figcaption>{ui.illustration}</figcaption></figure>] : [node];
+    if (!image) return [node];
+    const photo = articlePhotoDescription(image);
+    return [node, <EditorialPhoto
+      key={`illustration-${index}`} src={image} alt={photo.alt} position={photo.position}
+      caption={photo.place ? `${ui.illustration} · ${photo.place}` : ui.illustration}
+      sizes={articlePhotoSizes} className={styles.bodyPhoto}
+    />];
   });
 
   return <div className={styles.page}>
@@ -164,10 +175,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
           </section>}
           {isHealth && <p className={styles.healthScope}>{ui.healthScope}</p>}
           {toc.length > 0 && <details className={styles.mobileToc}><summary>{ui.onThisPage}</summary><nav aria-label={ui.onThisPage}>{tocLinks}</nav></details>}
-          <figure className={styles.heroPhoto}>
-            <CityImage slug={view.slug} accent={view.accent} primary={visual.src} alt={`${ui.illustration}: ${visual.alt}`} priority sizes="(max-width: 960px) 100vw, 820px" />
-            <figcaption>{ui.illustration}{view.coverCredit && <> · <a href={view.coverCredit.sourceUrl} target="_blank" rel="noopener noreferrer">{view.coverCredit.name}</a></>}</figcaption>
-          </figure>
+          <EditorialPhoto src={visual.src} alt={visual.alt} position={visual.position} sizes={articlePhotoSizes} caption={coverCaption} credit={coverCredit} priority className={styles.heroPhoto} />
           <div className={styles.prose}>{body}</div>
           {guides.length > 0 && <nav className={styles.placeLinks} aria-label={copy.guides}><h2>{copy.guides}</h2><div>{guides.map((guide) => <Link key={guide.slug} href={`/destinations/${guide.slug}`}>{guide.name}</Link>)}</div></nav>}
           {faq.length > 0 && <section className={styles.faq} aria-labelledby="article-faq"><h2 id="article-faq">{copy.faq}</h2>{faq.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{inline(item.a)}</p></details>)}</section>}
@@ -185,8 +193,8 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
         </aside>
       </div>
       {view.related.length > 0 && <section className={styles.related} aria-labelledby="article-related-title"><div className={styles.relatedHeading}><div><p className={styles.eyebrow}>{copy.moreKicker}</p><h2 id="article-related-title">{ui.related}</h2></div><Link href={guideIndex}>{ui.guides}</Link></div><div className={styles.relatedGrid}>{view.related.map((entry) => {
-        const image = articleIllustration({ slug: entry.slug, title: entry.title, heroPrimary: entry.primaryImage, heroFallback: entry.cover });
-        return <Link key={entry.slug} href={blogPath(locale, entry.slug)} className={styles.relatedCard} prefetch={false}><div className={styles.relatedPhoto}><CityImage slug={entry.slug} accent={entry.accent} primary={image.src} alt={`${ui.illustration}: ${image.alt}`} sizes="(max-width: 640px) 100vw, 33vw" /></div><p className={styles.category}>{locale === 'en' ? getGuideTopic(entry).label : entry.category}</p><h3>{entry.title}</h3><span>{ui.readGuide}</span></Link>;
+        const image = articleIllustration({ slug: entry.slug, title: entry.title, category: entry.category, heroPrimary: entry.primaryImage, heroFallback: entry.cover });
+        return <Link key={entry.slug} href={blogPath(locale, entry.slug)} className={styles.relatedCard} prefetch={false}><EditorialPhoto src={image.src} alt="" position={image.position} sizes="(max-width: 640px) calc(100vw - 38px), 31vw" className={styles.relatedPhoto} /><p className={styles.category}>{locale === 'en' ? getGuideTopic(entry).label : entry.category}</p><h3>{entry.title}</h3><span>{ui.readGuide}</span></Link>;
       })}</div></section>}
       <footer className={styles.footer}>
         <Link href={home ?? guideIndex}><span lang="en">Itinerary of Türkiye</span>{!home && <> · {ui.guides}</>}</Link>

@@ -1,3 +1,5 @@
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import styles from '../TravelTools.module.css';
@@ -38,6 +40,7 @@ export default function UrgentHelp() {
           </ul>
           <p className={styles.context}>Sources checked <time dateTime="2026-11-28">28 November 2026</time>.</p>
         </section>
+        <EditorialPhoto className={photoStyles.band} src="/images/dest/ankara.jpg" alt="" sizes="(max-width: 900px) calc(100vw - 40px), 820px" position="center 57%" />
       </main>
     </div>
   );

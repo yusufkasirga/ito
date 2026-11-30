@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import SiteHeader from '../components/SiteHeader';
+import SiteHeader from '@/app/components/SiteHeader';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import { SITE_URL } from '@/lib/config';
 
 export const metadata: Metadata = {
@@ -35,6 +37,8 @@ export default function StandardPage() {
           Trust is not something we ask for. It is something we put in writing — and let you hold us to.
         </p>
         <p style={S.meta}>These commitments apply to our private trip planning service.</p>
+
+        <EditorialPhoto className={photoStyles.band} src="/images/home/galata-tower.jpg" alt="Galata Tower rising above the rooftops of Istanbul" caption="Galata, Istanbul" sizes="(max-width: 760px) calc(100vw - 64px), 696px" priority />
 
         <div style={S.card}>
           <div style={S.cardTitle}><span style={S.num}>1</span>We are paid by you — and only you.</div>

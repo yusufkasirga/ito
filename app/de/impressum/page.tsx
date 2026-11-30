@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import { SITE_URL, WHATSAPP_E164_NUMBER } from '@/lib/config';
 
 export const metadata: Metadata = {
@@ -41,6 +43,12 @@ export default function ImpressumPage() {
           wird zur Information deutschsprachiger Besucherinnen und Besucher bereitgestellt.
         </p>
 
+        <EditorialPhoto
+          src="/images/home/galata-tower.jpg"
+          alt=""
+          sizes="(max-width: 760px) calc(100vw - 64px), 696px"
+          className={photoStyles.band}
+        />
         <h2 style={S.h2}>Anbieter</h2>
         <div style={S.dl}>
           <strong>Itinerary of Türkiye</strong><br />

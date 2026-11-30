@@ -1,3 +1,5 @@
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import SiteHeader from '../components/SiteHeader';
@@ -38,6 +40,7 @@ export default function LegalNoticePage() {
         <Link href="/" style={S.back}>← Back to home</Link>
         <h1 style={S.h1}>Legal Notice</h1>
         <p style={S.meta}>Company details · Last updated: 21 July 2026</p>
+        <EditorialPhoto className={photoStyles.band} src="/images/dest/ankara.jpg" alt="" sizes="(max-width: 920px) calc(100vw - 56px), 820px" position="center 57%" />
         <p style={S.note}>
           Itinerary of Türkiye is an advisory business based in Türkiye. These company details are published for
           transparency and to meet provider-identification requirements in the markets we serve.

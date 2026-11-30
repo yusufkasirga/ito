@@ -1,9 +1,10 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
-import SiteHeader from '../components/SiteHeader';
-import { destinationSlugs, getDestination } from '../destinations/destinationData';
-import CityImage from '../components/CityImage';
+import SiteHeader from '@/app/components/SiteHeader';
+import { destinationSlugs } from '@/app/destinations/destinationData';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import { destinationPhoto } from '../destinations/photography';
 
 function slugify(x: string) {
   const map: Record<string,string> = { 'ç':'c','ğ':'g','ı':'i','İ':'i','ö':'o','ş':'s','ü':'u','â':'a' };
@@ -21,10 +22,6 @@ const ALIASES: Record<string, string> = {
   goreme: 'cappadocia', uchisar: 'cappadocia', oludeniz: 'fethiye', sumela: 'trabzon',
   uludag: 'bursa', kekova: 'kas', cunda: 'ayvalik', cirali: 'olympos',
 };
-
-// Accent paleti — kartlar tipografik/degrade (foto uyumsuzluğunu önlemek için).
-// Gerçek fotoğraflar 1,5 ay sonra iç sayfalara düşecek; ızgara editoryal kalır.
-const ACCENTS = ['#1f4e6b', '#8a4b2b', '#0e5a6b', '#2b6b3a', '#6b5a2b', '#4a3a6b', '#0e6b5a', '#5a3a4a'];
 
 const DESTINATIONS: { name: string; note?: string }[] = [
   { name: 'Istanbul', note: 'Two continents' }, { name: 'Cappadocia', note: 'Balloons & valleys' },
@@ -51,33 +48,36 @@ export default function DestinationsPage() {
   return (
     <main className="dl">
       <style>{`
-        .dl { font-family: var(--font-inter), system-ui, sans-serif; background: #071726; min-height: 100vh; color: #fffaf1; }
+        .dl { font-family: var(--font-inter), system-ui, sans-serif; background: #10243a; min-height: 100vh; color: #faf7f0; }
         .dl * { box-sizing: border-box; }
         .dl-wrap { max-width: 1200px; margin: 0 auto; padding: 56px 40px 90px; }
         .dl-eyebrow { color: #d8b878; font-size: 11px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; }
         .dl-h1 { font-family: var(--font-playfair), serif; font-size: clamp(38px, 7vw, 68px); margin: 12px 0 14px; line-height: 1; letter-spacing: -.02em; }
         .dl-lede { font-size: 16.5px; line-height: 1.8; color: rgba(255,250,241,.8); max-width: 700px; margin-bottom: 44px; }
-        .dl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
-        .dl-card { position: relative; display: flex; flex-direction: column; justify-content: flex-end; aspect-ratio: 4 / 5; border-radius: 16px; overflow: hidden; text-decoration: none; color: #fffaf1;
-          border: 1px solid rgba(255,250,241,.09); transition: transform .3s cubic-bezier(.2,.7,.3,1), border-color .3s; }
-        .dl-card::before { content: ''; position: absolute; inset: 0; z-index: 0; }
-        .dl-card::after { content: ''; position: absolute; inset: 0; z-index: 1;
-          background-image: radial-gradient(rgba(255,250,241,.05) 1px, transparent 1px); background-size: 18px 18px; opacity: .55; }
+        .dl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+        .dl-card { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-width: 0; aspect-ratio: 4 / 5; border-radius: 7px; overflow: hidden; text-decoration: none; color: #faf7f0; background: #18334c;
+          border: 1px solid rgb(250 247 240 / 22%); box-shadow: 0 12px 24px rgb(0 0 0 / 18%); transition: transform .3s cubic-bezier(.2,.7,.3,1), border-color .3s; }
+        .dl-card-photo, .dl-card-photo > div { position: absolute; inset: 0; }
+        .dl-card-photo > div { aspect-ratio: auto; border: 0; border-radius: 0; box-shadow: none; }
         .dl-card:hover { transform: translateY(-5px); border-color: rgba(216,184,120,.5); }
-        .dl-card-body { position: relative; z-index: 2; padding: 20px; }
-        .dl-city { font-family: var(--font-playfair), serif; font-size: 26px; font-weight: 800; line-height: 1.05; letter-spacing: -.01em; }
-        .dl-note { font-size: 12px; color: rgba(255,250,241,.72); margin-top: 5px; }
-        .dl-tag { position: absolute; top: 14px; left: 16px; z-index: 2; font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #d8b878; }
-        .dl-arrow { position: absolute; top: 14px; right: 16px; z-index: 2; color: rgba(255,250,241,.6); transition: transform .3s, color .3s; }
+        .dl-card:focus-visible { outline: 2px solid #8fe3d4; outline-offset: 4px; }
+        .dl-card-body { position: relative; z-index: 2; padding: clamp(10px, 2vw, 20px); }
+        .dl-card-body::before { position: absolute; inset: -24px 0 0; z-index: -1; background: linear-gradient(180deg, transparent, rgb(7 23 38 / 82%) 24px, rgb(7 23 38 / 96%)); content: ''; }
+        .dl-city { font-family: var(--font-playfair), serif; font-size: clamp(18px, 2.4vw, 26px); font-weight: 700; line-height: 1.1; letter-spacing: -.01em; overflow-wrap: anywhere; }
+        .dl-note { font-size: 12px; color: #faf7f0; margin-top: 5px; }
+        .dl-photo-note { font-size: 10px; color: #ccd5dc; margin-top: 4px; }
+        .dl-tag, .dl-arrow { position: absolute; top: 10px; z-index: 2; border-radius: 40px; background: rgb(7 23 38 / 82%); color: #faf7f0; }
+        .dl-tag { left: 10px; padding: 4px 7px; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+        .dl-arrow { right: 10px; padding: 1px 7px; transition: transform .3s, color .3s; }
         .dl-card:hover .dl-arrow { transform: translate(3px,-3px); color: #d8b878; }
-        .dl-ghost { position: absolute; right: -8%; bottom: -18%; z-index: 0; font-family: var(--font-playfair), serif; font-weight: 900; font-size: 150px; color: rgba(255,250,241,.045); line-height: .8; pointer-events: none; }
         .dl-cta { margin-top: 50px; padding: 44px 36px; border-radius: 22px; background: linear-gradient(150deg, rgba(216,184,120,.14), rgba(142,216,220,.05)); border: 1px solid rgba(216,184,120,.22); text-align: center; }
         .dl-cta h2 { font-family: var(--font-playfair), serif; font-size: 30px; margin: 10px 0 12px; }
         .dl-cta p { font-size: 15.5px; line-height: 1.8; color: rgba(255,250,241,.8); max-width: 580px; margin: 0 auto 22px; }
         .dl-btn { display: inline-block; padding: 14px 32px; border-radius: 999px; background: #c9a96a; color: #081f35; font-weight: 800; font-size: 14px; text-decoration: none; }
         .dl-cta small { display: block; margin-top: 16px; font-size: 13px; color: rgba(255,250,241,.6); }
         .dl-cta a.link { color: #d8b878; font-weight: 700; }
-        @media (max-width: 620px) { .dl-wrap { padding: 40px 20px 70px; } .dl-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 620px) { .dl-wrap { padding: 40px 20px 70px; } .dl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+        @media (prefers-reduced-motion: reduce) { .dl-card, .dl-arrow { transition: none; } .dl-card:hover, .dl-card:hover .dl-arrow { transform: none; } }
       `}</style>
 
       <SiteHeader />
@@ -92,27 +92,24 @@ export default function DestinationsPage() {
         </p>
 
         <div className="dl-grid">
-          {DESTINATIONS.map((c, i) => {
+          {DESTINATIONS.map((c) => {
             const own = slugify(c.name);
             const slug = ALIASES[own] ?? own;
             const hasPage = destinationSlugs.includes(slug);
-            const accent = ACCENTS[i % ACCENTS.length];
+            const photo = destinationPhoto(own);
             return (
               <a
                 key={c.name}
                 href={hasPage ? `/destinations/${slug}` : `/contact?d=${encodeURIComponent(c.name)}`}
                 className="dl-card"
-                aria-label={`${c.name} — Türkiye`}
-                style={{ ['--acc' as string]: accent }}
               >
-                <CityImage slug={own} accent={accent} alt={c.name} fallback={ALIASES[own] ? `/images/dest/${slug}.jpg` : getDestination(slug)?.cover || undefined} sizes="(max-width: 620px) 85vw, 400px" />
-                <span className="dl-ghost">{c.name.slice(0, 2)}</span>
-                <span style={{ position: 'absolute', inset: 0, zIndex: 1, background: 'linear-gradient(180deg, rgba(7,23,38,.15) 0%, rgba(7,23,38,.35) 50%, rgba(7,23,38,.9) 100%)' }} />
+                {photo && <EditorialPhoto className="dl-card-photo" src={photo.src} alt="" position={photo.position} sizes="(max-width: 620px) calc((100vw - 52px) / 2), (max-width: 760px) 33vw, 250px" />}
                 {hasPage && <span className="dl-tag">Guide</span>}
                 <span className="dl-arrow" aria-hidden="true">↗</span>
                 <div className="dl-card-body">
                   <div className="dl-city">{c.name}</div>
                   {c.note && <div className="dl-note">{c.note}</div>}
+                  {photo?.sourcePlace && <div className="dl-photo-note">Photo · {photo.sourcePlace}</div>}
                 </div>
               </a>
             );

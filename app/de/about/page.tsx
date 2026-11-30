@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
 export default function AboutPage() {
   const features = [
     {
@@ -47,24 +48,19 @@ export default function AboutPage() {
         .btn-primary:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
 
         /* HERO */
-        .hero { background: linear-gradient(135deg, #071726 0%, #0c3555 100%); color: #fff; padding: 80px 0 70px; position: relative; overflow: hidden; }
+        .hero { background: linear-gradient(135deg, #10243a, #203d52); color: #fff; padding: clamp(38px, 6vw, 76px) 0; position: relative; overflow: hidden; }
         .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 80% 20%, rgba(142,216,220,.12), transparent 40%); }
-        .hero-inner { max-width: 1240px; margin: 0 auto; padding: 0 32px; position: relative; z-index: 1; }
+        .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 4vw, 56px); max-width: 1240px; margin: 0 auto; padding: 0 32px; position: relative; z-index: 1; }
         .eyebrow { display: inline-flex; align-items: center; color: var(--gold); font-size: 11px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 20px; }
         .eyebrow::before { content: ''; width: 34px; height: 1px; margin-right: 12px; background: currentColor; }
-        .hero h1 { font-family: var(--font-playfair), serif; font-size: clamp(42px, 7vw, 90px); line-height: .88; color: #fff; margin-bottom: 24px; }
+        .hero h1 { font-family: var(--font-playfair), serif; font-size: clamp(38px, 5.4vw, 76px); line-height: 1.02; color: #fff; margin-bottom: 24px; overflow-wrap: anywhere; }
         .hero h1 span { color: var(--aqua); }
         .hero p { max-width: 620px; color: rgba(255,250,241,.75); font-size: 17px; line-height: 1.8; }
 
         /* CONTENT */
-        .content { max-width: 1240px; margin: 0 auto; padding: 80px 32px; }
-        .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+        .content { max-width: 860px; margin: 0 auto; padding: clamp(44px, 6vw, 80px) 32px; }
         .section-text p { color: var(--muted); font-size: 16px; line-height: 1.85; margin-bottom: 20px; }
         .section-text p:last-child { margin-bottom: 0; }
-
-        /* IMAGE */
-        .about-image { border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-lg); height: 520px; }
-        .about-image img { width: 100%; height: 100%; object-fit: cover; }
 
         /* FEATURES GRID */
         .features-section { background: linear-gradient(135deg, var(--navy), var(--navy-2)); padding: 80px 0; }
@@ -87,14 +83,12 @@ export default function AboutPage() {
         .footer { background: var(--ink); color: rgba(255,250,241,.6); padding: 40px 0; text-align: center; font-size: 13px; }
 
         @media (max-width: 900px) {
-          .two-col { grid-template-columns: 1fr; gap: 40px; }
-          .about-image { height: 340px; }
+          .hero-inner { grid-template-columns: minmax(0, 1fr); }
           .features-grid { grid-template-columns: repeat(2, 1fr); }
           .nav-links { gap: 16px; }
         }
         @media (max-width: 600px) {
           .features-grid { grid-template-columns: 1fr; }
-          .hero h1 { font-size: 42px; }
         }
         @media (max-width: 700px) {
           .nav-inner { height: auto; flex-wrap: wrap; padding: 10px 16px; gap: 6px; justify-content: center; }
@@ -128,36 +122,34 @@ export default function AboutPage() {
       {/* HERO */}
       <section className="hero">
         <div className="hero-inner">
-          <div className="eyebrow">Wer wir sind</div>
-          <h1>Ihr vertrauensvoller Begleiter<br /><span>in der Türkei.</span></h1>
-          <p>
-            Itinerary of Türkiye wurde mit einem einzigen Ziel gegründet: dafür zu sorgen, dass jeder Besucher dieses bemerkenswerten Landes genau das findet, was er sucht.
-          </p>
+          <div>
+            <div className="eyebrow">Wer wir sind</div>
+            <h1>Ihr vertrauensvoller Begleiter<br /><span>in der Türkei.</span></h1>
+            <p>
+              Itinerary of Türkiye wurde mit einem einzigen Ziel gegründet: dafür zu sorgen, dass jeder Besucher dieses bemerkenswerten Landes genau das findet, was er sucht.
+            </p>
+          </div>
+          <EditorialPhoto
+            src="/images/home/galata-tower.jpg"
+            alt="Der Galataturm über den Dächern von Istanbul"
+            sizes="(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 45vw, 560px"
+            priority
+          />
         </div>
       </section>
 
       {/* MAIN CONTENT */}
       <section className="content">
-        <div className="two-col">
-          <div className="section-text">
-            <p>
-              Itinerary of Türkiye veröffentlicht Reiseratgeber und bietet individuelle Planung für private Reisen an.
-            </p>
-            <p>
-              Für die private Reise besprechen wir Ihre Interessen und Reisezeit. Leistungsumfang und Servicegebühr werden vorab schriftlich vereinbart.
-            </p>
-            <p>
-              Die <Link href="/services/medical-tourism" hrefLang="en">Ratgeber zu Gesundheitsreisen (auf Englisch)</Link> enthalten allgemeine Informationen. Ihre Behandlung besprechen Sie mit medizinischen Fachkräften.
-            </p>
-          </div>
-          <div className="about-image">
-            <img
-              loading="lazy"
-              decoding="async"
-              src="/images/pexels-3889742-800x1000.jpg"
-              alt="Heißluftballons über Kappadokien, Türkei"
-            />
-          </div>
+        <div className="section-text">
+          <p>
+            Itinerary of Türkiye veröffentlicht Reiseratgeber und bietet individuelle Planung für private Reisen an.
+          </p>
+          <p>
+            Für die private Reise besprechen wir Ihre Interessen und Reisezeit. Leistungsumfang und Servicegebühr werden vorab schriftlich vereinbart.
+          </p>
+          <p>
+            Die <Link href="/services/medical-tourism" hrefLang="en">Ratgeber zu Gesundheitsreisen (auf Englisch)</Link> enthalten allgemeine Informationen. Ihre Behandlung besprechen Sie mit medizinischen Fachkräften.
+          </p>
         </div>
       </section>
 

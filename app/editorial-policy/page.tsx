@@ -1,3 +1,5 @@
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import type { Metadata } from 'next';
 import SiteHeader from '../components/SiteHeader';
 
@@ -17,6 +19,7 @@ export default function EditorialPolicyPage() {
         <p style={{ fontSize: 19, color: '#40505d' }}>
           We publish practical guidance for international visitors planning travel, medical travel and private experiences in Türkiye. Our goal is to make every article useful, clear and honest about what may change.
         </p>
+        <EditorialPhoto className={photoStyles.band} src="/images/home/galata-tower.jpg" alt="" sizes="(max-width: 920px) calc(100vw - 56px), 820px" position="center 53%" />
 
         <h2>How we research</h2>
         <p>We combine first-hand local knowledge with information from official authorities, transport operators, destination organisations and other primary sources. When an article includes schedules, prices, legal requirements or health-related information, we aim to link to the source used.</p>

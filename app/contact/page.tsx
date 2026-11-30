@@ -1,3 +1,4 @@
+import EditorialPhoto from '@/app/components/EditorialPhoto';
 import Link from 'next/link';
 import SiteHeader from '../components/SiteHeader';
 
@@ -21,7 +22,9 @@ export default function ContactPage() {
         .ct-back { display: inline-block; color: #c9a96a; font-weight: 700; text-decoration: none; margin-bottom: 30px; font-size: 13px; }
         .ct-eyebrow { color: #c9a96a; font-size: 11px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; }
         .ct-h1 { font-family: var(--font-playfair), serif; font-size: clamp(32px, 6vw, 52px); margin: 10px 0 14px; line-height: 1.05; }
-        .ct-lede { font-size: 16.5px; line-height: 1.8; color: rgba(255,250,241,.82); max-width: 620px; margin-bottom: 44px; }
+        .ct-intro { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items: center; gap: 22px 38px; margin-bottom: 32px; }
+        @media (max-width: 700px) { .ct-intro { grid-template-columns: 1fr; } }
+        .ct-lede { font-size: 16.5px; line-height: 1.8; color: rgba(255,250,241,.82); max-width: 620px; }
         .ct-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
         .ct-channels { display: flex; flex-direction: column; gap: 16px; }
         .ct-chan { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border: 1px solid rgba(255,250,241,.14); border-radius: 16px; background: rgba(255,255,255,.04); text-decoration: none; color: inherit; transition: border-color .2s, background .2s; }
@@ -39,12 +42,17 @@ export default function ContactPage() {
       <div className="ct-wrap">
         <Link href="/" className="ct-back">← Back to home</Link>
 
-        <span className="ct-eyebrow">Get in touch</span>
-        <h1 className="ct-h1">Let&apos;s plan your Türkiye.</h1>
-        <p className="ct-lede">
-          Tell us about your private trip to Türkiye or ask a general question.
-          For private trip planning, we agree the scope and service fee in writing before paid work begins.
-        </p>
+        <div className="ct-intro">
+          <div>
+            <span className="ct-eyebrow">Get in touch</span>
+            <h1 className="ct-h1">Let&apos;s plan your Türkiye.</h1>
+            <p className="ct-lede">
+              Tell us about your private trip to Türkiye or ask a general question.
+              For private trip planning, we agree the scope and service fee in writing before paid work begins.
+            </p>
+          </div>
+          <EditorialPhoto src="/images/dest/bodrum.jpg" alt="A sailboat on the water below Bodrum Castle" caption="Bodrum harbour" sizes="(max-width: 700px) calc(100vw - 48px), 43vw" priority />
+        </div>
 
         <div className="ct-grid">
           {/* Sol: doğrudan kanallar */}

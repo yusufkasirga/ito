@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import { whatsAppUrl } from '@/lib/config';
 
 // Instagram bio hedef sayfası — kendi "link-in-bio"muz.
@@ -20,7 +22,7 @@ export default function LinksPage() {
         .lk-wrap { max-width: 480px; margin: 0 auto; text-align: center; }
         .lk-logo { height: 88px; width: auto; }
         .lk-name { font-family: var(--font-playfair), serif; color: #fff; font-size: 26px; margin: 14px 0 6px; }
-        .lk-tag { color: rgba(255,250,241,.65); font-size: 13.5px; line-height: 1.6; margin-bottom: 30px; }
+        .lk-tag { color: rgba(255,250,241,.65); font-size: 13.5px; line-height: 1.6; }
         .lk-tag b { color: #c9a96a; font-weight: 700; }
         .lk-btn { box-sizing: border-box; display: flex; align-items: center; gap: 14px; text-align: left; width: 100%; padding: 16px 20px; margin-bottom: 14px; border-radius: 18px; text-decoration: none; border: 1px solid rgba(255,250,241,.16); background: rgba(255,255,255,.05); transition: transform .25s ease, border-color .25s ease, background .25s ease; }
         .lk-btn:hover { transform: translateY(-2px); border-color: rgba(201,169,106,.6); background: rgba(255,255,255,.09); }
@@ -38,6 +40,12 @@ export default function LinksPage() {
         <Image className="lk-logo" src="/logo.png" alt="Itinerary of Türkiye" width={96} height={96} />
         <h1 className="lk-name">Itinerary of Türkiye</h1>
         <p className="lk-tag"><b>Private Reiseplanung</b> und praktische Ratgeber für die Türkei.</p>
+        <EditorialPhoto
+          src="/images/dest/kas.jpg"
+          alt=""
+          sizes="(max-width: 520px) calc(100vw - 40px), 480px"
+          className={photoStyles.band}
+        />
         {links.map((l) => (
           <a key={l.title} className={`lk-btn ${l.primary ? 'primary' : ''}`} href={l.href} {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
             <span className="lk-e">{l.emoji}</span>

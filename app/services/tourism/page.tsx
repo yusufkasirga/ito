@@ -1,9 +1,10 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
-import { ServiceBreadcrumb, ServiceEnquiry, ServiceGuides, ServiceShell } from '../_components/ServiceShell';
-import s from '../_components/ServicePages.module.css';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import { destFocus } from '@/lib/imageFocus';
+import { ServiceBreadcrumb, ServiceEnquiry, ServiceGuides, ServiceShell } from '@/app/services/_components/ServiceShell';
+import s from '@/app/services/_components/ServicePages.module.css';
 
 export const metadata: Metadata = {
   title: 'Private Türkiye Travel — Culture, History, Gastronomy & Coast',
@@ -29,7 +30,7 @@ export default function TourismServicePage() {
           <div className={s.heroActions}><a className={s.primary} href="#enquire">Discuss your private journey</a><a className={s.textLink} href="#example-plan">See an example brief</a></div>
           <p className={s.feeLine}>You pay ITO a service fee. Scope and fee are agreed in writing before paid work begins; accommodation, guides and transport are separate provider costs.</p>
         </div>
-        <figure className={s.heroPhoto}><Image src="/images/dest/cappadocia.jpg" alt="Hot-air balloons over the rock formations of Cappadocia" fill preload sizes="(max-width: 760px) 100vw, 46vw" style={{ objectFit: 'cover' }} /><figcaption>Cappadocia · A different kind of dawn</figcaption></figure>
+        <EditorialPhoto className={s.heroPhoto} src="/images/pexels-3889742-1920x1080.jpg" alt="Travellers watching hot-air balloons rise at dawn in Cappadocia" caption="Dawn in Cappadocia" sizes="(max-width: 480px) calc(100vw - 40px), (max-width: 760px) calc(100vw - 64px), (max-width: 1380px) 43vw, 552px" priority />
       </div>
     </section>
 
@@ -42,7 +43,7 @@ export default function TourismServicePage() {
     <section className={s.section} aria-labelledby="experience-title">
       <div className={s.sectionHeading}><div><p className={s.eyebrow}>Begin with what you enjoy</p><h2 id="experience-title">One country.<br />{' '}<span>Your own way through it.</span></h2></div><p>These are starting points for a conversation. Your itinerary can blend different interests and leave space for a slower day.</p></div>
       <div className={s.experienceGrid}>{experiences.map(item => <article className={s.experienceCard} key={item.image}>
-        <div className={s.experiencePhoto}><Image src={`/images/dest/${item.image}.jpg`} alt={item.alt} fill sizes="(max-width: 760px) 100vw, 33vw" style={{ objectFit: 'cover' }} /></div>
+        <EditorialPhoto className={s.experiencePhoto} src={`/images/dest/${item.image}.jpg`} alt={item.alt} position={destFocus(item.image)} sizes="(max-width: 480px) calc(100vw - 40px), (max-width: 760px) calc(100vw - 64px), (max-width: 1380px) 29vw, 410px" />
         <h3>{item.title}</h3><p>{item.copy}</p><Link className={s.textLink} href={item.href}>{item.label}</Link>
       </article>)}</div>
     </section>

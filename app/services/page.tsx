@@ -1,7 +1,7 @@
 import Link from 'next/link';
-import SiteHeader from '../components/SiteHeader';
-
-import Icon from '../components/Icon';
+import SiteHeader from '@/app/components/SiteHeader';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import Icon from '@/app/components/Icon';
 
 export default function ServicesPage() {
   const services = [
@@ -10,6 +10,8 @@ export default function ServicesPage() {
       title: 'Private trip planning',
       icon: 'landmark',
       image: '/images/pexels-2325446-1920x1080.jpg',
+      imageAlt: 'Hot-air balloons above the valleys of Cappadocia',
+      caption: 'Cappadocia, Türkiye',
       desc: 'Shape a private itinerary around your dates, interests and pace. We agree what to research or coordinate, the planning fee and what each provider is responsible for in writing.',
       link: '/services/tourism',
       tags: [
@@ -26,6 +28,8 @@ export default function ServicesPage() {
       title: 'Health travel guides',
       icon: 'medical',
       image: '/images/home/galata-tower.jpg',
+      imageAlt: 'Galata Tower above the surrounding Istanbul rooftops',
+      caption: 'Galata, Istanbul',
       desc: 'Read general information on public provider registers, written treatment quotes and follow-up questions. Speak directly to your licensed provider about individual care.',
       link: '/services/medical-tourism',
       tags: [
@@ -63,6 +67,8 @@ export default function ServicesPage() {
         .hero { background: linear-gradient(135deg, #071726 0%, #0c3555 100%); color: #fff; padding: 80px 0 70px; position: relative; overflow: hidden; }
         .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 80% 20%, rgba(201,169,106,.1), transparent 40%); }
         .hero-inner { max-width: 1240px; margin: 0 auto; padding: 0 32px; position: relative; z-index: 1; }
+        .hero-inner.service-hero-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(28px, 5vw, 64px); }
+        .service-hero-photo { --editorial-photo-ratio: 1.66; color: #ccd5dc; }
         .eyebrow { display: inline-flex; align-items: center; color: var(--gold); font-size: 11px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 20px; }
         .eyebrow::before { content: ''; width: 34px; height: 1px; margin-right: 12px; background: currentColor; }
         .hero h1 { font-family: var(--font-playfair), serif; font-size: clamp(42px, 7vw, 90px); line-height: .88; color: #fff; margin-bottom: 24px; }
@@ -81,8 +87,8 @@ export default function ServicesPage() {
         .service-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
         .service-tag { padding: 7px 15px; border-radius: 999px; background: rgba(201,169,106,.1); color: var(--gold); font-size: 12px; font-weight: 700; border: 1px solid rgba(201,169,106,.2); text-decoration: none; transition: all .25s ease; display: inline-block; }
         .service-tag:hover { background: var(--gold); color: #fff; border-color: var(--gold); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(201,169,106,.35); }
-        .service-image { border-radius: 20px; overflow: hidden; height: 320px; box-shadow: var(--shadow-md); }
-        .service-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+        .service-image { --editorial-photo-ratio: 1.5; color: #536b7e; }
+        .service-image img { transition: transform 0.4s; }
         .service-card:hover .service-image img { transform: scale(1.04); }
 
         /* CTA */
@@ -97,7 +103,9 @@ export default function ServicesPage() {
         @media (max-width: 900px) {
           .service-card { grid-template-columns: 1fr; gap: 32px; }
           .service-card.reverse { direction: ltr; }
-          .service-image { height: 240px; }
+          .service-image { --editorial-photo-ratio: 1.75; }
+          .hero-inner.service-hero-layout { grid-template-columns: 1fr; }
+          .service-hero-photo { --editorial-photo-ratio: 1.9; }
           .nav-links { gap: 16px; }
         }
         @media (max-width: 600px) {
@@ -121,12 +129,15 @@ export default function ServicesPage() {
 
       {/* HERO */}
       <section className="hero">
-        <div className="hero-inner">
-          <div className="eyebrow">What We Do</div>
-          <h1>Private planning <span>and guides.</span></h1>
-          <p>
-            Plan a private trip with ITO, or use our travel and health guides to prepare independently.
-          </p>
+        <div className="hero-inner service-hero-layout">
+          <div>
+            <div className="eyebrow">What We Do</div>
+            <h1>Private planning <span>and guides.</span></h1>
+            <p>
+              Plan a private trip with ITO, or use our travel and health guides to prepare independently.
+            </p>
+          </div>
+          <EditorialPhoto className="service-hero-photo" src="/images/dest/antalya.jpg" alt="Boats moored in Antalya’s Kaleiçi harbour" caption="Kaleiçi harbour, Antalya" sizes="(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 44vw, 556px" priority />
         </div>
       </section>
 
@@ -145,9 +156,7 @@ export default function ServicesPage() {
               </div>
               <a className="btn-primary" href={s.link}>Learn More</a>
             </div>
-            <div className="service-image">
-              <img src={s.image} alt={s.title} loading="lazy" decoding="async" />
-            </div>
+            <EditorialPhoto className="service-image" src={s.image} alt={s.imageAlt} caption={s.caption} sizes="(max-width: 900px) 80vw, (max-width: 1240px) 37vw, 498px" />
           </div>
         ))}
       </div>

@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 export default function TestimonialsPage() {
   const testimonials = [
     { name: 'Luke W.', category: 'Business-Beratung', flag: '🇦🇺', text: 'Liebes Team von Itinerary of Türkiye — danke, dass ihr meine Geschäftsreise zu einem solchen Erfolg gemacht habt, mit mehreren positiven Abschlüssen. Ihr verdient weit mehr Anerkennung und Erfolg.' },
@@ -30,7 +32,7 @@ export default function TestimonialsPage() {
         .eyebrow::before { content: ''; width: 34px; height: 1px; margin-right: 12px; background: currentColor; }
         .hero h1 { font-family: var(--font-playfair), serif; font-size: clamp(38px, 6vw, 72px); color: #fff; margin-bottom: 16px; }
         .hero p { color: rgba(255,250,241,.7); font-size: 16px; max-width: 560px; margin: 0 auto; line-height: 1.7; }
-        .content { max-width: 1000px; margin: 0 auto; padding: 80px 32px; }
+        .content { max-width: 1000px; margin: 0 auto; padding: clamp(18px, 3vw, 48px) 32px 80px; }
         .testi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
         .testi-card { padding: 28px; border-radius: 22px; background: #fff; border: 1px solid rgba(201,169,106,.18); box-shadow: var(--shadow-md); }
         .testi-name { font-size: 16px; font-weight: 900; color: var(--navy); margin-bottom: 4px; }
@@ -68,6 +70,12 @@ export default function TestimonialsPage() {
         <p>Echte Menschen, echte Erfahrungen — von Tourismus über medizinische Versorgung bis zu Immobilien- und Business-Beratung. (Übersetzte Kundenstimmen; Originale auf Englisch.)</p>
       </section>
       <section className="content">
+        <EditorialPhoto
+          src="/images/dest/izmir.jpg"
+          alt=""
+          sizes="(max-width: 1000px) calc(100vw - 64px), 936px"
+          className={photoStyles.band}
+        />
         <div className="testi-grid">
           {testimonials.map((t) => (
             <div key={t.name} className="testi-card">

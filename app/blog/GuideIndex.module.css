@@ -25,17 +25,12 @@
 .page :is(a, button, input, select):focus-visible { outline: 3px solid #197f76; outline-offset: 5px; }
 .wrap { width: min(1400px, calc(100% - 96px)); margin: 0 auto; }
 .intro { display: grid; grid-template-columns: 1.12fr 1fr; align-items: center; gap: 40px; padding: 68px 0 90px; }
+.guidePhoto { --editorial-photo-ratio: 1.36; }
 .introCopy { position: relative; z-index: 1; min-width: 0; padding-bottom: 12px; }
 .eyebrow { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; line-height: 1.5; letter-spacing: .015em; }
 .intro h1 { margin: 15px 0 17px; font: 500 clamp(43px, 5.1vw, 73px)/1.02 var(--font-playfair), Georgia, serif; letter-spacing: -.04em; }
 
 .lede { max-width: 485px; color: #59666e; font-size: 17px; line-height: 1.8; }
-.visualStage { position: relative; height: 470px; margin-top: 16px; }
-.introImage { position: absolute; top: 0; left: 68px; right: 0; height: 400px; border: 7px solid #fffcf5; border-radius: 24px; overflow: hidden; box-shadow: 0 20px 50px -30px #10243a75; }
-.introImage::after, .introDetail::after { position: absolute; inset: 0; content: ''; background: linear-gradient(transparent 58%, #10243ab5); pointer-events: none; }
-.introImage figcaption, .introDetail figcaption { position: absolute; z-index: 1; bottom: 20px; left: 20px; right: 12px; color: var(--ivory); font-size: 14px; }
-.introDetail { position: absolute; bottom: 0; left: 0; width: 40%; height: 235px; overflow: hidden; border: 7px solid var(--ivory); border-radius: 20px; box-shadow: 0 24px 45px -30px #10243a9c; }
-.introDetail figcaption { left: 15px; bottom: 15px; line-height: 1.4; }
 .sectionHeading { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
 .sectionHeading h2, .resultsHeading h2 { font-size: clamp(28px, 3vw, 42px); font-weight: 500; line-height: 1.12; letter-spacing: -.055em; }
 .textLink { flex-shrink: 0; color: var(--navy); font-size: 14px; font-weight: 600; }
@@ -86,7 +81,7 @@
 .cardBody h3 { max-width: 34ch; font-size: clamp(23px, 1.85vw, 27px); font-weight: 500; line-height: 1.2; letter-spacing: -.045em; overflow-wrap: anywhere; }
 .card:hover h3 { color: #356c63; }
 .excerpt { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-top: 15px !important; color: #637078; font-size: 16px; line-height: 1.7; }
-.cardMeta { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: auto; padding-top: 24px; color: #6a747a; font-size: 14px; }
+.cardMeta { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: auto; padding-top: 24px; color: var(--ito-muted); font-size: 14px; }
 .readGuide { align-self: flex-start; margin-top: 16px; font-size: 14px; font-weight: 550; border-bottom: 1px solid #10243a55; }
 .emptyState { padding: 64px 30px; border: 1px solid #10243a20; border-radius: 20px; background: #fffdf8; text-align: center; }
 .emptyState h3 { font-size: 34px; font-weight: 500; line-height: 1.1; letter-spacing: -.05em; }
@@ -112,6 +107,7 @@
 .languages > span { color: #65716d; }
 .languages nav { margin: 10px 0 0 !important; }
 .filtered .intro { grid-template-columns: 1fr; padding: 38px 0 29px; }
+.filtered .intro.introWithPhoto { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); }
 .filtered .intro h1 { max-width: 1000px; margin: 16px 0 20px; font-size: clamp(40px, 4.2vw, 62px); line-height: 1.03; }
 .filtered .lede { max-width: 760px; font-size: 16px; }
 .filtered .topics { padding: 0 0 14px; }
@@ -135,9 +131,6 @@
   .wrap { width: calc(100% - 64px); }
   .intro { gap: 20px; }
   .intro h1 { font-size: clamp(58px, 6.6vw, 80px); }
-  .visualStage { height: 430px; }
-  .introImage { left: 38px; height: 365px; }
-  .introDetail { width: 43%; height: 205px; }
   .topicGrid { column-gap: 25px; }
   .topicCard { gap: 15px; }
   .topicPhoto { width: 78px; height: 104px; }
@@ -151,10 +144,6 @@
   .intro { padding: 48px 0 66px; }
   .intro h1 { font-size: clamp(52px, 6.5vw, 66px); }
   .lede { max-width: 390px; font-size: 16px; }
-  .visualStage { height: 385px; }
-  .introImage { height: 325px; border-width: 5px; }
-  .introDetail { width: 47%; height: 180px; border-width: 5px; }
-  .introDetail figcaption { display: none; }
   .topicGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .topicPhoto { width: 92px; height: 108px; }
   .quickQuestions { grid-template-columns: 1fr; gap: 18px; padding-bottom: 32px; }
@@ -170,9 +159,6 @@
   .introCopy { padding-bottom: 0; }
   .intro h1 { margin-right: 0; font-size: clamp(54px, 9.5vw, 76px); }
   .lede { max-width: 540px; }
-  .visualStage { width: 100%; max-width: 620px; height: 360px; margin-top: 0; }
-  .introImage { left: 15%; height: 305px; }
-  .introDetail { width: 33%; height: 195px; }
   .topicCard { padding: 18px 0; }
   .topicPhoto { width: 75px; height: 96px; }
   .topicLabel { font-size: 18px; }
@@ -190,10 +176,6 @@
 @media (max-width: 620px) {
   .wrap { width: calc(100% - 36px); }
   .intro h1 { margin: 20px 0 24px; font-size: clamp(52px, 10.6vw, 66px); }
-  .visualStage { height: 325px; }
-  .introImage { height: 275px; border-radius: 18px; }
-  .introDetail { width: 37%; height: 170px; border-radius: 16px; }
-  .introImage figcaption { bottom: 15px; left: 14px; }
   .sectionHeading h2, .resultsHeading h2 { font-size: 32px; }
   .topics { padding-bottom: 26px; }
   .topicGrid { gap: 19px 16px; }
@@ -229,7 +211,8 @@
 .formActions button:hover, .primaryLink:hover { background: var(--ito-link); border-color: var(--ito-link); }
 @media (max-width: 760px) {
   .intro { padding-bottom: 36px; }
+  .filtered .intro.introWithPhoto { grid-template-columns: 1fr; }
+  .guidePhoto { --editorial-photo-ratio: 1.65; }
   .intro h1 { font-size: clamp(36px, 7.3vw, 55px); }
   .intro .searchField { flex-basis: 100%; }
-  .visualStage { display: none; }
 }

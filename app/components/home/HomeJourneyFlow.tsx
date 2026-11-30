@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { createContext, useContext, useState, type ReactNode } from 'react';
+import { createContext, useContext, useState, useSyncExternalStore, type ReactNode } from 'react';
 import LeadForm, { type LeadTripSelection } from '@/app/components/LeadForm';
 import { TRIP_STYLES, type TripStyle } from '@/lib/lead-form.mjs';
 import HomeArrow from './HomeArrow';
@@ -11,10 +11,34 @@ import { journeyExamples } from './home-journey-examples';
 import styles from './HomeJourneyFlow.module.css';
 
 const privateTrip = [{ value: 'Tourism', label: 'Private journey planning' }];
+const journeyAnchor = 'sample-itinerary';
+const journeyChange = 'ito:journey-change';
+
+function journeyHref(style: TripStyle) {
+  return '/?journey=' + style + '#' + journeyAnchor;
+}
+
+function defaultJourney(): TripStyle {
+  return 'culture';
+}
+
+function currentJourney(): TripStyle {
+  const value = new URLSearchParams(window.location.search).get('journey');
+  return TRIP_STYLES.find((option) => option === value) ?? defaultJourney();
+}
+
+function subscribeToJourney(onChange: () => void) {
+  window.addEventListener('popstate', onChange);
+  window.addEventListener(journeyChange, onChange);
+  return () => {
+    window.removeEventListener('popstate', onChange);
+    window.removeEventListener(journeyChange, onChange);
+  };
+}
 
 type JourneyFlow = {
   style: TripStyle;
-  selectStyle: (style: TripStyle) => void;
+  selectStyle: (style: TripStyle, jumpToExample?: boolean) => void;
   selection: LeadTripSelection | undefined;
   planSelectedExample: () => void;
 };
@@ -22,8 +46,26 @@ type JourneyFlow = {
 const JourneyContext = createContext<JourneyFlow | null>(null);
 
 export function HomeJourneyFlow({ children }: { children: ReactNode }) {
-  const [style, selectStyle] = useState<TripStyle>('culture');
+  const style = useSyncExternalStore(subscribeToJourney, currentJourney, defaultJourney);
   const [selection, setSelection] = useState<LeadTripSelection>();
+
+  function selectStyle(nextStyle: TripStyle, jumpToExample = false) {
+    const url = new URL(window.location.href);
+    url.searchParams.set('journey', nextStyle);
+    if (jumpToExample) url.hash = journeyAnchor;
+
+    if (url.href !== window.location.href) {
+      if (jumpToExample) window.history.pushState(null, '', url);
+      else window.history.replaceState(null, '', url);
+      window.dispatchEvent(new Event(journeyChange));
+    }
+
+    if (jumpToExample) {
+      const target = document.getElementById(journeyAnchor);
+      target?.focus({ preventScroll: true });
+      target?.scrollIntoView({ block: 'start' });
+    }
+  }
 
   function planSelectedExample() {
     setSelection((previous) => ({
@@ -49,15 +91,50 @@ export function useHomeJourney() {
 export function HomeJourneyStyleLink({ style, className, children }: { style: TripStyle; className?: string; children: ReactNode }) {
   const { selectStyle } = useHomeJourney();
   return (
-    <HomeSectionLink targetId="sample-itinerary" className={className} onNavigate={() => selectStyle(style)}>
+    <a
+      href={journeyHref(style)}
+      className={className}
+      onClick={(event) => {
+        if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        selectStyle(style, true);
+      }}
+    >
       {children}
-    </HomeSectionLink>
+    </a>
   );
 }
 
 export function HomeJourneyForm() {
   const { selection } = useHomeJourney();
   return <LeadForm appearance="light" initialInterest="Tourism" interestOptions={privateTrip} tripSelection={selection} />;
+}
+
+function HomeJourneyShare({ style }: { style: TripStyle }) {
+  const [result, setResult] = useState<{ url: string; copied: boolean }>();
+
+  async function copyLink() {
+    const url = new URL(journeyHref(style), window.location.origin).href;
+    try {
+      await navigator.clipboard.writeText(url);
+      setResult({ url, copied: true });
+    } catch {
+      setResult({ url, copied: false });
+    }
+  }
+
+  return (
+    <div className={styles.share}>
+      <button type="button" onClick={copyLink}>Copy route link</button>
+      <span role="status">{result && (result.copied ? 'Link copied' : 'Select and copy the link below.')}</span>
+      {result && !result.copied && (
+        <label className={styles.shareFallback}>
+          Route link
+          <input value={result.url} readOnly onFocus={(event) => event.currentTarget.select()} />
+        </label>
+      )}
+    </div>
+  );
 }
 
 export function HomeJourneyExamples({ cultureStory, buttonClass, linkClass }: {
@@ -101,7 +178,10 @@ export function HomeJourneyExamples({ cultureStory, buttonClass, linkClass }: {
       <span className={styles.visuallyHidden} role="status">{example.title}</span>
 
       <div id="selected-journey-details">
-        <h3 className={styles.title}>{example.title}</h3>
+        <div className={styles.titleRow}>
+          <h3 className={styles.title}>{example.title}</h3>
+          <HomeJourneyShare key={style} style={style} />
+        </div>
         {example.story === 'istanbul' ? (
           <>
             <div className={styles.overview}>{facts}{response}</div>

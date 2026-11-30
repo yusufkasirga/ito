@@ -1,13 +1,32 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SITE_URL } from '@/lib/config';
-import SiteHeader from '../../components/SiteHeader';
-import CityImage from '../../components/CityImage';
+import SiteHeader from '@/app/components/SiteHeader';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
 import Link from 'next/link';
 import { getDestination, destinationSlugs } from '../destinationData';
 import { getLibraryArticle, getLibraryArticles } from '@/lib/library-content.mjs';
-import LibraryArticle, { libraryMetadata } from '../../blog/LibraryArticle';
-import styles from './Destination.module.css';
+import LibraryArticle, { libraryMetadata } from '@/app/blog/LibraryArticle';
+import styles from '@/app/destinations/[slug]/Destination.module.css';
+import { destinationPhoto } from '../photography';
+
+const planningGuides: Partial<Record<string, { label: string; href: string }[]>> = {
+  istanbul: [
+    { label: 'Build a three-day Istanbul route', href: '/blog/3-days-in-istanbul-itinerary' },
+    { label: 'Compare the airports and transfers', href: '/blog/istanbul-airport-transfer' },
+    { label: 'Choose where to stay', href: '/blog/where-to-stay-in-istanbul' },
+  ],
+  cappadocia: [
+    { label: 'Choose a base town', href: '/blog/cappadocia-where-to-stay-base-town' },
+    { label: 'Plan three days in Cappadocia', href: '/blog/3-days-in-cappadocia' },
+    { label: 'Compare airport transfers', href: '/blog/cappadocia-airport-transfer' },
+  ],
+  antalya: [
+    { label: 'Plan your arrival at Antalya Airport', href: '/services/antalya-airport-ayt-guide' },
+    { label: 'Explore a Turkish Riviera route', href: '/blog/turkish-riviera-antalya-bodrum-fethiye-guide' },
+    { label: 'Plan an archaeology museum visit', href: '/services/antalya-archaeology-museum' },
+  ],
+};
 
 export function generateStaticParams() {
   return [...destinationSlugs, ...getLibraryArticles('destinations').map((a) => a.slug)].map((slug) => ({ slug }));
@@ -19,11 +38,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const library = d ? undefined : getLibraryArticle('destinations', slug);
   if (library) return libraryMetadata(library);
   if (!d) return {};
+  const photo = destinationPhoto(slug);
   return {
     title: `${d.name}, Türkiye — What to See & How We Plan It`,
     description: `${d.tagline} A private, honest guide to ${d.name} and the places worth your time — planned around you by Itinerary of Türkiye.`,
     alternates: { canonical: `${SITE_URL}/destinations/${d.slug}` },
-    openGraph: { title: `${d.name}, Türkiye`, description: d.tagline, url: `${SITE_URL}/destinations/${d.slug}`, type: 'article', ...(d.cover ? { images: [d.cover] } : {}) },
+    openGraph: { title: `${d.name}, Türkiye`, description: d.tagline, url: `${SITE_URL}/destinations/${d.slug}`, type: 'article', ...(photo && !photo.regional ? { images: [photo.src] } : {}) },
   };
 }
 
@@ -36,6 +56,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
 
   const url = `${SITE_URL}/destinations/${d.slug}`;
   const pairs = d.pairWith.map(getDestination).filter((x) => x !== undefined);
+  const photo = destinationPhoto(slug);
   const jsonLd = [
     {
       '@context': 'https://schema.org',
@@ -43,7 +64,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
       name: `${d.name}, Türkiye`,
       description: d.tagline,
       url,
-      ...(d.cover ? { image: `${SITE_URL}${d.cover}` } : {}),
+      ...(photo && !photo.regional ? { image: `${SITE_URL}${photo.src}` } : {}),
       containedInPlace: { '@type': 'Country', name: 'Türkiye' },
       includesAttraction: d.attractions.map((a) => ({ '@type': 'TouristAttraction', name: a.name, description: a.desc })),
     },
@@ -66,6 +87,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
 
   const comparable = ['istanbul', 'cappadocia', 'antalya', 'bodrum'].includes(d.slug);
   const comparisonTarget = d.slug === 'cappadocia' ? 'istanbul' : 'cappadocia';
+  const guides = planningGuides[d.slug];
 
   return <div className={styles.page}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -77,7 +99,15 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         <div className={styles.heroCopy}><p className={styles.eyebrow}>{d.region}</p><h1 id="destination-title">{d.name}</h1><p className={styles.tagline}>{d.tagline}</p>
           <div className={styles.highlights}><p>Ideas to explore</p><ul>{d.attractions.slice(0, 3).map(attraction => <li key={attraction.name}>{attraction.name}</li>)}</ul></div>
         </div>
-        <figure className={styles.photo}><CityImage slug={d.slug} accent={d.accent} alt={d.name} fallback={d.cover || undefined} sizes="(max-width: 760px) 100vw, 48vw" priority /><figcaption>{d.name} · Türkiye</figcaption></figure>
+        {photo && <EditorialPhoto
+          className={styles.photo}
+          src={photo.src}
+          alt={photo.alt}
+          position={photo.position}
+          caption={photo.regional ? `Regional photograph · ${photo.alt}` : photo.alt}
+          sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1200px) 44vw, 520px"
+          priority
+        />}
       </section>
 
       <nav className={styles.jumpNav} aria-label="On this page"><a href="#visit-planning">Plan your visit</a><a href="#overview">The place</a><a href="#what-to-see">What to see</a><a href="#common-questions">Questions</a>{pairs.length > 0 && <a href="#nearby-places">Connect your route</a>}</nav>
@@ -86,7 +116,15 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         <div><dt>When to go</dt><dd>{d.practical.bestTime}</dd></div>
         <div><dt>Time to allow</dt><dd>{d.practical.howLong}</dd></div>
         <div><dt>Getting there</dt><dd>{d.practical.gettingThere}</dd></div>
-      </dl>{comparable && <Link className={styles.textLink} href={`/destinations/compare?from=${d.slug}&to=${comparisonTarget}`}>Compare {d.name} with another destination</Link>}</section>
+      </dl>
+        {guides && (
+          <nav className={styles.planningGuides} aria-labelledby="planning-guides-title">
+            <h3 id="planning-guides-title">Detailed planning guides</h3>
+            <ul>{guides.map((guide) => <li key={guide.href}><Link href={guide.href} prefetch={false}>{guide.label}</Link></li>)}</ul>
+          </nav>
+        )}
+        {comparable && <Link className={styles.textLink} href={`/destinations/compare?from=${d.slug}&to=${comparisonTarget}`}>Compare {d.name} with another destination</Link>}
+      </section>
 
       <section id="overview" className={styles.overview} aria-labelledby="overview-title"><div><p className={styles.eyebrow}>Get a feel for the place</p><h2 id="overview-title">A little closer<br />to {d.name}.</h2></div><div>{d.intro.map((paragraph, index) => <p key={index}>{paragraph}</p>)}</div></section>
 

@@ -140,7 +140,7 @@ export default function Home() {
   return (
     <div className={styles.home} id="top">
       <a className={styles.skip} href="#main-content">Skip to content</a>
-      <SiteHeader planningLink={{ href: '/#contact', label: 'Plan with ITO' }} />
+      <SiteHeader planningLink={{ href: '#contact', label: 'Plan with ITO' }} />
       <main id="main-content" tabIndex={-1}>
         <HomeJourneyFlow>
           <section className={styles.hero} aria-labelledby="home-title">
@@ -219,25 +219,6 @@ export default function Home() {
             </div>
           </section>
 
-          <section className={styles.section} id="meet-ito" aria-labelledby="team-intro-title">
-            <div className={styles.team}>
-              <figure className={styles.teamPhoto}>
-                <Image src="/images/dest/istanbul.jpg" alt="The Süleymaniye Mosque and the Istanbul skyline at sunset" fill sizes="(max-width: 720px) calc(100vw - 36px), (max-width: 1550px) 49vw, 720px" />
-                <figcaption>Istanbul, where ITO is based</figcaption>
-              </figure>
-              <div className={styles.teamCopy}>
-                <p className={styles.eyebrow}>The team behind your journey</p>
-                <h2 id="team-intro-title">We plan from <em>Istanbul.</em></h2>
-                <h3>Why we plan this way</h3>
-                <p>When you get in touch, our local team starts by asking what matters to you. We explain why a route or a place to stay might suit your trip, and what you’d gain by choosing another option.</p>
-                <div className={styles.inlineLinks}>
-                  <Link className={styles.textLink} href="/about" prefetch={false}>Get to know ITO<span aria-hidden="true"><HomeArrow /></span></Link>
-                  <Link className={styles.textLink} href="/standard" prefetch={false}>How we assess options<span aria-hidden="true"><HomeArrow /></span></Link>
-                </div>
-              </div>
-            </div>
-          </section>
-
           <section className={styles.agreement} id="how-it-works" aria-labelledby="agreement-title">
             <div className={styles.section}>
               <header className={styles.sectionHead}>
@@ -275,12 +256,18 @@ export default function Home() {
               <div className={styles.contactCopy}>
                 <p className={styles.eyebrow}>Private trip planning</p>
                 <h2 id="home-contact-title">Tell us what brings <em>you to Türkiye.</em></h2>
-                <h3>What happens after you write?</h3>
-                <p>Our team uses your message to understand your priorities and discuss where planning support would help. We agree the scope and service fee together before paid work starts.</p>
                 <div className={styles.inlineLinks}>
                   <a className={styles.textLink} href="mailto:info@itineraryofturkiye.com">Email ITO<span aria-hidden="true"><HomeArrow /></span></a>
                   {whatsapp.startsWith('https:') && <a className={styles.textLink} href={whatsapp}>Message us on WhatsApp<span aria-hidden="true"><HomeArrow /></span></a>}
                 </div>
+                <section className={styles.planningTeam} id="meet-ito" aria-labelledby="team-intro-title">
+                  <h3 id="team-intro-title">Your Istanbul planning team</h3>
+                  <p>Our private trip planning team reads your first message. We review your dates, interests and where you’d like help, then get in touch to talk through your options.</p>
+                  <div className={styles.inlineLinks}>
+                    <Link className={styles.textLink} href="/about" prefetch={false}>Get to know ITO<span aria-hidden="true"><HomeArrow /></span></Link>
+                    <Link className={styles.textLink} href="/standard" prefetch={false}>How we assess options<span aria-hidden="true"><HomeArrow /></span></Link>
+                  </div>
+                </section>
               </div>
               <div className={styles.contactForm} id="trip-enquiry" tabIndex={-1}>
                 <p className={styles.formNote}>Your message starts a conversation. We agree any planning fee in writing before paid work begins.</p>
