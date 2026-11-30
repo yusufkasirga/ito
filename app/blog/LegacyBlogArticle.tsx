@@ -33,7 +33,7 @@ export function GuideArticle({ post, locale }: { post: BlogPost; locale: Content
       heroPrimary: post.coverImage, heroFallback: post.coverImage,
       dateISO: post.dateISO, updatedISO: post.updatedISO, readTime: post.readTime,
       author: { name: 'Itinerary of Türkiye', url: '/about' },
-      blocks: blocksFromStrings(post.content), faq: post.faq,
+      excerpt: post.excerpt, blocks: blocksFromStrings(post.content), faq: post.faq,
       related: relatedEntries(getBlogEntries(locale), post.slug, post.category),
       jsonLd: faqJsonLd ? [articleJsonLd, faqJsonLd] : [articleJsonLd],
     }} />

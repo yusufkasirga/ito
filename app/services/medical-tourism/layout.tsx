@@ -1,35 +1,32 @@
 import type { Metadata } from 'next';
+import { SITE_URL } from '@/lib/config';
 
-const url = 'https://itineraryofturkiye.com/services/medical-tourism';
+const url = `${SITE_URL}/services/medical-tourism`;
+const title = 'Health Travel Guides for Türkiye — Itinerary of Türkiye';
+const description = 'Independent health travel information for Türkiye. Find official provider directories and practical guides to written quotes and follow-up.';
 
 export const metadata: Metadata = {
-  title: 'Medical Travel Coordination in Türkiye — Itinerary of Türkiye',
-  description: 'Independent coordination for medical travel in Türkiye, including provider research, journey planning, translation and practical support.',
+  title,
+  description,
   alternates: { canonical: url },
+  openGraph: { title, description, url, type: 'website' },
 };
 
 export default function MedicalTourismLayout({ children }: { children: React.ReactNode }) {
-  const service = {
+  const page = {
     '@context': 'https://schema.org',
-    '@type': 'Service',
-    '@id': `${url}#service`,
-    name: 'Medical travel coordination in Türkiye',
-    serviceType: 'Medical travel advisory and journey coordination',
+    '@type': 'WebPage',
+    '@id': url,
+    name: title,
+    description,
     url,
-    provider: { '@id': 'https://itineraryofturkiye.com/#organization' },
-    areaServed: { '@type': 'Country', name: 'Türkiye' },
-    audience: { '@type': 'Audience', audienceType: 'International visitors considering treatment in Türkiye' },
-    offers: {
-      '@type': 'Offer',
-      description: 'Initial consultation and provider matching',
-      price: '0',
-      priceCurrency: 'EUR',
-    },
+    inLanguage: 'en',
+    isPartOf: { '@id': `${SITE_URL}/#website` },
   };
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(page) }} />
       {children}
     </>
   );

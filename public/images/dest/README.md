@@ -1,10 +1,10 @@
 # Destinasyon Görselleri — Dosya Kılavuzu
 
 Bu klasöre (`public/images/dest/`) her şehrin fotoğrafını **tam olarak aşağıdaki dosya adıyla** koyun.
-Sistem foto-hazır: dosya varsa kart/hero'da otomatik görünür; yoksa zarif degrade gösterilir (asla yanlış foto).
+Kayıtlı destinasyon görselleri kart ve kapaklarda görünür. Fotoğrafı bulunmayan yerlerde belirlenmiş bir bölge görseli veya degrade arka plan kullanılır.
 
 **Öneriler:** yatay (~1200×900+), .jpg, telifsiz kaynaklar (Pexels/Unsplash). Şehir aramada 'Turkey <şehir>' yazın.
-Yükleme sonrası kod değişikliği GEREKMEZ — sadece dosyayı bu ada koyup push edin.
+Yeni bir şehir fotoğrafı eklediğinizde dosyanın slug'ını `lib/destinationPhotos.ts` listesindeki `cityPhotoSlugs` dizisine ekleyin. Bu liste yayındaki sayfaların var olmayan dosyaları istemesini önler.
 
 | # | Şehir | Dosya adı | Öneri arama |
 |---|---|---|---|

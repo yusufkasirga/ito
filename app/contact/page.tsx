@@ -42,8 +42,8 @@ export default function ContactPage() {
         <span className="ct-eyebrow">Get in touch</span>
         <h1 className="ct-h1">Let&apos;s plan your Türkiye.</h1>
         <p className="ct-lede">
-          Tell us what you need and a real person replies within hours — not a bot, not a queue.
-          Start below, or reach us directly on any channel. There is no cost to ask a question.
+          Tell us about your private trip to Türkiye or ask a general question.
+          For private trip planning, we agree the scope and service fee in writing before paid work begins.
         </p>
 
         <div className="ct-grid">
@@ -54,7 +54,7 @@ export default function ContactPage() {
                 <span className="ct-chan-ico"><Icon name="whatsapp" size={22} /></span>
                 <span>
                   <span className="ct-chan-t">WhatsApp</span>
-                  <span className="ct-chan-s">The fastest way to reach us — replies within hours</span>
+                  <span className="ct-chan-s">Send a short message about your plans</span>
                 </span>
               </a>
 
@@ -77,8 +77,7 @@ export default function ContactPage() {
 
             <p className="ct-note">
               <Icon name="lock" size={13} style={{ marginRight: 6, verticalAlign: -2 }} />
-              Please don&apos;t send medical reports, photos, passport or payment documents in a first message.
-              Once we connect, we will guide you to a secure channel for anything confidential.
+              Please leave medical reports, photos, passports and payment details out of your first message.
             </p>
           </div>
 

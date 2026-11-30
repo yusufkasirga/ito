@@ -8,9 +8,9 @@ const UTM = '?utm_source=instagram&utm_medium=links-de';
 
 export default function LinksPage() {
   const links = [
-    { emoji: '💬', title: 'Schreiben Sie uns auf WhatsApp', sub: 'Ein echter Mensch antwortet in wenigen Stunden', href: whatsAppUrl('Hallo! Ich habe Sie über Instagram gefunden und hätte gern eine kostenlose Beratung.'), external: true, primary: true },
+    { emoji: '💬', title: 'Schreiben Sie uns auf WhatsApp', sub: 'Fragen zu Ihrer privaten Reise', href: whatsAppUrl('Hallo! Ich habe eine Frage zur privaten Reiseplanung.'), external: true, primary: true },
     { emoji: '📚', title: 'Ratgeber & Kostenartikel', sub: 'Haare, Zähne, Ästhetik, Reiserouten — ehrliche Ratgeber 2026', href: `/de/blog${UTM}` },
-    { emoji: '🏥', title: 'Beratung für Medizinreisen', sub: 'Wie wir Kliniken prüfen, bevor wir sie empfehlen', href: `/de${UTM}#health` },
+    { emoji: '🏥', title: 'Ratgeber für Gesundheitsreisen', sub: 'Öffentliche Register und Fragen für den Anbieter', href: `/de${UTM}#health` },
     { emoji: '🗺️', title: 'Private Türkei-Erlebnisse', sub: 'Kappadokien, Istanbul, die Ägäis — maßgeschneidert', href: `/de${UTM}#tourism` },
     { emoji: '✦', title: 'So funktioniert es', sub: 'Drei Schritte, null Stress', href: `/de${UTM}#contact` },
   ];
@@ -37,7 +37,7 @@ export default function LinksPage() {
       <div className="lk-wrap">
         <Image className="lk-logo" src="/logo.png" alt="Itinerary of Türkiye" width={96} height={96} />
         <h1 className="lk-name">Itinerary of Türkiye</h1>
-        <p className="lk-tag"><b>Unabhängige Beratung</b> für Medizinreisen & private Türkei-Erlebnisse.<br />Wir prüfen. Wir planen. Wir begleiten Sie.</p>
+        <p className="lk-tag"><b>Private Reiseplanung</b> und praktische Ratgeber für die Türkei.</p>
         {links.map((l) => (
           <a key={l.title} className={`lk-btn ${l.primary ? 'primary' : ''}`} href={l.href} {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
             <span className="lk-e">{l.emoji}</span>

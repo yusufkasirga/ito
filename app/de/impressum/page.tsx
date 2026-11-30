@@ -12,8 +12,8 @@ const S: Record<string, React.CSSProperties> = {
   main: { fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh', color: '#3a4654' },
   wrap: { maxWidth: '760px', margin: '0 auto', padding: '48px 32px 80px' },
   h1: { fontFamily: "var(--font-playfair), serif", fontSize: 'clamp(30px,5vw,44px)', color: '#081f35', marginBottom: '10px' },
-  meta: { fontSize: '13px', color: '#647889', marginBottom: '14px' },
-  note: { fontSize: '12.5px', color: '#647889', background: 'rgba(201,169,106,.1)', border: '1px solid rgba(201,169,106,.25)', borderRadius: '12px', padding: '12px 16px', marginBottom: '30px', lineHeight: 1.6 },
+  meta: { fontSize: '13px', color: '#455c64', marginBottom: '14px' },
+  note: { fontSize: '12.5px', color: '#455c64', background: 'rgba(201,169,106,.1)', border: '1px solid rgba(201,169,106,.25)', borderRadius: '12px', padding: '12px 16px', marginBottom: '30px', lineHeight: 1.6 },
   h2: { fontFamily: "var(--font-playfair), serif", fontSize: '22px', color: '#081f35', margin: '34px 0 12px' },
   p: { fontSize: '15.5px', lineHeight: 1.85, marginBottom: '16px' },
   dl: { fontSize: '15.5px', lineHeight: 1.9, marginBottom: '16px' },
@@ -31,7 +31,7 @@ export default function ImpressumPage() {
     : tel;
 
   return (
-    <main style={S.main}>
+    <main lang="de" style={S.main}>
       <div style={S.wrap}>
         <Link href="/de" style={S.back}>← Zur Startseite</Link>
         <h1 style={S.h1}>Impressum</h1>
@@ -55,18 +55,15 @@ export default function ImpressumPage() {
           Telefon / WhatsApp: <a href={`tel:${tel}`} style={S.a}>{phone}</a>
         </div>
         <p style={S.p}>
-          Anfragen beantworten wir in der Regel innerhalb weniger Stunden. Bitte senden Sie uns in der ersten
-          Kontaktaufnahme keine Arztberichte, Fotos, Ausweis- oder Zahlungsdaten — Einzelheiten dazu finden Sie
-          in unserer <Link href="/de/privacy" style={S.a}>Datenschutzerklärung</Link>.
+          Bitte geben Sie in Ihrer ersten Nachricht keine Gesundheitsinformationen, Arztberichte, Fotos,
+          Ausweis- oder Zahlungsdaten an. Einzelheiten finden Sie in unserer <Link href="/de/privacy" style={S.a}>Datenschutzerklärung</Link>.
         </p>
 
         <h2 style={S.h2}>Art der Tätigkeit</h2>
         <p style={S.p}>
-          Itinerary of Türkiye ist ein unabhängiger Beratungs- und Koordinationsdienst für Medizinreisen und
-          private Türkei-Erlebnisse. Wir sind <strong>kein</strong> medizinischer Leistungserbringer, keine Klinik
-          und keine Praxis. Medizinische Behandlungen werden ausschließlich von eigenständigen, zugelassenen
-          Kliniken und Ärztinnen und Ärzten in der Türkei erbracht, die allein für ihre Leistungen verantwortlich sind.
-          Informationen auf dieser Website ersetzen keine ärztliche Beratung, Diagnose oder Behandlung.
+          Itinerary of Türkiye bietet Planung und Koordination für private Reisen an. Unsere
+          {' '}<Link href="/services/medical-tourism" hrefLang="en" style={S.a}>Ratgeber zu Gesundheitsreisen (auf Englisch)</Link> vermitteln
+          allgemeine Informationen zur Vorbereitung. Fragen zu Ihrer Behandlung besprechen Sie mit zugelassenen medizinischen Fachkräften.
         </p>
 
         <h2 style={S.h2}>Verantwortlich für den Inhalt</h2>
@@ -101,7 +98,7 @@ export default function ImpressumPage() {
           Verbraucherschlichtungsstelle teilzunehmen.
         </p>
 
-        <p style={{ ...S.p, marginTop: '34px', fontSize: '13px', color: '#647889' }}>
+        <p style={{ ...S.p, marginTop: '34px', fontSize: '13px', color: '#455c64' }}>
           Weitere Angaben: <Link href="/de/privacy" style={S.a}>Datenschutzerklärung</Link> ·{' '}
           <Link href="/de/terms" style={S.a}>AGB / Nutzungsbedingungen</Link> ·{' '}
           <Link href="/legal-notice" style={S.a}>English version</Link>

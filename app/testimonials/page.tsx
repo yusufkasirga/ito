@@ -3,7 +3,6 @@ import SiteHeader from '../components/SiteHeader';
 
 export default function TestimonialsPage() {
   const testimonials = [
-    { name: 'Mark T.', category: 'Tourism · Hair Transplant · Business', flag: '🇬🇧', text: 'A big thank you to the Itinerary of Turkiye team! You made my whole journey incredibly smooth — from my trip and hair transplant to my business meetings. Everything was well organised, and I honestly did not expect the experience to be this seamless.' },
     { name: 'Luke W.', category: 'Business Advisory', flag: '🇦🇺', text: 'Dear Itinerary of Turkiye — thank you for helping make my business trip such a success, resulting in several positive deals. You all deserve much greater recognition and success.' },
     { name: 'Alan G.', category: 'Real Estate', flag: '🇺🇸', text: 'I only wish I had known about Itinerary of Turkiye earlier. Thanks to their guidance and local expertise, I was able to secure a great real estate deal that would not have been possible without their assistance.' },
     { name: 'Pawan K.', category: 'Investment Advisory', flag: '🇮🇳', text: 'Investing in Türkiye can be challenging without the guidance of trustworthy local experts. Itinerary of Türkiye helped me tremendously throughout the process.' },
@@ -56,7 +55,7 @@ export default function TestimonialsPage() {
       <section className="hero">
         <div className="eyebrow">Client Stories</div>
         <h1>What Our Clients Say</h1>
-        <p>Real people, real experiences — from tourism to medical care, real estate to business advisory.</p>
+        <p>Feedback from past projects. Our current service and scope are described on the private trip planning page.</p>
       </section>
       <section className="content">
         <div className="testi-grid">

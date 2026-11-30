@@ -1,11 +1,11 @@
 # Başvuru yönetim paneli
 
-Güncelleme: 26 Ekim 2026. Panel adresi: `/admin`. Kullanıcı adı yoktur; yalnızca yönetici şifresiyle giriş yapılır. Ziyaretçiler hesap oluşturmaz. Başvurular **private Vercel Blob** içinde saklanır; bu özellik için Supabase projesi veya veritabanı kullanılmaz.
+Güncelleme 30 Kasım 2026. Panel adresi `/admin`. Kullanıcı adı yoktur ve giriş yönetici şifresiyle yapılır. Ziyaretçiler hesap oluşturmaz. Başvurular **private Vercel Blob** içinde saklanır.
 
 ## Kurulum
 
 1. Vercel'de `ito` projesinin **Storage → Create Storage → Blob** adımından erişimi **Private** olan bir store oluşturun veya bu özelliğe ayrılmış mevcut private store'u bağlayın. Public store kullanmayın.
-2. Bağlantıyı **Production** ve **Preview** ortamlarına ekleyin. Mevcut SDK, Vercel üzerinde platformun OIDC kimliğini ve store bağlantısını kullanır; canlı ortam için manuel okuma/yazma anahtarı gerekmez. Bağlantının eklediği `BLOB_STORE_ID` ve `BLOB_WEBHOOK_PUBLIC_KEY` ayarlarını koruyun. Development erişimini yalnızca yerel test gerekiyorsa ekleyin. Gerçek başvurulara erişebilen Preview dağıtımlarını ve ekip erişimini koruyun.
+2. Production ortamına gerçek başvurular için ayrılmış store'u bağlayın. Hazırlık testi için erişim korumalı bir Preview dağıtımına ayrı bir private store bağlayın. Mevcut SDK, Vercel üzerinde platformun OIDC kimliğini ve store bağlantısını kullanır. Bağlantının eklediği `BLOB_STORE_ID` ve `BLOB_WEBHOOK_PUBLIC_KEY` ayarlarını koruyun. Development erişimini yerel test gerektiğinde ekleyin.
 3. Aynı ortamlarda iki yönetici sırrını ayarlayıp yeniden dağıtın. İlgili ortam değişkenleri:
 
 | Değişken | İçerik |
@@ -23,7 +23,7 @@ Güncelleme: 26 Ekim 2026. Panel adresi: `/admin`. Kullanıcı adı yoktur; yaln
 - Şifreyle girişten sonra son oluşturulan veya güncellenen **200** kayıt yüklenir ve başvuru tarihine göre yeniden eskiye gösterilir. Arama, durum filtreleri ve sayaçlar yalnızca yüklenen bu kayıtları kapsar; tüm zamanlara ait analitik değildir.
 - Durumlar: **Yeni**, **İletişime geçildi**, **Tamamlandı**. Ekip notu en fazla **5.000 karakterdir**; ödeme bilgisi, pasaport veya tıbbi belge eklemeyin.
 - E-posta ve WhatsApp bağlantıları görüşmeyi başlatmak üzere ilgili uygulamayı açar; panel kendiliğinden mesaj göndermez.
-- Yeni formlarda önce kalıcı başvuru kaydı oluşturulur, ardından Web3Forms e-posta bildirimi denenir. Bildirim ikincildir: e-posta hatası kaydedilmiş başvuruyu silmez. Kayıt başarısızsa form başarılı sayılmaz. Web3Forms yalnızca e-posta iletimi içindir; yönetim panelinin veri kaynağı değildir.
+- Yeni formlarda önce kalıcı başvuru kaydı oluşturulur. Yapılandırılmışsa Web3Forms ekibe kişisel başvuru ayrıntısı içermeyen genel bir e-posta bildirimi gönderir. Başvuru bilgileri yetkili panelden okunur. E-posta hatasında kaydedilmiş başvuru panelde kalır. Kayıt başarısızsa form başarılı sayılmaz.
 - Eski, yalnızca e-postaya iletilmiş formlar otomatik içe aktarılmaz. Test, yanlışlıkla gerçek müşteriye veya ekibe e-posta göndermeyecek şekilde yapılmalıdır.
 
 Oturum HttpOnly cookie ile en fazla **8 saat** sürer. Çıkış mevcut tarayıcıdaki cookie'yi kaldırır. Tüm açık oturumları geçersiz kılmak için **hem şifre hash'ini hem session secret'ı değiştirin ve yeniden dağıtın**; yalnız şifre değişimi mevcut imzalı cookie'leri geçersiz kılmaz. Form kötüye kullanımına karşı uygulama ham IP'yi başvuru kaydına yazmaz; oran sınırlama için anahtarlı bir hash kullanır. Vercel'in altyapı logları ayrı bir veri işlemidir.
@@ -32,6 +32,15 @@ Oturum HttpOnly cookie ile en fazla **8 saat** sürer. Çıkış mevcut tarayıc
 
 Vercel'in 26 Ekim 2026'da kontrol edilen belgelerinde Hobby için dahil Blob kotası aylık **1 GB depolama**, **10.000 basit işlem**, **2.000 gelişmiş işlem** ve **10 GB veri aktarımıdır**. Yükleme, listeleme ve store oluşturma gelişmiş işlem tüketir; paneli yenilemek ve Vercel dashboard işlemleri de kota tüketebilir. Hobby kotası aşılınca ek kullanım ücreti yerine Blob erişimi durur; sağlayıcıya göre yeniden kullanım için 30 gün beklemek gerekebilir. Pro planın ücretlendirmesi farklıdır. Planı veya ücretli seçeneği değiştirmeden önce onay alın; bu uygulama otomatik plan yükseltmez. Güncel durumu Vercel Usage ekranından izleyin. [Resmî kota ve fiyatlandırma](https://vercel.com/docs/vercel-blob/usage-and-pricing).
 
-Panelin otomatik yedekleme, otomatik saklama süresi uygulama, dışa aktarma veya silme ekranı yoktur. Yetkili işletmeci gereken yedekleri private store'dan güvenli bir yere manuel almalı; gereksiz başvuru, not, ilgili e-posta ve yedekleri yayımlanan gizlilik politikasına göre manuel silmelidir. **Tamamlandı** durumu silme değildir; 200 kayıt görüntüleme sınırı da eski kayıtları silmez. Yedek ve silme işlemleri yapılmış gibi raporlanmamalı, gerçek işlem kaydı tutulmalıdır.
+Panel kayıt saklama süresini uygulamaz. **Tamamlandı** durumu ve 200 kayıt görüntüleme sınırı silme işlemi başlatmaz. Başvuru verisinin sorumlusu, saklama süresi veya ölçütünü ve buna bağlı gözden geçirme tarihini veri türü bazında belirler. Envantere Blob başvuru kayıtları, ekip notları, oran sınırlama kayıtları, e-posta, WhatsApp konuşmaları, sağlayıcı günlükleri ve yedekler dahildir. Eski bildirim e-postaları başvuru ayrıntısı içerebilir.
 
-Sağlayıcı kurulumu: [Vercel Blob bağlantı ve ortam değişkenleri](https://vercel.com/docs/vercel-blob/using-blob-sdk). E-posta işleyişi: [Web3Forms FAQ](https://docs.web3forms.com/getting-started/faq).
+Bir silme talebi alındığında yetkili ekip kimlik ve kayıt kapsamını doğrular, uygulanabilir saklama gerekçelerini ve sağlayıcı kopyalarını kontrol eder. Ekip, yetkili olduğu kopyalarda onaylı imha yöntemini kullanır ve sağlayıcıya ait kopyalar için ilgili sağlayıcı sürecini izler. İşlem günlüğüne başvuru referansı, tarih, işlemi yapan görevli, etkilenen sistemler ve sonucu yazın. Günlükte kişisel başvuru içeriğini yeniden saklamayın. [KVKK silme ve imha rehberi](https://www.kvkk.gov.tr/Icerik/2038/kisisel-verilerin-silinmesi-yok-edilmesi-veya-anonim-hale-getirilmesi).
+
+## Hazırlık ortamında başvuru ve saklama doğrulaması
+
+1. İzole Preview store, yetkili test paneli ve test gelen kutusunu doğrulayın. Sentetik başvuruda gerçek kişi bilgisi ve gerçek müşteri e-posta adresi kullanmayın.
+2. Test başvurusunu gönderin. Form makbuzunu ve başvuru kaydını ayrı ayrı doğrulayın. Aynı istek kimliğinde tek kaydın oluştuğunu kaydedin.
+3. E-posta bildirimi yapılandırılmışsa test gelen kutusundaki teslimi ve paneldeki bildirim durumunu karşılaştırın. Bildirimin kişisel başvuru alanı içermediğini kontrol edin. Bildirim başarısız olduğunda kayıt panelde durmalı ve operatör bu durumu görebilmelidir.
+4. Yalnızca yetkilendirilen test kaydında saklama ve silme adımlarını uygulayın. Sonucu store, panel ve varsa eski bildirim kopyası, sağlayıcı ve yedekler için ayrı kaydedin. Test kanıtına kişisel veri veya erişim sırrı eklemeyin.
+
+[Vercel Blob bağlantı ve ortam değişkenleri](https://vercel.com/docs/vercel-blob/using-blob-sdk) · [Web3Forms FAQ](https://docs.web3forms.com/getting-started/faq)

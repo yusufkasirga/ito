@@ -7,10 +7,10 @@ export default function ServicesPage() {
   const services = [
     {
       number: '01',
-      title: 'Tourism',
+      title: 'Private trip planning',
       icon: 'landmark',
       image: '/images/pexels-2325446-1920x1080.jpg',
-      desc: 'Türkiye is a country of endless discovery — and we are here to help you experience it fully. Whether you need a private guide, curated itineraries, accommodation recommendations, or any other travel assistance, Itinerary of Türkiye handles it all. Simply reach out to us by phone, WhatsApp, or email and we will take care of the rest.',
+      desc: 'Shape a private itinerary around your dates, interests and pace. We agree what to research or coordinate, the planning fee and what each provider is responsible for in writing.',
       link: '/services/tourism',
       tags: [
         { label: 'Private Guides', href: '/#tourism' },
@@ -23,17 +23,15 @@ export default function ServicesPage() {
     },
     {
       number: '02',
-      title: 'Medical Tourism',
+      title: 'Health travel guides',
       icon: 'medical',
-      image: '/images/pexels-3764013-700x900.jpg',
-      desc: 'Finding the right doctor or clinic for a surgical or non-surgical procedure in a foreign country can feel daunting. We take that burden off your shoulders — connecting you with experienced, accredited specialists at clinics that match your budget, so you can focus entirely on your health and recovery.',
+      image: '/images/home/galata-tower.jpg',
+      desc: 'Read general information on public provider registers, written treatment quotes and follow-up questions. Speak directly to your licensed provider about individual care.',
       link: '/services/medical-tourism',
       tags: [
-        { label: 'Hair Transplant', href: '/blog/hair-transplant-turkey-cost-guide-2026' },
-        { label: 'Dental Care', href: '/blog/dental-veneers-implants-turkey-cost-guide-2026' },
-        { label: 'Rhinoplasty', href: '/blog/rhinoplasty-turkey-cost-process-recovery-2026' },
-        { label: 'Aesthetic Surgery', href: '/blog/cosmetic-surgery-consultation-questions' },
-        { label: 'Safety & Verification', href: '/blog/is-medical-tourism-turkey-safe' },
+        { label: 'Provider registers', href: '/blog/verify-clinic-in-turkey' },
+        { label: 'Written quotes', href: '/services/reading-medical-quote-turkey' },
+        { label: 'Follow-up questions', href: '/blog/medical-aftercare-abroad-turkey' },
         { label: 'Planning Checklist', href: '/blog/medical-travel-turkey-planning-checklist' },
       ],
     },
@@ -125,9 +123,9 @@ export default function ServicesPage() {
       <section className="hero">
         <div className="hero-inner">
           <div className="eyebrow">What We Do</div>
-          <h1>Our <span>Services.</span></h1>
+          <h1>Private planning <span>and guides.</span></h1>
           <p>
-            From curated tourism experiences to full medical coordination — with business and investment advisory available on request.
+            Plan a private trip with ITO, or use our travel and health guides to prepare independently.
           </p>
         </div>
       </section>
@@ -158,8 +156,8 @@ export default function ServicesPage() {
       <section className="cta-section">
         <div className="cta-inner">
           <h2>Ready to begin?</h2>
-          <p>Tell us what you need in Türkiye and we will take care of everything else.</p>
-          <Link className="btn-primary" href="/contact">Request Advisory</Link>
+          <p>Share what you would like help planning for your private trip.</p>
+          <Link className="btn-primary" href="/contact">Discuss a private trip</Link>
         </div>
       </section>
 

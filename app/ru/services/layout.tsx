@@ -1,21 +1,14 @@
 import type { Metadata } from 'next';
+import { getStaticPageAlternates } from '@/lib/site-seo';
 
 export const metadata: Metadata = {
   title: 'Услуги — Itinerary of Türkiye',
   description:
-    'Медицинский туризм в Турции: пересадка волос, стоматология, эстетическая хирургия. А также частные туры и индивидуальные маршруты по Турции.',
-  alternates: {
-    canonical: 'https://itineraryofturkiye.com/ru/services',
-    languages: {
-      en: 'https://itineraryofturkiye.com/services',
-      de: 'https://itineraryofturkiye.com/de/services',
-      ru: 'https://itineraryofturkiye.com/ru/services',
-      'x-default': 'https://itineraryofturkiye.com/services',
-    },
-  },
+    'Планирование частных поездок по Турции и практические материалы о подготовке к путешествиям и поездкам на лечение.',
+  alternates: getStaticPageAlternates('/ru/services'),
   openGraph: {
     title: 'Услуги — Itinerary of Türkiye',
-    description: 'Медицинский туризм и частные путешествия по Турции.',
+    description: 'Планирование частных поездок и путеводители по Турции.',
     url: 'https://itineraryofturkiye.com/ru/services',
     siteName: 'Itinerary of Türkiye',
     locale: 'ru_RU',

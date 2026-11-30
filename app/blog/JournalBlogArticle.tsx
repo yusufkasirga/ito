@@ -57,7 +57,7 @@ export default async function JournalBlogArticle({ slug }: { slug: string }) {
       heroPrimary: `/images/blog/${a.slug}.jpg`, heroFallback: a.cover,
       dateISO: a.dateISO, updatedISO: a.updatedISO, readTime: a.readTime,
       author: { name: author.name, url: author.url },
-      blocks: a.body, images, places, faq, sources, guides,
+      excerpt: a.excerpt, blocks: a.body, images, places, faq, sources, guides,
       related: relatedEntries(getBlogEntries('en'), a.slug, a.category, a.relatedSlugs),
       jsonLd: faqLd ? [articleLd, breadcrumbLd, faqLd] : [articleLd, breadcrumbLd],
     }} />

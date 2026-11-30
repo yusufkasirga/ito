@@ -1,4 +1,16 @@
 @tailwind base; @tailwind components; @tailwind utilities;
 
+:root {
+  --ito-ink: #10243a;
+  --ito-paper: #faf7f0;
+  --ito-petrol: #123b3b;
+  --ito-link: #146a67;
+  --ito-mint: #8fe3d4;
+  --ito-sand: #ede1ce;
+  --ito-line: #d5dcd7;
+  --ito-muted: #455c64;
+  --ito-danger: #96382d;
+}
+
 html { scroll-behavior: smooth; scroll-padding-top: 100px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

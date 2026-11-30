@@ -13,8 +13,8 @@ const S: Record<string, React.CSSProperties> = {
   main: { fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh', color: '#3a4654' },
   wrap: { maxWidth: '760px', margin: '0 auto', padding: '48px 32px 80px' },
   h1: { fontFamily: "var(--font-playfair), serif", fontSize: 'clamp(30px,5vw,44px)', color: '#081f35', marginBottom: '10px' },
-  meta: { fontSize: '13px', color: '#647889', marginBottom: '14px' },
-  note: { fontSize: '12.5px', color: '#647889', background: 'rgba(201,169,106,.1)', border: '1px solid rgba(201,169,106,.25)', borderRadius: '12px', padding: '12px 16px', marginBottom: '30px', lineHeight: 1.6 },
+  meta: { fontSize: '13px', color: '#455c64', marginBottom: '14px' },
+  note: { fontSize: '12.5px', color: '#455c64', background: 'rgba(201,169,106,.1)', border: '1px solid rgba(201,169,106,.25)', borderRadius: '12px', padding: '12px 16px', marginBottom: '30px', lineHeight: 1.6 },
   h2: { fontFamily: "var(--font-playfair), serif", fontSize: '22px', color: '#081f35', margin: '34px 0 12px' },
   p: { fontSize: '15.5px', lineHeight: 1.85, marginBottom: '16px' },
   dl: { fontSize: '15.5px', lineHeight: 1.9, marginBottom: '16px' },
@@ -57,16 +57,15 @@ export default function LegalNoticePage() {
           Phone / WhatsApp: <a href={`tel:${tel}`} style={S.a}>{phone}</a>
         </div>
         <p style={S.p}>
-          We normally reply within hours. Please do not send medical reports, photos, identity or payment documents
-          in your first message — see our <Link href="/privacy" style={S.a}>Privacy Policy</Link> for details.
+          Please keep health information, medical reports, photos, identity and payment documents out of your first
+          message. See our <Link href="/privacy" style={S.a}>Privacy Policy</Link> for details.
         </p>
 
         <h2 style={S.h2}>Nature of our service</h2>
         <p style={S.p}>
-          Itinerary of Türkiye is an independent advisory and coordination service for medical travel and private
-          Türkiye experiences. We are <strong>not</strong> a healthcare provider, clinic or medical practice.
-          All treatment is delivered by independent, licensed clinics and practitioners in Türkiye, who are solely
-          responsible for their own services. Information on this website is not medical advice, diagnosis or treatment.
+          Itinerary of Türkiye offers planning and coordination for private travel. Our
+          {' '}<Link href="/services/medical-tourism" style={S.a}>health travel guides</Link> give general information
+          to help you prepare questions for a healthcare professional. Consult a licensed healthcare professional about your care.
         </p>
 
         <h2 style={S.h2}>Responsibility for content</h2>
@@ -92,7 +91,7 @@ export default function LegalNoticePage() {
           distribution beyond what is permitted by law require our written consent.
         </p>
 
-        <p style={{ ...S.p, marginTop: '34px', fontSize: '13px', color: '#647889' }}>
+        <p style={{ ...S.p, marginTop: '34px', fontSize: '13px', color: '#455c64' }}>
           See also: <Link href="/privacy" style={S.a}>Privacy Policy</Link> ·{' '}
           <Link href="/terms" style={S.a}>Terms of Service</Link> ·{' '}
           <Link href="/de/impressum" style={S.a}>Deutsche Fassung (Impressum)</Link>

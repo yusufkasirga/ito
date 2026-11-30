@@ -12,7 +12,7 @@ const componentJs = ts.transpileModule(
   { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX } },
 ).outputText;
 
-function formHost(fetchImpl, locale = 'en') {
+function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example', props = {}) {
   const state = [];
   const events = [];
   let cursor = 0;
@@ -34,7 +34,7 @@ function formHost(fetchImpl, locale = 'en') {
   const modules = {
     react,
     'react/jsx-runtime': { jsx, jsxs: jsx },
-    '@/lib/config': { whatsAppUrl: () => 'https://wa.me/example' },
+    '@/lib/config': { whatsAppUrl: (message) => message ? `${whatsappUrl}?text=${encodeURIComponent(message)}` : whatsappUrl },
     '@/lib/lead-form.mjs': { ...lead, sendLead: (data, options) => lead.sendLead(data, { ...options, fetchImpl, timeoutMs: 1000 }) },
     '@vercel/analytics': { track: (...args) => events.push(args) },
     './Icon': { default: () => null },
@@ -48,7 +48,7 @@ function formHost(fetchImpl, locale = 'en') {
   });
   function render() {
     cursor = 0;
-    return evaluated.exports.default({ locale });
+    return evaluated.exports.default({ locale, ...props });
   }
   function nodes(tree = render()) {
     if (!tree || typeof tree !== 'object') return [];
@@ -72,7 +72,7 @@ function formHost(fetchImpl, locale = 'en') {
 }
 const settle = () => new Promise((resolve) => setImmediate(resolve));
 
-test('real form prevents repeated pending submissions and tracks only confirmed delivery', async () => {
+test('real form prevents repeated pending submissions and tracks only confirmed intake', async () => {
   let calls = 0;
   let resolveRequest;
   const host = formHost(async () => {
@@ -89,7 +89,8 @@ test('real form prevents repeated pending submissions and tracks only confirmed 
   assert.equal(host.nodes().some((node) => node.props.className === 'lf-success'), false);
   resolveRequest({ ok: true, json: async () => ({ success: true }) });
   await settle();
-  assert.equal(host.nodes().some((node) => node.props.className === 'lf-success'), true);
+  const confirmation = host.nodes().find((node) => node.props.className === 'lf-success');
+  assert.equal(confirmation.props.children[0].props.children, 'Thank you. Your enquiry was recorded.');
   assert.equal(host.events.length, 1);
   assert.equal(host.events[0][0], 'lead_submit');
   host.submit();
@@ -109,7 +110,7 @@ test('real form failure keeps values, displays an explicit WhatsApp fallback and
   assert.equal(host.events.length, 0);
   assert.equal(failed.some((node) => node.props.className === 'lf-success'), false);
   assert.ok(failed.some((node) => node.props.role === 'alert'));
-  assert.ok(failed.some((node) => node.props['data-wa-source'] === 'form_fallback'));
+  assert.equal(failed.find((node) => node.props['data-wa-source'] === 'form_fallback').props.href, 'https://wa.me/example');
   assert.equal(failed.find((node) => node.props.name === 'name').props.value, 'Sample Visitor');
   assert.equal(failed.find((node) => node.props.name === 'email').props.value, 'visitor@example.test');
   assert.equal(failed.find((node) => node.type === 'fieldset').props.disabled, false);
@@ -121,6 +122,15 @@ test('real form failure keeps values, displays an explicit WhatsApp fallback and
   assert.deepEqual(requests[0], requests[1]);
   assert.equal(requests[0].url, '/api/leads');
   assert.equal(Object.hasOwn(requests[0].body, 'access_key'), false);
+});
+
+test('the form offers direct email when there is no configured WhatsApp number', async () => {
+  const host = formHost(async () => ({ ok: false }), 'en', '/#contact');
+  host.prepare();
+  host.submit();
+  await settle();
+  assert.ok(host.nodes().some((node) => node.props.href === 'mailto:info@itineraryofturkiye.com'));
+  assert.equal(host.nodes().some((node) => node.props['data-wa-source'] === 'form_fallback'), false);
 });
 
 test('each language shows a factual privacy notice beside final submission', () => {
@@ -136,6 +146,24 @@ test('each language shows a factual privacy notice beside final submission', () 
     assert.ok(nodes.some((node) => node.type === 'p' && node.props.children?.includes(notice)));
     assert.ok(nodes.some((node) => node.type === 'a' && node.props.href === path));
     assert.equal(host.idCount, 0);
+  }
+});
+
+test('only private-trip and general enquiries are offered in default and customized forms', () => {
+  const neverSend = async () => assert.fail('No user submitted a form');
+  const options = (host) => host.nodes().filter((node) => node.type === 'option').map((node) => node.props.value);
+  for (const locale of ['en', 'de', 'ru']) {
+    assert.deepEqual(options(formHost(neverSend, locale)), ['', 'Tourism', 'Other']);
+  }
+
+  for (const value of ['Medical Tourism', 'Investment / Real Estate', 'Business']) {
+    const retiredOption = { value, label: value };
+    const retiredOnly = formHost(neverSend, 'en', undefined, { initialInterest: value, interestOptions: [retiredOption] });
+    assert.equal(retiredOnly.nodes().some((node) => node.type === 'form'), false);
+
+    const enabledTrip = formHost(neverSend, 'en', undefined, { initialInterest: value, interestOptions: [retiredOption, { value: 'Tourism', label: 'Private trip' }] });
+    assert.deepEqual(options(enabledTrip), ['', 'Tourism']);
+    assert.equal(enabledTrip.nodes().find((node) => node.props.name === 'interest').props.value, '');
   }
 });
 

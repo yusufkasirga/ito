@@ -2,7 +2,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 export default function TestimonialsPage() {
   const testimonials = [
-    { name: 'Mark T.', category: 'Tourismus · Haartransplantation · Business', flag: '🇬🇧', text: 'Ein großes Dankeschön an das Team von Itinerary of Türkiye! Sie haben meine gesamte Reise unglaublich reibungslos gemacht — von der Reise über die Haartransplantation bis zu meinen Geschäftsterminen. Alles war bestens organisiert; eine so nahtlose Erfahrung hatte ich ehrlich nicht erwartet. Danke für Professionalität, Fürsorge und Unterstützung während des gesamten Prozesses.' },
     { name: 'Luke W.', category: 'Business-Beratung', flag: '🇦🇺', text: 'Liebes Team von Itinerary of Türkiye — danke, dass ihr meine Geschäftsreise zu einem solchen Erfolg gemacht habt, mit mehreren positiven Abschlüssen. Ihr verdient weit mehr Anerkennung und Erfolg.' },
     { name: 'Alan G.', category: 'Immobilien', flag: '🇺🇸', text: 'Ich wünschte, ich hätte Itinerary of Türkiye früher gekannt. Dank ihrer Beratung und lokalen Expertise konnte ich einen hervorragenden Immobilienabschluss erzielen und viele Fehler vermeiden. Ich empfehle sie gerne weiter.' },
     { name: 'Pawan K.', category: 'Investment-Beratung', flag: '🇮🇳', text: 'In der Türkei zu investieren kann ohne vertrauenswürdige lokale Experten herausfordernd sein. Itinerary of Türkiye hat mir enorm geholfen — ihr lokales Wissen, ihre Professionalität und verlässliche Unterstützung gaben mir Sicherheit für fundierte Entscheidungen.' },
