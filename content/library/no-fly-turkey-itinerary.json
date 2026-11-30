@@ -77,9 +77,9 @@
         ],
         [
           "İzmir → Istanbul",
-          "İzmir Mavi Tren to Bandırma + İDO ferry",
-          "Full daytime rail-and-sea combo",
-          "Classic flight-free return across the Marmara"
+          "Rail itinerary to confirm on TCDD e-Bilet; ferry only if the connections are confirmed",
+          "Allow a full travel day or overnight, depending on the selected services",
+          "Confirm the exact train, interchange and any İDO sailing separately; do not assume a through rail-and-ferry connection"
         ]
       ]
     },
@@ -89,7 +89,7 @@
     },
     {
       "type": "p",
-      "text": "Allow 11 to 14 days for the full five-city circuit so every transit day stays under half a day and you spend at least two nights in each stop. Compressing the route into seven days turns slow travel into a station-hopping sprint and leaves no buffer for a windy Marmara morning or a lingering lunch in Odunpazarı."
+      "text": "Allow 11 to 14 days as a planning range, with at least two nights at each stop, but do not assume every transfer fits into half a day. The Konya–İzmir overnight option and the return to Istanbul need their own travel allocation; confirm the booked services and full door-to-door duration before fixing hotel nights. Compressing the route into seven days turns slow travel into a station-hopping sprint and leaves no buffer for a windy Marmara morning or a lingering lunch in Odunpazarı."
     },
     {
       "type": "p",
@@ -174,5 +174,6 @@
       "url": "https://www.ido.com.tr/tr/sefer-saatleri"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-11-30"
 }

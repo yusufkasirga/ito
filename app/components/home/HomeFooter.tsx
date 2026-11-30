@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import HomeArrow from './HomeArrow';
 import styles from './HomeFooter.module.css';
 
 const email = 'info@itineraryofturkiye.com';
@@ -57,7 +58,7 @@ export default function HomeFooter() {
               <span className={styles.brandName} aria-hidden="true">Itinerary of<br />Türkiye</span>
             </Link>
             <a className={styles.email} href={`mailto:${email}`}>
-              {email}<span aria-hidden="true">↗</span>
+              {email}<span aria-hidden="true"><HomeArrow /></span>
             </a>
           </div>
 

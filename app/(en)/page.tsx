@@ -4,6 +4,7 @@ import Link from 'next/link';
 import SiteHeader from '@/app/components/SiteHeader';
 import FilmGallery from '@/app/components/home/FilmGallery';
 import HomeFooter from '@/app/components/home/HomeFooter';
+import HomeArrow from '@/app/components/home/HomeArrow';
 import { getBlogEntries } from '@/app/blog/blogCatalog';
 import { SITE_URL } from '@/lib/config';
 import { GUIDE_TOPICS, guideListingHref } from '@/lib/guide-topics';
@@ -133,7 +134,7 @@ export default function Home() {
               {essentials.map((item) => (
                 <li key={item.label}>
                   <Link href={item.href} prefetch={false}>
-                    <strong>{item.label}<span className={styles.linkArrow} aria-hidden="true">↗</span></strong>
+                    <strong>{item.label}<span className={styles.linkArrow} aria-hidden="true"><HomeArrow /></span></strong>
                     <span>{item.description}</span>
                   </Link>
                 </li>
@@ -158,7 +159,7 @@ export default function Home() {
                   <ul>
                     {item.links.map((link) => (
                       <li key={link.href}>
-                        <Link href={link.href} prefetch={false}>{link.label}<span aria-hidden="true">↗</span></Link>
+                        <Link href={link.href} prefetch={false}>{link.label}<span aria-hidden="true"><HomeArrow /></span></Link>
                       </li>
                     ))}
                   </ul>
@@ -173,7 +174,7 @@ export default function Home() {
             <p className={styles.eyebrow}>Planning with ITO</p>
             <h2 id="agreement-title">Know what you are paying for.</h2>
             <p>ITO is paid by you for the private travel planning you agree to in writing. We receive no provider commissions.</p>
-            <Link href="/how-we-work" className={styles.button} prefetch={false}>How the service fee works<span aria-hidden="true">↗</span></Link>
+            <Link href="/how-we-work" className={styles.button} prefetch={false}>How the service fee works<span aria-hidden="true"><HomeArrow /></span></Link>
           </div>
           <div>
             <dl className={styles.agreementDetails}>
@@ -190,7 +191,7 @@ export default function Home() {
                 <dd>ITO provides general health travel guides only. Discuss assessment, treatment and follow-up with your chosen licensed medical team.</dd>
               </div>
             </dl>
-            <Link href="/standard" className={styles.agreementLink} prefetch={false}>Read our provider review criteria<span aria-hidden="true">↗</span></Link>
+            <Link href="/standard" className={styles.agreementLink} prefetch={false}>Read our provider review criteria<span aria-hidden="true"><HomeArrow /></span></Link>
           </div>
         </section>
 
@@ -200,7 +201,7 @@ export default function Home() {
               <p className={styles.eyebrow}>Practical questions</p>
               <h2 id="travel-answers-title">Find your next step.</h2>
             </div>
-            <Link className={styles.textLink} href="/blog" prefetch={false}>Search all guides<span aria-hidden="true">↗</span></Link>
+            <Link className={styles.textLink} href="/blog" prefetch={false}>Search all guides<span aria-hidden="true"><HomeArrow /></span></Link>
           </div>
           <div className={styles.taskGrid}>
             {homeTaskGroups.map((group) => (
@@ -210,7 +211,7 @@ export default function Home() {
                 <ul>
                   {group.links.map((link) => (
                     <li key={link.href}>
-                      <Link href={link.href} prefetch={false}>{link.label}<span aria-hidden="true">↗</span></Link>
+                      <Link href={link.href} prefetch={false}>{link.label}<span aria-hidden="true"><HomeArrow /></span></Link>
                     </li>
                   ))}
                 </ul>
@@ -225,7 +226,7 @@ export default function Home() {
               <p className={styles.eyebrow}>Destinations</p>
               <h2 id="places-title">Where should you go?</h2>
             </div>
-            <Link className={styles.textLink} href="/all-turkiye-destinations" prefetch={false}>All destinations<span aria-hidden="true">↗</span></Link>
+            <Link className={styles.textLink} href="/all-turkiye-destinations" prefetch={false}>All destinations<span aria-hidden="true"><HomeArrow /></span></Link>
           </div>
           <div className={styles.places}>
             {featuredDestinations.map((place) => (
@@ -237,7 +238,7 @@ export default function Home() {
                     <h3>{place.name}</h3>
                     <p>{place.description}</p>
                   </div>
-                  <span className={styles.placeArrow} aria-hidden="true">↗</span>
+                  <span className={styles.placeArrow} aria-hidden="true"><HomeArrow /></span>
                 </Link>
               </article>
             ))}
@@ -247,7 +248,7 @@ export default function Home() {
               <h3>Choosing between two places?</h3>
               <p>Compare what each place suits, where you might stay and what to plan around.</p>
             </div>
-            <Link className={styles.button} href="/destinations/compare" prefetch={false}>Compare destinations<span aria-hidden="true">↗</span></Link>
+            <Link className={styles.button} href="/destinations/compare" prefetch={false}>Compare destinations<span aria-hidden="true"><HomeArrow /></span></Link>
           </div>
         </section>
 
@@ -255,13 +256,13 @@ export default function Home() {
           <div className={styles.section}>
             <div className={styles.sectionHead}>
               <h2 id="home-guides-title">The Türkiye guide library.</h2>
-              <Link className={styles.textLink} href="/blog" prefetch={false}>Browse all guides<span aria-hidden="true">↗</span></Link>
+              <Link className={styles.textLink} href="/blog" prefetch={false}>Browse all guides<span aria-hidden="true"><HomeArrow /></span></Link>
             </div>
             <nav className={styles.categoryList} aria-label="Guide categories">
               {GUIDE_TOPICS.map((topic) => (
                 <Link href={guideListingHref({ topic: topic.id })} key={topic.id} prefetch={false}>
                   <strong>{topic.label}</strong>
-                  <span aria-hidden="true">↗</span>
+                  <span aria-hidden="true"><HomeArrow /></span>
                 </Link>
               ))}
             </nav>
@@ -274,7 +275,7 @@ export default function Home() {
                     <h3>{featuredQuestion.title}</h3>
                     <p>{featuredQuestion.note}</p>
                   </div>
-                  <span className={styles.placeArrow} aria-hidden="true">↗</span>
+                  <span className={styles.placeArrow} aria-hidden="true"><HomeArrow /></span>
                 </Link>
               )}
               <div className={styles.questions}>
@@ -284,7 +285,7 @@ export default function Home() {
                     <li key={item.slug}>
                       <Link href={`/blog/${item.slug}`} prefetch={false}>
                         <span><small>{item.topic}</small>{item.title}</span>
-                        <span aria-hidden="true">↗</span>
+                        <span aria-hidden="true"><HomeArrow /></span>
                       </Link>
                     </li>
                   ))}
@@ -292,8 +293,8 @@ export default function Home() {
               </div>
             </div>
             <div className={styles.libraryLinks}>
-              <Link className={styles.textLink} href="/blog?collection=references" prefetch={false}>Browse detailed reference articles<span aria-hidden="true">↗</span></Link>
-              <Link className={styles.textLink} href="/editorial-policy" prefetch={false}>How we write and review guides<span aria-hidden="true">↗</span></Link>
+              <Link className={styles.textLink} href="/blog?collection=references" prefetch={false}>Browse detailed reference articles<span aria-hidden="true"><HomeArrow /></span></Link>
+              <Link className={styles.textLink} href="/editorial-policy" prefetch={false}>How we write and review guides<span aria-hidden="true"><HomeArrow /></span></Link>
             </div>
           </div>
         </section>
