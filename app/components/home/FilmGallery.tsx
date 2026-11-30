@@ -5,7 +5,7 @@ import { useRef, useState, type MouseEvent } from 'react';
 import styles from '../../Home.module.css';
 
 const scenes = [
-  { name: 'Istanbul', image: '/images/dest/istanbul.jpg', start: 0 },
+  { name: 'Istanbul', image: '/images/hero-poster-1920x1080.jpg', start: 0 },
   { name: 'Cappadocia', image: '/images/hero-cappadocia-1000x1250.jpg', start: 7.8 },
   { name: 'The Bosphorus', image: '/images/pexels-1549326-800x1200.jpg', start: 18.9 },
 ];
@@ -35,6 +35,7 @@ export default function FilmGallery() {
           {scenes.map((item) => (
             <button key={item.name} type="button" className={styles.filmFrame} onClick={(event) => openFilm(event, item)}>
               <Image src={item.image} alt="" fill sizes="(max-width: 660px) 75vw, 40vw" />
+              <span className={styles.filmPlayIcon} aria-hidden="true" />
               <span className={styles.frameCopy}>
                 <strong>{item.name}</strong>
                 <span>Play scene</span>

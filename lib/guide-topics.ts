@@ -228,6 +228,7 @@ const TOPIC_BY_SLUG: Readonly<Record<string, GuideTopicId>> = {
   "istanbul-food-guide": "experiences",
   "istanbul-itinerary-3-5-7-days": "destinations",
   "istanbul-layover-itinerary": "planning",
+  "istanbul-metro-step-free-access": "planning",
   "istanbul-meyhane-etiquette": "destinations",
   "istanbul-museum-access-planning-checklist": "destinations",
   "istanbul-museum-pass-or-single-tickets": "planning",

@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import HomeArrow from './HomeArrow';
 import styles from './HomeFooter.module.css';
 
 const email = 'info@itineraryofturkiye.com';
@@ -26,6 +27,7 @@ const directory = [
     links: [
       { label: 'Provider review criteria', href: '/standard' },
       { label: 'Editorial policy', href: '/editorial-policy' },
+      { label: 'Ask a general question', href: '/contact' },
       { label: 'Urgent help', href: '/urgent-help' },
     ],
   },
@@ -43,8 +45,8 @@ export default function HomeFooter() {
             <h2 id="home-contact-title">A trip to Türkiye<br />shaped around you.</h2>
             <p>Tell us which parts of your private trip you would like help planning.</p>
           </div>
-          <Link className={styles.action} href="/contact" prefetch={false}>
-            Discuss your plans <span aria-hidden="true">→</span>
+          <Link className={styles.action} href="/services/tourism#enquire" prefetch={false}>
+            Plan my private trip <span aria-hidden="true">→</span>
           </Link>
         </div>
       </section>
@@ -57,7 +59,7 @@ export default function HomeFooter() {
               <span className={styles.brandName} aria-hidden="true">Itinerary of<br />Türkiye</span>
             </Link>
             <a className={styles.email} href={`mailto:${email}`}>
-              {email}<span aria-hidden="true">↗</span>
+              {email}<span aria-hidden="true"><HomeArrow /></span>
             </a>
           </div>
 

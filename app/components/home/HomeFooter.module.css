@@ -36,6 +36,7 @@
 .backdrop::after {
   content: "";
   background:
+    linear-gradient(180deg, var(--ito-ink), rgb(16 36 58 / 42%) 18%, transparent 42%),
     linear-gradient(0deg, var(--ito-ink) 0%, rgb(16 36 58 / 88%) 22%, rgb(16 36 58 / 36%) 66%, rgb(16 36 58 / 10%) 100%),
     linear-gradient(90deg, rgb(16 36 58 / 56%), transparent 80%);
 }
@@ -229,7 +230,9 @@
   }
 
   .backdrop::after {
-    background: linear-gradient(0deg, var(--ito-ink) 0%, rgb(16 36 58 / 88%) 32%, rgb(16 36 58 / 52%) 67%, rgb(16 36 58 / 16%) 100%);
+    background:
+      linear-gradient(180deg, var(--ito-ink), transparent 40%),
+      linear-gradient(0deg, var(--ito-ink) 0%, rgb(16 36 58 / 88%) 32%, rgb(16 36 58 / 52%) 67%, rgb(16 36 58 / 16%) 100%);
   }
 }
 

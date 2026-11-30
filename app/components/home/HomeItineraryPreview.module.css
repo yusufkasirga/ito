@@ -1,0 +1,206 @@
+.preview {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.4fr);
+  grid-template-areas: "map photo" "days photo";
+  grid-template-rows: 1fr auto;
+  gap: 8px;
+  margin-block-end: clamp(22px, 3vw, 38px);
+}
+
+.map {
+  grid-area: map;
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(156px, 15vw, 232px);
+  overflow: hidden;
+  border: 1px solid #1d4656;
+  border-radius: 5px;
+  color: #faf7f0;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 23px, rgb(179 217 242 / 11%) 23px 24px),
+    repeating-linear-gradient(90deg, transparent 0 23px, rgb(179 217 242 / 11%) 23px 24px),
+    linear-gradient(145deg, #234e5d, #10243a);
+}
+
+.northBank, .oldCity, .asianSide, .walk, .ferry {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.northBank, .oldCity, .asianSide {
+  background:
+    repeating-linear-gradient(38deg, transparent 0 12px, rgb(16 36 58 / 10%) 12px 13px),
+    repeating-linear-gradient(126deg, transparent 0 16px, rgb(16 36 58 / 10%) 16px 17px),
+    linear-gradient(135deg, #e8e7cf, #95bbb1);
+}
+
+.northBank {
+  clip-path: polygon(0 0, 61% 0, 60% 12%, 55% 16%, 57% 25%, 53% 32%, 49% 37%, 47% 46%, 41% 50%, 34% 46%, 31% 41%, 21% 36%, 16% 35%, 12% 30%, 0 27%);
+}
+
+.oldCity {
+  clip-path: polygon(0 38%, 15% 43%, 20% 47%, 30% 49%, 37% 56%, 49% 57%, 50% 62%, 46% 72%, 39% 79%, 31% 81%, 28% 87%, 21% 89%, 16% 95%, 8% 96%, 5% 100%, 0 100%);
+}
+
+.asianSide {
+  clip-path: polygon(77% 0, 100% 0, 100% 100%, 89% 100%, 86% 91%, 81% 89%, 77% 83%, 72% 83%, 71% 76%, 67% 72%, 71% 65%, 73% 64%, 70% 56%, 70% 45%, 67% 42%, 68% 37%, 72% 30%, 69% 25%, 71% 17%, 76% 13%);
+}
+
+.walk {
+  background: #103a3c;
+  clip-path: polygon(33% 66%, 35% 67%, 44% 34%, 42% 33%);
+}
+
+.ferry {
+  background: repeating-linear-gradient(105deg, #b3eee4 0 4px, transparent 4px 8px);
+  clip-path: polygon(42% 35%, 44% 33%, 78% 74%, 76% 76%);
+}
+
+.mapName, .waterway, .mapLegend {
+  position: absolute;
+  padding: 4px 7px;
+  border-radius: 2px;
+  color: #faf7f0;
+  background: #10243a;
+  font-size: .68rem;
+  font-weight: 660;
+  line-height: 1.15;
+}
+.mapName { inset: 9px auto auto 9px; letter-spacing: .045em; }
+.waterway { inset: 12% 12% auto auto; font-size: .625rem; }
+.mapLegend { display: flex; align-items: center; gap: 6px; inset: auto auto 9px 9px; }
+.mapLegend i { width: 13px; border-top: 2px dashed #8fe3d4; }
+
+.pin {
+  position: absolute;
+  display: grid;
+  width: 25px;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid #c2e3da;
+  border-radius: 50%;
+  color: #faf7f0;
+  background: #10243a;
+  font-size: .72rem;
+  font-weight: 720;
+  transform: translate(-50%, -50%);
+}
+.pin[data-stop="1"] { left: 34%; top: 66%; }
+.pin[data-stop="2"] { left: 43%; top: 34%; }
+.pin[data-stop="3"] { left: 77%; top: 75%; }
+.pin[data-active="true"] {
+  border-color: #10243a;
+  color: #10243a;
+  background: #f0ca91;
+  box-shadow: 0 0 0 3px rgb(250 247 240 / 70%);
+}
+
+.days {
+  grid-area: days;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+.days button {
+  display: grid;
+  gap: 4px;
+  min-height: 52px;
+  padding: 7px 8px;
+  border: 1px solid #bdcfc8;
+  border-radius: 4px;
+  color: var(--ito-ink);
+  background: #fffdf8;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.days button[aria-pressed="true"] { border-color: #183c48; color: #faf7f0; background: #183c48; }
+.days button[aria-pressed="false"]:hover { border-color: #116467; background: #e7f2eb; }
+.days button span { font-size: .68rem; line-height: 1.15; }
+.days button strong { font-size: clamp(.7rem, 1.1vw, .935rem); font-weight: 670; line-height: 1.16; }
+
+.photo {
+  grid-area: photo;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: end;
+  min-height: 192px;
+  overflow: hidden;
+  border-radius: 5px;
+  color: #faf7f0;
+  background: #10243a;
+}
+.photo img { object-fit: cover; object-position: center 55%; }
+.photo::after { position: absolute; inset: 7px; border: 1px solid rgb(250 247 240 / 36%); pointer-events: none; content: ""; }
+.caption {
+  position: relative;
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  padding: 30px 14px 13px;
+  background: linear-gradient(0deg, #10243a, rgb(16 36 58 / 90%) 49%, transparent);
+}
+.caption strong, .caption span { display: block; }
+.caption strong { font: 500 clamp(1.2rem, 2.2vw, 2rem)/1.12 var(--font-playfair), Georgia, serif; }
+.caption span { margin-top: 4px; color: #d4ede6; font-size: .74rem; }
+.caption small { color: #edf6f3; font-size: .69rem; }
+.caption a { color: inherit; text-underline-offset: 3px; }
+.caption a:focus-visible { outline-color: #8fe3d4 !important; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .photo img { animation: sceneIn 300ms ease-out; }
+}
+@keyframes sceneIn { from { opacity: .6; clip-path: inset(5% 0 0); } to { opacity: 1; clip-path: inset(0); } }
+
+@media (max-width: 1080px) {
+  .preview { grid-template-columns: minmax(0, 1fr) minmax(0, 1.14fr); }
+}
+
+@media (max-width: 760px) {
+  .preview {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "map" "days" "photo";
+    grid-template-rows: auto;
+  }
+  .map { min-height: 0; aspect-ratio: 1.92; }
+  .photo { min-height: clamp(182px, 53vw, 320px); }
+}
+
+@media (min-width: 1081px) and (min-height: 660px) and (prefers-reduced-motion: no-preference) {
+  .story {
+    display: grid;
+    grid-template-columns: minmax(0, 1.62fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(20px, 3.2vw, 46px);
+  }
+
+  .preview {
+    position: sticky;
+    top: 110px;
+    grid-template-areas: "map photo" "days days";
+    margin: 0;
+  }
+
+  .story .steps { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .story .steps::before { inset: 0 auto 0 4px; width: 1px; height: auto; }
+  .story .steps > li {
+    display: grid;
+    align-content: center;
+    min-height: clamp(178px, 24svh, 228px);
+    padding: 16px clamp(15px, 2vw, 28px);
+    margin-inline-start: 21px;
+    border: 1px solid #c5d2cf;
+    border-radius: 4px;
+    background: #fffdf8;
+    transition: background-color 220ms ease, border-color 220ms ease;
+  }
+  .story .steps > li::before {
+    inset: calc(50% - 4px) auto auto -22px;
+    border: 1px solid var(--ito-link);
+    background: var(--ito-paper);
+  }
+  .story .steps > li[data-active="true"] { border-color: #739b90; background: #e9f2eb; }
+  .story .steps > li[data-active="true"]::before { background: var(--ito-link); }
+}

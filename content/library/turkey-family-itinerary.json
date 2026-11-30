@@ -19,6 +19,10 @@
   "medical": false,
   "body": [
     {
+      "type": "p",
+      "text": "For a trip using public transport, see our [car-free family itinerary](/blog/car-free-family-itinerary-turkey) for four days in Istanbul and an optional train extension to Eskişehir."
+    },
+    {
       "type": "h2",
       "text": "Is Türkiye easy to travel with young children?"
     },

@@ -8,7 +8,7 @@
 type IconName =
   | 'message' | 'plan' | 'plane' | 'landmark' | 'medical' | 'briefcase'
   | 'globe' | 'lock' | 'instagram' | 'whatsapp' | 'sun' | 'moon'
-  | 'menu' | 'close' | 'sparkle';
+  | 'menu' | 'close' | 'sparkle' | 'arrow-up-right';
 
 const paths: Record<IconName, React.ReactNode> = {
   message: <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.4-.7L3 21l1.9-5.1A8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z" />,
@@ -26,6 +26,7 @@ const paths: Record<IconName, React.ReactNode> = {
   menu: <path d="M4 7h16M4 12h16M4 17h16" />,
   close: <path d="M6 6l12 12M18 6L6 18" />,
   sparkle: <path d="M12 3.5l1.7 4.9 4.8 1.6-4.8 1.7L12 16.5l-1.7-4.8-4.8-1.7 4.8-1.6L12 3.5Z" />,
+  'arrow-up-right': <path d="M5 19 19 5M5 5h14v14" />,
 };
 
 export default function Icon({
@@ -36,7 +37,7 @@ export default function Icon({
   className,
 }: {
   name: IconName;
-  size?: number;
+  size?: number | string;
   strokeWidth?: number;
   style?: React.CSSProperties;
   className?: string;

@@ -202,7 +202,7 @@ function navigationGroups(locale: Locale): NavigationGroup[] {
   ];
 }
 
-export default function SiteHeader({ locale = 'en', overlay = false }: { locale?: Locale; overlay?: boolean }) {
+export default function SiteHeader({ locale = 'en', overlay = false, showDesktopContact = true }: { locale?: Locale; overlay?: boolean; showDesktopContact?: boolean }) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileGroup, setMobileGroup] = useState<GroupId | null>(null);
@@ -355,7 +355,7 @@ export default function SiteHeader({ locale = 'en', overlay = false }: { locale?
         </nav>
         <div className={styles.actions}>
           <Link className={styles.desktopHelp} href="/urgent-help" prefetch={false} onClick={closeNavigation}>{t.help}{englishLabel('/urgent-help')}</Link>
-          <Link className={styles.contact} href="/contact" onClick={closeNavigation}>{t.contact}{englishLabel('/contact')}</Link>
+          {showDesktopContact && <Link className={styles.contact} href="/contact" onClick={closeNavigation}>{t.contact}{englishLabel('/contact')}</Link>}
           <details className={styles.language} ref={languageRef} onToggle={(event) => {
             if (event.currentTarget.open) setOpenGroup(null);
           }} onKeyDown={(event) => {

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-lib-593",
+  "no": 593,
+  "slug": "istanbul-metro-step-free-access",
+  "plannedPath": "/blog/istanbul-metro-step-free-access",
+  "status": "published",
+  "title": "Step-Free Istanbul Metro Access and Station Lifts",
+  "seoTitle": "Step-Free Istanbul Metro Access and Station Lifts | ITO",
+  "metaDescription": "Find the right Istanbul Metro station and entrance, check the operator's lift notices, and confirm step-free access through transfers and exits.",
+  "quickAnswer": "For step-free Istanbul Metro travel, find your stations on the official network map, then check Metro İstanbul's equipment status for the lifts on your exact route. Verify the street entrance, platform, any transfers and the exit separately. If you need level boarding or assistance, confirm that with station staff.",
+  "category": "Before you travel",
+  "focusKeyword": "Istanbul Metro step-free access",
+  "cover": "/images/dest/istanbul.jpg",
+  "images": [],
+  "dateISO": "2026-11-30",
+  "readTime": "3 min read",
+  "medical": false,
+  "body": [
+    {
+      "type": "h2",
+      "text": "Where can I check step-free stations and lifts?"
+    },
+    {
+      "type": "p",
+      "text": "Use the [Metro İstanbul network map](https://www.metro.istanbul/Content/assets/uploaded/%C4%B0stanbul%20Rayl%C4%B1%20Sistemler%20Haritas%C4%B1.pdf) to identify each station and line on your trip. The operator describes station facilities and assistance in its [accessibility information](https://www.metro.istanbul/en/content/accessibility-services). For current lift interruptions, look for Asansörler (lifts) in [Equipment Service Status](https://www.metro.istanbul/Home/Index) or search for the station name in the [equipment fault notices](https://www.metro.istanbul/SeferDurumlari/Ariza). These notices cover reported interruptions. Confirm the entrance and lift you need even if a station has no listed fault."
+    },
+    {
+      "type": "h2",
+      "text": "What should I verify at each station?"
+    },
+    {
+      "type": "table",
+      "head": ["Part of the trip", "What to confirm"],
+      "rows": [
+        ["Entrance", "Find the street exit with a lift to the ticket hall and check whether it is on your side of the road."],
+        ["Platform", "Check the lift for your direction of travel and ask about the platform-to-train gap or boarding assistance."],
+        ["Interchange", "Confirm the complete path from one platform to the next, including any street crossing between operators."],
+        ["Destination", "Check the exit closest to your destination and review the route outside for hills, kerbs and steps."]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For example, check Taksim and Yenikapı against the [M2 station list](https://www.metro.istanbul/Hatlarimiz/HatDetay?hat=M2) before looking up the exact elevator notices. At an interchange such as Yenikapı, confirm the route into your connecting service with staff. For an airport trip, confirm the airport name and code before choosing the line."
+    },
+    {
+      "type": "h2",
+      "text": "What if the lift I need is out of service?"
+    },
+    {
+      "type": "p",
+      "text": "Ask station staff for another working lift or the nearest usable station. If a route crosses between different transport providers, confirm the onward leg with that provider. If a step-free route cannot be confirmed, choose a different stop or arrange transport suited to your mobility equipment. [Metro İstanbul travel rules](https://www.metro.istanbul/en/content/yolculuk_kurallari) direct passengers who need lift access to ask staff if a lift is unavailable."
+    }
+  ],
+  "faq": [
+    { "q": "Does a lift symbol confirm the lift is running today?", "a": "The symbol indicates a facility. Check the equipment notices shortly before departure and confirm your exact route with station staff if you rely on it." },
+    { "q": "What words should I look for in the Turkish fault notices?", "a": "Asansör means lift, arıza means fault, bakım means maintenance, peron means platform and çıkış means exit." },
+    { "q": "Does a lift to the platform guarantee level boarding?", "a": "Platform access and boarding are separate checks. Ask about the horizontal gap, step height and any help you need." },
+    { "q": "Do I need to check a connecting line separately?", "a": "Yes. Ask how to reach the second platform step-free, including any exit or outdoor leg on the transfer." },
+    { "q": "Can I use the same entrance for a pushchair?", "a": "A working lift can help with a pushchair. Check lift access at both ends and leave room for a crowded vehicle or platform." },
+    { "q": "How can I ask for the nearest working lift in Turkish?", "a": "Ask “Çalışan en yakın asansör nerede?” It means “Where is the nearest working lift?”" }
+  ],
+  "sources": [
+    { "title": "Istanbul railway network map", "url": "https://www.metro.istanbul/Content/assets/uploaded/%C4%B0stanbul%20Rayl%C4%B1%20Sistemler%20Haritas%C4%B1.pdf", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
+    { "title": "Accessibility services", "url": "https://www.metro.istanbul/en/content/accessibility-services", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
+    { "title": "Equipment service status", "url": "https://www.metro.istanbul/Home/Index", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
+    { "title": "Equipment fault notices", "url": "https://www.metro.istanbul/SeferDurumlari/Ariza", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
+    { "title": "M2 line and station list", "url": "https://www.metro.istanbul/Hatlarimiz/HatDetay?hat=M2", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
+    { "title": "Travel rules", "url": "https://www.metro.istanbul/en/content/yolculuk_kurallari", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" }
+  ]
+}
