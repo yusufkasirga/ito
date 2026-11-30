@@ -21,7 +21,7 @@
     },
     {
       "type": "p",
-      "text": "튀르키예 종교청(Diyanet)의 종교 기념일 달력을 인용한 현지 언론 보도에 따르면 날짜는 다음과 같습니다. 이 글을 준비하는 동안 Diyanet의 달력 페이지를 직접 열 수 없었기 때문에 예상 날짜로 보고, 출발 전에 다시 확인하세요. [Evrensel](https://www.evrensel.net/haber/5997565/diyanet-2027-takvimini-duyurdu-ramazan-ne-zaman-basliyor)과 [Dünya](https://www.dunya.com/gundem/2027-ramazan-ayi-baslangici-2027de-ramazan-ayi-ne-zaman-baslayacak-haberi-830140) 모두 2월 8일 시작, 3월 9일 명절 첫날로 보도했으며, 독립 여행 정보 사이트 [Turkey Travel Planner](https://turkeytravelplanner.com/religion/ramazan_dates.html)도 같은 기간을 제시합니다."
+      "text": "튀르키예 종교청(Diyanet)은 [2027년 공식 종교 기념일 달력](https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154)을 발표했습니다. 2026년 11월 30일 확인한 달력에는 라마단 시작일이 2월 8일, 라마잔 바이람이 3월 9~11일로 나와 있습니다. 이는 종교 달력상의 날짜이므로 공공 부문 추가 휴무, 장소별 휴관이나 교통 운영에 대해서는 별도 공지를 확인하세요."
     },
     {
       "type": "ul",
@@ -136,6 +136,12 @@
       "url": "https://turkeytravelplanner.com/religion/ramazan_dates.html",
       "publisher": "Turkey Travel Planner",
       "accessedISO": "2026-11-11"
+    },
+    {
+      "title": "Diyanet: 2027 religious-days calendar",
+      "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+      "publisher": "Presidency of Religious Affairs",
+      "accessedISO": "2026-11-30"
     }
   ],
   "seo": {
@@ -157,5 +163,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Draft by a writer subagent; independent reviewer could not open Diyanet's own calendar (server error/permission timeout) so dates are framed as expected per Diyanet's calendar as reported by Evrensel and Dünya (also CNN Türk); arife/holiday-length claims checked against Milli Gazete; etiquette aligned with GoTürkiye; travel-demand claims marked as inference; first-day closures not stated as fact. Translation review of DE, zh-CN, KO, ES done, links verified. Editorial attestation, not native-speaker certification."
-  }
+  },
+  "quickAnswer": "Diyanet의 2027년 달력에는 라마단 시작일이 2월 8일, 라마잔 바이람이 3월 9~11일로 나와 있습니다. 이프타르 시간대의 수요를 고려해 저녁 식사를 계획하고, 해 질 무렵 이동에는 여유를 두며, 바이람 전후의 도시 간 교통편은 미리 예약하세요. 종교 달력만으로 각 장소의 명절 운영 시간을 알 수는 없으므로 방문 날짜에 맞춰 따로 확인해야 합니다.",
+  "updatedISO": "2026-11-30"
 }

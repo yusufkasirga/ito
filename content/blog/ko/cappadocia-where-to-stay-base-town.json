@@ -179,5 +179,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "2026-11-12 한국어판, 영어판과 같은 내용. GoTürkiye(오르타히사르 치타슬로 보도자료, 네브셰히르 페이지, 48시간, 루트 페이지)와 Turkey Travel Planner(거리, 박물관 도보, 공항)로 확인했고 HDN은 예약 시점 맥락으로만 사용. 편집 판단: 식당 밀도, 조용함, 공항 방향 추론, 열기구 픽업 설명, 선택 가이드와 체크리스트. 운영 시간, 가격, 호텔명은 쓰지 않음. Independent review 2026-11-12: re-opened GoTürkiye press release, Nevşehir, 48-hours and routes pages, TTP Göreme, museum and airport pages and HDN 2026-10-09; all core claims supported (Ortahisar 29th Cittaslow, NAV 31 km NE of Nevşehir, Kayseri ~70 min east, museum 1.5 km/20 min). Fixed: HDN occupancy now attributed to one owner's hotels, not region-wide; balloon pickup claim replaced with 'confirm with operator'; balloon-skyline, trail proximity, airport-side, quiet/lively and Cittaslow takeaway framed as editorial; zh-CN 'children' addition removed; links and categories checked in all locales."
-  }
+  },
+  "quickAnswer": "관광 중심 거점은 괴레메, 성과 계곡 전망은 우치히사르, 소도시 분위기와 와인은 위르귑, 조용한 마을은 오르타히사르, 도자기와 강변은 아바노스를 기준으로 고르세요. 차가 없다면 예약하려는 숙소의 실제 도보 동선과 이동편을 확인하세요. 동굴 숙소를 선택하기 전에는 계단과 객실 출입 조건도 물어보는 것이 좋습니다.",
+  "updatedISO": "2026-11-30"
 }

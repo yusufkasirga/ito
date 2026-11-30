@@ -137,7 +137,7 @@
       "title": "Sıkça Sorulan Sorular (IMEI)",
       "url": "https://123.gov.tr/sayfa?s=sss",
       "publisher": "BTK central device register (123.gov.tr)",
-      "accessedISO": "2026-11-15"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "BTK IMEI Kayıt user guide",
@@ -179,5 +179,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent fact-check 2026-11-15 (separate agent opened all ten sources including the BTK decision PDF and the e-Devlet IMEI guide PDF). Verified EU roam-like-at-home country list (Türkiye excluded), Vodafone pack contents and passport form, 60-day passport prepaid closure, Turkcell 1,800 TL/28 days to 31 Dec 2026, Türk Telekom pack prices, 120-day rule (123.gov.tr), registration requirements, Webrazzi 2027 estimate marked not final. Fixes applied: BTK limit is one line per operator, registration-right page described correctly, three-year and repeat-registration limits added, 2026 fee rounded given source inconsistency, unconfirmed 'Turist Kolay' name removed, excerpt now says data packs. Reviewer pre-fix score 80. Risk low: attributed practical information, readers told to confirm officially; not legal advice. Follow-up: customs article's older 2025 fee wording could be reconciled in a later update. Localization: DE, zh-CN, KO, ES written by separate agents and reviewed block by block by another independent agent (2026-11-15); two fixes applied (zh-CN three-year rule wording, KO fee-estimate scope); no omissions or number changes found."
-  }
+  },
+  "quickAnswer": "Keep your home SIM if it includes a reasonably priced Türkiye roaming allowance. Compare Turkish tourist SIM or eSIM packs when you need local calls, and a travel eSIM when data-only service is enough and your phone supports it. Official ALO 123 guidance allows phones brought from abroad to be used for 120 days without registration. Check your device's IMEI status and the current rules for repeat or longer stays before relying on a new local line.",
+  "updatedISO": "2026-11-30"
 }

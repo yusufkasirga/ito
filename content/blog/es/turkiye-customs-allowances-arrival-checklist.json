@@ -75,7 +75,7 @@
     },
     {
       "type": "p",
-      "text": "Tu portátil, tu cámara de fotos, tu videocámara, tu videoconsola y un teléfono móvil son efectos personales. La página de Asuntos Exteriores señala que los objetos de valor pueden tener que declararse para que la aduana compruebe a la salida que vuelves a llevártelos; los efectos personales de viaje no pueden quedarse en el país. Los teléfonos son el caso especial: las preguntas frecuentes de Comercio permiten un teléfono por pasajero cada tres años naturales, y no pueden entrar como regalo, por correo ni pagando aranceles. Para usar con una SIM turca un móvil comprado en el extranjero, primero hay que registrar el aparato y pagar una tasa; la página de Asuntos Exteriores indica 45.614,20 TRY «a fecha de 2025». Consulta el importe vigente por los canales oficiales antes de contar con una línea local para un móvil extranjero."
+      "text": "Tu portátil, tu cámara de fotos, tu videocámara, tu videoconsola y un teléfono móvil son efectos personales. La página de Asuntos Exteriores señala que los objetos de valor pueden tener que declararse para que la aduana compruebe a la salida que vuelves a llevártelos; los efectos personales de viaje no pueden quedarse en el país. Los teléfonos son el caso especial: las preguntas frecuentes de Comercio permiten un teléfono por pasajero cada tres años naturales, y no pueden entrar como regalo, por correo ni pagando aranceles. La admisión en aduanas y el registro para utilizar la red son requisitos distintos. La [información oficial de ALO 123](https://123.gov.tr/sayfa?s=sss) indica que los teléfonos traídos del extranjero pueden utilizarse durante 120 días sin registro. Para estancias repetidas o más largas, comprueba el estado del IMEI, si puedes registrar el dispositivo y la tasa vigente antes de depender de una línea turca."
     },
     {
       "type": "h2",
@@ -105,7 +105,7 @@
         "Saca la carne, el queso y otros productos de origen animal.",
         "Lleva los medicamentos en su envase original, junto con la receta o el informe del médico.",
         "Decide si conviene declarar a la llegada alguna cámara, portátil o joya cara para que la salida sea sencilla.",
-        "Si piensas usar una SIM turca durante una estancia larga en un móvil comprado fuera, consulta antes la tasa de registro vigente.",
+        "Para una estancia repetida o más larga con un teléfono extranjero, comprueba el estado del IMEI, si puedes registrarlo y la tasa vigente; no des por hecho que cada llegada inicia un nuevo periodo permitido.",
         "¿Quieres planificar mejor tus primeros días? Consulta nuestras notas sobre [seguridad y cómo evitar los timos más comunes (en inglés)](/blog/turkey-tourist-scams-how-to-avoid) y nuestro [itinerario de 7 días por Estambul y Capadocia (en inglés)](/blog/7-day-turkey-itinerary-istanbul-cappadocia)."
       ]
     },
@@ -119,7 +119,7 @@
       "title": "Passenger Transactions — Frequently Asked Questions",
       "url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
       "publisher": "Republic of Türkiye Ministry of Trade",
-      "accessedISO": "2026-11-14"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "Information on Turkish Customs",
@@ -139,6 +139,12 @@
       "publisher": "Türkiye Today",
       "publishedISO": "2026-11-02",
       "accessedISO": "2026-11-14"
+    },
+    {
+      "title": "ALO 123 — Frequently asked questions: imported mobile phones",
+      "url": "https://123.gov.tr/sayfa?s=sss",
+      "publisher": "Republic of Türkiye Ministry of Transport and Infrastructure",
+      "accessedISO": "2026-11-30"
     }
   ],
   "seo": {
@@ -160,5 +166,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent review 2026-11-14 (separate agent opened all four sources: ticaret.gov.tr passenger FAQ, mfa.gov.tr customs page, ktb.gov.tr duty-free page, Türkiye Today 2026-11-02). All tobacco/alcohol, €430/€150, 30%/60% up to €1,500, food, perfume (Trade vs MFA discrepancy shown), electronics, one phone per three years, TRY 45,614.20 'as of 2025', medicines and pets figures confirmed against Trade and MFA. Fixes applied in all five locales after review: KTB alcohol wording ('one or two bottles'), plant-food limits attributed (Trade 3 kg vs MFA 3 kg/1 kg), €430 'per traveller aged 15 or over', phone registration tied to Turkish SIM use without unsourced duration/annual-revision claims, Ministry of Trade 'administers and publishes' rather than 'sets', added 'allowances can change; customs makes the final assessment' and MFA's length-of-stay note for medicines. Reviewer pre-fix score 84; 87 after fixes. Risk judged low: attributed travel-logistics information, no individual legal, medical or financial advice. Export rules (antiques, carpets) and cash thresholds deliberately not covered: ktb.gov.tr customs guide blocked by robots.txt. Note: the approved-primary-domain list contains ktb.gov.tr but not ticaret.gov.tr or mfa.gov.tr, which are the authoritative sources here. Translations DE/zh-CN/KO/ES reviewed block by block: no omissions, number changes or material errors; English-only link targets labelled."
-  }
+  },
+  "quickAnswer": "Para los regalos sin finalidad comercial que lleves contigo, el Ministerio de Comercio indica una franquicia de 430 € por pasajero, reducida a 150 € para los menores de 15 años. No es una franquicia general para todo: el tabaco y el alcohol tienen límites de cantidad propios y una edad mínima de 18 años, mientras que los teléfonos, alimentos y medicamentos están sujetos a otras condiciones. Incluye las compras libres de impuestos en el límite correspondiente y conserva los recibos o recetas. Declara los artículos que superen un límite o cuya situación no tengas clara.",
+  "updatedISO": "2026-11-30"
 }

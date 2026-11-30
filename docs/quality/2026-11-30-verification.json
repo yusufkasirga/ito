@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-30",
+  "baselineCommit": "63cb34010b04ab2e1e3c210d219ed65b9eed32da",
+  "implementationCommit": "ebf8e1a2eac95b0a0ac381dd9d38130a0895ddd9",
+  "measurementScope": "Local production build. Not a post-deployment field measurement or rerun of the missing original 1000/40/200 scenario sets.",
+  "build": {
+    "passed": true,
+    "generatedStaticPages": 862,
+    "blogTests": 65,
+    "formTests": 18,
+    "adminTests": 78,
+    "routeTests": 4
+  },
+  "lint": {
+    "errors": 0,
+    "existingImageWarnings": 2,
+    "files": 84
+  },
+  "productionAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "renderedAudit": {
+    "scope": "full sitemap",
+    "sitemapCount": 849,
+    "fetchedCount": 865,
+    "editorialAnswerPages": 684,
+    "summaryPages": 79,
+    "ruleCounts": {}
+  },
+  "renderedFindingCount": 0,
+  "baselineAudit": {
+    "sitemapCount": 849,
+    "fetchedCount": 858,
+    "ruleCounts": {
+      "html-sitemap-language": 694,
+      "document-language": 163,
+      "redirecting-internal-link": 5,
+      "listing-index-policy": 2,
+      "listing-alternates": 1
+    }
+  },
+  "answerCoverage": {
+    "baseline": 544,
+    "after": 684,
+    "denominator": 763,
+    "percent": 89.65,
+    "note": "Structural direct-answer coverage. Includes source-qualified answers; does not certify external AI visibility or every claim in every article."
+  },
+  "search": {
+    "suiteId": "ito-high-intent-en-30-v1",
+    "caseHash": "c978f7ab8344744eb4ad24c3be3c707a3cd526fce0bac9b3bb89b94b9616ed63",
+    "counts": {
+      "total": 30,
+      "top3": 30,
+      "top5": 30,
+      "zeroResults": 0,
+      "linkedSourceFailures": 0,
+      "resourceTypeFailures": 0
+    },
+    "healthScopePass": true
+  },
+  "deployment": {
+    "productionMerged": false,
+    "realProviderStagingTested": false,
+    "feedbackEnabled": false
+  },
+  "implementationTree": "55f47f0315d5a4b68cc820e596a5d3d832c85b72",
+  "githubCI": {
+    "runId": 46368135476,
+    "conclusion": "success",
+    "commit": "ebf8e1a2eac95b0a0ac381dd9d38130a0895ddd9"
+  },
+  "preview": {
+    "url": "https://ito-git-codex-ito-quality-20261130-yusufkasirgas-projects.vercel.app/",
+    "deploymentStatus": "success",
+    "desktopWidth": 1348,
+    "horizontalOverflow": false,
+    "directLinks": 24,
+    "svgTaskArrows": 24,
+    "searchToGuideVerified": true,
+    "mobileVerified": false
+  }
+}

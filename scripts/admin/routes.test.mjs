@@ -6,6 +6,7 @@ import vm from 'node:vm';
 import ts from 'typescript';
 import * as auth from '../../lib/admin-auth.mjs';
 import * as lead from '../../lib/lead-form.mjs';
+import { AdminStoreError } from '../../lib/admin-store.mjs';
 
 // Execute the saved route handlers and their actual server/auth helpers. Only
 // framework cookies, environment configuration, persistence and email are faked.
@@ -14,7 +15,9 @@ const passwordHash = await auth.hashPassword(password);
 const sessionSecret = 'test-only-session-secret-with-at-least-32-characters';
 const leadId = 'ef66ce9b-fb98-48a6-807a-2d0c02fc165c';
 const origin = 'https://itineraryofturkiye.com';
-const savedLead = { id: leadId, name: 'Sample Visitor', status: 'new', notes: '', email: 'visitor@example.test' };
+const savedLead = { id: leadId, name: 'Sample Visitor', status: 'new', notes: '', email: 'visitor@example.test',
+  phone: '', interest: 'Tourism', country: 'Germany', timeline: '1–2 months', contact: 'Email', locale: 'en',
+  page: '/contact', revision: 0, notification_status: 'pending', notification_attempts: 0 };
 const validLead = {
   interest: 'Tourism', country: 'Germany', timeline: '1–2 months', contact: 'Email',
   name: 'Sample Visitor', email: 'visitor@example.test', phone: '', locale: 'en',
@@ -35,6 +38,7 @@ function harness({ authorized = false, configured = true, env: extraEnv = {}, ga
   const calls = [];
   const emails = [];
   const cookieWrites = [];
+  let currentLead = { ...savedLead };
   const env = {
     NODE_ENV: 'production', ITO_ADMIN_PASSWORD_HASH: passwordHash,
     ITO_ADMIN_SESSION_SECRET: sessionSecret, ITO_BACKEND_KEY: 'test-only-backend-secret', ...extraEnv,
@@ -45,15 +49,24 @@ function harness({ authorized = false, configured = true, env: extraEnv = {}, ga
     set(name, value, options) { cookieWrites.push({ name, value, options }); cookieValues.set(name, value); },
   };
   const store = {
+    AdminStoreError,
     storeConfigured: () => configured,
     gateway: async (operation, data) => {
       calls.push({ operation, data });
       if (gateway) return gateway(operation, data);
       if (operation === 'rate') return { allowed: true };
       if (operation === 'list') return { leads: [savedLead] };
-      if (operation === 'create') return { id: leadId, inserted: true };
-      if (operation === 'update') return { lead: { ...savedLead, ...data } };
-      if (operation === 'notify') return { ok: true };
+      if (operation === 'create') return { id: leadId, inserted: true, notification_status: 'pending' };
+      if (operation === 'update') return { lead: { ...savedLead, ...data, revision: data.revision + 1 } };
+      if (operation === 'delete') return { id: leadId, deleted: true };
+      if (operation === 'claim-notification') {
+        currentLead = { ...currentLead, notification_status: 'sending', revision: currentLead.revision + 1, notification_attempts: currentLead.notification_attempts + 1 };
+        return { claimed: true, lead: currentLead, leaseUntil: new Date(Date.now() + 60000).toISOString() };
+      }
+      if (operation === 'notify') {
+        currentLead = { ...currentLead, notification_status: data.status, revision: currentLead.revision + 1 };
+        return { lead: currentLead };
+      }
       assert.fail(`Unexpected gateway operation: ${operation}`);
     },
   };
@@ -64,6 +77,7 @@ function harness({ authorized = false, configured = true, env: extraEnv = {}, ga
     './admin-store.mjs': store, '@/lib/admin-store.mjs': store,
     '@/lib/lead-form.mjs': lead,
     '@/lib/config': { SITE_URL: origin, WEB3FORMS_ACCESS_KEY: 'test-only-public-form-key' },
+    './config': { SITE_URL: origin, WEB3FORMS_ACCESS_KEY: 'test-only-public-form-key' },
   };
   function load(path) {
     const evaluated = { exports: {} };
@@ -139,13 +153,13 @@ test('PATCH enquiries refuses missing CSRF, missing authentication and invalid u
 
 test('PATCH enquiries persists an authorized status and notes update', async () => {
   const host = harness({ authorized: true });
-  const body = { status: 'contacted', notes: 'Replied by email.' };
+  const body = { status: 'contacted', notes: 'Replied by email.', revision: 0 };
   const response = await host.load('app/api/admin/leads/[id]/route.ts').PATCH(
     mutation(`/api/admin/leads/${leadId}`, body, { method: 'PATCH' }),
     { params: Promise.resolve({ id: leadId }) },
   );
   assert.equal(response.status, 200);
-  assert.deepEqual((await response.json()).lead, { ...savedLead, ...body });
+  assert.deepEqual((await response.json()).lead, { ...savedLead, ...body, revision: 1 });
   assert.deepEqual(JSON.parse(JSON.stringify(host.calls)), [{ operation: 'update', data: { id: leadId, ...body } }]);
 });
 
@@ -206,17 +220,6 @@ test('public intake rejects invalid payloads before database or notification wor
   }
 });
 
-test('public intake remains unavailable until the private inbox is configured', async () => {
-  for (const options of [{ configured: false }, { env: { ITO_ADMIN_PASSWORD_HASH: '' } }]) {
-    const host = harness(options);
-    const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
-    assert.equal(response.status, 503);
-    assert.deepEqual(await response.json(), { error: 'unavailable' });
-    assert.equal(host.calls.length, 0);
-    assert.equal(host.emails.length, 0);
-  }
-});
-
 test('every interest offered by the real public form is accepted by the intake route', async () => {
   const source = ts.createSourceFile('LeadForm.tsx', readFileSync(new URL('../../app/components/LeadForm.tsx', import.meta.url), 'utf8'), ts.ScriptTarget.ES2022, true, ts.ScriptKind.TSX);
   let interests;
@@ -251,6 +254,169 @@ test('public intake never emails an enquiry that failed to save', async () => {
   assert.deepEqual(host.calls.map(call => call.operation), ['rate', 'create']);
 });
 
+test('saved enquiries remain accepted when secondary email fails and record failed notification', async () => {
+  let host;
+  host = harness({ fetchImpl: async () => {
+    assert.equal(host.calls.at(-1).operation, 'claim-notification');
+    throw new Error('test-only-email-failure');
+  } });
+  const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { success: true, status: 'recorded' });
+  assert.equal(host.emails.length, 1);
+  assert.deepEqual(host.calls.map(call => call.operation), ['rate', 'create', 'claim-notification', 'notify']);
+  assert.equal(host.calls.at(-1).data.id, leadId);
+  assert.equal(host.calls.at(-1).data.status, 'failed');
+  assert.equal(host.calls.at(-1).data.claimId, host.calls[2].data.claimId);
+  privateResponse(response);
+});
+
+test('retries of already accepted request identities succeed without a second external email', async () => {
+  const host = harness({ gateway: async operation => {
+    if (operation === 'rate') return { allowed: true };
+    assert.equal(operation, 'create');
+    return { id: leadId, inserted: false, notification_status: 'accepted' };
+  } });
+  const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { success: true, status: 'recorded' });
+  assert.equal(host.emails.length, 0);
+  assert.deepEqual(host.calls.map(call => call.operation), ['rate', 'create']);
+});
+
+test('pending idempotent replays recover notification work after a process interruption', async () => {
+  const host = harness({ gateway: async (operation, data) => {
+    if (operation === 'rate') return { allowed: true };
+    if (operation === 'create') return { id: leadId, inserted: false, notification_status: 'pending' };
+    if (operation === 'claim-notification') return { claimed: true, lead: savedLead, leaseUntil: new Date(Date.now() + 60000).toISOString() };
+    if (operation === 'notify') return { lead: { ...savedLead, notification_status: data.status } };
+    assert.fail(operation);
+  } });
+  const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
+  assert.equal(response.status, 200);
+  assert.equal(host.emails.length, 1);
+  assert.equal(host.calls.at(-1).data.status, 'accepted');
+  const email = JSON.parse(host.emails[0].init.body);
+  assert.equal(email.subject.includes(savedLead.name), false);
+  assert.equal(email.subject.includes(savedLead.interest), false);
+});
+
+test('an overlapping public retry cannot dispatch without a new notification claim', async () => {
+  const host = harness({ gateway: async operation => {
+    if (operation === 'rate') return { allowed: true };
+    if (operation === 'create') return { id: leadId, inserted: false, notification_status: 'sending' };
+    if (operation === 'claim-notification') return { claimed: false, lead: { ...savedLead, notification_status: 'sending' } };
+    assert.fail(operation);
+  } });
+  const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
+  assert.equal(response.status, 200);
+  assert.equal(host.emails.length, 0);
+});
+
+test('erased request identities fail closed and public intake never re-notifies them', async () => {
+  const host = harness({ gateway: async operation => {
+    if (operation === 'rate') return { allowed: true };
+    assert.equal(operation, 'create');
+    throw new AdminStoreError('record-deleted');
+  } });
+  const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
+  assert.equal(response.status, 409);
+  assert.deepEqual(await response.json(), { error: 'record-deleted' });
+  assert.equal(host.emails.length, 0);
+  privateResponse(response);
+});
+
+test('removal and notification retry require authentication, same origin and a valid revision', async () => {
+  for (const [file, method, suffix] of [
+    ['app/api/admin/leads/[id]/route.ts', 'DELETE', ''],
+    ['app/api/admin/leads/[id]/notification/route.ts', 'POST', '/notification'],
+  ]) {
+    for (const entry of [
+      { authorized: false, csrf: true, body: { revision: 0 }, status: 401 },
+      { authorized: true, csrf: false, body: { revision: 0 }, status: 403 },
+      { authorized: true, csrf: true, body: {}, status: 400 },
+      { authorized: true, csrf: true, body: { revision: -1 }, status: 400 },
+      { authorized: true, csrf: true, body: { revision: 0, status: 'accepted' }, status: 400 },
+    ]) {
+      const host = harness({ authorized: entry.authorized });
+      const response = await host.load(file)[method](mutation(`/api/admin/leads/${leadId}${suffix}`, entry.body, { method, csrf: entry.csrf }),
+        { params: Promise.resolve({ id: leadId }) });
+      assert.equal(response.status, entry.status);
+      assert.equal(host.calls.length, 0);
+      assert.equal(host.emails.length, 0);
+      privateResponse(response);
+    }
+  }
+});
+
+test('authorized removal confirms the active record scope without claiming provider or backup deletion', async () => {
+  const host = harness({ authorized: true });
+  const response = await host.load('app/api/admin/leads/[id]/route.ts').DELETE(
+    mutation(`/api/admin/leads/${leadId}`, { revision: 0 }, { method: 'DELETE' }),
+    { params: Promise.resolve({ id: leadId }) },
+  );
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { id: leadId, deleted: true, scope: 'active-record' });
+  assert.deepEqual(JSON.parse(JSON.stringify(host.calls)), [{ operation: 'delete', data: { id: leadId, revision: 0 } }]);
+  assert.equal(host.emails.length, 0);
+});
+
+test('stale operator revisions return a private conflict instead of silently overwriting', async () => {
+  const host = harness({ authorized: true, gateway: async () => { throw new AdminStoreError('stale-record'); } });
+  const response = await host.load('app/api/admin/leads/[id]/route.ts').PATCH(
+    mutation(`/api/admin/leads/${leadId}`, { revision: 0, status: 'contacted', notes: 'A stale note' }, { method: 'PATCH' }),
+    { params: Promise.resolve({ id: leadId }) },
+  );
+  assert.equal(response.status, 409);
+  assert.deepEqual(await response.json(), { error: 'stale-record' });
+  privateResponse(response);
+});
+
+test('authorized notification retry reports provider acceptance separately from storage', async () => {
+  const host = harness({ authorized: true });
+  const response = await host.load('app/api/admin/leads/[id]/notification/route.ts').POST(
+    mutation(`/api/admin/leads/${leadId}/notification`, { revision: 0 }),
+    { params: Promise.resolve({ id: leadId }) },
+  );
+  const result = await response.json();
+  assert.equal(response.status, 200);
+  assert.equal(result.attempted, true);
+  assert.equal(result.providerAccepted, true);
+  assert.equal(result.lead.notification_status, 'accepted');
+  assert.equal(Object.hasOwn(result, 'delivered'), false);
+  assert.equal(host.emails.length, 1);
+  privateResponse(response);
+});
+
+test('tracking failures after a provider response remain visibly unconfirmed', async () => {
+  const host = harness({ authorized: true, gateway: async operation => {
+    if (operation === 'claim-notification') return { claimed: true, lead: { ...savedLead, notification_status: 'sending' }, leaseUntil: new Date(Date.now() + 60000).toISOString() };
+    if (operation === 'notify') throw new Error('test-only-storage-outage');
+    assert.fail(operation);
+  } });
+  const response = await host.load('app/api/admin/leads/[id]/notification/route.ts').POST(
+    mutation(`/api/admin/leads/${leadId}/notification`, { revision: 0 }),
+    { params: Promise.resolve({ id: leadId }) },
+  );
+  assert.equal(response.status, 202);
+  const result = await response.json();
+  assert.equal(result.trackingPending, true);
+  assert.equal(result.lead.notification_status, 'sending');
+  assert.equal(host.emails.length, 1);
+});
+
+test('public intake remains unavailable until the private inbox is configured', async () => {
+  for (const options of [{ configured: false }, { env: { ITO_ADMIN_PASSWORD_HASH: '' } }]) {
+    const host = harness(options);
+    const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
+    assert.equal(response.status, 503);
+    assert.deepEqual(await response.json(), { error: 'unavailable' });
+    assert.equal(host.calls.length, 0);
+    assert.equal(host.emails.length, 0);
+  }
+});
+
+
 test('new enquiries outside private trips and general interest are declined without storage or notification', async () => {
   for (const interest of ['Medical Tourism', 'Investment / Real Estate', 'Business']) {
     const host = harness();
@@ -261,6 +427,7 @@ test('new enquiries outside private trips and general interest are declined with
     assert.equal(host.emails.length, 0);
   }
 });
+
 
 test('private trip enquiries trigger an alert without forwarding enquiry details', async () => {
   const host = harness();
@@ -277,33 +444,5 @@ test('private trip enquiries trigger an alert without forwarding enquiry details
     from_name: 'Itinerary of Türkiye',
     message: `An enquiry was saved. Sign in to the ITO inbox to review it: ${origin}/admin`,
   });
-  assert.equal(host.calls.at(-1).data.status, 'sent');
-});
-
-test('saved enquiries remain accepted when secondary email fails and record failed notification', async () => {
-  let host;
-  host = harness({ fetchImpl: async () => {
-    assert.equal(host.calls.at(-1).operation, 'create');
-    throw new Error('test-only-email-failure');
-  } });
-  const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
-  assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), { success: true });
-  assert.equal(host.emails.length, 1);
-  assert.deepEqual(host.calls.map(call => call.operation), ['rate', 'create', 'notify']);
-  assert.deepEqual(JSON.parse(JSON.stringify(host.calls.at(-1).data)), { id: leadId, status: 'failed' });
-  privateResponse(response);
-});
-
-test('retries of saved request identities succeed without a second external email', async () => {
-  const host = harness({ gateway: async operation => {
-    if (operation === 'rate') return { allowed: true };
-    assert.equal(operation, 'create');
-    return { id: leadId, inserted: false };
-  } });
-  const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
-  assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), { success: true });
-  assert.equal(host.emails.length, 0);
-  assert.deepEqual(host.calls.map(call => call.operation), ['rate', 'create']);
+  assert.equal(host.calls.at(-1).data.status, 'accepted');
 });

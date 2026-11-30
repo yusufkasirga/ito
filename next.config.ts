@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 import { getBlogAliasRedirects } from "./lib/blog-aliases.mjs";
 
 const nextConfig: NextConfig = {
+  experimental: { globalNotFound: true },
   async headers() {
     return [{ source: '/admin/:path*', headers: [
       { key: 'Cache-Control', value: 'private, no-store, max-age=0' },

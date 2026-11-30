@@ -17,7 +17,7 @@
     },
     {
       "type": "p",
-      "text": "This guide covers the four venues most international visitors meet, using each venue's own access page and the city transport operator İETT (checked 15 November 2026). For choosing a business district in general, see our [first-time business traveller's guide to Istanbul](/blog/business-travellers-guide-istanbul)."
+      "text": "This guide covers the four venues most international visitors meet, using each venue's own access page and the city transport operator İETT (checked 15 November 2026). For choosing a business district in general, see our [first-time business traveller's guide to Istanbul](/blog/first-time-business-traveller-guide-istanbul)."
     },
     {
       "type": "h2",
@@ -176,5 +176,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent fact-check 2026-11-15 (separate agent opened all ten sources: İETT metrobus and 34BZ pages, Tüyap transport and calendar, IFM access/news/calendar, ICC location, GoTürkiye Lütfi Kırdar, Haliç). Verified 52 km/44 stations, six 24-hour lines, Beylikdüzü Son Durak vs 'Tüyap' naming, 95-minute 34BZ time, IFM M1A stop name and HVIST-10 route, ICC 7-minute walk and taxi times, Haliç sea/road access and times, all fair dates. Fixes applied: unsupported 'on-site hotel' replaced by IFM accommodation listing, IFM location tied to M1A, carpet expo moved to Tüyap listing, M2 hotel range narrowed to Taksim-Şişli. Reviewer pre-fix score 82. Hotel-area advice is labelled synthesis; metro.istanbul pages could not be opened. Risk low. Localization: DE, zh-CN, KO, ES written by separate agents and reviewed block by block by another independent agent (2026-11-15); two fixes applied (zh-CN three-year rule wording, KO fee-estimate scope); no omissions or number changes found."
-  }
+  },
+  "quickAnswer": "Choose your hotel after confirming the venue on your event booking. Tüyap suits a western base around Beylikdüzü or Büyükçekmece; Istanbul Expo Center requires access to Yeşilköy; ICC is in Harbiye; Haliç Congress Center needs its own Golden Horn transfer plan. Compare the actual door-to-door commute before choosing a central sightseeing hotel.",
+  "updatedISO": "2026-11-30"
 }

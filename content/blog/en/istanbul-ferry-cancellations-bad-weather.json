@@ -186,5 +186,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "EN master. Independent agent review on 2026-11-13: EN claims fact-checked against the six listed sources, all opened (Türkiye Gazetesi and Milliyet 13 Nov cancellation lists, Milli Gazete 5 Nov status and 11 Nov MGM warning report, Takvim warning report, İETT marathon announcement 3347); corrected wind-speed attribution (60–90 km/h via Istanbul Governor’s Office, MGM 50–75 km/h), wave-height attribution, the 5 Nov pattern (only İDO Bandırma), the İETT context (marathon road closure, not a weather notice) and source titles. DE, zh-CN, KO and ES versions reviewed against EN by the same agent. No human or native-speaker review. Operator sites and mgm.gov.tr not opened directly; no times, fares or refund rules stated; Turyol/Dentur not covered by sources."
-  }
+  },
+  "quickAnswer": "Check your ferry operator's notice for the exact route and sailing before leaving for the pier. For a Bosphorus crossing, compare a rail connection such as Marmaray with your onward journey. An island trip has no equivalent land connection: postpone it if sailings stop. Keep a separate road alternative and extra time for longer journeys toward Yalova or Bursa.",
+  "updatedISO": "2026-11-30"
 }

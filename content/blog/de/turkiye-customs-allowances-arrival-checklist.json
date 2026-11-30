@@ -75,7 +75,7 @@
     },
     {
       "type": "p",
-      "text": "Ihr eigener Laptop, Ihre Kamera, Videokamera, Spielkonsole und ein Mobiltelefon gelten als persönliche Gegenstände. Laut Außenministerium kann es nötig sein, wertvolle Geräte anzumelden, damit der Zoll bei der Ausreise bestätigen kann, dass Sie sie wieder mitnehmen; persönliche Reisegegenstände dürfen nicht im Land bleiben. Handys sind der Sonderfall: Die FAQ des Handelsministeriums erlauben ein Telefon pro Reisendem alle drei Kalenderjahre, und Handys dürfen weder als Geschenk noch per Post noch gegen Zahlung von Zoll eingeführt werden. Wer ein im Ausland gekauftes Handy mit einer türkischen SIM-Karte nutzen möchte, muss das Gerät zuvor registrieren lassen und eine Gebühr zahlen; das Außenministerium nennt dafür 45.614,20 TRY (Stand 2025). Prüfen Sie den aktuellen Betrag über offizielle Kanäle, bevor Sie für ein ausländisches Handy einen türkischen Mobilfunkanschluss einplanen."
+      "text": "Ihr eigener Laptop, Ihre Kamera, Videokamera, Spielkonsole und ein Mobiltelefon gelten als persönliche Gegenstände. Laut Außenministerium kann es nötig sein, wertvolle Geräte anzumelden, damit der Zoll bei der Ausreise bestätigen kann, dass Sie sie wieder mitnehmen; persönliche Reisegegenstände dürfen nicht im Land bleiben. Handys sind der Sonderfall: Die FAQ des Handelsministeriums erlauben ein Telefon pro Reisendem alle drei Kalenderjahre, und Handys dürfen weder als Geschenk noch per Post noch gegen Zahlung von Zoll eingeführt werden. Die zollrechtliche Einfuhr und die Registrierung für die Netznutzung sind getrennte Anforderungen. Laut den offiziellen [Hinweisen von ALO 123](https://123.gov.tr/sayfa?s=sss) können aus dem Ausland mitgebrachte Handys 120 Tage ohne Registrierung genutzt werden. Prüfen Sie bei wiederholten oder längeren Aufenthalten den IMEI-Status, ob Sie das Gerät registrieren dürfen und die aktuelle Gebühr, bevor Sie sich auf eine türkische Mobilfunkverbindung verlassen."
     },
     {
       "type": "h2",
@@ -105,7 +105,7 @@
         "Nehmen Sie Fleisch, Käse und andere tierische Erzeugnisse heraus.",
         "Packen Sie Medikamente in der Originalverpackung zusammen mit Rezept oder ärztlichem Attest ein.",
         "Überlegen Sie, ob eine teure Kamera, ein Laptop oder Schmuck bei der Ankunft angemeldet werden sollte, damit die Ausreise reibungslos verläuft.",
-        "Wenn Sie bei einem längeren Aufenthalt eine türkische SIM-Karte in einem im Ausland gekauften Handy nutzen wollen, prüfen Sie zuerst die aktuelle Registrierungsgebühr.",
+        "Prüfen Sie bei wiederholten oder längeren Aufenthalten mit einem ausländischen Handy dessen IMEI-Status, Ihre Berechtigung zur Registrierung und die aktuelle Gebühr; gehen Sie nicht davon aus, dass jede Einreise einen neuen Nutzungszeitraum eröffnet.",
         "Sie möchten Ihre ersten Tage umfassender planen? Lesen Sie unsere Hinweise, wie Sie [sicher reisen und typische Touristenfallen vermeiden](/de/blog/turkey-tourist-scams-how-to-avoid), und unsere [7-Tage-Route für Istanbul und Kappadokien](/de/blog/7-day-turkey-itinerary-istanbul-cappadocia)."
       ]
     },
@@ -119,7 +119,7 @@
       "title": "Passenger Transactions — Frequently Asked Questions",
       "url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
       "publisher": "Republic of Türkiye Ministry of Trade",
-      "accessedISO": "2026-11-14"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "Information on Turkish Customs",
@@ -139,6 +139,12 @@
       "publisher": "Türkiye Today",
       "publishedISO": "2026-11-02",
       "accessedISO": "2026-11-14"
+    },
+    {
+      "title": "ALO 123 — Frequently asked questions: imported mobile phones",
+      "url": "https://123.gov.tr/sayfa?s=sss",
+      "publisher": "Republic of Türkiye Ministry of Transport and Infrastructure",
+      "accessedISO": "2026-11-30"
     }
   ],
   "seo": {
@@ -160,5 +166,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent review 2026-11-14 (separate agent opened all four sources: ticaret.gov.tr passenger FAQ, mfa.gov.tr customs page, ktb.gov.tr duty-free page, Türkiye Today 2026-11-02). All tobacco/alcohol, €430/€150, 30%/60% up to €1,500, food, perfume (Trade vs MFA discrepancy shown), electronics, one phone per three years, TRY 45,614.20 'as of 2025', medicines and pets figures confirmed against Trade and MFA. Fixes applied in all five locales after review: KTB alcohol wording ('one or two bottles'), plant-food limits attributed (Trade 3 kg vs MFA 3 kg/1 kg), €430 'per traveller aged 15 or over', phone registration tied to Turkish SIM use without unsourced duration/annual-revision claims, Ministry of Trade 'administers and publishes' rather than 'sets', added 'allowances can change; customs makes the final assessment' and MFA's length-of-stay note for medicines. Reviewer pre-fix score 84; 87 after fixes. Risk judged low: attributed travel-logistics information, no individual legal, medical or financial advice. Export rules (antiques, carpets) and cash thresholds deliberately not covered: ktb.gov.tr customs guide blocked by robots.txt. Note: the approved-primary-domain list contains ktb.gov.tr but not ticaret.gov.tr or mfa.gov.tr, which are the authoritative sources here. Translations DE/zh-CN/KO/ES reviewed block by block: no omissions, number changes or material errors; English-only link targets labelled."
-  }
+  },
+  "quickAnswer": "Für mitgeführte Geschenke ohne gewerblichen Zweck nennt das Handelsministerium eine Wertfreigrenze von 430 € pro Reisendem, bei Reisenden unter 15 Jahren von 150 €. Das ist keine pauschale Freigrenze für alles: Für Tabak und Alkohol gelten eigene Mengenbegrenzungen und ein Mindestalter von 18 Jahren; für Handys, Lebensmittel und Medikamente gelten gesonderte Bedingungen. Rechnen Sie Duty-free-Einkäufe auf die jeweilige Freimenge an und bewahren Sie Kaufbelege oder Rezepte auf. Melden Sie Gegenstände beim Zoll an, wenn sie eine Grenze überschreiten oder Sie ihren Status nicht sicher beurteilen können.",
+  "updatedISO": "2026-11-30"
 }

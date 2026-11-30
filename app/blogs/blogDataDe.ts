@@ -681,24 +681,36 @@ export const blogPostsDe: BlogPost[] = [
     coverImage: '/images/pexels-1549326-800x1200.jpg',
     date: 'Juli 2026',
     dateISO: '2026-07-23',
-    updatedISO: '2026-07-20',
+    updatedISO: '2026-11-30',
     readTime: '5 Min. Lesezeit',
     content: [
-      'Die Türkei betreibt ein eigenes Visasystem — getrennt von Schengen — und für die meisten unserer Klienten ist die Einreise einfach: Deutsche, österreichische, Schweizer und die meisten EU- sowie UK-Passinhaber reisen für bis zu 90 Tage in einem 180-Tage-Zeitraum visumfrei ein; Besucher aus den Golfstaaten erhalten ihr E-Visum online in Minuten. Regeln ändern sich — prüfen Sie vor der Buchung immer die offiziellen Kanäle: evisa.gov.tr und das türkische Außenministerium.',
-      '## Die Lage 2026 auf einen Blick',
-      '| Pass | Touristische Einreise | Übliche Aufenthaltsdauer |\n| Deutschland, Österreich, Schweiz, meiste EU | Visumfrei | 90 Tage je 180-Tage-Zeitraum |\n| Vereinigtes Königreich | Visumfrei | 90 Tage je 180-Tage-Zeitraum |\n| Golfstaaten (Saudi-Arabien, VAE, Katar u. a.) | E-Visum über evisa.gov.tr | Gemäß E-Visum-Bedingungen |\n| USA | E-Visum erforderlich | Gemäß E-Visum-Bedingungen |',
-      'Diese Tabelle spiegelt allgemein veröffentlichte Regeln für 2026 wider und dient nur der Information — prüfen Sie die aktuellen Anforderungen für Ihre Nationalität vor der Reise auf offiziellen Quellen.',
-      '## Praktische Punkte, die Reisende überraschen',
-      '- Passgültigkeit: Reisen Sie mit komfortabler Reserve — mindestens sechs Monate Gültigkeit und eine freie Seite sind der sichere Standard\n- Die 90/180-Regel ist ein rollierendes Fenster, kein Kalender-Reset; Überziehungen bringen Bußgelder und mögliche Einreisesperren\n- Grenzbeamte können Rückflugticket, Unterkunftsnachweis und Mittelnachweis verlangen\n- Ein türkisches E-Visum berechtigt nicht zur Schengen-Einreise — und umgekehrt: getrennte Systeme\n- E-Visa nur über das offizielle Portal evisa.gov.tr beantragen; Drittanbieter-Seiten berechnen unnötige Aufschläge',
-      '## Reisen zur medizinischen Behandlung?',
-      'Kurze medizinische Aufenthalte erfolgen in der Regel über dieselbe touristische Einreise wie jede andere Reise; Einladung oder Behandlungsplan Ihrer Klinik sind nützliche Begleitunterlagen. Für längere Behandlungsprogramme über die touristische Aufenthaltsdauer hinaus klären Sie den passenden Weg frühzeitig mit Klinik und zuständigem türkischen Konsulat.',
-      '## Wie Itinerary of Türkiye hilft',
-      'Wir weisen bei der Planung auf die Einreisebestimmungen Ihrer Nationalität hin, verweisen auf die offiziellen Antragswege und sorgen dafür, dass Ihre Unterlagen — Klinik-Korrespondenz, Unterkunft, Transfers — stimmig und reisefertig sind.',
+      "Prüfen Sie vor einer Visumzahlung Staatsangehörigkeit, Passart, Reisezweck und Aufenthaltsdauer in der [Länderliste des türkischen Außenministeriums](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa). Nicht alle Reisenden benötigen ein E-Visum: Die aktuelle Liste enthält Befreiungen für gewöhnliche US- und GCC-Reisepässe unter den jeweiligen Einreisebedingungen. Ein Wohnsitz in einem Golfstaat bedeutet nicht, dass Sie dessen Staatsangehörigkeit besitzen.",
+      "## Welche Regel gilt für Ihren Pass?",
+      "| Reisepass für einen touristischen Besuch | Aktuelle Angaben des Außenministeriums |\n| USA, gewöhnlicher Reisepass | Visumfrei bis zu 90 Tage innerhalb von 180 Tagen |\n| Vereinigtes Königreich, gewöhnlicher Pass mit Status British citizen | Touristischer Besuch bis zu 90 Tage innerhalb von 180 Tagen visumfrei; andere britische Staatsangehörigkeitskategorien gesondert prüfen |\n| Saudi-Arabien, VAE, Bahrain, Kuwait oder Oman, gewöhnlicher Reisepass | Visumfrei bis zu 90 Tage innerhalb von 180 Tagen |\n| Katar, gewöhnlicher Reisepass | Tourismus und Transit bis zu 90 Tage innerhalb von sechs Monaten ab der ersten Einreise visumfrei |\n| EU-Reisepässe | Den jeweiligen Ländereintrag prüfen; es gibt keine einheitliche Regel für jeden EU-Pass |",
+      "Diese Beispiele aus der [offiziellen Länderliste](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) betreffen kurze Aufenthalte. Sie erlauben nicht automatisch Arbeit, Studium oder einen längeren Aufenthalt. Für amtliche Pässe und andere Reisedokumente können andere Regeln gelten. Prüfen Sie vor der Reise den passenden Eintrag.",
+      "## Wo beantragen Sie ein erforderliches Visum?",
+      "Das offizielle elektronische Antragsportal ist [evisa.gov.tr](https://evisa.gov.tr/). Prüfen Sie zunächst, ob eine Visumpflicht besteht. Das Portal nennt die Voraussetzungen und erforderlichen Nachweise für Ihre Staatsangehörigkeit und Passart. Ist ein E-Visum nicht möglich, beachten Sie die [Hinweise zum konsularischen Visum](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa).",
+      "## Passgültigkeit und Aufenthaltsdauer prüfen",
+      "Die [offiziellen Hinweise zur Passgültigkeit](https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa) sehen grundsätzlich 60 Tage Gültigkeit über die erlaubte Aufenthaltsdauer hinaus vor und nennen Ausnahmen. Das Ministerium empfiehlt außerdem sechs Monate Gültigkeit bei Einreise. Prüfen Sie die für Ihr Dokument geltende Regel und die Dokumentanforderungen Ihrer Fluggesellschaft; 150 Tage oder sechs Monate sind keine ausnahmslose Vorgabe für alle Reisenden.",
+      "Berücksichtigen Sie frühere Aufenthalte bei der Berechnung Ihrer verbleibenden Tage. Gehen Sie nicht davon aus, dass Aus- und Wiedereinreise eine neue Aufenthaltsdauer auslösen.",
+      "## Reisen zur medizinischen Behandlung?",
+      "Klären Sie vor der Buchung mit dem zuständigen türkischen Konsulat, welcher Einreiseweg zu Ihrem Reisezweck und Ihren Dokumenten passt. Das [Außenministerium führt medizinische Behandlung als eigenen Visumzweck auf](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa); eine touristische Einreiseerlaubnis deckt eine Behandlungsreise nicht automatisch ab.",
+      "## Wie Itinerary of Türkiye hilft",
+      "Wir verweisen im Rahmen der Reiseplanung auf offizielle Einreiseinformationen. Wir stellen keine Visa aus und entscheiden nicht über die Einreiseberechtigung. Klären Sie Antrag und Dokumente mit der zuständigen offiziellen Stelle."
     ],
     faq: [
-      { q: 'Brauchen Deutsche 2026 ein Visum für die Türkei?', a: 'Nein — deutsche Passinhaber reisen derzeit für Tourismus oder Geschäftsreisen visumfrei ein, bis zu 90 Tage in einem 180-Tage-Zeitraum. Reisen Sie mit großzügiger Passgültigkeit und prüfen Sie vor der Reise die offiziellen Hinweise, da sich Regeln ändern können.' },
-      { q: 'Brauchen Golf-Bürger ein Visum für die Türkei?', a: 'Bürger Saudi-Arabiens, der VAE, Katars und weiterer Golfstaaten benötigen in der Regel ein E-Visum, erhältlich in Minuten über das offizielle Portal evisa.gov.tr. Nur über die offizielle Seite beantragen und die aktuellen Bedingungen prüfen.' },
-      { q: 'Wie lange dürfen EU-Bürger visumfrei in der Türkei bleiben?', a: 'Die meisten EU-Passinhaber bis zu 90 Tage innerhalb eines rollierenden 180-Tage-Zeitraums. Das Fenster wird durch Aus- und Wiedereinreise nicht zurückgesetzt — bei häufigen Besuchen die Tage zählen.' },
+      {
+        "q": "Welche Visumregel gilt für meinen Pass?",
+        "a": "Prüfen Sie in der [Länderliste des türkischen Außenministeriums](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) Ihre Staatsangehörigkeit, Passart und Ihren Reisezweck. Die Regeln für gewöhnliche und amtliche Pässe können sich unterscheiden."
+      },
+      {
+        "q": "Brauchen Bürger der Golfstaaten ein Visum für die Türkei?",
+        "a": "Die [offizielle Länderliste](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) enthält Befreiungen für gewöhnliche Reisepässe aller sechs GCC-Staaten. Prüfen Sie Aufenthaltsdauer und Reisezweck für Ihr Land. Ein Wohnsitz in einem Golfstaat allein bestimmt die Visumpflicht nicht."
+      },
+      {
+        "q": "Wo finde ich den offiziellen E-Visum-Antrag für die Türkei?",
+        "a": "Nutzen Sie [evisa.gov.tr](https://evisa.gov.tr/). Prüfen Sie zuerst, ob Sie ein Visum benötigen, und beachten Sie anschließend die Voraussetzungen und Dokumentanforderungen für Ihren Pass."
+      }
     ],
   },
   {

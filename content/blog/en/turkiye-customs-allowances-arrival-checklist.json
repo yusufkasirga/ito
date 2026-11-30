@@ -75,7 +75,7 @@
     },
     {
       "type": "p",
-      "text": "Your own laptop, camera, video camera, games console and one mobile phone are personal goods. The Foreign Affairs page says valuable items may need to be declared so customs can confirm on departure that you are taking them out again; personal travel goods cannot be left in the country. Phones are the special case: the Trade FAQ allows one phone per passenger every three calendar years, and phones cannot come in as gifts, by post or by paying duty. Using a phone bought abroad with a Turkish SIM card requires registering the device and paying a fee first; the Foreign Affairs page gives TRY 45,614.20 \"as of 2025\". Check the current amount through official channels before you plan on a local line for a foreign handset."
+      "text": "Your own laptop, camera, video camera, games console and one mobile phone are personal goods. The Foreign Affairs page says valuable items may need to be declared so customs can confirm on departure that you are taking them out again; personal travel goods cannot be left in the country. Phones are the special case: the Trade FAQ allows one phone per passenger every three calendar years, and phones cannot come in as gifts, by post or by paying duty. Customs admission and network registration are separate requirements. Official [ALO 123 guidance](https://123.gov.tr/sayfa?s=sss) states that phones brought from abroad can be used for 120 days without registration; for repeat or longer stays, check the device's IMEI status, registration eligibility and current fee before relying on a Turkish line."
     },
     {
       "type": "h2",
@@ -105,7 +105,7 @@
         "Remove meat, cheese and other animal products.",
         "Put medicines in original packs with the prescription or doctor's report.",
         "Decide whether any expensive camera, laptop or jewellery should be declared on arrival so departure is simple.",
-        "If you plan to use a Turkish SIM in a phone bought abroad for a long stay, check the current registration fee first.",
+        "For a repeat or longer stay with a foreign phone, check its IMEI status, registration eligibility and current fee; do not assume every arrival starts a new allowance.",
         "Need a wider plan for your first days? See our notes on [staying safe and avoiding common scams](/blog/turkey-tourist-scams-how-to-avoid), and our [7-day itinerary for Istanbul and Cappadocia](/blog/7-day-turkey-itinerary-istanbul-cappadocia)."
       ]
     },
@@ -119,7 +119,7 @@
       "title": "Passenger Transactions — Frequently Asked Questions",
       "url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
       "publisher": "Republic of Türkiye Ministry of Trade",
-      "accessedISO": "2026-11-14"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "Information on Turkish Customs",
@@ -139,6 +139,12 @@
       "publisher": "Türkiye Today",
       "publishedISO": "2026-11-02",
       "accessedISO": "2026-11-14"
+    },
+    {
+      "title": "ALO 123 — Frequently asked questions: imported mobile phones",
+      "url": "https://123.gov.tr/sayfa?s=sss",
+      "publisher": "Republic of Türkiye Ministry of Transport and Infrastructure",
+      "accessedISO": "2026-11-30"
     }
   ],
   "seo": {
@@ -160,5 +166,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent review 2026-11-14 (separate agent opened all four sources: ticaret.gov.tr passenger FAQ, mfa.gov.tr customs page, ktb.gov.tr duty-free page, Türkiye Today 2026-11-02). All tobacco/alcohol, €430/€150, 30%/60% up to €1,500, food, perfume (Trade vs MFA discrepancy shown), electronics, one phone per three years, TRY 45,614.20 'as of 2025', medicines and pets figures confirmed against Trade and MFA. Fixes applied in all five locales after review: KTB alcohol wording ('one or two bottles'), plant-food limits attributed (Trade 3 kg vs MFA 3 kg/1 kg), €430 'per traveller aged 15 or over', phone registration tied to Turkish SIM use without unsourced duration/annual-revision claims, Ministry of Trade 'administers and publishes' rather than 'sets', added 'allowances can change; customs makes the final assessment' and MFA's length-of-stay note for medicines. Reviewer pre-fix score 84; 87 after fixes. Risk judged low: attributed travel-logistics information, no individual legal, medical or financial advice. Export rules (antiques, carpets) and cash thresholds deliberately not covered: ktb.gov.tr customs guide blocked by robots.txt. Note: the approved-primary-domain list contains ktb.gov.tr but not ticaret.gov.tr or mfa.gov.tr, which are the authoritative sources here. Translations DE/zh-CN/KO/ES reviewed block by block: no omissions, number changes or material errors; English-only link targets labelled."
-  }
+  },
+  "quickAnswer": "For non-commercial accompanied gifts, the Ministry of Trade lists an exemption of €430 per passenger, reduced to €150 for passengers under 15. This is not a blanket allowance: tobacco and alcohol have separate quantity limits and an age-18 minimum, while phones, food and medicines have their own conditions. Include duty-free purchases in the relevant allowance and keep receipts or prescriptions. Declare items that exceed a limit or whose status you are unsure about.",
+  "updatedISO": "2026-11-30"
 }

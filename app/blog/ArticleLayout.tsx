@@ -3,6 +3,9 @@ import Link from 'next/link';
 import type { ContentLocale } from '@/lib/blog-content.mjs';
 import { healthGuideBlocks, healthGuideDescription, healthGuideFaq, removePaidHealthOffers } from '@/lib/health-guide-copy.mjs';
 import { getGuideTopic } from '@/lib/guide-topics';
+import { articleFeedbackContext } from '@/lib/article-feedback-content';
+import { articleFeedbackConfigured } from '@/lib/article-feedback-store.mjs';
+import ArticleFeedback from '../components/ArticleFeedback';
 import SiteHeader from '../components/SiteHeader';
 import CityImage from '../components/CityImage';
 import { blogPath, getBlogLanguages, type BlogEntry } from './blogCatalog';
@@ -104,6 +107,9 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
   const category = locale === 'en' ? topic.label : view.category;
   const guideIndex = blogPath(locale);
   const section = view.section ?? { name: ui.guides, path: guideIndex };
+  const articlePath = section.path === '/services' ? `/services/${view.slug}`
+    : section.path === '/all-turkiye-destinations' ? `/destinations/${view.slug}` : blogPath(locale, view.slug);
+  const feedback = articleFeedbackConfigured() ? articleFeedbackContext(articlePath) : null;
   const isBlog = section.path === guideIndex;
   const home = locale === 'en' ? '/' : locale === 'de' ? '/de' : null;
   const visual = articleIllustration(view);
@@ -158,7 +164,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
       </header>
       <div className={styles.readingGrid}>
         <article className={styles.article}>
-          {opening.answer && <section className={styles.answer} aria-labelledby="article-answer-title">
+          {opening.answer && <section className={styles.answer} data-answer-kind={opening.provided ? 'editorial-answer' : 'summary'} aria-labelledby="article-answer-title">
             <h2 id="article-answer-title">{opening.provided ? ui.quickAnswer : ui.inBrief}</h2>
             <p>{inline(opening.answer)}</p>
           </section>}
@@ -176,6 +182,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
             <ol>{sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>{source.publisher && <span>{source.publisher}</span>}{source.accessedISO && date(source.accessedISO) && <small>{ui.accessed} <time dateTime={source.accessedISO}>{date(source.accessedISO)}</time></small>}</li>)}</ol>
           </section>}
           <section className={styles.editorial} aria-labelledby="article-editorial-title"><div><h2 id="article-editorial-title">{ui.editorial}</h2><p>{copy.by} <a href={view.author.url}>{view.author.name}</a></p><Link href="/editorial-policy">{copy.policy}</Link></div><div><h3>{ui.correction}</h3><p>{ui.correctionText}</p><a href={correctionHref}>{ui.report}</a></div></section>
+          {feedback && <ArticleFeedback context={feedback} />}
         </article>
         <aside className={styles.sidebar}>
           <div className={styles.sidebarInner}>

@@ -6,8 +6,10 @@ import { contentMetadata } from '../../../blog/contentPresentation';
 type Props = { params: Promise<{ locale: string; slug: string }> };
 const paths = ['zh-cn', 'ko', 'es'];
 
-export function generateStaticParams() {
-  return paths.flatMap((path) => getBlogEntries(localeFromPath(path)!).map(({ slug }) => ({ locale: path, slug })));
+export function generateStaticParams({ params }: { params: { locale: string } }) {
+  const locale = localeFromPath(params.locale);
+  if (!locale || !paths.includes(params.locale)) return [];
+  return getBlogEntries(locale).map(({ slug }) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: Props) {

@@ -1,0 +1,1124 @@
+{
+  "date": "2026-11-30",
+  "baselineCommit": "63cb34010b04ab2e1e3c210d219ed65b9eed32da",
+  "scope": "140 topic-specific short answers and 5 historical summaries; 19 body patches in each of five locales; selected source checks. Not a full review of every article claim or native-speaker certification.",
+  "directAnswersAdded": 140,
+  "archiveSummaries": 5,
+  "englishSemanticReview": {
+    "clearAnswers": 26,
+    "conditionalAnswers": 2,
+    "archiveSummary": 1,
+    "conditionalSlugs": [
+      "turkiye-resort-flights-summer-2027-booking",
+      "turkiye-museum-site-fees-2027"
+    ]
+  },
+  "datePolicy": "updatedISO marks an actual text revision. Original publication dates and quality flags remain. Only listed source URLs receive new accessedISO values.",
+  "articles": [
+    {
+      "file": "content/blog/en/akdamar-island-lake-van-visit-planning.json",
+      "slug": "akdamar-island-lake-van-visit-planning",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/antalya-november-2026-culture-route-festival-cop31.json",
+      "slug": "antalya-november-2026-culture-route-festival-cop31",
+      "locale": "en",
+      "answerKind": "summary",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/belek-antalya-golf-trip-season-planning.json",
+      "slug": "belek-antalya-golf-trip-season-planning",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://goturkiye.com/blog/belek-paradise-escape-of-antalya"
+      ]
+    },
+    {
+      "file": "content/blog/en/cappadocia-where-to-stay-base-town.json",
+      "slug": "cappadocia-where-to-stay-base-town",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/gaziantep-food-weekend-planning.json",
+      "slug": "gaziantep-food-weekend-planning",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/gobeklitepe-sanliurfa-visit-planning.json",
+      "slug": "gobeklitepe-sanliurfa-visit-planning",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/istanbul-airport-or-sabiha-gokcen.json",
+      "slug": "istanbul-airport-or-sabiha-gokcen",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/istanbul-ankara-yht-booking-checklist.json",
+      "slug": "istanbul-ankara-yht-booking-checklist",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/istanbul-art-exhibitions-november-december-2026.json",
+      "slug": "istanbul-art-exhibitions-november-december-2026",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://www.istanbulmodern.org/en/exhibitions/semiha-berksoy-aria-of-all-colors",
+        "https://sakipsabancimuzesi.org/en/sergiler-ve-etkinlikler/sergi/78",
+        "https://peramuseum.org/exhibition/frank-bowling-creation-and-destruction-/1324"
+      ]
+    },
+    {
+      "file": "content/blog/en/istanbul-edirne-train-cerkezkoy-transfer.json",
+      "slug": "istanbul-edirne-train-cerkezkoy-transfer",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/istanbul-ferry-cancellations-bad-weather.json",
+      "slug": "istanbul-ferry-cancellations-bad-weather",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/istanbul-museum-access-planning-checklist.json",
+      "slug": "istanbul-museum-access-planning-checklist",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/istanbul-museum-pass-or-single-tickets.json",
+      "slug": "istanbul-museum-pass-or-single-tickets",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/istanbul-trade-fair-venues-business-trip.json",
+      "slug": "istanbul-trade-fair-venues-business-trip",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/izmir-food-two-day-planning.json",
+      "slug": "izmir-food-two-day-planning",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/konya-seb-i-arus-ceremonies-december-2026.json",
+      "slug": "konya-seb-i-arus-ceremonies-december-2026",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://sebiarus.ktb.gov.tr/TR-383045/information-about-ticket-sales.html"
+      ]
+    },
+    {
+      "file": "content/blog/en/ramadan-2027-turkiye-trip-planning.json",
+      "slug": "ramadan-2027-turkiye-trip-planning",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154"
+      ]
+    },
+    {
+      "file": "content/blog/en/side-ancient-city-visit-planning.json",
+      "slug": "side-ancient-city-visit-planning",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://muze.gov.tr/muze-detay?SectionId=SDO01&DistId=SDO",
+        "https://www.turkishmuseums.com/museum/detail/1971-antalya-side-archeological-site/1971/4"
+      ]
+    },
+    {
+      "file": "content/blog/en/topkapi-darphane-museums-archaeology-museums-visit.json",
+      "slug": "topkapi-darphane-museums-archaeology-museums-visit",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/touristic-eastern-express-ankara-kars-planning.json",
+      "slug": "touristic-eastern-express-ankara-kars-planning",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/troy-assos-canakkale-visit-planning.json",
+      "slug": "troy-assos-canakkale-visit-planning",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/turkiye-customs-allowances-arrival-checklist.json",
+      "slug": "turkiye-customs-allowances-arrival-checklist",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
+        "https://123.gov.tr/sayfa?s=sss"
+      ]
+    },
+    {
+      "file": "content/blog/en/turkiye-geographical-indication-foods-guide.json",
+      "slug": "turkiye-geographical-indication-foods-guide",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/turkiye-mobile-data-sim-esim-visitors.json",
+      "slug": "turkiye-mobile-data-sim-esim-visitors",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://123.gov.tr/sayfa?s=sss"
+      ]
+    },
+    {
+      "file": "content/blog/en/turkiye-museum-site-fees-2027.json",
+      "slug": "turkiye-museum-site-fees-2027",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/turkiye-museum-site-winter-hours-2026-27.json",
+      "slug": "turkiye-museum-site-winter-hours-2026-27",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/turkiye-resort-flights-summer-2027-booking.json",
+      "slug": "turkiye-resort-flights-summer-2027-booking",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/turkiye-ski-resort-choice-winter-2026-27.json",
+      "slug": "turkiye-ski-resort-choice-winter-2026-27",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/en/turkiye-thermal-towns-winter-break.json",
+      "slug": "turkiye-thermal-towns-winter-break",
+      "locale": "en",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/akdamar-island-lake-van-visit-planning.json",
+      "slug": "akdamar-island-lake-van-visit-planning",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/antalya-november-2026-culture-route-festival-cop31.json",
+      "slug": "antalya-november-2026-culture-route-festival-cop31",
+      "locale": "de",
+      "answerKind": "summary",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/belek-antalya-golf-trip-season-planning.json",
+      "slug": "belek-antalya-golf-trip-season-planning",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://goturkiye.com/blog/belek-paradise-escape-of-antalya"
+      ]
+    },
+    {
+      "file": "content/blog/de/cappadocia-where-to-stay-base-town.json",
+      "slug": "cappadocia-where-to-stay-base-town",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/gaziantep-food-weekend-planning.json",
+      "slug": "gaziantep-food-weekend-planning",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/gobeklitepe-sanliurfa-visit-planning.json",
+      "slug": "gobeklitepe-sanliurfa-visit-planning",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/istanbul-airport-or-sabiha-gokcen.json",
+      "slug": "istanbul-airport-or-sabiha-gokcen",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/istanbul-ankara-yht-booking-checklist.json",
+      "slug": "istanbul-ankara-yht-booking-checklist",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/istanbul-art-exhibitions-november-december-2026.json",
+      "slug": "istanbul-art-exhibitions-november-december-2026",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://www.istanbulmodern.org/en/exhibitions/semiha-berksoy-aria-of-all-colors",
+        "https://sakipsabancimuzesi.org/en/sergiler-ve-etkinlikler/sergi/78",
+        "https://peramuseum.org/exhibition/frank-bowling-creation-and-destruction-/1324"
+      ]
+    },
+    {
+      "file": "content/blog/de/istanbul-edirne-train-cerkezkoy-transfer.json",
+      "slug": "istanbul-edirne-train-cerkezkoy-transfer",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/istanbul-ferry-cancellations-bad-weather.json",
+      "slug": "istanbul-ferry-cancellations-bad-weather",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/istanbul-museum-access-planning-checklist.json",
+      "slug": "istanbul-museum-access-planning-checklist",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/istanbul-museum-pass-or-single-tickets.json",
+      "slug": "istanbul-museum-pass-or-single-tickets",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/istanbul-trade-fair-venues-business-trip.json",
+      "slug": "istanbul-trade-fair-venues-business-trip",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/izmir-food-two-day-planning.json",
+      "slug": "izmir-food-two-day-planning",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/konya-seb-i-arus-ceremonies-december-2026.json",
+      "slug": "konya-seb-i-arus-ceremonies-december-2026",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://sebiarus.ktb.gov.tr/TR-383045/information-about-ticket-sales.html"
+      ]
+    },
+    {
+      "file": "content/blog/de/ramadan-2027-turkiye-trip-planning.json",
+      "slug": "ramadan-2027-turkiye-trip-planning",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154"
+      ]
+    },
+    {
+      "file": "content/blog/de/side-ancient-city-visit-planning.json",
+      "slug": "side-ancient-city-visit-planning",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://muze.gov.tr/muze-detay?SectionId=SDO01&DistId=SDO",
+        "https://www.turkishmuseums.com/museum/detail/1971-antalya-side-archeological-site/1971/4"
+      ]
+    },
+    {
+      "file": "content/blog/de/topkapi-darphane-museums-archaeology-museums-visit.json",
+      "slug": "topkapi-darphane-museums-archaeology-museums-visit",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/touristic-eastern-express-ankara-kars-planning.json",
+      "slug": "touristic-eastern-express-ankara-kars-planning",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/troy-assos-canakkale-visit-planning.json",
+      "slug": "troy-assos-canakkale-visit-planning",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/turkiye-customs-allowances-arrival-checklist.json",
+      "slug": "turkiye-customs-allowances-arrival-checklist",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
+        "https://123.gov.tr/sayfa?s=sss"
+      ]
+    },
+    {
+      "file": "content/blog/de/turkiye-geographical-indication-foods-guide.json",
+      "slug": "turkiye-geographical-indication-foods-guide",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/turkiye-mobile-data-sim-esim-visitors.json",
+      "slug": "turkiye-mobile-data-sim-esim-visitors",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://123.gov.tr/sayfa?s=sss"
+      ]
+    },
+    {
+      "file": "content/blog/de/turkiye-museum-site-fees-2027.json",
+      "slug": "turkiye-museum-site-fees-2027",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/turkiye-museum-site-winter-hours-2026-27.json",
+      "slug": "turkiye-museum-site-winter-hours-2026-27",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/turkiye-resort-flights-summer-2027-booking.json",
+      "slug": "turkiye-resort-flights-summer-2027-booking",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/turkiye-ski-resort-choice-winter-2026-27.json",
+      "slug": "turkiye-ski-resort-choice-winter-2026-27",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/de/turkiye-thermal-towns-winter-break.json",
+      "slug": "turkiye-thermal-towns-winter-break",
+      "locale": "de",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/akdamar-island-lake-van-visit-planning.json",
+      "slug": "akdamar-island-lake-van-visit-planning",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/antalya-november-2026-culture-route-festival-cop31.json",
+      "slug": "antalya-november-2026-culture-route-festival-cop31",
+      "locale": "es",
+      "answerKind": "summary",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/belek-antalya-golf-trip-season-planning.json",
+      "slug": "belek-antalya-golf-trip-season-planning",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://goturkiye.com/blog/belek-paradise-escape-of-antalya"
+      ]
+    },
+    {
+      "file": "content/blog/es/cappadocia-where-to-stay-base-town.json",
+      "slug": "cappadocia-where-to-stay-base-town",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/gaziantep-food-weekend-planning.json",
+      "slug": "gaziantep-food-weekend-planning",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/gobeklitepe-sanliurfa-visit-planning.json",
+      "slug": "gobeklitepe-sanliurfa-visit-planning",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/istanbul-airport-or-sabiha-gokcen.json",
+      "slug": "istanbul-airport-or-sabiha-gokcen",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/istanbul-ankara-yht-booking-checklist.json",
+      "slug": "istanbul-ankara-yht-booking-checklist",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/istanbul-art-exhibitions-november-december-2026.json",
+      "slug": "istanbul-art-exhibitions-november-december-2026",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://www.istanbulmodern.org/en/exhibitions/semiha-berksoy-aria-of-all-colors",
+        "https://sakipsabancimuzesi.org/en/sergiler-ve-etkinlikler/sergi/78",
+        "https://peramuseum.org/exhibition/frank-bowling-creation-and-destruction-/1324"
+      ]
+    },
+    {
+      "file": "content/blog/es/istanbul-edirne-train-cerkezkoy-transfer.json",
+      "slug": "istanbul-edirne-train-cerkezkoy-transfer",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/istanbul-ferry-cancellations-bad-weather.json",
+      "slug": "istanbul-ferry-cancellations-bad-weather",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/istanbul-museum-access-planning-checklist.json",
+      "slug": "istanbul-museum-access-planning-checklist",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/istanbul-museum-pass-or-single-tickets.json",
+      "slug": "istanbul-museum-pass-or-single-tickets",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/istanbul-trade-fair-venues-business-trip.json",
+      "slug": "istanbul-trade-fair-venues-business-trip",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/izmir-food-two-day-planning.json",
+      "slug": "izmir-food-two-day-planning",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/konya-seb-i-arus-ceremonies-december-2026.json",
+      "slug": "konya-seb-i-arus-ceremonies-december-2026",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://sebiarus.ktb.gov.tr/TR-383045/information-about-ticket-sales.html"
+      ]
+    },
+    {
+      "file": "content/blog/es/ramadan-2027-turkiye-trip-planning.json",
+      "slug": "ramadan-2027-turkiye-trip-planning",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154"
+      ]
+    },
+    {
+      "file": "content/blog/es/side-ancient-city-visit-planning.json",
+      "slug": "side-ancient-city-visit-planning",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://muze.gov.tr/muze-detay?SectionId=SDO01&DistId=SDO",
+        "https://www.turkishmuseums.com/museum/detail/1971-antalya-side-archeological-site/1971/4"
+      ]
+    },
+    {
+      "file": "content/blog/es/topkapi-darphane-museums-archaeology-museums-visit.json",
+      "slug": "topkapi-darphane-museums-archaeology-museums-visit",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/touristic-eastern-express-ankara-kars-planning.json",
+      "slug": "touristic-eastern-express-ankara-kars-planning",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/troy-assos-canakkale-visit-planning.json",
+      "slug": "troy-assos-canakkale-visit-planning",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/turkiye-customs-allowances-arrival-checklist.json",
+      "slug": "turkiye-customs-allowances-arrival-checklist",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
+        "https://123.gov.tr/sayfa?s=sss"
+      ]
+    },
+    {
+      "file": "content/blog/es/turkiye-geographical-indication-foods-guide.json",
+      "slug": "turkiye-geographical-indication-foods-guide",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/turkiye-mobile-data-sim-esim-visitors.json",
+      "slug": "turkiye-mobile-data-sim-esim-visitors",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://123.gov.tr/sayfa?s=sss"
+      ]
+    },
+    {
+      "file": "content/blog/es/turkiye-museum-site-fees-2027.json",
+      "slug": "turkiye-museum-site-fees-2027",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/turkiye-museum-site-winter-hours-2026-27.json",
+      "slug": "turkiye-museum-site-winter-hours-2026-27",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/turkiye-resort-flights-summer-2027-booking.json",
+      "slug": "turkiye-resort-flights-summer-2027-booking",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/turkiye-ski-resort-choice-winter-2026-27.json",
+      "slug": "turkiye-ski-resort-choice-winter-2026-27",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/es/turkiye-thermal-towns-winter-break.json",
+      "slug": "turkiye-thermal-towns-winter-break",
+      "locale": "es",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/akdamar-island-lake-van-visit-planning.json",
+      "slug": "akdamar-island-lake-van-visit-planning",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/antalya-november-2026-culture-route-festival-cop31.json",
+      "slug": "antalya-november-2026-culture-route-festival-cop31",
+      "locale": "ko",
+      "answerKind": "summary",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/belek-antalya-golf-trip-season-planning.json",
+      "slug": "belek-antalya-golf-trip-season-planning",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://goturkiye.com/blog/belek-paradise-escape-of-antalya"
+      ]
+    },
+    {
+      "file": "content/blog/ko/cappadocia-where-to-stay-base-town.json",
+      "slug": "cappadocia-where-to-stay-base-town",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/gaziantep-food-weekend-planning.json",
+      "slug": "gaziantep-food-weekend-planning",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/gobeklitepe-sanliurfa-visit-planning.json",
+      "slug": "gobeklitepe-sanliurfa-visit-planning",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/istanbul-airport-or-sabiha-gokcen.json",
+      "slug": "istanbul-airport-or-sabiha-gokcen",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/istanbul-ankara-yht-booking-checklist.json",
+      "slug": "istanbul-ankara-yht-booking-checklist",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/istanbul-art-exhibitions-november-december-2026.json",
+      "slug": "istanbul-art-exhibitions-november-december-2026",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://www.istanbulmodern.org/en/exhibitions/semiha-berksoy-aria-of-all-colors",
+        "https://sakipsabancimuzesi.org/en/sergiler-ve-etkinlikler/sergi/78",
+        "https://peramuseum.org/exhibition/frank-bowling-creation-and-destruction-/1324"
+      ]
+    },
+    {
+      "file": "content/blog/ko/istanbul-edirne-train-cerkezkoy-transfer.json",
+      "slug": "istanbul-edirne-train-cerkezkoy-transfer",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/istanbul-ferry-cancellations-bad-weather.json",
+      "slug": "istanbul-ferry-cancellations-bad-weather",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/istanbul-museum-access-planning-checklist.json",
+      "slug": "istanbul-museum-access-planning-checklist",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/istanbul-museum-pass-or-single-tickets.json",
+      "slug": "istanbul-museum-pass-or-single-tickets",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/istanbul-trade-fair-venues-business-trip.json",
+      "slug": "istanbul-trade-fair-venues-business-trip",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/izmir-food-two-day-planning.json",
+      "slug": "izmir-food-two-day-planning",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/konya-seb-i-arus-ceremonies-december-2026.json",
+      "slug": "konya-seb-i-arus-ceremonies-december-2026",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://sebiarus.ktb.gov.tr/TR-383045/information-about-ticket-sales.html"
+      ]
+    },
+    {
+      "file": "content/blog/ko/ramadan-2027-turkiye-trip-planning.json",
+      "slug": "ramadan-2027-turkiye-trip-planning",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154"
+      ]
+    },
+    {
+      "file": "content/blog/ko/side-ancient-city-visit-planning.json",
+      "slug": "side-ancient-city-visit-planning",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://muze.gov.tr/muze-detay?SectionId=SDO01&DistId=SDO",
+        "https://www.turkishmuseums.com/museum/detail/1971-antalya-side-archeological-site/1971/4"
+      ]
+    },
+    {
+      "file": "content/blog/ko/topkapi-darphane-museums-archaeology-museums-visit.json",
+      "slug": "topkapi-darphane-museums-archaeology-museums-visit",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/touristic-eastern-express-ankara-kars-planning.json",
+      "slug": "touristic-eastern-express-ankara-kars-planning",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/troy-assos-canakkale-visit-planning.json",
+      "slug": "troy-assos-canakkale-visit-planning",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/turkiye-customs-allowances-arrival-checklist.json",
+      "slug": "turkiye-customs-allowances-arrival-checklist",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
+        "https://123.gov.tr/sayfa?s=sss"
+      ]
+    },
+    {
+      "file": "content/blog/ko/turkiye-geographical-indication-foods-guide.json",
+      "slug": "turkiye-geographical-indication-foods-guide",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/turkiye-mobile-data-sim-esim-visitors.json",
+      "slug": "turkiye-mobile-data-sim-esim-visitors",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://123.gov.tr/sayfa?s=sss"
+      ]
+    },
+    {
+      "file": "content/blog/ko/turkiye-museum-site-fees-2027.json",
+      "slug": "turkiye-museum-site-fees-2027",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/turkiye-museum-site-winter-hours-2026-27.json",
+      "slug": "turkiye-museum-site-winter-hours-2026-27",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/turkiye-resort-flights-summer-2027-booking.json",
+      "slug": "turkiye-resort-flights-summer-2027-booking",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/turkiye-ski-resort-choice-winter-2026-27.json",
+      "slug": "turkiye-ski-resort-choice-winter-2026-27",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/ko/turkiye-thermal-towns-winter-break.json",
+      "slug": "turkiye-thermal-towns-winter-break",
+      "locale": "ko",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/akdamar-island-lake-van-visit-planning.json",
+      "slug": "akdamar-island-lake-van-visit-planning",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/antalya-november-2026-culture-route-festival-cop31.json",
+      "slug": "antalya-november-2026-culture-route-festival-cop31",
+      "locale": "zh-cn",
+      "answerKind": "summary",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/belek-antalya-golf-trip-season-planning.json",
+      "slug": "belek-antalya-golf-trip-season-planning",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://goturkiye.com/blog/belek-paradise-escape-of-antalya"
+      ]
+    },
+    {
+      "file": "content/blog/zh-cn/cappadocia-where-to-stay-base-town.json",
+      "slug": "cappadocia-where-to-stay-base-town",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/gaziantep-food-weekend-planning.json",
+      "slug": "gaziantep-food-weekend-planning",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/gobeklitepe-sanliurfa-visit-planning.json",
+      "slug": "gobeklitepe-sanliurfa-visit-planning",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/istanbul-airport-or-sabiha-gokcen.json",
+      "slug": "istanbul-airport-or-sabiha-gokcen",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/istanbul-ankara-yht-booking-checklist.json",
+      "slug": "istanbul-ankara-yht-booking-checklist",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/istanbul-art-exhibitions-november-december-2026.json",
+      "slug": "istanbul-art-exhibitions-november-december-2026",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://www.istanbulmodern.org/en/exhibitions/semiha-berksoy-aria-of-all-colors",
+        "https://sakipsabancimuzesi.org/en/sergiler-ve-etkinlikler/sergi/78",
+        "https://peramuseum.org/exhibition/frank-bowling-creation-and-destruction-/1324"
+      ]
+    },
+    {
+      "file": "content/blog/zh-cn/istanbul-edirne-train-cerkezkoy-transfer.json",
+      "slug": "istanbul-edirne-train-cerkezkoy-transfer",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/istanbul-ferry-cancellations-bad-weather.json",
+      "slug": "istanbul-ferry-cancellations-bad-weather",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/istanbul-museum-access-planning-checklist.json",
+      "slug": "istanbul-museum-access-planning-checklist",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/istanbul-museum-pass-or-single-tickets.json",
+      "slug": "istanbul-museum-pass-or-single-tickets",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/istanbul-trade-fair-venues-business-trip.json",
+      "slug": "istanbul-trade-fair-venues-business-trip",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/izmir-food-two-day-planning.json",
+      "slug": "izmir-food-two-day-planning",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/konya-seb-i-arus-ceremonies-december-2026.json",
+      "slug": "konya-seb-i-arus-ceremonies-december-2026",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://sebiarus.ktb.gov.tr/TR-383045/information-about-ticket-sales.html"
+      ]
+    },
+    {
+      "file": "content/blog/zh-cn/ramadan-2027-turkiye-trip-planning.json",
+      "slug": "ramadan-2027-turkiye-trip-planning",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154"
+      ]
+    },
+    {
+      "file": "content/blog/zh-cn/side-ancient-city-visit-planning.json",
+      "slug": "side-ancient-city-visit-planning",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://muze.gov.tr/muze-detay?SectionId=SDO01&DistId=SDO",
+        "https://www.turkishmuseums.com/museum/detail/1971-antalya-side-archeological-site/1971/4"
+      ]
+    },
+    {
+      "file": "content/blog/zh-cn/topkapi-darphane-museums-archaeology-museums-visit.json",
+      "slug": "topkapi-darphane-museums-archaeology-museums-visit",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/touristic-eastern-express-ankara-kars-planning.json",
+      "slug": "touristic-eastern-express-ankara-kars-planning",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/troy-assos-canakkale-visit-planning.json",
+      "slug": "troy-assos-canakkale-visit-planning",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/turkiye-customs-allowances-arrival-checklist.json",
+      "slug": "turkiye-customs-allowances-arrival-checklist",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
+        "https://123.gov.tr/sayfa?s=sss"
+      ]
+    },
+    {
+      "file": "content/blog/zh-cn/turkiye-geographical-indication-foods-guide.json",
+      "slug": "turkiye-geographical-indication-foods-guide",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/turkiye-mobile-data-sim-esim-visitors.json",
+      "slug": "turkiye-mobile-data-sim-esim-visitors",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": [
+        "https://123.gov.tr/sayfa?s=sss"
+      ]
+    },
+    {
+      "file": "content/blog/zh-cn/turkiye-museum-site-fees-2027.json",
+      "slug": "turkiye-museum-site-fees-2027",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/turkiye-museum-site-winter-hours-2026-27.json",
+      "slug": "turkiye-museum-site-winter-hours-2026-27",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/turkiye-resort-flights-summer-2027-booking.json",
+      "slug": "turkiye-resort-flights-summer-2027-booking",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/turkiye-ski-resort-choice-winter-2026-27.json",
+      "slug": "turkiye-ski-resort-choice-winter-2026-27",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    },
+    {
+      "file": "content/blog/zh-cn/turkiye-thermal-towns-winter-break.json",
+      "slug": "turkiye-thermal-towns-winter-break",
+      "locale": "zh-cn",
+      "answerKind": "editorial-answer",
+      "sourceUrlsReopened": []
+    }
+  ]
+}

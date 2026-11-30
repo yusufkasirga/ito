@@ -113,7 +113,26 @@
         "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
         "https://www.mfa.gov.tr/turkiye_ye-ait-gumruk-bilgileri.en.mfa",
         "https://www.ktb.gov.tr/EN-120416/duty-free-goods.html",
-        "https://www.turkiyetoday.com/nation/turkiye-clarifies-430-customs-exemption-for-travelers-what-is-excluded-3231551"
+        "https://www.turkiyetoday.com/nation/turkiye-clarifies-430-customs-exemption-for-travelers-what-is-excluded-3231551",
+        "https://123.gov.tr/sayfa?s=sss"
+      ],
+      "amendments": [
+        {
+          "date": "2026-11-30",
+          "slug": "turkiye-customs-allowances-arrival-checklist",
+          "scope": "Clarify customs admission versus network registration using the official 120-day guidance; all five locales. Other original claims were not comprehensively re-verified.",
+          "previousSourceUrls": [
+            "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
+            "https://www.mfa.gov.tr/turkiye_ye-ait-gumruk-bilgileri.en.mfa",
+            "https://www.ktb.gov.tr/EN-120416/duty-free-goods.html",
+            "https://www.turkiyetoday.com/nation/turkiye-clarifies-430-customs-exemption-for-travelers-what-is-excluded-3231551"
+          ],
+          "addedSourceUrls": [
+            "https://123.gov.tr/sayfa?s=sss"
+          ],
+          "reason": "Corrects the original claim that a foreign phone always requires registration and payment before Turkish SIM use.",
+          "type": "source-verification-correction"
+        }
       ]
     },
     {

@@ -132,5 +132,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Prepared 2026-11-09 as a full Simplified Chinese localization of the EN record; every section, list item, figure and hedge (reported vs announced vs official data vs forecast) preserved, sources identical. Ryanair exit kept as reported (Turizm Ekonomi, Sözcü booking-site check), no Ryanair statement; minister's ~USD 100 kept as forecast. Riviera and month-by-month guides have no zh-CN version, so they link the English routes labelled (英文); Belek guide links the zh-CN route. Travel booking logistics only; no financial advice."
-  }
+  },
+  "quickAnswer": "本指南引用的报道提到，瑞安航空飞往博德鲁姆和达拉曼的航线从2027年夏季销售中消失，而AJet增加了从德国出发的航线。但这些报道不能确定最终航班表，也不能证明你的日期有票。预订不可退款的住宿前，应查航空公司实际出售的去程与回程；比较博德鲁姆、达拉曼、安塔利亚和伊兹密尔时，把行李与度假区接送费用一并计算。",
+  "updatedISO": "2026-11-30"
 }

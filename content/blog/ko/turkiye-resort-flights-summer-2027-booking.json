@@ -132,5 +132,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Prepared 2026-11-09 as a full Korean localization of the EN record; every section, list item, figure and hedge (reported vs announced vs official data vs forecast) preserved, sources identical. Ryanair exit kept as reported (Turizm Ekonomi, Sözcü booking-site check), no Ryanair statement; minister's ~USD 100 kept as forecast. Riviera and month-by-month guides have no Korean version, so they link the English routes labelled (영문); Belek guide links the Korean route. Travel booking logistics only; no financial advice."
-  }
+  },
+  "quickAnswer": "이 글에서 인용한 보도는 라이언에어의 보드룸·달라만 노선이 2027년 여름 판매에서 사라지고 독일발 AJet 연결편이 늘어나는 상황을 설명합니다. 이 보도만으로 최종 운항표나 원하는 날짜의 좌석을 확정할 수는 없습니다. 환불되지 않는 숙소를 예약하기 전에 항공사의 실제 왕복편을 확인하고, 보드룸·달라만·안탈리아·이즈미르를 비교할 때 수하물과 리조트 이동 비용까지 더하세요.",
+  "updatedISO": "2026-11-30"
 }

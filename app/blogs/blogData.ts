@@ -695,24 +695,36 @@ export const blogPosts: BlogPost[] = [
     coverImage: '/images/pexels-1549326-800x1200.jpg',
     date: 'July 2026',
     dateISO: '2026-07-23',
-    updatedISO: '2026-07-23',
+    updatedISO: '2026-11-30',
     readTime: '5 min read',
     content: [
-      'Türkiye runs its own visa system — separate from Schengen — and for most of our clients entry is simple: UK and most EU passport holders visit visa-free for up to 90 days in any 180-day period, while visitors from Gulf countries typically obtain an e-visa online in minutes. Rules change, so always confirm on the official channels — evisa.gov.tr and the Turkish Ministry of Foreign Affairs — before booking.',
-      '## The 2026 Picture at a Glance',
-      '| Passport | Tourist entry | Typical stay allowance |\n| United Kingdom | Visa-free | 90 days in any 180-day period |\n| Most EU states (Germany, France, Italy, Spain, Netherlands…) | Visa-free | 90 days in any 180-day period |\n| Gulf states (Saudi Arabia, UAE, Qatar, Kuwait, Bahrain, Oman) | e-Visa via evisa.gov.tr | Per e-visa conditions |\n| United States | e-Visa required | Per e-visa conditions |',
-      'This table reflects commonly published 2026 rules and is informational only — verify your nationality\'s current requirements on official sources before travel.',
-      '## Practical Notes That Catch People Out',
-      '- Passport validity: carry comfortably more than the minimum — at least six months validity and a blank page is the safe standard\n- The 90/180 rule is a rolling window, not a calendar reset; overstays bring fines and possible entry bans\n- Border officials may ask for a return ticket, accommodation details and proof of funds\n- A Turkish e-visa does not grant Schengen access, and a Schengen visa does not cover Türkiye — separate systems entirely\n- Use only the official portal evisa.gov.tr for e-visas; third-party sites charge unnecessary markups',
-      '## Travelling for Medical Treatment?',
-      'Short medical visits are generally made under the same tourist entry as any other trip, and your clinic\'s invitation or treatment plan is useful supporting paperwork. For longer treatment programmes that exceed tourist stay limits, ask your clinic and the nearest Turkish consulate about the appropriate route well in advance.',
-      '## How Itinerary of Türkiye Helps',
-      'We flag the entry requirements for your nationality during planning, point you to the official application channels, and make sure your paperwork — clinic correspondence, accommodation, transfers — is consistent and ready before you fly.',
+      "Check your nationality, passport type, purpose and permitted stay in the [Turkish Ministry of Foreign Affairs country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) before paying for a visa. An e-Visa is not required for every visitor: the current list includes visa exemptions for ordinary US and GCC passports, subject to the applicable entry conditions. Living in a Gulf country does not make you a citizen of that country.",
+      "## Check the rule for your passport",
+      "| Passport for a tourist visit | Current MFA guidance |\n| United States, ordinary passport | Visa-exempt for up to 90 days in any 180 days |\n| United Kingdom, ordinary British citizen passport | Tourist visits are visa-exempt for up to 90 days in any 180 days; other British nationality categories need separate checks |\n| Saudi Arabia, UAE, Bahrain, Kuwait or Oman, ordinary passport | Visa-exempt for up to 90 days in any 180 days |\n| Qatar, ordinary passport | Tourist visits and transit are visa-exempt for up to 90 days within six months from first entry |\n| EU passports | Check the individual country entry; there is no single rule for every EU passport |",
+      "These are short-visit examples from the [MFA country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa), not permission to work, study or remain longer. Official passports and other travel documents can have different rules. Recheck the exact entry for your document before travel.",
+      "## Where do you apply if you need a visa?",
+      "The official electronic application portal is [evisa.gov.tr](https://evisa.gov.tr/). First check whether you are exempt; if you need a visa, use the portal to check eligibility and supporting-document conditions for your nationality and passport. If the e-Visa route does not apply, follow the [MFA consular visa guidance](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa).",
+      "## Check passport validity and your stay limit",
+      "The [MFA passport-validity guidance](https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa) generally requires validity for 60 days beyond the permitted stay, with listed exceptions. It also recommends six months of validity on arrival. Check the rule for your document and confirm your carrier’s document requirements; a single 150-day or six-month rule does not describe every case.",
+      "Count previous visits when checking your remaining allowance. Do not assume that leaving and returning creates a new stay allowance.",
+      "## Travelling for medical treatment?",
+      "Ask the relevant Turkish consulate which entry route applies to your purpose and documents before booking. The [MFA lists medical treatment as a separate visa purpose](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa); do not assume that permission for tourism covers a treatment trip.",
+      "## How Itinerary of Türkiye helps",
+      "We point travellers to official entry information as part of travel planning. We do not issue visas or decide entry eligibility; confirm your application and documents with the relevant official authority."
     ],
     faq: [
-      { q: 'Do UK citizens need a visa for Türkiye in 2026?', a: 'No — UK passport holders currently enter visa-free for tourism or business, for up to 90 days in any 180-day period. Carry a passport with generous validity and check the official MFA guidance before travelling, as rules can change.' },
-      { q: 'Do Gulf citizens need a visa for Türkiye?', a: 'Citizens of Saudi Arabia, the UAE, Qatar and other Gulf states typically need an e-visa, obtained in minutes from the official portal evisa.gov.tr. Apply only through the official site and verify current conditions for your nationality before booking.' },
-      { q: 'How long can EU citizens stay in Türkiye without a visa?', a: 'Most EU passport holders can stay up to 90 days within any 180-day rolling period visa-free. The window is rolling, not reset by leaving and re-entering — track your days if you visit often.' },
+      {
+        "q": "Do UK citizens need a visa for Türkiye in 2026?",
+        "a": "The [MFA country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) exempts ordinary British citizen passports for tourist visits of up to 90 days in any 180 days. Check other British nationality categories and official passports separately."
+      },
+      {
+        "q": "Do Gulf citizens need a visa for Türkiye?",
+        "a": "The [MFA country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) includes exemptions for ordinary passports from all six GCC countries. Check the permitted stay and purpose for your country; Gulf residence alone does not determine your visa requirement."
+      },
+      {
+        "q": "Where is the official Türkiye e-Visa application?",
+        "a": "Use [evisa.gov.tr](https://evisa.gov.tr/). Check whether you need a visa first, then follow the eligibility and document requirements for your passport."
+      }
     ],
   },
   {

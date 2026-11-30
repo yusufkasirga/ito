@@ -240,5 +240,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Versión completa en español del máster inglés del 2026-11-12; mismos datos que EN (portal TÜRKPATENT: definiciones, emblema obligatorio desde 01/2018, columnas de la base de datos, fichas con número/año/tipo; AA 2026-11-11: 102, 1.912, 805, Hatay 15, Türk kahvesi como nombre tradicional; Söz Gazetesi 2026-11-09: café de Antakya, registro 79 de Hatay; GoTürkiye: ruta de Afyon, UNESCO 2019, aceite de Milas). Método en cuatro pasos = síntesis editorial. Páginas en inglés marcadas «(en inglés)». Portada trabzon.jpg porque Trabzon es provincia de ejemplo; no muestra ningún plato. Independent review 2026-11-12: re-opened all cited TÜRKPATENT entries (types, numbers, dates, registrants), definitions/emblem pages, AA text via Adana Post (aa.com.tr fetch failed), Söz Gazetesi and both GoTürkiye pages; all figures confirmed. Antakya coffee registration now attributed to local press; unsupported claims that the database lists pending applications and that unregistered dishes explain the pending list were softened; 'main page' corrected to province listing. Same fixes applied in all locales."
-  }
+  },
+  "quickAnswer": "Busca por provincia en el registro oficial de indicaciones geográficas de TÜRKPATENT, selecciona los alimentos y lee cada nombre registrado y sus requisitos de elaboración. Escoge unas pocas especialidades que encajen con tu ruta y tus horarios de comida. Un nombre de producto registrado describe un origen o una tradición; no avala a todos los restaurantes que venden un plato de nombre parecido.",
+  "updatedISO": "2026-11-30"
 }

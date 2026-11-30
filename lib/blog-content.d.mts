@@ -7,6 +7,7 @@ export type ContentArticle = {
   status: 'draft' | 'review' | 'published';
   title: string;
   excerpt: string;
+  quickAnswer?: string;
   category: string;
   cover: string;
   dateISO: string;

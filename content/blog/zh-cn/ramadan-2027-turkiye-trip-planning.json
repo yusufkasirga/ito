@@ -21,7 +21,7 @@
     },
     {
       "type": "p",
-      "text": "多家土耳其媒体援引土耳其宗教事务局（Diyanet）发布的宗教节日日历，给出了以下日期。撰写本文时我们未能直接打开Diyanet的日历页面，因此请把这些日期视为预计日期，出发前再次确认。[Evrensel](https://www.evrensel.net/haber/5997565/diyanet-2027-takvimini-duyurdu-ramazan-ne-zaman-basliyor)和[Dünya](https://www.dunya.com/gundem/2027-ramazan-ayi-baslangici-2027de-ramazan-ayi-ne-zaman-baslayacak-haberi-830140)都报道斋月于2月8日开始、3月9日为节日第一天；独立旅行网站[Turkey Travel Planner](https://turkeytravelplanner.com/religion/ramazan_dates.html)列出的时间段相同。"
+      "text": "土耳其宗教事务局（Diyanet）发布了[2027年官方宗教节日日历](https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154)。2026年11月30日查阅时，日历列明斋月于2月8日开始，开斋节为3月9日至11日。这些是宗教日历日期；公共部门是否额外放假、场所是否关闭以及交通如何安排，仍须查看各自的公告。"
     },
     {
       "type": "ul",
@@ -136,6 +136,12 @@
       "url": "https://turkeytravelplanner.com/religion/ramazan_dates.html",
       "publisher": "Turkey Travel Planner",
       "accessedISO": "2026-11-11"
+    },
+    {
+      "title": "Diyanet: 2027 religious-days calendar",
+      "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+      "publisher": "Presidency of Religious Affairs",
+      "accessedISO": "2026-11-30"
     }
   ],
   "seo": {
@@ -157,5 +163,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Draft by a writer subagent; independent reviewer could not open Diyanet's own calendar (server error/permission timeout) so dates are framed as expected per Diyanet's calendar as reported by Evrensel and Dünya (also CNN Türk); arife/holiday-length claims checked against Milli Gazete; etiquette aligned with GoTürkiye; travel-demand claims marked as inference; first-day closures not stated as fact. Translation review of DE, zh-CN, KO, ES done, links verified. Editorial attestation, not native-speaker certification."
-  }
+  },
+  "quickAnswer": "Diyanet的2027年日历列明：斋月于2月8日开始，开斋节（Ramazan Bayramı）为3月9日至11日。安排晚餐时考虑日落开斋餐的需求，为日落前后的接送留出更多时间，并提前预订开斋节前后的城际交通。宗教日历不能说明各场所的假期营业安排，仍须按具体日期另行确认。",
+  "updatedISO": "2026-11-30"
 }

@@ -240,5 +240,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Full Simplified Chinese localization of the 2026-11-12 EN master; all facts identical to EN (TÜRKPATENT portal definitions, emblem rule since 01/2018, database columns, register entries with number/year/type; AA 2026-11-11: 102, 1,912, 805, Hatay 15, Türk kahvesi as traditional product name; Söz Gazetesi 2026-11-09: Antakya coffee as Hatay's 79th; GoTürkiye Afyon route, UNESCO 2019, Milas olive oil). Four-step method is editorial synthesis. English-only targets labelled （英文）. Cover trabzon.jpg because Trabzon is an example province; shows no dish. Independent review 2026-11-12: re-opened all cited TÜRKPATENT entries (types, numbers, dates, registrants), definitions/emblem pages, AA text via Adana Post (aa.com.tr fetch failed), Söz Gazetesi and both GoTürkiye pages; all figures confirmed. Antakya coffee registration now attributed to local press; unsupported claims that the database lists pending applications and that unregistered dishes explain the pending list were softened; 'main page' corrected to province listing. Same fixes applied in all locales."
-  }
+  },
+  "quickAnswer": "在TÜRKPATENT官方地理标志登记库中按省搜索，筛选食品，并阅读注册名称与生产规范。挑几样符合行程路线和用餐时间的特产即可。注册名称说明的是产地或传统，并不代表所有出售近似名称菜品的餐厅都获得了认可。",
+  "updatedISO": "2026-11-30"
 }

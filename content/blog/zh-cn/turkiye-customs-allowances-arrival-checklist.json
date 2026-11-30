@@ -75,7 +75,7 @@
     },
     {
       "type": "p",
-      "text": "你自己的笔记本电脑、相机、摄像机、游戏机和一部手机都属于个人物品。外交部页面称，贵重物品可能需要申报，以便海关在你离境时确认你把它们带走了；旅行用的个人物品不能留在土耳其境内。手机是个特例：贸易部常见问题规定，每位旅客每三个日历年只能带入一部手机，而且手机不能作为礼品入境，也不能通过邮寄或缴纳关税的方式进口。在国外买的手机如果要插土耳其SIM卡使用，必须先为设备登记注册并缴纳费用；外交部页面给出的金额为45,614.20土耳其里拉（TRY），标注为“截至2025年”。如果你打算给在国外买的手机办一张土耳其本地号码，请先通过官方渠道查询当前金额。"
+      "text": "自用笔记本电脑、相机、摄像机、游戏机和一部手机属于个人物品。外交部页面说明，贵重物品可能需要申报，以便海关在离境时确认你将其带出；个人旅行用品不能留在境内。手机另有规定：贸易部FAQ允许每位旅客每三个日历年带入一部手机，且手机不能作为礼品、通过邮寄或通过缴税方式带入。海关准入和通信网络登记是不同要求。官方[ALO 123指南](https://123.gov.tr/sayfa?s=sss)说明，境外带入的手机可以在未登记的情况下使用120天；再次入境或停留更久时，在依赖土耳其号码前，应核对设备IMEI状态、登记资格与现行费用。"
     },
     {
       "type": "h2",
@@ -105,7 +105,7 @@
         "取出肉类、奶酪和其他动物产品。",
         "药品保留原包装，并附上处方或医生诊断证明。",
         "想一想是否有昂贵的相机、笔记本电脑或首饰需要在入境时申报，这样离境时会更顺利。",
-        "如果打算长期停留、在国外买的手机里插土耳其SIM卡，先查清当前的登记费。",
+        "携带境外手机再次入境或长期停留时，应查IMEI状态、登记资格和现行费用；不要假设每次入境都会重新获得一段使用期限。",
         "想为最初几天做更全面的规划？可以看看我们的[旅行安全与常见骗局防范指南（英文）](/blog/turkey-tourist-scams-how-to-avoid)，以及[伊斯坦布尔和卡帕多奇亚7日行程（英文）](/blog/7-day-turkey-itinerary-istanbul-cappadocia)。"
       ]
     },
@@ -119,7 +119,7 @@
       "title": "Passenger Transactions — Frequently Asked Questions",
       "url": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions",
       "publisher": "Republic of Türkiye Ministry of Trade",
-      "accessedISO": "2026-11-14"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "Information on Turkish Customs",
@@ -139,6 +139,12 @@
       "publisher": "Türkiye Today",
       "publishedISO": "2026-11-02",
       "accessedISO": "2026-11-14"
+    },
+    {
+      "title": "ALO 123 — Frequently asked questions: imported mobile phones",
+      "url": "https://123.gov.tr/sayfa?s=sss",
+      "publisher": "Republic of Türkiye Ministry of Transport and Infrastructure",
+      "accessedISO": "2026-11-30"
     }
   ],
   "seo": {
@@ -160,5 +166,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent review 2026-11-14 (separate agent opened all four sources: ticaret.gov.tr passenger FAQ, mfa.gov.tr customs page, ktb.gov.tr duty-free page, Türkiye Today 2026-11-02). All tobacco/alcohol, €430/€150, 30%/60% up to €1,500, food, perfume (Trade vs MFA discrepancy shown), electronics, one phone per three years, TRY 45,614.20 'as of 2025', medicines and pets figures confirmed against Trade and MFA. Fixes applied in all five locales after review: KTB alcohol wording ('one or two bottles'), plant-food limits attributed (Trade 3 kg vs MFA 3 kg/1 kg), €430 'per traveller aged 15 or over', phone registration tied to Turkish SIM use without unsourced duration/annual-revision claims, Ministry of Trade 'administers and publishes' rather than 'sets', added 'allowances can change; customs makes the final assessment' and MFA's length-of-stay note for medicines. Reviewer pre-fix score 84; 87 after fixes. Risk judged low: attributed travel-logistics information, no individual legal, medical or financial advice. Export rules (antiques, carpets) and cash thresholds deliberately not covered: ktb.gov.tr customs guide blocked by robots.txt. Note: the approved-primary-domain list contains ktb.gov.tr but not ticaret.gov.tr or mfa.gov.tr, which are the authoritative sources here. Translations DE/zh-CN/KO/ES reviewed block by block: no omissions, number changes or material errors; English-only link targets labelled."
-  }
+  },
+  "quickAnswer": "对于旅客随身携带、非商业用途的礼品，贸易部列出的免税额度为每人430欧元，未满15岁的旅客为150欧元。这不是适用于所有物品的统一额度：烟草和酒类另有数量限制，且旅客须年满18岁；手机、食品和药品也各有条件。免税店购买的物品应计入相应限额，并保留收据或处方。超过限额或无法确定适用规则的物品，应向海关申报。",
+  "updatedISO": "2026-11-30"
 }

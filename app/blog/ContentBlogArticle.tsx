@@ -30,7 +30,7 @@ export default function ContentBlogArticle({ article }: { article: ContentArticl
       heroPrimary: article.cover, heroFallback: article.cover,
       dateISO: article.dateISO, updatedISO: article.updatedISO, readTime: article.readTime,
       author: { name: author.name, url: author.url },
-      excerpt: article.excerpt, blocks: article.body, sources: article.sources,
+      excerpt: article.excerpt, quickAnswer: article.quickAnswer, blocks: article.body, sources: article.sources,
       related: relatedEntries(getBlogEntries(locale), article.slug, article.category),
       jsonLd: [jsonLd, breadcrumbs],
     }} />

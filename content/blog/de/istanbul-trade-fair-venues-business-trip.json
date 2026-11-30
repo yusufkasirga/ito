@@ -17,7 +17,7 @@
     },
     {
       "type": "p",
-      "text": "Dieser Ratgeber stellt die vier Veranstaltungsorte vor, mit denen die meisten internationalen Besucher zu tun haben, und stützt sich dabei auf die Anfahrtsseiten der Veranstaltungsorte selbst sowie auf den städtischen Verkehrsbetrieb İETT (geprüft am 15. November 2026). Zur allgemeinen Wahl eines Geschäftsviertels lesen Sie unseren [Istanbul-Ratgeber für Geschäftsreisende, die zum ersten Mal kommen (auf Englisch)](/blog/business-travellers-guide-istanbul)."
+      "text": "Dieser Ratgeber stellt die vier Veranstaltungsorte vor, mit denen die meisten internationalen Besucher zu tun haben, und stützt sich dabei auf die Anfahrtsseiten der Veranstaltungsorte selbst sowie auf den städtischen Verkehrsbetrieb İETT (geprüft am 15. November 2026). Zur allgemeinen Wahl eines Geschäftsviertels lesen Sie unseren [Istanbul-Ratgeber für Geschäftsreisende, die zum ersten Mal kommen (auf Englisch)](/blog/first-time-business-traveller-guide-istanbul)."
     },
     {
       "type": "h2",
@@ -176,5 +176,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Deutsche Fassung Block für Block mit dem englischen Master abgeglichen (19 Blöcke): alle Abschnitte zu Tüyap, Expo Center, ICC/Lütfi Kırdar und Haliç vollständig übertragen, keine Auslassungen oder neuen Fakten. Zahlen (52 km, 44 Haltestellen, 95 Minuten, 37/55/35/45 Minuten, 1,2 km) und alle Messetermine im deutschen Datumsformat geprüft. Linien- und Haltestellennamen sowie Messenamen beibehalten. Interner Link auf den Nahverkehrsratgeber nach /de/blog umgestellt; der Geschäftsreise-Ratgeber bleibt englisch und ist als „(auf Englisch)“ gekennzeichnet; /contact beibehalten; Quellen identisch."
-  }
+  },
+  "quickAnswer": "Wählen Sie Ihr Hotel erst, wenn der Veranstaltungsort Ihrer Buchung feststeht. Für Tüyap eignet sich eine Unterkunft im Westen rund um Beylikdüzü oder Büyükçekmece; für das Istanbul Expo Center brauchen Sie eine Verbindung nach Yeşilköy. Das ICC liegt in Harbiye, und für das Haliç Congress Center sollten Sie die Anfahrt am Goldenen Horn gesondert planen. Vergleichen Sie den tatsächlichen Weg von Tür zu Tür, bevor Sie sich für ein zentral gelegenes Hotel für Stadtbesichtigungen entscheiden.",
+  "updatedISO": "2026-11-30"
 }

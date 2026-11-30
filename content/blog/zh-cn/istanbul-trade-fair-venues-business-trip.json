@@ -17,7 +17,7 @@
     },
     {
       "type": "p",
-      "text": "本文介绍国际访客最常去的四个场馆，信息来自各场馆自己的交通指引页面以及伊斯坦布尔城市交通运营方İETT（2026年11月15日查阅）。关于一般性的商务区选择，可参阅我们的[伊斯坦布尔首次商务出行指南（英文）](/blog/business-travellers-guide-istanbul)。"
+      "text": "本文介绍国际访客最常去的四个场馆，信息来自各场馆自己的交通指引页面以及伊斯坦布尔城市交通运营方İETT（2026年11月15日查阅）。关于一般性的商务区选择，可参阅我们的[伊斯坦布尔首次商务出行指南（英文）](/blog/first-time-business-traveller-guide-istanbul)。"
     },
     {
       "type": "h2",
@@ -176,5 +176,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "zh-CN localization 2026-11-15, checked block by block against the English master: all 18 body blocks rendered in full with no omissions or added facts; 52 km/44 stations/6 lines, 95-minute 34BZ time, 7/37/55 and 7/35/45 minute figures, 1.2 km and every fair date unchanged. Station and stop names kept in Turkish; metrobus, Marmaray, dolmuş and Istanbulkart explained for mainland readers. English-only link targets labelled 英文; contact kept. Sources copied unchanged."
-  }
+  },
+  "quickAnswer": "先在活动预订信息中确认场馆，再选酒店。去Tüyap可考虑贝伊利克迪聚或比于克切克梅杰一带的西部住宿；去伊斯坦布尔博览中心，要看前往耶希尔柯伊的交通。ICC位于哈尔比耶，哈利奇会议中心则需要单独规划金角湾方向的接送。选择适合市中心观光的酒店前，先比较从酒店门口到会场入口的实际通勤。",
+  "updatedISO": "2026-11-30"
 }

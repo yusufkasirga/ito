@@ -131,7 +131,7 @@ export default function LeadForm({ locale = 'en', interestOptions, initialIntere
     }
     setSubmitted(true);
     try {
-      track('lead_submit', { source: 'form_submit', locale, path: window.location.pathname });
+      track('lead_submit', { source: 'form_submit', result: 'recorded', locale, path: window.location.pathname });
     } catch {
       // Analytics availability must not change a confirmed intake result.
     }

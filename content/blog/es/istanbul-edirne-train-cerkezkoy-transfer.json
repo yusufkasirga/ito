@@ -109,5 +109,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Versión española del máster inglés del 2026-10-24; datos, cifras y fuentes idénticos, términos de búsqueda adaptados. Enlace a la versión española disponible y referencia inglesa señalada como tal. Sin horarios, precios ni indicaciones fronterizas. Revisión independiente en el registro diario."
-  }
+  },
+  "quickAnswer": "El viaje en tren descrito aquí requiere un transbordo en Çerkezköy; no lo planifiques como una salida directa de alta velocidad garantizada desde el centro de Estambul. Comprueba ambos tramos para la misma fecha, el margen de transbordo y la última combinación viable para regresar. Si esas conexiones dejan poco tiempo en Edirne, compara el viaje en autobús interurbano o una estancia de una noche.",
+  "updatedISO": "2026-11-30"
 }

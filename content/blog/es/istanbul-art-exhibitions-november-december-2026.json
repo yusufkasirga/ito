@@ -13,7 +13,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Si estás en Estambul en noviembre o diciembre de 2026, los museos privados de la ciudad y algunos espacios poco habituales tienen un programa de exposiciones muy completo que coincide en el tiempo. Pero cada muestra cierra en una fecha distinta y los barrios están lejos entre sí. Esta guía recoge lo que pudimos confirmar en la web de cada sede el 26 de octubre de 2026, la fecha de cierre indicada y una forma de agrupar las visitas por zonas para no perder un día cruzando la ciudad por una sola galería. Horarios, días de cierre y programas cambian: comprueba cada fecha en la página oficial antes de ir."
+      "text": "Esta guía agrupa las exposiciones de Estambul por fecha de cierre y barrio. El 30 de noviembre de 2026 volvimos a consultar las páginas de las sedes de Semiha Berksoy, Yoko Ono y Frank Bowling: la exposición de Berksoy ha terminado, mientras que las otras dos siguen anunciadas para visitas en diciembre. Los demás apartados conservan la información recogida el 26 de octubre y requieren una nueva comprobación con cada sede antes de incluirlos en tu itinerario. Los días de apertura, los horarios y los programas pueden cambiar; consulta la página del espacio correspondiente antes de viajar."
     },
     {
       "type": "h2",
@@ -22,7 +22,7 @@
     {
       "type": "ul",
       "items": [
-        "Hasta el 22 de noviembre de 2026 — [Semiha Berksoy: Aria of All Colors](https://www.istanbulmodern.org/en/exhibitions/semiha-berksoy-aria-of-all-colors), Istanbul Modern (Karaköy/Tophane). El museo reúne más de 200 obras que recorren su carrera en la ópera y el teatro, la pintura, el cine y la literatura.",
+        "Terminó el 22 de noviembre de 2026 — [Semiha Berksoy: Aria of All Colors](https://www.istanbulmodern.org/en/exhibitions/semiha-berksoy-aria-of-all-colors), Istanbul Modern (Karaköy/Tophane). Es una entrada histórica del calendario, no una opción de visita para diciembre.",
         "Hasta el 27 de diciembre de 2026 — [Yoko Ono: Insound and Instructure](https://sakipsabancimuzesi.org/en/sergiler-ve-etkinlikler/sergi/78), Museo Sakıp Sabancı (Emirgan). 67 obras desde finales de los años cincuenta, repartidas en dos galerías subterráneas, el jardín y el Atlı Köşk.",
         "Hasta el 31 de enero de 2027 — [Frank Bowling: Creation and Destruction](https://peramuseum.org/exhibition/frank-bowling-creation-and-destruction-/1324), Museo Pera (Tepebaşı, Beyoğlu), con obras de Francis Bacon y Victor Willing como «interrupciones».",
         "Hasta el 31 de enero de 2027 — [Alex Červený: Atlas of Encounters](https://zeyrekcinilihamam.com/en/alex-cervenys-first-solo-exhibition-in-turkiye-atlas-of-encounters-opens-at-zeyrek-cinili-hamam), en la cisterna bizantina bajo el Zeyrek Çinili Hamam (Zeyrek, Fatih).",
@@ -33,7 +33,7 @@
     },
     {
       "type": "p",
-      "text": "En la práctica: si viajas en la segunda mitad de noviembre, pon Istanbul Modern al principio, porque la exposición de Berksoy es la primera en cerrar. Si llegas a finales de diciembre, la muestra de Yoko Ono en Emirgan es la que tiene plazo fijo; el resto sigue en 2027 o no tiene fin anunciado."
+      "text": "Para una visita en diciembre, las dos fechas de cierre que hemos vuelto a comprobar son el 27 de diciembre de 2026 para Yoko Ono en el Museo Sakıp Sabancı y el 31 de enero de 2027 para Frank Bowling en el Museo Pera. Semiha Berksoy terminó el 22 de noviembre. Vuelve a comprobar cada una de las demás exposiciones por separado; una ficha sin fecha o una nota de investigación anterior no confirma que siga abierta el día de tu viaje."
     },
     {
       "type": "h2",
@@ -49,7 +49,7 @@
     },
     {
       "type": "p",
-      "text": "Istanbul Modern, junto al agua en Karaköy, y el Museo Pera, en Tepebaşı, están en Beyoğlu y son la pareja más fácil de combinar. Con dos grandes exposiciones en Istanbul Modern —la de la colección ocupa todo el edificio y la de Berksoy reúne más de 200 obras— es realista dedicarle la mañana entera y subir a Pera por la tarde. Pera tiene dos muestras muy diferentes, pintura en la de Bowling y fotografía de archivo en The Republic Behind the Scenes; decide antes cuál es tu prioridad por si te falta energía. Un viernes puedes invertir el orden y terminar en Pera por la noche."
+      "text": "Por su ubicación, Istanbul Modern, junto al agua en Karaköy, y el Museo Pera, en Tepebaşı, se pueden combinar. Consulta primero el programa actual de Istanbul Modern y elige una exposición que esté abierta en tu fecha; la muestra de Berksoy ha terminado. Después reserva la tarde para Pera, donde Frank Bowling figura hasta el 31 de enero de 2027. Confirma los horarios de ambos museos antes de decidir el orden o contar con una visita por la tarde-noche."
     },
     {
       "type": "h2",
@@ -103,7 +103,7 @@
       "title": "Semiha Berksoy: Aria of All Colors",
       "url": "https://www.istanbulmodern.org/en/exhibitions/semiha-berksoy-aria-of-all-colors",
       "publisher": "Istanbul Modern",
-      "accessedISO": "2026-10-26"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "Istanbul Modern presents “Beneath the Same Blue”, a new interpretation of its Collection",
@@ -115,13 +115,13 @@
       "title": "Yoko Ono: Insound and Instructure",
       "url": "https://sakipsabancimuzesi.org/en/sergiler-ve-etkinlikler/sergi/78",
       "publisher": "Sakıp Sabancı Museum",
-      "accessedISO": "2026-10-26"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "Frank Bowling: Creation and Destruction — with Interruptions by Francis Bacon and Victor Willing",
       "url": "https://peramuseum.org/exhibition/frank-bowling-creation-and-destruction-/1324",
       "publisher": "Pera Museum",
-      "accessedISO": "2026-10-26"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "Pera Museum exhibitions and visiting hours",
@@ -167,5 +167,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Prepared 2026-10-26. Venue-owned pages opened 2026-10-26: Istanbul Modern (Berksoy 22 Jan–22 Nov 2026, 200+ works; Beneath the Same Blue opened 8 Sep, 230 works, four floors, no end date stated), Sakıp Sabancı Museum (Yoko Ono 25 Jun–27 Dec 2026, 67 works, galleries/garden/Atlı Köşk, 10:00–18:00 closed Mon), Pera Museum (Bowling 29 Sep 2026–31 Jan 2027; Republic Behind the Scenes to 28 Mar 2027; closed Mon, Fri to 22:00), Zeyrek Çinili Hamam (Červený 24 Sep 2026–31 Jan 2027, cistern, free, 10:00–18:00 except Mon), kultur.istanbul (Dalí Cybernetics opened 22 Oct 2026, Passo, no end date; DDM Sütlüce next to Miniatürk, 10:00–18:00 closed Mon, school groups weekdays to 14:00). Istanbul Modern hours not verified. Arter show dropped: arter.org.tr blocked fetching, end date unverifiable. Neighbourhood grouping and timing advice are editorial. No prices except stated free entry. Full es localization of the EN master; English-only pages labelled. Independent review 2026-10-26: dates and Monday closures compared with EN and sources (match); Berksoy ‘retrospectiva’ wording and Passo attribution corrected as in EN; omitted winter-guide link restored and labelled English; English-only contact link labelled."
-  }
+  },
+  "quickAnswer": "Para diciembre de 2026, las páginas de las sedes consultadas el 30 de noviembre indican Yoko Ono: Insound and Instructure en el Museo Sakıp Sabancı hasta el 27 de diciembre, y Frank Bowling: Creation and Destruction en el Museo Pera hasta el 31 de enero de 2027. La exposición de Semiha Berksoy en Istanbul Modern terminó el 22 de noviembre y no es una parada para diciembre. Combina Pera con Beyoğlu, reserva media jornada aparte para Emirgan y vuelve a comprobar los días de apertura antes de ir.",
+  "updatedISO": "2026-11-30"
 }

@@ -1,0 +1,1367 @@
+{
+  "suiteId": "ito-high-intent-en-30-v1",
+  "baselineCommit": "63cb34010b04ab2e1e3c210d219ed65b9eed32da",
+  "testedCommit": "ebf8e1a2eac95b0a0ac381dd9d38130a0895ddd9",
+  "generatedAt": "2026-11-30T06:43:30.755Z",
+  "description": "A new, explicit English search acceptance set. It does not reproduce the missing original 200 search queries, 40 homepage tasks or 1,000 UX scenarios.",
+  "scoring": "A hit means at least one preselected relevant canonical destination appears in the first three or first five results. This measures retrieval against these expectations, not factual accuracy, clinical approval, user satisfaction or search-engine visibility.",
+  "caseHash": "c978f7ab8344744eb4ad24c3be3c707a3cd526fce0bac9b3bb89b94b9616ed63",
+  "implementationHashes": {
+    "lib/guide-search.ts": "90b65d322c288f9d16afb2eecb1814171adc343c5ddfea1514e8edf9eb2c449e",
+    "lib/guide-search-catalog.ts": "4211d056209cdc358246a1db399fd0449f4b22a03c562fbc345865d0da686d56",
+    "lib/guide-topics.ts": "2806825027808ac04244bde1bad5d01afe05e6bba9af2d6135247865dfa5e000"
+  },
+  "catalogSize": 676,
+  "catalogHash": "bd23d332f637a5ea72d0497125b77dd4f57fac2c7d81b0b771e2d15e8a3ef9af",
+  "counts": {
+    "total": 30,
+    "top3": 30,
+    "top5": 30,
+    "zeroResults": 0,
+    "linkedSourceFailures": 0,
+    "resourceTypeFailures": 0
+  },
+  "healthScopePass": true,
+  "cases": [
+    {
+      "id": "arrival-01",
+      "query": "How do I get from Istanbul airport to my hotel?",
+      "intent": "Airport-to-hotel transport",
+      "expectedHrefs": [
+        "/blog/istanbul-airport-transfer",
+        "/blog/istanbul-airport-or-sabiha-gokcen"
+      ],
+      "terms": [
+        "istanbul",
+        "airport",
+        "stay"
+      ],
+      "unknownTerms": [],
+      "totalResults": 156,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/istanbul-airport-transfer",
+          "title": "Istanbul Airport (IST) vs Sabiha Gökçen (SAW): Transfers & Timing",
+          "resourceType": "Guide",
+          "excerpt": "Compare Istanbul Airport (IST) and Sabiha Gökçen (SAW) in 2026: M11 and M4 metro times, Havaist fares, private transfers, and check-in buffers."
+        },
+        {
+          "href": "/destinations/ist-airport-connection-time",
+          "title": "Domestic-to-International Transfer Buffers at Istanbul Airport (IST)",
+          "resourceType": "Travel reference",
+          "excerpt": "Plan safe domestic-to-international buffers at Istanbul Airport (IST) in 2026. Walking times, separate-ticket risks, and when to stay overnight."
+        },
+        {
+          "href": "/blog/istanbul-airport-or-sabiha-gokcen",
+          "title": "Istanbul Airport (IST) or Sabiha Gökçen (SAW)? How to Choose and Get to Your Hotel",
+          "resourceType": "Guide",
+          "excerpt": "Pick your Istanbul arrival airport by where you sleep, when you land and where you go next, then compare the M11, M4, Havaist, Havabüs and İETT options from each terminal."
+        },
+        {
+          "href": "/destinations/istanbul-to-antalya-transport",
+          "title": "Istanbul to Antalya: Flights, Road Stops & Airport Transfers",
+          "resourceType": "Travel reference",
+          "excerpt": "Compare IST/SAW flights to Antalya (AYT), airline golf baggage rules, AYT transfer times to Kaleiçi, Lara, Belek, and Kemer, plus road stops."
+        },
+        {
+          "href": "/blog/istanbul-airport-fast-track-vip",
+          "title": "Istanbul Airport (IST) VIP Fast Track, IGA Lounge & Buggy Services",
+          "resourceType": "Guide",
+          "excerpt": "Istanbul Airport (IST) operates inside a 1.4-million-square-meter main terminal where standard passport queues and long gate walks can add 45 to 75…"
+        }
+      ]
+    },
+    {
+      "id": "arrival-02",
+      "query": "My flight arrives in Istanbul at 2 am",
+      "intent": "Late-night arrival",
+      "expectedHrefs": [
+        "/destinations/late-night-arrival-istanbul"
+      ],
+      "terms": [
+        "flight",
+        "arrive",
+        "istanbul",
+        "2"
+      ],
+      "unknownTerms": [],
+      "totalResults": 17,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/destinations/late-night-arrival-istanbul",
+          "title": "Late-Night Arrivals at IST & SAW: Safe Transfers & 24-Hour Check-In",
+          "resourceType": "Travel reference",
+          "excerpt": "Landing in Istanbul between 01:00 and 05:00? Check Havaist night buses, metro hours, flight-tracked private transfers, late hotel check-in, and SIMs."
+        },
+        {
+          "href": "/destinations/istanbul-to-bodrum-transport",
+          "title": "Istanbul to Bodrum: Best Flights, Ferry Options & Transfer Timing",
+          "resourceType": "Travel reference",
+          "excerpt": "Plan Istanbul to Bodrum travel with IST/SAW flights, BJV transfer times to Yalıkavak and Türkbükü, O-5 drive timing, and summer booking advice."
+        },
+        {
+          "href": "/destinations/istanbul-to-cappadocia-transport",
+          "title": "Istanbul to Cappadocia: Flight vs High-Speed Train vs Private Car",
+          "resourceType": "Travel reference",
+          "excerpt": "Door-to-door times and 2026 costs comparing Istanbul–Cappadocia flights (IST/SAW to ASR/NAV), overnight buses, YHT train via Konya, and private cars."
+        },
+        {
+          "href": "/blog/istanbul-airport-transfer",
+          "title": "Istanbul Airport (IST) vs Sabiha Gökçen (SAW): Transfers & Timing",
+          "resourceType": "Guide",
+          "excerpt": "Compare Istanbul Airport (IST) and Sabiha Gökçen (SAW) in 2026: M11 and M4 metro times, Havaist fares, private transfers, and check-in buffers."
+        },
+        {
+          "href": "/services/istanbul-airport-ist-guide-2026",
+          "title": "Istanbul Airport (IST) Arrival & Departure Guide: Gates, Lounges & Exits",
+          "resourceType": "Travel reference",
+          "excerpt": "Navigate Istanbul Airport (IST) in 2026: private transfer exit gates 9, 13 & 14, passport queues, Priority Pass lounges, Wi-Fi kiosks & pharmacies."
+        }
+      ]
+    },
+    {
+      "id": "arrival-03",
+      "query": "Which Istanbul airport should I choose?",
+      "intent": "Compare arrival airports",
+      "expectedHrefs": [
+        "/blog/istanbul-airport-or-sabiha-gokcen",
+        "/blog/istanbul-airport-transfer"
+      ],
+      "terms": [
+        "istanbul",
+        "airport",
+        "choose"
+      ],
+      "unknownTerms": [],
+      "totalResults": 54,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/istanbul-airport-or-sabiha-gokcen",
+          "title": "Istanbul Airport (IST) or Sabiha Gökçen (SAW)? How to Choose and Get to Your Hotel",
+          "resourceType": "Guide",
+          "excerpt": "Pick your Istanbul arrival airport by where you sleep, when you land and where you go next, then compare the M11, M4, Havaist, Havabüs and İETT options from each terminal."
+        },
+        {
+          "href": "/blog/istanbul-airport-transfer",
+          "title": "Istanbul Airport (IST) vs Sabiha Gökçen (SAW): Transfers & Timing",
+          "resourceType": "Guide",
+          "excerpt": "Compare Istanbul Airport (IST) and Sabiha Gökçen (SAW) in 2026: M11 and M4 metro times, Havaist fares, private transfers, and check-in buffers."
+        },
+        {
+          "href": "/destinations/istanbul-to-antalya-transport",
+          "title": "Istanbul to Antalya: Flights, Road Stops & Airport Transfers",
+          "resourceType": "Travel reference",
+          "excerpt": "Compare IST/SAW flights to Antalya (AYT), airline golf baggage rules, AYT transfer times to Kaleiçi, Lara, Belek, and Kemer, plus road stops."
+        },
+        {
+          "href": "/blog/cappadocia-airport-transfer",
+          "title": "Kayseri (ASR) vs Nevşehir (NAV) Airport for Cappadocia",
+          "resourceType": "Guide",
+          "excerpt": "Nevşehir Kapadokya Airport (NAV) is closer to Göreme (40 km, 35–45 minutes) and Uçhisar (37 km, 35 minutes), while Kayseri Erkilet Airport (ASR) sits…"
+        },
+        {
+          "href": "/services/kayseri-airport-asr-guide",
+          "title": "Kayseri Erkilet Airport (ASR) Guide: Cappadocia Transfers & Erciyes Access",
+          "resourceType": "Travel reference",
+          "excerpt": "Kayseri Erkilet Airport (ASR) guide: drive times to Göreme, Ürgüp, and Erciyes Ski Resort, private vs shared shuttles, and late-night arrivals."
+        }
+      ]
+    },
+    {
+      "id": "entry-01",
+      "query": "Where is the official Turkey eVisa application?",
+      "intent": "Find the official e-Visa application source",
+      "expectedHrefs": [
+        "/blog/turkey-visa-requirements-2026",
+        "/blog/turkey-visa-travel-requirements-2026"
+      ],
+      "requiredLinkedHost": "evisa.gov.tr",
+      "terms": [
+        "official",
+        "evisa",
+        "apply"
+      ],
+      "unknownTerms": [],
+      "totalResults": 2,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/turkey-visa-requirements-2026",
+          "title": "Türkiye Visa & e-Visa Rules 2026: UK, US, EU, Canada & Gulf Passports",
+          "resourceType": "Guide",
+          "excerpt": "Check 2026 Türkiye visa-free rules for US, UK, EU, Canada and Gulf passports, official evisa.gov.tr warnings, 150-day validity and 90/180 rules."
+        },
+        {
+          "href": "/blog/turkey-visa-travel-requirements-2026",
+          "title": "Türkiye Visa and Travel Requirements for UK, EU and Gulf Visitors (2026)",
+          "resourceType": "Guide",
+          "excerpt": "Who needs an e-visa, who enters visa-free, and what border officials can ask for — a practical 2026 summary with links to the official sources."
+        }
+      ]
+    },
+    {
+      "id": "entry-02",
+      "query": "Do I need a visa to visit Turkey?",
+      "intent": "Entry requirements and official checks",
+      "expectedHrefs": [
+        "/blog/turkey-visa-requirements-2026",
+        "/blog/turkey-visa-travel-requirements-2026"
+      ],
+      "terms": [
+        "visa"
+      ],
+      "unknownTerms": [],
+      "totalResults": 9,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/turkey-visa-requirements-2026",
+          "title": "Türkiye Visa & e-Visa Rules 2026: UK, US, EU, Canada & Gulf Passports",
+          "resourceType": "Guide",
+          "excerpt": "Check 2026 Türkiye visa-free rules for US, UK, EU, Canada and Gulf passports, official evisa.gov.tr warnings, 150-day validity and 90/180 rules."
+        },
+        {
+          "href": "/blog/turkey-visa-travel-requirements-2026",
+          "title": "Türkiye Visa and Travel Requirements for UK, EU and Gulf Visitors (2026)",
+          "resourceType": "Guide",
+          "excerpt": "Who needs an e-visa, who enters visa-free, and what border officials can ask for — a practical 2026 summary with links to the official sources."
+        },
+        {
+          "href": "/blog/turkey-digital-nomad-visa-2026",
+          "title": "Türkiye Digital Nomad Visa 2026: Eligibility, Income & Process",
+          "resourceType": "Guide",
+          "excerpt": "Türkiye Digital Nomad Visa 2026: 36 eligible countries, age 21–55, $3,000/month income rule, consulate & Ikamet steps, 183-day tax rule, and IMEI fee."
+        },
+        {
+          "href": "/services/turkey-business-visa-invitation",
+          "title": "Chamber of Commerce Invitation Letters & Business Visas for Türkiye",
+          "resourceType": "Travel reference",
+          "excerpt": "Practical 2026 guide to Turkish business visas, notarized company invitations, consular timelines, and IST passport control for visiting executives."
+        },
+        {
+          "href": "/blog/medical-visa-turkey",
+          "title": "Medical Visa vs Tourist Visa for Treatment in Türkiye",
+          "resourceType": "Guide",
+          "excerpt": "Choosing between tourist entry and a medical visa for Turkey depends on your nationality and planned treatment length."
+        }
+      ]
+    },
+    {
+      "id": "route-01",
+      "query": "First trip to Istanbul for three days",
+      "intent": "First-visit itinerary",
+      "expectedHrefs": [
+        "/blog/3-days-in-istanbul-itinerary",
+        "/blog/istanbul-itinerary-3-5-7-days"
+      ],
+      "terms": [
+        "first",
+        "trip",
+        "istanbul",
+        "3",
+        "day"
+      ],
+      "unknownTerms": [],
+      "totalResults": 170,
+      "matchedRank": 2,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/day-trips-from-istanbul",
+          "title": "Day Trips From Istanbul: Bursa, İznik, Şile & Edirne",
+          "resourceType": "Guide",
+          "excerpt": "Compare the best day trips from Istanbul in 2026: Şile, Bursa ferries, İznik tiles, and Edirne's newly reopened Selimiye Mosque."
+        },
+        {
+          "href": "/blog/istanbul-itinerary-3-5-7-days",
+          "title": "Istanbul Itinerary for a First Visit: 3, 5 or 7 Days Done Right",
+          "resourceType": "Guide",
+          "excerpt": "How to plan Istanbul for a first visit: day-by-day itineraries for 3, 5 and 7 days, the right order to see the sights, and the mistakes that cost first-time visitors the most time."
+        },
+        {
+          "href": "/blog/3-days-in-istanbul-itinerary",
+          "title": "3-Day Istanbul & Day-Trip Itinerary for Short Visits",
+          "resourceType": "Guide",
+          "excerpt": "A sharp 3 days in istanbul itinerary dedicates Day 1 to Sultanahmet's imperial monuments, Day 2 to Galata, Karaköy, and the Bosphorus shoreline, and…"
+        },
+        {
+          "href": "/blog/best-things-to-do-istanbul-first-time",
+          "title": "Istanbul for First-Timers: What You Cannot Miss",
+          "resourceType": "Guide",
+          "excerpt": "From the Hagia Sophia to the Bosphorus at sunset — a curated guide to making the most of your first visit to Istanbul."
+        },
+        {
+          "href": "/blog/princes-islands-istanbul",
+          "title": "Princes' Islands (Büyükada & Heybeliada) Day Trip From Istanbul",
+          "resourceType": "Guide",
+          "excerpt": "Plan a 2026 Princes' Islands day trip from Istanbul. Verified ferry fares from Kabataş and Bostancı, quieter island picks, electric buses, and timing."
+        }
+      ]
+    },
+    {
+      "id": "route-02",
+      "query": "Turkey itinerary for five days",
+      "intent": "Five-day itinerary",
+      "expectedHrefs": [
+        "/blog/5-day-turkey-itinerary"
+      ],
+      "terms": [
+        "itinerary",
+        "5",
+        "day"
+      ],
+      "unknownTerms": [],
+      "totalResults": 27,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/5-day-turkey-itinerary",
+          "title": "5-Day Türkiye Itinerary: Istanbul Plus One Region",
+          "resourceType": "Guide",
+          "excerpt": "A 5 day turkey itinerary works well for Istanbul plus exactly one second region — either Cappadocia or Ephesus, never both."
+        },
+        {
+          "href": "/blog/istanbul-itinerary-3-5-7-days",
+          "title": "Istanbul Itinerary for a First Visit: 3, 5 or 7 Days Done Right",
+          "resourceType": "Guide",
+          "excerpt": "How to plan Istanbul for a first visit: day-by-day itineraries for 3, 5 and 7 days, the right order to see the sights, and the mistakes that cost first-time visitors the most time."
+        },
+        {
+          "href": "/blog/7-day-turkey-itinerary",
+          "title": "7-Day Türkiye Itinerary: Istanbul, Cappadocia & Ephesus",
+          "resourceType": "Guide",
+          "excerpt": "A 7 day turkey itinerary comfortably covers Istanbul, Cappadocia, and Ephesus only if you fly both domestic legs and keep Pamukkale off the schedule."
+        },
+        {
+          "href": "/blog/3-days-in-istanbul-itinerary",
+          "title": "3-Day Istanbul & Day-Trip Itinerary for Short Visits",
+          "resourceType": "Guide",
+          "excerpt": "A sharp 3 days in istanbul itinerary dedicates Day 1 to Sultanahmet's imperial monuments, Day 2 to Galata, Karaköy, and the Bosphorus shoreline, and…"
+        },
+        {
+          "href": "/blog/14-day-turkey-itinerary",
+          "title": "14-Day Türkiye Itinerary: Culture, Coast & Hidden Stops",
+          "resourceType": "Guide",
+          "excerpt": "A 14 day turkey itinerary works best as four anchored bases rather than seven one-night stops: four nights in Istanbul, three in Cappadocia, two in…"
+        }
+      ]
+    },
+    {
+      "id": "stay-01",
+      "query": "Where should I stay in Istanbul?",
+      "intent": "Istanbul neighbourhood choice",
+      "expectedHrefs": [
+        "/blog/where-to-stay-in-istanbul"
+      ],
+      "terms": [
+        "stay",
+        "istanbul"
+      ],
+      "unknownTerms": [],
+      "totalResults": 225,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/where-to-stay-in-istanbul",
+          "title": "Where to Stay in Istanbul: Sultanahmet, Karaköy, Nişantaşı or Kadıköy?",
+          "resourceType": "Guide",
+          "excerpt": "Compare Sultanahmet, Karaköy, Nişantaşı, Beşiktaş and Kadıköy for 2026 Istanbul trips with transit times, price bands, and local advisor trade-offs."
+        },
+        {
+          "href": "/blog/european-vs-asian-side-istanbul",
+          "title": "Istanbul European Side vs Asian Side: Where Should Visitors Stay?",
+          "resourceType": "Guide",
+          "excerpt": "Compare Istanbul's European side (Sultanahmet, Beyoğlu) and Asian side (Kadıköy, Moda) on hotels, noise, ferries, Marmaray, and IST vs SAW airports."
+        },
+        {
+          "href": "/blog/istanbul-airport-or-sabiha-gokcen",
+          "title": "Istanbul Airport (IST) or Sabiha Gökçen (SAW)? How to Choose and Get to Your Hotel",
+          "resourceType": "Guide",
+          "excerpt": "Pick your Istanbul arrival airport by where you sleep, when you land and where you go next, then compare the M11, M4, Havaist, Havabüs and İETT options from each terminal."
+        },
+        {
+          "href": "/blog/kosher-food-istanbul",
+          "title": "Kosher Dining & Shabbat Logistics in Istanbul",
+          "resourceType": "Guide",
+          "excerpt": "Kosher food in Istanbul for 2026: Denet Gıda and Chabad-supervised caterers, Shabbat meal deadlines, synagogue-walkable hotels, and private tours."
+        },
+        {
+          "href": "/blog/istanbul-tulip-festival-april",
+          "title": "Istanbul Tulip Festival (April): Emirgan, Gülhane & Sultanahmet Guide",
+          "resourceType": "Guide",
+          "excerpt": "Plan your April Istanbul Tulip Festival trip with peak bloom dates, Emirgan, Gülhane & Göztepe park tips, spring weather packing, and hotel booking."
+        }
+      ]
+    },
+    {
+      "id": "stay-02",
+      "query": "Where should I stay in Cappadocia?",
+      "intent": "Cappadocia base choice",
+      "expectedHrefs": [
+        "/blog/cappadocia-where-to-stay-base-town",
+        "/blog/where-to-stay-in-cappadocia"
+      ],
+      "terms": [
+        "stay",
+        "cappadocia"
+      ],
+      "unknownTerms": [],
+      "totalResults": 72,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/where-to-stay-in-cappadocia",
+          "title": "Where to Stay in Cappadocia: Göreme, Uçhisar, Ürgüp or Ortahisar?",
+          "resourceType": "Guide",
+          "excerpt": "Compare where to stay in Cappadocia: Göreme balloon terraces, Uçhisar & Ürgüp luxury hotels, real cave vs stone-cut rooms, and town distances."
+        },
+        {
+          "href": "/blog/cappadocia-where-to-stay-base-town",
+          "title": "Where to Stay in Cappadocia: Göreme, Uçhisar, Ürgüp, Ortahisar or Avanos?",
+          "resourceType": "Guide",
+          "excerpt": "A practical comparison of Cappadocia’s five main base villages — walkability, views, quiet, trail access, airport direction and who each suits — plus a decision guide and a booking checklist for cave rooms."
+        },
+        {
+          "href": "/blog/erciyes-ski-resort-cappadocia",
+          "title": "Erciyes Ski Resort & Cappadocia: Combining Slopes With Cave Hotels",
+          "resourceType": "Guide",
+          "excerpt": "Plan an Erciyes Ski Resort and Cappadocia winter trip with 2026 lift pass prices, drive times, snow seasons, and balloon timing advice."
+        },
+        {
+          "href": "/blog/luxury-cave-hotels-cappadocia",
+          "title": "Luxury Cave Suites in Cappadocia: How to Choose Real Architectural Heritage",
+          "resourceType": "Guide",
+          "excerpt": "Authentic Cappadocia cave suites are carved directly into ancient volcanic tuff rock—often restored from historic dwellings or monasteries in Uçhisar…"
+        },
+        {
+          "href": "/blog/cappadocia-winter-photography",
+          "title": "Cappadocia in Winter Photography: Snow, Steam & Empty Valleys",
+          "resourceType": "Guide",
+          "excerpt": "Plan Cappadocia winter photography: snow months in Göreme and Uçhisar, later winter sunrises, cold-weather camera tips, and accessible viewpoints."
+        }
+      ]
+    },
+    {
+      "id": "access-01",
+      "query": "Wheelchair accessible travel in Turkey",
+      "intent": "Mobility planning",
+      "expectedHrefs": [
+        "/blog/accessible-travel-turkey"
+      ],
+      "terms": [
+        "wheelchair",
+        "accessible",
+        "travel"
+      ],
+      "unknownTerms": [],
+      "totalResults": 1,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/accessible-travel-turkey",
+          "title": "Accessible & Senior-Friendly Travel in Türkiye: Mobility Planning",
+          "resourceType": "Guide",
+          "excerpt": "Plan wheelchair- and senior-friendly travel across Istanbul, Ephesus and Cappadocia with step-free vehicles, proper hotel lifts and realistic pacing."
+        }
+      ]
+    },
+    {
+      "id": "access-02",
+      "query": "Step free access to Istanbul museums",
+      "intent": "Museum access planning",
+      "expectedHrefs": [
+        "/blog/istanbul-museum-access-planning-checklist"
+      ],
+      "terms": [
+        "step",
+        "free",
+        "access",
+        "istanbul",
+        "museum"
+      ],
+      "unknownTerms": [],
+      "totalResults": 3,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/istanbul-museum-access-planning-checklist",
+          "title": "Planning an Istanbul Museum Visit Around Your Access Needs",
+          "resourceType": "Guide",
+          "excerpt": "Ask useful questions about entrances, lifts, seating and sensory information, then build a museum day with a confirmed route and a workable alternative."
+        },
+        {
+          "href": "/blog/topkapi-darphane-museums-archaeology-museums-visit",
+          "title": "Topkapı's New Darphane Museums and the Archaeology Museums: A One-Day Route Plan",
+          "resourceType": "Guide",
+          "excerpt": "How to fit the five new museums in Topkapı Palace's restored imperial mint and the renewed Istanbul Archaeology Museums, with their new Gülhane entrance, into one Sultanahmet museum day or two easier mornings."
+        },
+        {
+          "href": "/blog/accessible-travel-turkey",
+          "title": "Accessible & Senior-Friendly Travel in Türkiye: Mobility Planning",
+          "resourceType": "Guide",
+          "excerpt": "Plan wheelchair- and senior-friendly travel across Istanbul, Ephesus and Cappadocia with step-free vehicles, proper hotel lifts and realistic pacing."
+        }
+      ]
+    },
+    {
+      "id": "family-01",
+      "query": "Turkey family itinerary with a stroller",
+      "intent": "Family trip and stroller constraints",
+      "expectedHrefs": [
+        "/blog/turkey-family-itinerary"
+      ],
+      "terms": [
+        "family",
+        "itinerary",
+        "stroller"
+      ],
+      "unknownTerms": [],
+      "totalResults": 4,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/turkey-family-itinerary",
+          "title": "Türkiye Family Itinerary With Kids & Teens",
+          "resourceType": "Guide",
+          "excerpt": "Plan a stress-free 2026 Türkiye family itinerary with kids and teens: engaging ruins, low-fatigue pacing, and coastal resort vs boutique stays."
+        },
+        {
+          "href": "/blog/multigenerational-trip-turkey",
+          "title": "Multi-Generational Family Trips in Türkiye: Balancing Grandparents & Kids",
+          "resourceType": "Guide",
+          "excerpt": "Plan a multi-generational Türkiye trip for ages 8 to 75: realistic pacing, private Sprinter vans, adjoining villas, pool afternoons, and medical prep."
+        },
+        {
+          "href": "/services/antalya-waterfalls-guide",
+          "title": "Düden, Kurşunlu & Manavgat Waterfalls: Choosing the Right One Near Antalya",
+          "resourceType": "Travel reference",
+          "excerpt": "Compare Upper Düden, Lower Düden, Kurşunlu, and Manavgat waterfalls near Antalya. Boat views, Perge-Aspendos pairings, and stroller access."
+        },
+        {
+          "href": "/destinations/cappadocia-to-antalya-transport",
+          "title": "Cappadocia to Antalya: Direct Flights vs Scenic Drive via Konya",
+          "resourceType": "Travel reference",
+          "excerpt": "Compare direct Kayseri–Antalya flights against driving via Sultanhanı and Konya, including winter Taurus Pass advice and family luggage tips."
+        }
+      ]
+    },
+    {
+      "id": "transport-01",
+      "query": "How do I use an IstanbulCard?",
+      "intent": "Istanbul public transport card",
+      "expectedHrefs": [
+        "/blog/istanbul-public-transport-tourist-guide",
+        "/blog/istanbul-public-transport-guide"
+      ],
+      "terms": [
+        "istanbulkart"
+      ],
+      "unknownTerms": [],
+      "totalResults": 2,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/istanbul-public-transport-guide",
+          "title": "Istanbul Traffic & Public Transit: Ferries, Metro, Marmaray & Trams",
+          "resourceType": "Guide",
+          "excerpt": "Beat Istanbul traffic with ferries, metro, Marmaray, and trams. Verified 2026 Istanbulkart prices, M11/M4 airport rail routes, and peak-hour tips."
+        },
+        {
+          "href": "/blog/istanbul-public-transport-tourist-guide",
+          "title": "Istanbul Public Transport: Is It Advisable for Tourists? Everything You Need to Know",
+          "resourceType": "Guide",
+          "excerpt": "A practical first-time visitor's guide to Istanbulkart, metro, tram, Marmaray, ferries, rush-hour travel, safety and public-transport etiquette."
+        }
+      ]
+    },
+    {
+      "id": "activity-01",
+      "query": "What if my Cappadocia balloon flight is cancelled?",
+      "intent": "Balloon weather cancellation planning",
+      "expectedHrefs": [
+        "/blog/cappadocia-hot-air-balloon-2026",
+        "/blog/cappadocia-hot-air-balloon-guide"
+      ],
+      "terms": [
+        "cappadocia",
+        "balloon",
+        "flight",
+        "cancelled"
+      ],
+      "unknownTerms": [],
+      "totalResults": 3,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/cappadocia-hot-air-balloon-2026",
+          "title": "Cappadocia Hot Air Balloon Guide: Booking, Prices & Cancellation Strategy",
+          "resourceType": "Guide",
+          "excerpt": "Plan a Cappadocia hot air balloon flight in 2026: real basket prices, SHGM weather cancellations, 3-morning strategy, and operator checks."
+        },
+        {
+          "href": "/blog/3-days-in-cappadocia",
+          "title": "3-Day Cappadocia Itinerary: Valleys, Underground Cities & Balloons",
+          "resourceType": "Guide",
+          "excerpt": "Three full days in Cappadocia give you enough time to cover one balloon sunrise, the Göreme Open Air Museum, one underground city, two valley hikes…"
+        },
+        {
+          "href": "/blog/where-to-stay-in-cappadocia",
+          "title": "Where to Stay in Cappadocia: Göreme, Uçhisar, Ürgüp or Ortahisar?",
+          "resourceType": "Guide",
+          "excerpt": "Compare where to stay in Cappadocia: Göreme balloon terraces, Uçhisar & Ürgüp luxury hotels, real cave vs stone-cut rooms, and town distances."
+        }
+      ]
+    },
+    {
+      "id": "ito-01",
+      "query": "How much does ITO charge?",
+      "intent": "ITO service fee",
+      "expectedHrefs": [
+        "/how-we-work"
+      ],
+      "terms": [
+        "ito",
+        "charge"
+      ],
+      "unknownTerms": [],
+      "totalResults": 5,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/how-we-work",
+          "title": "How ITO works and service fees",
+          "resourceType": "Planning service",
+          "excerpt": "See what the ITO service fee covers, what affects it and when the scope and fee are agreed."
+        },
+        {
+          "href": "/blog/plan-trip-with-ito-checklist",
+          "title": "How to Prepare Your First Enquiry With Itinerary of Türkiye (ITO Checklist)",
+          "resourceType": "Guide",
+          "excerpt": "Prepare your Itinerary of Türkiye enquiry: 5 key details to share, sensitive files to leave out, flat planning fee structure, and founder reply times."
+        },
+        {
+          "href": "/blog/ito-vs-booking-platforms",
+          "title": "Independent Local Advisor vs Luxury Concierge vs Online Booking Platforms",
+          "resourceType": "Guide",
+          "excerpt": "Compare an independent flat-fee advisor in Türkiye with luxury concierges and booking apps: local checks, 15–30% markups, and real-time support."
+        },
+        {
+          "href": "/blog/how-ito-coordinates-medical-travel",
+          "title": "Planning Health Travel to Türkiye: Who to Contact at Each Step",
+          "resourceType": "Guide",
+          "excerpt": "Use public registers and speak to the organizations responsible for your care, written costs, and follow-up during a health trip to Türkiye."
+        },
+        {
+          "href": "/blog/rhinoplasty-istanbul-2026",
+          "title": "Rhinoplasty in Istanbul 2026: Timelines, Costs & Surgeon Verification",
+          "resourceType": "Guide",
+          "excerpt": "Independent 2026 guide to rhinoplasty in Istanbul: stay length, cast removal, ENT vs plastic surgeon credentials, realistic costs, and ITO logistics."
+        }
+      ]
+    },
+    {
+      "id": "ito-02",
+      "query": "Does ITO receive clinic commissions?",
+      "intent": "ITO commissions and clinic referral boundary",
+      "expectedHrefs": [
+        "/standard"
+      ],
+      "terms": [
+        "ito",
+        "receive",
+        "clinic",
+        "commission"
+      ],
+      "unknownTerms": [],
+      "totalResults": 2,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/standard",
+          "title": "ITO standards and provider review",
+          "resourceType": "Travel reference",
+          "excerpt": "See who pays ITO for private trip planning and how we handle provider commissions. ITO does not accept clinic referrals."
+        },
+        {
+          "href": "/blog/independent-travel-advisor-turkey",
+          "title": "How Independent Travel Advisory Works in Türkiye (Flat Fee vs Commission)",
+          "resourceType": "Guide",
+          "excerpt": "See how an independent travel advisor in Türkiye works on a flat planning fee vs hidden agency commissions, with written plans and provider checks."
+        }
+      ]
+    },
+    {
+      "id": "ito-03",
+      "query": "What is included in private trip planning?",
+      "intent": "Private planning scope",
+      "expectedHrefs": [
+        "/services/tourism",
+        "/how-we-work"
+      ],
+      "terms": [
+        "included",
+        "private",
+        "trip",
+        "planning"
+      ],
+      "unknownTerms": [],
+      "totalResults": 4,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/services/tourism",
+          "title": "Private journey planning in Türkiye",
+          "resourceType": "Planning service",
+          "excerpt": "See what is included in a personal planning brief for your route, stays, guides and transfers. The scope and ITO service fee are agreed separately."
+        },
+        {
+          "href": "/destinations/kekova-simena-boat-tour",
+          "title": "Kaş to Kekova by Private Boat: Sunken City, Simena & Kaleköy",
+          "resourceType": "Travel reference",
+          "excerpt": "A private wooden boat day trip to Kekova takes you slowly past the protected Lycian Sunken City—where swimming and anchoring are banned—before…"
+        },
+        {
+          "href": "/destinations/adrasan-suluada-guide",
+          "title": "Adrasan & Suluada Boat Trip: Quiet Bay Near Olympos",
+          "resourceType": "Travel reference",
+          "excerpt": "Plan an Adrasan & Suluada boat trip near Olympos. Compare private vs shared boats, calm sea months, and Antalya Airport transfer times."
+        },
+        {
+          "href": "/blog/belek-antalya-golf-trip-season-planning",
+          "title": "Belek Golf Trip Planner: Season, Courses, Stay-and-Play and Airport Transfers",
+          "resourceType": "Guide",
+          "excerpt": "When Belek's golf season runs, how to choose between a stay-and-play resort and a multi-course trip, what official sources say about the airport transfer, and what to confirm before booking."
+        }
+      ]
+    },
+    {
+      "id": "urgent-01",
+      "query": "Emergency phone number in Turkey",
+      "intent": "Emergency contacts",
+      "expectedHrefs": [
+        "/urgent-help"
+      ],
+      "terms": [
+        "emergency",
+        "phone",
+        "number"
+      ],
+      "unknownTerms": [],
+      "totalResults": 4,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/urgent-help",
+          "title": "Urgent help in Türkiye",
+          "resourceType": "Help",
+          "excerpt": "Emergency contacts and official consular help, including what to do about a lost passport."
+        },
+        {
+          "href": "/blog/emergency-hospital-istanbul",
+          "title": "Emergency 112, Private ERs & After-Hours Medical Care in Istanbul",
+          "resourceType": "Guide",
+          "excerpt": "Learn how Türkiye's 112 line works in English, which central Istanbul ERs run 24/7, and what documents speed up urgent intake during medical travel."
+        },
+        {
+          "href": "/blog/surgery-complications-abroad-turkey",
+          "title": "Handling Surgical Complications Abroad: Emergency Protocol & Backup",
+          "resourceType": "Guide",
+          "excerpt": "Every medical traveller heading to Türkiye needs a written complication protocol before boarding: 24/7 surgeon and hospital emergency contacts…"
+        },
+        {
+          "href": "/services/post-op-emergency-hotel-istanbul",
+          "title": "Handling Post-Op Fever, Swelling or Bleeding in Your Istanbul Hotel",
+          "resourceType": "Travel reference",
+          "excerpt": "Know red-flag post-op symptoms in Istanbul, who to call at 02:00 AM, why not to fly with fever, and how ER readmissions work financially."
+        }
+      ]
+    },
+    {
+      "id": "urgent-02",
+      "query": "I lost my passport in Istanbul",
+      "intent": "Consular help for a lost passport",
+      "expectedHrefs": [
+        "/urgent-help"
+      ],
+      "terms": [
+        "lost",
+        "passport",
+        "istanbul"
+      ],
+      "unknownTerms": [],
+      "totalResults": 5,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/urgent-help",
+          "title": "Urgent help in Türkiye",
+          "resourceType": "Help",
+          "excerpt": "Emergency contacts and official consular help, including what to do about a lost passport."
+        },
+        {
+          "href": "/destinations/iznik-travel-guide",
+          "title": "İznik (Nicaea) Guide: Tiles, Byzantine Walls & Lakeside Calm",
+          "resourceType": "Travel reference",
+          "excerpt": "Just under two hours south of Istanbul via the Osmangazi Bridge and one hour from Bursa, İznik (ancient Nicaea) blends Roman-Byzantine city gates…"
+        },
+        {
+          "href": "/blog/corporate-delegation-istanbul",
+          "title": "Corporate Delegation Logistics in Türkiye: Mercedes Sprinter VIP & Scheduling",
+          "resourceType": "Guide",
+          "excerpt": "Reliable corporate delegation logistics in Istanbul require matching 6–14 executives to licensed D2/TÜRSAB Mercedes Sprinter VIP vehicles, clustering…"
+        },
+        {
+          "href": "/blog/medical-devices-flights-turkey",
+          "title": "Travelling With CPAP, Insulin or Mobility Aids to Türkiye",
+          "resourceType": "Guide",
+          "excerpt": "Airline cabin rules, Turkish customs physician letters, Istanbul mobility rentals, and pharmacy refills for medical travelers to Türkiye."
+        },
+        {
+          "href": "/blog/dental-trip-sightseeing-turkey",
+          "title": "Combining a Dental Visit With Sightseeing in Istanbul or Antalya",
+          "resourceType": "Guide",
+          "excerpt": "Plan a 7-day dental visit with relaxed sightseeing in Istanbul or Antalya. Recovery limits, quiet areas, and independent ITO transfer scheduling."
+        }
+      ]
+    },
+    {
+      "id": "health-01",
+      "query": "How do I check a clinic licence in Turkey?",
+      "intent": "Provider-register information",
+      "expectedHrefs": [
+        "/blog/verify-clinic-in-turkey"
+      ],
+      "terms": [
+        "verify",
+        "clinic",
+        "licence"
+      ],
+      "unknownTerms": [],
+      "totalResults": 61,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/verify-clinic-in-turkey",
+          "title": "How to Verify a Clinic or Hospital in Türkiye: Ministry of Health & TÜRSAB Checks",
+          "resourceType": "Guide",
+          "excerpt": "Check a clinic’s legal name in Türkiye’s Ministry of Health list and verify clinician details, claimed accreditation and any intermediary."
+        },
+        {
+          "href": "/services/ushas-clinic-check-turkey",
+          "title": "How to Check a Turkish Clinic on the Official USHAŞ Health Tourism Registry",
+          "resourceType": "Travel reference",
+          "excerpt": "Verify a Turkish clinic's Health Tourism Authorization Certificate on the Ministry of Health and USHAŞ registry before booking treatment abroad."
+        },
+        {
+          "href": "/blog/verify-dentist-turkey",
+          "title": "Verifying a Dentist in Türkiye: TDB Registration & Clinic Licensing",
+          "resourceType": "Guide",
+          "excerpt": "Learn how to verify a dentist in Türkiye via TDB registration, Ministry of Health licensing, specialist credentials, sterilization, and written plans."
+        },
+        {
+          "href": "/services/verify-turkish-doctor-license",
+          "title": "How to Verify a Turkish Doctor's License (TTB) & Specialty Board",
+          "resourceType": "Travel reference",
+          "excerpt": "Verify a Turkish doctor's license via TTB and Ministry of Health records, distinguish GPs from Op. Dr. specialists, and check surgical credentials."
+        },
+        {
+          "href": "/blog/clinic-hygiene-check-turkey",
+          "title": "Clinic Hygiene & Sterilization Audit: What to Look For In Person",
+          "resourceType": "Guide",
+          "excerpt": "Performing an in-person clinic hygiene check in Turkey protects your health before any procedure begins."
+        }
+      ]
+    },
+    {
+      "id": "health-02",
+      "query": "How do I read a written clinic quote?",
+      "intent": "Understand a written quote",
+      "expectedHrefs": [
+        "/services/reading-medical-quote-turkey"
+      ],
+      "terms": [
+        "read",
+        "written",
+        "clinic",
+        "quote"
+      ],
+      "unknownTerms": [],
+      "totalResults": 1,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/services/reading-medical-quote-turkey",
+          "title": "Reading a Turkish Hospital or Clinic Quote: Line-by-Line Cost Breakdown",
+          "resourceType": "Travel reference",
+          "excerpt": "Compare written clinic quotes for a trip to Türkiye. Check inclusions, follow-up, separate travel costs and payment or cancellation terms."
+        }
+      ]
+    },
+    {
+      "id": "health-03",
+      "query": "Who handles medical follow up when I return home?",
+      "intent": "Follow-up responsibilities",
+      "expectedHrefs": [
+        "/blog/medical-aftercare-abroad-turkey"
+      ],
+      "terms": [
+        "handle",
+        "medical",
+        "follow",
+        "up",
+        "return",
+        "home"
+      ],
+      "unknownTerms": [],
+      "totalResults": 2,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/medical-aftercare-abroad-turkey",
+          "title": "Aftercare Once You Fly Home: Coordinating Follow-Up From Abroad",
+          "resourceType": "Guide",
+          "excerpt": "Prepare follow-up after treatment in Türkiye. Confirm clinician contacts, access to discharge records and arrangements for care close to home."
+        },
+        {
+          "href": "/blog/rhinoplasty-turkey-cost-process-recovery-2026",
+          "title": "Considering Rhinoplasty in Türkiye: Questions About Cost and Travel",
+          "resourceType": "Guide",
+          "excerpt": "Ask the treating surgeon about the proposed care and follow-up. Request written costs and confirm how they may change before booking flights."
+        }
+      ]
+    },
+    {
+      "id": "health-04",
+      "query": "Health travel information only",
+      "intent": "ITO health information scope",
+      "expectedHrefs": [
+        "/services/medical-tourism"
+      ],
+      "expectedResourceType": "Travel reference",
+      "terms": [
+        "health",
+        "travel",
+        "information",
+        "only"
+      ],
+      "unknownTerms": [],
+      "totalResults": 4,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/services/medical-tourism",
+          "title": "Health travel guides for Türkiye",
+          "resourceType": "Travel reference",
+          "excerpt": "General information only: checking public provider registers, reading quotes and preparing follow-up questions for your own clinical team."
+        },
+        {
+          "href": "/blog/independent-medical-travel-advisor-turkey",
+          "title": "Independent Medical Travel Advisor vs Commission Agency: Why It Matters",
+          "resourceType": "Guide",
+          "excerpt": "Practical health travel information for visitors to Türkiye."
+        },
+        {
+          "href": "/blog/doctor-led-hair-transplant-istanbul",
+          "title": "Doctor-Led vs Technician-Run Hair Clinics in Istanbul: How to Tell",
+          "resourceType": "Guide",
+          "excerpt": "Practical health travel information for visitors to Türkiye."
+        },
+        {
+          "href": "/blog/dental-warranty-turkey",
+          "title": "Dental Warranties in Türkiye: What Is Actually Covered If Something Breaks?",
+          "resourceType": "Guide",
+          "excerpt": "Practical health travel information for visitors to Türkiye."
+        }
+      ]
+    },
+    {
+      "id": "health-05",
+      "query": "Do I need separate medical travel insurance?",
+      "intent": "Insurance questions to confirm with an insurer",
+      "expectedHrefs": [
+        "/blog/medical-travel-insurance-turkey",
+        "/blog/medical-tourism-insurance-complications-coverage",
+        "/services/medical-complication-insurance-turkey"
+      ],
+      "terms": [
+        "separate",
+        "medical",
+        "travel",
+        "insurance"
+      ],
+      "unknownTerms": [],
+      "totalResults": 1,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/medical-travel-insurance-turkey",
+          "title": "Medical Travel Insurance for Türkiye: What Standard Travel Insurance Excludes",
+          "resourceType": "Guide",
+          "excerpt": "Standard holiday policies exclude elective surgery complications. Learn what specialist medical travel insurance for Türkiye covers before you fly."
+        }
+      ]
+    },
+    {
+      "id": "practical-01",
+      "query": "Can I use an eSIM in Turkey?",
+      "intent": "Visitor mobile-data options",
+      "expectedHrefs": [
+        "/blog/turkiye-mobile-data-sim-esim-visitors"
+      ],
+      "terms": [
+        "esim"
+      ],
+      "unknownTerms": [],
+      "totalResults": 2,
+      "matchedRank": 2,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/esim-vs-tourist-sim-turkey",
+          "title": "eSIM vs Tourist Physical SIM vs Roaming in Türkiye 2026 Comparison",
+          "resourceType": "Guide",
+          "excerpt": "Compare eSIMs, Turkcell/Vodafone/Türk Telekom tourist SIMs, and roaming in Türkiye in 2026: BTK blocks, local numbers, and the 120-day IMEI rule."
+        },
+        {
+          "href": "/blog/turkiye-mobile-data-sim-esim-visitors",
+          "title": "Mobile Data in Türkiye for Visitors: Roaming, Tourist SIM or eSIM, and the 120-Day Phone Rule",
+          "resourceType": "Guide",
+          "excerpt": "EU roam-like-at-home does not cover Türkiye, tourist data packs from the three operators start at a few hundred lira, and phones brought from abroad work for 120 days before they need registering. Here is how to choose for a short trip, a long stay or a second visit."
+        }
+      ]
+    },
+    {
+      "id": "practical-02",
+      "query": "How do I pay by card or cash in Turkey?",
+      "intent": "Cards and cash",
+      "expectedHrefs": [
+        "/blog/currency-money-in-turkey-2026"
+      ],
+      "terms": [
+        "pay",
+        "card",
+        "cash"
+      ],
+      "unknownTerms": [],
+      "totalResults": 7,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/currency-money-in-turkey-2026",
+          "title": "Money in Türkiye 2026: Cards, Cash, ATMs & Avoiding Exchange Traps",
+          "resourceType": "Guide",
+          "excerpt": "Pay smart in Türkiye in 2026: when to use Turkish Lira vs Euro, lowest-fee state bank ATMs, declining DCC conversion traps, and daily cash tips."
+        },
+        {
+          "href": "/blog/paying-for-medical-treatment-turkey",
+          "title": "Paying for Medical Treatment in Türkiye: Bank Transfer, Card & Cash Limits",
+          "resourceType": "Guide",
+          "excerpt": "2026 guide to paying for medical treatment in Türkiye: customs cash limits, foreign card fees, SWIFT bank transfers, and official e-Arşiv invoices."
+        },
+        {
+          "href": "/blog/istanbul-farmers-markets",
+          "title": "Istanbul Farmers Markets: Feriköy Organic, Kadıköy Tuesday & Beşiktaş",
+          "resourceType": "Guide",
+          "excerpt": "Istanbul farmers markets: Feriköy Organic Saturday, Kadıköy Tuesday, Beşiktaş Saturday, seasonal produce, gözleme, Sunday antiques, and cash tips."
+        },
+        {
+          "href": "/blog/trains-in-turkey-guide",
+          "title": "Trains in Türkiye: YHT High-Speed Rail & Scenic Routes",
+          "resourceType": "Guide",
+          "excerpt": "2026 TCDD YHT high-speed train routes, online foreign-card booking on e-Bilet, Istanbul–Ankara train vs flight math, and updated luggage limits."
+        },
+        {
+          "href": "/blog/corporate-bank-account-turkey",
+          "title": "Opening a Corporate Bank Account in Türkiye: Compliance & KYC 2026",
+          "resourceType": "Guide",
+          "excerpt": "Open a corporate bank account in Türkiye in 2026. Learn KYC and UBO document rules, shareholder interviews, multi-currency accounts, and timelines."
+        }
+      ]
+    },
+    {
+      "id": "transport-02",
+      "query": "What happens when Istanbul ferries are cancelled?",
+      "intent": "Ferry cancellation alternatives",
+      "expectedHrefs": [
+        "/blog/istanbul-ferry-cancellations-bad-weather"
+      ],
+      "terms": [
+        "istanbul",
+        "ferry",
+        "cancelled"
+      ],
+      "unknownTerms": [],
+      "totalResults": 4,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/istanbul-ferry-cancellations-bad-weather",
+          "title": "Istanbul Ferries Cancelled by Wind or Fog? How to Check and Plan B",
+          "resourceType": "Guide",
+          "excerpt": "When lodos or fog stops Şehir Hatları, İDO or BUDO, here is how to read the weather warning, confirm cancellations with the operator, and get across the Bosphorus or to the islands, Yalova and Bursa another way."
+        },
+        {
+          "href": "/blog/no-fly-turkey-itinerary",
+          "title": "Slow Rail & Ferry Itinerary Across Western Türkiye (No Domestic Flights)",
+          "resourceType": "Guide",
+          "excerpt": "Connect Istanbul, Bursa, Eskişehir, Konya, and İzmir without flights using Marmara ferries, YHT high-speed trains, and private station transfers."
+        },
+        {
+          "href": "/blog/turkiye-thermal-towns-winter-break",
+          "title": "Türkiye's Thermal Towns in Winter: Bursa, Yalova, Afyon or Pamukkale?",
+          "resourceType": "Guide",
+          "excerpt": "How to choose a Turkish hot-spring town for a winter break: Bursa (Çekirge), Yalova (Termal), Afyonkarahisar or Pamukkale and Karahayıt, with access from Istanbul, Ankara and Antalya, a typical thermal day and etiquette tips."
+        },
+        {
+          "href": "/blog/proposal-planning-cappadocia-istanbul",
+          "title": "Bespoke Anniversary, Proposal & Intimate Celebration Planning in Türkiye",
+          "resourceType": "Guide",
+          "excerpt": "Effective proposal planning in Cappadocia and Istanbul starts by securing genuinely private terraces, historic Bosphorus yachts, or secluded Bodrum…"
+        }
+      ]
+    },
+    {
+      "id": "practical-03",
+      "query": "Istanbul luggage storage before check in",
+      "intent": "Luggage before accommodation check-in",
+      "expectedHrefs": [
+        "/blog/luggage-storage-istanbul"
+      ],
+      "terms": [
+        "istanbul",
+        "luggage",
+        "storage",
+        "verify"
+      ],
+      "unknownTerms": [],
+      "totalResults": 3,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/luggage-storage-istanbul",
+          "title": "Luggage Storage, Domestic Shipping & Courier Options Across Türkiye",
+          "resourceType": "Guide",
+          "excerpt": "Store suitcases safely at IST, SAW, and central Istanbul, ship carpets or ceramics abroad, use hotel holds, and check domestic flight limits."
+        },
+        {
+          "href": "/blog/istanbul-layover-itinerary",
+          "title": "Istanbul Layover Guide: 6, 12 or 24 Hours Between Flights",
+          "resourceType": "Guide",
+          "excerpt": "Plan an Istanbul layover itinerary in 2026: minimum hours to leave IST, visa rules, 6 vs 12 hour routes, M11 metro, and luggage storage."
+        },
+        {
+          "href": "/destinations/touristanbul-vs-private-tour",
+          "title": "Touristanbul vs Private Layover Tour From IST Airport: Honest Comparison",
+          "resourceType": "Travel reference",
+          "excerpt": "Compare Turkish Airlines' free Touristanbul schedules, late-flight risks, IST baggage storage fees, and private layover tours from Istanbul Airport."
+        }
+      ]
+    },
+    {
+      "id": "practical-04",
+      "query": "Turkey travel food allergies",
+      "intent": "Food allergy preparation",
+      "expectedHrefs": [
+        "/blog/food-allergy-turkey-guide"
+      ],
+      "terms": [
+        "travel",
+        "food",
+        "allergy"
+      ],
+      "unknownTerms": [],
+      "totalResults": 3,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/food-allergy-turkey-guide",
+          "title": "Food Allergies in Türkiye: Nut, Dairy, Shellfish & Celiac Turkish Cards",
+          "resourceType": "Guide",
+          "excerpt": "Food allergy Turkey guide: hidden nuts, sesame, dairy, Turkish waiter cards, cross-contamination realities, and naturally gluten-free Turkish foods."
+        },
+        {
+          "href": "/blog/turkish-street-food-guide",
+          "title": "Turkish Street Food Safety & Tasting Map: Istanbul, İzmir & Gaziantep",
+          "resourceType": "Guide",
+          "excerpt": "A practical turkish street food guide balances flavor with smart vendor selection across Istanbul, İzmir, and UNESCO-listed Gaziantep."
+        },
+        {
+          "href": "/blog/vegetarian-vegan-food-turkey",
+          "title": "Vegetarian, Vegan, Gluten-Free & Halal Dining in Türkiye",
+          "resourceType": "Guide",
+          "excerpt": "Guide to vegetarian, vegan, gluten-free, celiac, and halal dining in Türkiye: plant-based olive-oil dishes, cross-contact tips, and Turkish phrases."
+        }
+      ]
+    },
+    {
+      "id": "route-03",
+      "query": "Travel around Turkey without domestic flights",
+      "intent": "Avoid domestic flights",
+      "expectedHrefs": [
+        "/blog/no-fly-turkey-itinerary"
+      ],
+      "terms": [
+        "travel",
+        "around",
+        "domestic",
+        "flight"
+      ],
+      "unknownTerms": [],
+      "totalResults": 9,
+      "matchedRank": 1,
+      "top3": true,
+      "top5": true,
+      "linkedSourcePass": true,
+      "resourceTypePass": true,
+      "results": [
+        {
+          "href": "/blog/no-fly-turkey-itinerary",
+          "title": "Slow Rail & Ferry Itinerary Across Western Türkiye (No Domestic Flights)",
+          "resourceType": "Guide",
+          "excerpt": "Connect Istanbul, Bursa, Eskişehir, Konya, and İzmir without flights using Marmara ferries, YHT high-speed trains, and private station transfers."
+        },
+        {
+          "href": "/blog/getting-around-turkey",
+          "title": "Private Driver vs Self-Driving vs Domestic Flights in Türkiye",
+          "resourceType": "Guide",
+          "excerpt": "Getting around Türkiye in 2026: when domestic flights beat driving, Aegean & Lycian road safety, Mercedes Vito driver rates, and hybrid routes."
+        },
+        {
+          "href": "/services/ramazan-bayrami-travel-turkey",
+          "title": "Ramazan Bayramı (Eid al-Fitr) Travel in Türkiye: Domestic Surge Guide",
+          "resourceType": "Travel reference",
+          "excerpt": "Navigate Ramazan Bayrami travel in Turkey with 2026 dates, flight and highway surges, Istanbul museum and bazaar hours, clinic schedules, and sweets."
+        },
+        {
+          "href": "/services/kurban-bayrami-travel-turkey",
+          "title": "Kurban Bayramı (Eid al-Adha) Travel in Türkiye: Logistics & Closures",
+          "resourceType": "Travel reference",
+          "excerpt": "Kurban Bayramı travel in Turkey brings the country's largest domestic holiday migration. In 2026, the four-day festival runs May 27–30 following the…"
+        },
+        {
+          "href": "/destinations/istanbul-to-bodrum-transport",
+          "title": "Istanbul to Bodrum: Best Flights, Ferry Options & Transfer Timing",
+          "resourceType": "Travel reference",
+          "excerpt": "Plan Istanbul to Bodrum travel with IST/SAW flights, BJV transfer times to Yalıkavak and Türkbükü, O-5 drive timing, and summer booking advice."
+        }
+      ]
+    }
+  ]
+}

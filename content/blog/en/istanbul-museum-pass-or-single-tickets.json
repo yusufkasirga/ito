@@ -104,5 +104,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Live primary product and DÖSİM tariff pages read on 2026-10-24. No fixed price, coverage list, queue-skipping guarantee or assumed discount. Closest itinerary, Hagia Sophia and tourism article bodies reviewed; this is an admission-decision framework rather than a destination list. Draft pending independent review. The live product’s included-museum section was not extracted; no coverage for specific monuments is asserted."
-  }
+  },
+  "quickAnswer": "Buy a museum pass only when the current single-ticket total for your confirmed included visits exceeds the pass price and those visits fit its validity period. Exclude uncertain coverage, closed sites and attractions you would not otherwise visit from the calculation. Check section and night-session exclusions separately; similarly named admission products do not necessarily cover the same places.",
+  "updatedISO": "2026-11-30"
 }

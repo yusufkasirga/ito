@@ -139,6 +139,26 @@
 .admin-detail-form .admin-primary svg { width: 14px; height: 14px; }
 .admin-detail-form .admin-error, .admin-detail-form .admin-success { margin-top: 14px; }
 .admin-notice { margin-bottom: 20px !important; padding: 12px; border-radius: 7px; background: #fbf3df; color: #856224; font-size: 10px; }
+.admin-notification, .admin-removal { padding: 16px; border: 1px solid #dce4da; border-radius: 8px; margin: 20px 0; }
+.admin-notification p, .admin-removal p { color: #415a4d; font-size: 12px; line-height: 1.7; margin: 0 0 10px; }
+.admin-removal { margin-top: 28px; border-color: #cda6a0; }
+.admin-removal h3 { color: #813b32; font-size: 15px; margin: 0 0 10px; }
+.admin-removal-confirm { display: grid; gap: 10px; }
+.admin-removal-confirm label { color: #415a4d; font-size: 13px; }
+.admin-removal-confirm input { max-width: 150px; padding: 10px; border: 1px solid #9d675d; border-radius: 6px; font-size: 16px; }
+.admin-removal-confirm > div { display: flex; flex-wrap: wrap; gap: 10px; }
+.admin-danger { background: #813b32; color: #fff; border: 0; border-radius: 6px; padding: 12px 16px; min-height: 44px; font: inherit; font-size: 12px; cursor: pointer; }
+.admin-danger:disabled { opacity: .55; cursor: not-allowed; }
+.admin-feedback-summary { margin-top: 28px; padding: 20px; border: 1px solid #dce4da; border-radius: 12px; background: #fff; color: #415a4d; }
+.admin-feedback-summary > div:first-child { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 15px; align-items: center; }
+.admin-feedback-summary h2 { font-size: 20px; }
+.admin-feedback-summary p { font-size: 13px; line-height: 1.7; margin: 15px 0; }
+.admin-feedback-table { margin-top: 18px; max-width: 100%; overflow-x: auto; }
+.admin-feedback-table table { border-collapse: collapse; min-width: 600px; width: 100%; font-size: 12px; }
+.admin-feedback-table caption { text-align: left; padding-bottom: 12px; font-size: 12px; }
+.admin-feedback-table :is(th, td) { text-align: left; vertical-align: top; padding: 10px; border-bottom: 1px solid #dce4da; }
+.admin-feedback-table a { text-decoration: underline; overflow-wrap: anywhere; }
+.admin-feedback-table small { display: block; margin-top: 5px; font-weight: 400; }
 .admin-empty { display: grid; justify-items: center; gap: 13px; padding: 66px 28px 72px; text-align: center; }
 .admin-empty-icon { display: grid; place-items: center; width: 60px; height: 60px; margin-bottom: 9px; border: 1px solid #e0e9dc; border-radius: 16px; background: #f4f7ee; color: #6f8d72; }
 .admin-empty-icon svg { width: 25px; height: 25px; }
