@@ -83,6 +83,25 @@ test('two concurrent creates save one immutable record', async () => {
   assert.equal(mock.files.size, 1);
 });
 
+test('trip context survives notification, a replay and authorised inbox updates', async () => {
+  const mock = fakeBlob();
+  const trip = { groupSize: '3–5', destination: 'mediterranean', support: 'route', tripStyles: 'coast,family', tripSample: 'kas-3-days', tripNote: 'Leave mornings flexible.\nOne base.' };
+  const payload = { ...valid, country: '', timeline: '2–4 weeks', ...trip };
+  await gateway('create', payload, mock.options);
+  await gateway('notify', { id, status: 'sent' }, mock.options);
+  assert.deepEqual(await gateway('create', payload, mock.options), { id, inserted: false, notification_status: 'sent' });
+  const { lead: updated } = await gateway('update', { id, status: 'contacted', notes: 'Request handled' }, mock.options);
+  const { leads: [listed] } = await gateway('list', {}, mock.options);
+  for (const [key, value] of Object.entries(trip)) {
+    assert.equal(updated[key], value);
+    assert.equal(listed[key], value);
+  }
+  assert.equal(listed.notification_status, 'sent');
+  assert.equal(listed.status, 'contacted');
+  assert.equal(Object.hasOwn(listed, 'request_hash'), false);
+  assert.equal(Object.hasOwn(listed, 'requestId'), false);
+});
+
 test('existing enquiries remain visible and editable after their public interest is retired', async () => {
   for (const interest of ['Medical Tourism', 'Investment / Real Estate', 'Business']) {
     const mock = fakeBlob();

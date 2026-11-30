@@ -2,12 +2,14 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
-import home from '@/app/Home.module.css';
 import styles from './HomeItineraryPreview.module.css';
 
 export type ItineraryDay = {
   area: string;
   plan: string;
+  pace: string;
+  reason: string;
+  adaptation: string;
   transport: string;
   mapLabel: string;
   image: string;
@@ -65,7 +67,25 @@ export default function HomeItineraryPreview({ days }: { days: readonly [Itinera
   return (
     <div className={styles.story}>
       <div className={styles.preview}>
-        <div className={styles.map} aria-hidden="true">
+        <figure className={styles.photo} id="sample-route-photo">
+          <Image
+            key={day.image}
+            src={day.image}
+            alt={day.alt}
+            fill
+            sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1080px) calc(100vw - 56px), (max-width: 1440px) 56vw, 800px"
+          />
+          <figcaption className={styles.caption}>
+            <div>
+              <strong>{day.area}</strong>
+              <span>{day.pace}</span>
+            </div>
+            {day.credit && (
+              <small><a href={day.credit.source}>{day.credit.name}</a> · <a href={day.credit.license}>CC BY-SA 4.0</a> · Resized</small>
+            )}
+          </figcaption>
+        </figure>
+        <div className={styles.map} aria-hidden="true" data-day={active + 1}>
           <span className={styles.northBank} />
           <span className={styles.oldCity} />
           <span className={styles.asianSide} />
@@ -94,32 +114,27 @@ export default function HomeItineraryPreview({ days }: { days: readonly [Itinera
             </button>
           ))}
         </div>
-        <figure className={styles.photo} id="sample-route-photo">
-          <Image
-            key={day.image}
-            src={day.image}
-            alt={day.alt}
-            fill
-            sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1080px) 60vw, 38vw"
-          />
-          <figcaption className={styles.caption}>
-            <div aria-live="polite">
-              <strong>{day.area}</strong>
-              <span>{day.transport}</span>
-            </div>
-            {day.credit && (
-              <small><a href={day.credit.source}>{day.credit.name}</a> · <a href={day.credit.license}>CC BY-SA 4.0</a> · Resized</small>
-            )}
-          </figcaption>
-        </figure>
       </div>
-      <ol className={`${home.sampleDays} ${styles.steps}`} ref={stepsRef} role="list">
+      <ol className={styles.steps} ref={stepsRef} role="list">
         {days.map((stop, index) => (
           <li key={stop.area} data-route-day={index + 1} data-active={index === active}>
-            <span className={home.sampleDay}>Day {index + 1}</span>
-            <strong>{stop.area}</strong>
-            <p>{stop.plan}</p>
-            <span className={home.sampleTransport}>{stop.transport}</span>
+            <header className={styles.stepHeader}>
+              <span>Day {index + 1}</span>
+              <span>{stop.pace}</span>
+            </header>
+            <h4>{stop.area}</h4>
+            <p className={styles.plan}>{stop.plan}</p>
+            <p className={styles.transport}>{stop.transport}</p>
+            <dl className={styles.notes}>
+              <div>
+                <dt>Why it works</dt>
+                <dd>{stop.reason}</dd>
+              </div>
+              <div>
+                <dt>Ways to adapt</dt>
+                <dd>{stop.adaptation}</dd>
+              </div>
+            </dl>
           </li>
         ))}
       </ol>

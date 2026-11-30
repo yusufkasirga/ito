@@ -29,10 +29,9 @@ export async function POST(request: Request) {
     const body = await readJson(request);
     if (typeof body.website === 'string' && body.website.trim()) return privateJson({ success: true });
     const data = normalizeLead(body);
-    const errors = Object.assign({}, ...[1, 2, 3].map(step => validateLeadStep(data, step)));
+    const errors = Object.assign({}, ...[1, 2, 3].map(step => validateLeadStep(body, step)));
     if (Object.keys(errors).length || !validId(body.requestId)
       || !['Tourism', 'Other'].includes(data.interest)
-      || !['Within 2 weeks', '1–2 months', '3–6 months', 'Exploratory only'].includes(data.timeline)
       || !['en', 'de', 'ru'].includes(String(body.locale))
       || typeof body.page !== 'string' || !body.page.startsWith('/') || body.page.startsWith('//') || body.page.length > 512) return privateJson({ error: 'invalid-input' }, 400);
     if (!(await allowedRequest(request, 'form'))) return privateJson({ error: 'try-later' }, 429);

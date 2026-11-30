@@ -1,0 +1,66 @@
+.navigation {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: clamp(13px, 2.5vw, 34px);
+  margin-bottom: clamp(14px, 2.35vw, 32px);
+  border-block: 1px solid var(--home-rule, #ccd5dc);
+  background: var(--ito-paper);
+}
+
+.navigation a {
+  display: grid;
+  place-items: center;
+  min-height: 46px;
+  padding-inline: 13px;
+  border-bottom: 2px solid transparent;
+  color: var(--ito-muted);
+  font-size: .91rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.navigation a:hover, .navigation a[aria-current='location'] {
+  border-color: var(--ito-link);
+  color: var(--ito-ink);
+}
+
+.navigation a[aria-current='location'] {
+  background: rgb(143 227 212 / 22%);
+}
+
+.rail .navigation a:focus-visible { outline-offset: -3px; }
+
+.rail article:focus-visible {
+  outline: 2px solid var(--ito-link);
+  outline-offset: 4px;
+}
+
+@media (max-width: 720px) {
+  .navigation { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+}
+
+@media (max-width: 720px) and (min-height: 500px) {
+  .navigation { position: sticky; top: 78px; }
+  .rail article { scroll-margin-top: 35px; }
+}
+
+@media (max-width: 420px) and (min-height: 500px) {
+  .navigation { top: 72px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (animation-range: entry 0% entry 85%) {
+    .rail article > a { view-timeline-name: --experience-photo; }
+    .rail article > a img {
+      animation: photoEntry auto ease-out both;
+      animation-timeline: --experience-photo;
+      animation-range: entry 0% entry 85%;
+    }
+  }
+}
+
+@keyframes photoEntry {
+  from { scale: 1.08; }
+  to { scale: 1; }
+}

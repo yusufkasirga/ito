@@ -202,7 +202,15 @@ function navigationGroups(locale: Locale): NavigationGroup[] {
   ];
 }
 
-export default function SiteHeader({ locale = 'en', overlay = false, showDesktopContact = true }: { locale?: Locale; overlay?: boolean; showDesktopContact?: boolean }) {
+export default function SiteHeader({
+  locale = 'en',
+  overlay = false,
+  planningLink,
+}: {
+  locale?: Locale;
+  overlay?: boolean;
+  planningLink?: { href: string; label: string };
+}) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileGroup, setMobileGroup] = useState<GroupId | null>(null);
@@ -217,6 +225,7 @@ export default function SiteHeader({ locale = 'en', overlay = false, showDesktop
   const languageRef = useRef<HTMLDetailsElement>(null);
   const id = useId();
   const t = copy[locale];
+  const contact = planningLink ?? { href: '/contact', label: t.contact };
   const home = locale === 'en' ? '/' : `/${locale}`;
   const whatsapp = whatsAppUrl();
   const groups = navigationGroups(locale);
@@ -311,7 +320,7 @@ export default function SiteHeader({ locale = 'en', overlay = false, showDesktop
       }}
     >
       <div className={styles.bar}>
-        <Link className={styles.brand} href={home} aria-label="Itinerary of Türkiye" onClick={closeNavigation}>
+        <Link className={styles.brand} href={home} aria-label="ITO. Itinerary of Türkiye" onClick={closeNavigation}>
           <span className={styles.brandMark} aria-hidden="true">ito.</span>
           <span className={styles.brandDescriptor} aria-hidden="true">Itinerary of<br />Türkiye</span>
         </Link>
@@ -355,7 +364,7 @@ export default function SiteHeader({ locale = 'en', overlay = false, showDesktop
         </nav>
         <div className={styles.actions}>
           <Link className={styles.desktopHelp} href="/urgent-help" prefetch={false} onClick={closeNavigation}>{t.help}{englishLabel('/urgent-help')}</Link>
-          {showDesktopContact && <Link className={styles.contact} href="/contact" onClick={closeNavigation}>{t.contact}{englishLabel('/contact')}</Link>}
+          <Link className={styles.contact} href={contact.href} onClick={closeNavigation}>{contact.label}{englishLabel(contact.href)}</Link>
           <details className={styles.language} ref={languageRef} onToggle={(event) => {
             if (event.currentTarget.open) setOpenGroup(null);
           }} onKeyDown={(event) => {
@@ -365,7 +374,11 @@ export default function SiteHeader({ locale = 'en', overlay = false, showDesktop
               event.currentTarget.querySelector('summary')?.focus();
             }
           }}>
-            <summary aria-label={`${t.language}: ${languages.find((language) => language.locale === locale)?.label}`}><Icon name="globe" size={17} />{locale.toUpperCase()}</summary>
+            <summary>
+              <Icon name="globe" size={17} />
+              {locale.toUpperCase()}
+              <span className={styles.visuallyHidden}>{t.language}: {languages.find((language) => language.locale === locale)?.label}</span>
+            </summary>
             <div className={styles.languageOptions}>
               {languages.map((language) => <Link key={language.locale} href={languageHref(pathname, language.locale)} lang={language.locale} hrefLang={language.locale} aria-current={locale === language.locale ? 'true' : undefined} onClick={closeNavigation}>{language.label}</Link>)}
             </div>
@@ -402,7 +415,12 @@ export default function SiteHeader({ locale = 'en', overlay = false, showDesktop
             </div>
           ))}
         </nav>
-        <Link className={styles.mobileContact} href="/contact" onClick={closeNavigation}>{t.contact}{englishLabel('/contact')}</Link>
+        <Link className={styles.mobileContact} href={contact.href} onNavigate={() => {
+          if (pathname === '/' && planningLink?.href.startsWith('/#')) {
+            focusAfterClose.current = document.getElementById(planningLink.href.slice(2));
+          }
+          closeNavigation();
+        }}>{contact.label}{englishLabel(contact.href)}</Link>
         <div className={styles.mobileLanguages} aria-label={t.language}>
           {languages.map((language) => <Link key={language.locale} href={languageHref(pathname, language.locale)} lang={language.locale} hrefLang={language.locale} aria-current={locale === language.locale ? 'true' : undefined} onClick={closeNavigation}>{language.label}</Link>)}
         </div>

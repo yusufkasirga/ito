@@ -130,6 +130,7 @@
 .admin-fields > div { display: grid; grid-template-columns: 128px minmax(0,1fr); gap: 12px; }
 .admin-fields dt { color: #718477; font-size: 12px; }
 .admin-fields dd { margin: 0; color: #415a4d; font-size: 12px; overflow-wrap: anywhere; }
+.admin-fields .admin-question { white-space: pre-wrap; }
 .admin-detail-form label { margin-top: 19px; color: #446051; font-size: 12px; }
 .admin-detail-form label span { display: block; margin-top: 3px; color: #98a59c; font-size: 9px; font-weight: 400; }
 .admin-detail-form select, .admin-detail-form textarea { border-color: #dce4da; background: #fdfefb; font-size: 13px; }
