@@ -19,6 +19,10 @@
   "medical": false,
   "body": [
     {
+      "type": "p",
+      "text": "For public transport in Istanbul, see our [step-free metro guide](/blog/istanbul-metro-step-free-access) for the official station map and equipment status."
+    },
+    {
       "type": "h2",
       "text": "Which major sights in Istanbul, Ephesus and Cappadocia are wheelchair- or mobility-friendly?"
     },

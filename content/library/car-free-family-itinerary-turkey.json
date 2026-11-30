@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-lib-594",
+  "no": 594,
+  "slug": "car-free-family-itinerary-turkey",
+  "plannedPath": "/blog/car-free-family-itinerary-turkey",
+  "status": "published",
+  "title": "A Car-Free Türkiye Itinerary for Families",
+  "seoTitle": "Car-Free Family Itinerary for Türkiye | ITO",
+  "metaDescription": "Plan Türkiye with kids and no rental car. Use Istanbul's trams and ferries for four days and consider an optional Eskişehir extension by train.",
+  "quickAnswer": "For a first car-free family trip to Türkiye, spend four days in Istanbul based near the T1 tram in Sirkeci or Sultanahmet. Group old-city walks together, cross to Kadıköy by public ferry and leave a flexible day. With two more nights, consider Eskişehir by high-speed train and plan your local bus legs before booking.",
+  "category": "Destinations & itineraries",
+  "focusKeyword": "car-free Türkiye family itinerary",
+  "cover": "/images/dest/istanbul.jpg",
+  "images": [],
+  "dateISO": "2026-11-30",
+  "readTime": "4 min read",
+  "medical": false,
+  "body": [
+    {
+      "type": "h2",
+      "text": "Four family days in Istanbul without renting a car"
+    },
+    {
+      "type": "p",
+      "text": "Choose one hotel near a T1 stop in Sirkeci or Sultanahmet. Before booking, check the distance and slope from the stop to the hotel with luggage or a pushchair. Plan one main outing per day and keep space for meals, rests and a late start."
+    },
+    {
+      "type": "table",
+      "head": ["Day", "Plan", "Getting there"],
+      "rows": [
+        ["1. Old city", "Choose one major sight near Sultanahmet and leave the afternoon open.", "Walk from the hotel or use the T1 tram to Sultanahmet."],
+        ["2. Sirkeci and the waterfront", "Spend time around Gülhane or Sirkeci and head towards the waterfront when it suits your group.", "The T1 serves Gülhane, Sirkeci and Eminönü. Use it to shorten the walk."],
+        ["3. Kadıköy", "Make the ferry part of the outing and explore around the market before deciding whether to go farther.", "Check the Şehir Hatları departure and return at Eminönü or Karaköy. Confirm your chosen sailing calls at your pier."],
+        ["4. Flexible day", "Visit another neighbourhood along the tram or catch up on anything you skipped.", "Stay on your side of the water if ferries are disrupted or the family needs a slower day."]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Use the [T1 station list](https://www.metro.istanbul/en/Hatlarimiz/HatDetay?hat=T1) and the [Şehir Hatları Kadıköy ferry timetable](https://sehirhatlari.istanbul/en/timetables/domestic-trips/inner-istanbul-ferry-lines/kadikoy-karakoy-eminonu-163/) for your dates. For a rainy or windy day, see the [Istanbul ferry disruption guide](/blog/istanbul-ferry-cancellations-bad-weather)."
+    },
+    {
+      "type": "h2",
+      "text": "Add Eskişehir if you have two more nights"
+    },
+    {
+      "type": "p",
+      "text": "Check [TCDD Taşımacılık's Istanbul–Eskişehir timetable](https://www.tcddtasimacilik.gov.tr/seferler/eskisehir-istanbul-eskisehir-yuksek-hizli-tren) for a direct high-speed train (YHT) and confirm your exact departure station in the [official booking system](https://ebilet.tcddtasimacilik.gov.tr/). Keep the transfer day light. Check the time from your hotel to the Istanbul station and leave space for the return trip if your onward travel is from Istanbul."
+    },
+    {
+      "type": "p",
+      "text": "Choose a central hotel and spend the full day either in Odunpazarı or at Sazova Park. The [municipality's visitor bus route](https://www.eskisehir.bel.tr/ulasim-hizmetleri-otobus-saatleri-dvm.php?menu_id=57&otobus_hat_id=156) lists the railway station, Odunpazarı and Sazova. Confirm it runs on your date and check the last return before relying on it. If the local connection does not suit your family, keep the day in the central area or spend the extra nights in Istanbul."
+    },
+    {
+      "type": "h2",
+      "text": "What to check before booking"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Check both airport-to-hotel legs independently. Confirm the airport code and the final connection to your hotel before choosing arrival times.",
+        "Keep a daytime alternative to a late arrival or a cancelled ferry. For any equipment-dependent route, use our [step-free Istanbul Metro guide](/blog/istanbul-metro-step-free-access).",
+        "Check the venue's opening days and the terms for children directly rather than building the day around an assumed ticket price or minimum age."
+      ]
+    }
+  ],
+  "faq": [
+    { "q": "Can we spend the whole family trip in Istanbul without a car?", "a": "Yes. A single base near a T1 stop and a mix of walking, trams and ferries give you a complete short break with fewer hotel changes." },
+    { "q": "Which Istanbul base is most practical for this route?", "a": "Look first at Sirkeci or Sultanahmet. Check the actual hotel entrance and the walking route to the tram if you travel with a pushchair or luggage." },
+    { "q": "Is a car needed for Istanbul to Eskişehir?", "a": "The high-speed train links the cities. Check the departure station, tickets and local connection from Eskişehir railway station before booking stays." },
+    { "q": "Do we need to put the ferry and two museums on the same day?", "a": "Leave the ferry day light. A crossing and a nearby walk or meal can be a full outing for younger children." },
+    { "q": "Can we follow this route step-free?", "a": "Check each hotel entrance, platform, transfer and ferry ramp independently. The itinerary describes transport options and gives you a starting point for those checks." },
+    { "q": "What should we do if there's less time?", "a": "Keep Istanbul as your only base. Use the old city, the waterfront and the Kadıköy outing as three flexible blocks." }
+  ],
+  "sources": [
+    { "title": "T1 tram route and stations", "url": "https://www.metro.istanbul/en/Hatlarimiz/HatDetay?hat=T1", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
+    { "title": "Kadıköy, Karaköy and Eminönü ferry timetable", "url": "https://sehirhatlari.istanbul/en/timetables/domestic-trips/inner-istanbul-ferry-lines/kadikoy-karakoy-eminonu-163/", "publisher": "Şehir Hatları", "accessedISO": "2026-11-30" },
+    { "title": "Eskişehir–Istanbul high-speed train timetable", "url": "https://www.tcddtasimacilik.gov.tr/seferler/eskisehir-istanbul-eskisehir-yuksek-hizli-tren", "publisher": "TCDD Taşımacılık", "accessedISO": "2026-11-30" },
+    { "title": "Official train ticket search", "url": "https://ebilet.tcddtasimacilik.gov.tr/", "publisher": "TCDD Taşımacılık", "accessedISO": "2026-11-30" },
+    { "title": "Eskişehir visitor bus stops and times", "url": "https://www.eskisehir.bel.tr/ulasim-hizmetleri-otobus-saatleri-dvm.php?menu_id=57&otobus_hat_id=156", "publisher": "Eskişehir Metropolitan Municipality", "accessedISO": "2026-11-30" }
+  ]
+}
