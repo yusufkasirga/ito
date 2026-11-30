@@ -68,8 +68,8 @@ export function getGuideSearchCatalog(entries: readonly BlogEntry[]): GuideSearc
     page('urgent-help', 'Urgent help in Türkiye', 'Emergency contacts and official consular help, including what to do about a lost passport.', 'Help', 'planning', 'police ambulance fire emergency embassy consulate 112 lost passport'),
     page('destinations/compare', 'Compare Türkiye destinations', 'Compare Istanbul, Cappadocia, Antalya and Bodrum: experiences, bases and practical trade-offs.', 'Tool', 'destinations', 'choose city destination compare comparison'),
     page('all-turkiye-destinations', 'All Türkiye destinations', 'Browse the destination collection to find a starting point for your visit.', 'Destination', 'destinations'),
-    page('services/tourism', 'Private journey planning in Türkiye', 'Personal planning for your route, stays, guides and transfers, with the scope and ITO service fee agreed separately.', 'Planning service', 'destinations', 'private travel trip itinerary planning'),
-    page('services/medical-tourism', 'Health travel guides for Türkiye', 'General information on checking public provider registers, reading quotes and planning follow-up with your own clinical team.', 'Travel reference', 'health', 'medical clinic provider travel information'),
+    page('services/tourism', 'Private journey planning in Türkiye', 'See what is included in a personal planning brief for your route, stays, guides and transfers. The scope and ITO service fee are agreed separately.', 'Planning service', 'destinations', 'private travel trip itinerary planning'),
+    page('services/medical-tourism', 'Health travel guides for Türkiye', 'General information only: checking public provider registers, reading quotes and preparing follow-up questions for your own clinical team.', 'Travel reference', 'health', 'medical clinic provider travel information'),
     page('how-we-work', 'How ITO works and service fees', 'See what the ITO service fee covers, what affects it and when the scope and fee are agreed.', 'Planning service', 'planning', 'advice consultation cost fee charge'),
     page('standard', 'ITO standards and provider review', 'See who pays ITO for private trip planning and how we handle provider commissions. ITO does not accept clinic referrals.', 'Travel reference', 'health', 'clinic selection licence credentials verify client paid independent'),
     page('contact', 'Contact Itinerary of Türkiye', 'Share what brings you to Türkiye and the part you would like help planning.', 'Help', 'planning', 'contact enquiry email message'),
@@ -84,6 +84,9 @@ export function getGuideSearchCatalog(entries: readonly BlogEntry[]): GuideSearc
   for (const entry of catalog) {
     entry.topic ??= getGuideTopic(entry).id;
     if (/\bairport\b/i.test(entry.title)) entry.searchKeywords = `${entry.searchKeywords ?? ''} flight arrival departure transport`;
+    if (entry.href === '/blog/medical-travel-insurance-turkey') {
+      entry.searchKeywords = 'separate medical travel insurance policy cover exclusions';
+    }
   }
   catalogs.set(entries, catalog);
   return catalog;

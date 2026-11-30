@@ -4,7 +4,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { BlobPreconditionFailedError } from '@vercel/blob';
-import { gateway, storeConfigured } from '../../lib/admin-store.mjs';
+import { AdminStoreError, gateway, getBlobCredentials, storeConfigured } from '../../lib/admin-store.mjs';
 
 const env = { BLOB_READ_WRITE_TOKEN: 'vercel_blob_rw_teststore_test_only_dummy_token' };
 const time = 1_800_000_000_000;
@@ -13,6 +13,8 @@ const valid = { interest: 'Tourism', country: 'Germany', timeline: '1–2 months
   name: 'Test Visitor', email: 'visitor@example.test', phone: '', locale: 'de', page: '/de',
   requestId: id, request_hash: 'a'.repeat(64) };
 const pathname = `ito/leads/${id}.json`;
+const claimId = '00000000-0000-4000-8000-000000000010';
+const nextClaimId = '00000000-0000-4000-8000-000000000011';
 
 function fakeBlob() {
   const files = new Map();
@@ -83,20 +85,7 @@ test('two concurrent creates save one immutable record', async () => {
   assert.equal(mock.files.size, 1);
 });
 
-test('existing enquiries remain visible and editable after their public interest is retired', async () => {
-  for (const interest of ['Medical Tourism', 'Investment / Real Estate', 'Business']) {
-    const mock = fakeBlob();
-    await gateway('create', valid, mock.options);
-    mock.seed(pathname, { ...JSON.parse(mock.files.get(pathname).body), interest });
-    const { leads } = await gateway('list', {}, mock.options);
-    assert.equal(leads[0].interest, interest);
-    const { lead } = await gateway('update', { id, status: 'closed', notes: 'Request handled' }, mock.options);
-    assert.equal(lead.interest, interest);
-    assert.equal(lead.status, 'closed');
-  }
-});
-
-test('notification and admin edits retry conditional conflicts and preserve each other', async () => {
+test('stale admin edits cannot overwrite a concurrent operator update', async () => {
   const mock = fakeBlob();
   await gateway('create', valid, mock.options);
   let competed = false;
@@ -104,33 +93,30 @@ test('notification and admin edits retry conditional conflicts and preserve each
   mock.sdk.put = async (name, body, options) => {
     if (options.ifMatch && !competed) {
       competed = true;
-      mock.seed(name, { ...JSON.parse(mock.files.get(name).body), notification_status: 'sent' });
+      mock.seed(name, { ...JSON.parse(mock.files.get(name).body), revision: 1, notes: 'Another operator replied' });
     }
     return originalPut(name, body, options);
   };
-  const { lead } = await gateway('update', { id, status: 'contacted', notes: 'Follow up tomorrow' }, mock.options);
-  assert.equal(lead.notification_status, 'sent');
+  await assert.rejects(gateway('update', { id, status: 'contacted', notes: 'Follow up tomorrow', revision: 0 }, mock.options),
+    error => error instanceof AdminStoreError && error.code === 'stale-record');
+  assert.equal(JSON.parse(mock.files.get(pathname).body).notes, 'Another operator replied');
+  const { lead } = await gateway('update', { id, status: 'contacted', notes: 'Follow up tomorrow', revision: 1 }, mock.options);
+  assert.equal(lead.revision, 2);
   assert.equal(lead.status, 'contacted');
-  assert.equal(lead.notes, 'Follow up tomorrow');
   assert.equal(Object.hasOwn(lead, 'request_hash'), false);
-  await gateway('notify', { id, status: 'failed' }, mock.options);
-  const stored = JSON.parse(mock.files.get(pathname).body);
-  assert.equal(stored.notes, 'Follow up tomorrow');
-  assert.equal(stored.status, 'contacted');
-  assert.equal(stored.notification_status, 'failed');
   assert.ok(mock.calls.filter(call => call.method === 'put' && call.options.allowOverwrite).every(call => call.options.ifMatch));
 });
 
-test('rate counters enforce fixed login and form caps without storing raw addresses', async () => {
+test('rate counters enforce separate login, form and feedback caps without raw addresses', async () => {
   const mock = fakeBlob();
   const bucket = 'b'.repeat(64);
-  for (const [kind, cap, duration] of [['login', 5, 900000], ['form', 10, 3600000]]) {
+  for (const [kind, cap, duration] of [['login', 5, 900000], ['form', 10, 3600000], ['feedback', 30, 3600000]]) {
     for (let attempt = 0; attempt < cap; attempt += 1) assert.deepEqual(await gateway('rate', { kind, bucket }, mock.options), { allowed: true });
     assert.deepEqual(await gateway('rate', { kind, bucket }, mock.options), { allowed: false });
     assert.deepEqual(await gateway('rate', { kind, bucket }, { ...mock.options, now: () => time + duration }), { allowed: true });
   }
   for (const [name, record] of mock.files) {
-    assert.match(name, /^ito\/rate\/(login|form)\/[a-f\d]{64}\/\d+\.json$/);
+    assert.match(name, /^ito\/rate\/(login|form|feedback)\/[a-f\d]{64}\/\d+\.json$/);
     assert.deepEqual(Object.keys(JSON.parse(record.body)).sort(), ['attempts', 'bucket', 'kind', 'window']);
   }
   await assert.rejects(gateway('rate', { kind: 'form', bucket: '192.0.2.1' }, mock.options), /admin-store-unavailable/);
@@ -176,6 +162,7 @@ test('rotating Vercel OIDC is resolved by the SDK instead of captured as a stati
   const mock = fakeBlob();
   const oidcEnv = { BLOB_STORE_ID: 'store_testonly1234567890', VERCEL: '1' };
   assert.equal(storeConfigured(oidcEnv), true);
+  assert.deepEqual(getBlobCredentials(oidcEnv), { storeId: oidcEnv.BLOB_STORE_ID });
   assert.equal(storeConfigured({ BLOB_STORE_ID: oidcEnv.BLOB_STORE_ID, VERCEL_OIDC_TOKEN: 'test-only-oidc' }), true);
   await gateway('list', {}, { ...mock.options, env: oidcEnv });
   assert.equal(mock.calls[0].options.storeId, oidcEnv.BLOB_STORE_ID);
@@ -209,11 +196,11 @@ test('SDK failures, malformed records and exhausted edit conflicts fail without 
   mock.sdk.list = async () => { throw new Error(`private ${env.BLOB_READ_WRITE_TOKEN}`); };
   await assert.rejects(gateway('list', {}, mock.options), (error) => error.message === 'admin-store-unavailable' && error.cause === undefined);
   mock.seed(pathname, '{invalid-json');
-  await assert.rejects(gateway('update', { id, status: 'new', notes: '' }, mock.options), /admin-store-unavailable/);
+  await assert.rejects(gateway('update', { id, status: 'new', notes: '', revision: 0 }, mock.options), /admin-store-unavailable/);
   mock.files.clear();
   await gateway('create', valid, mock.options);
   mock.sdk.put = async () => { throw new BlobPreconditionFailedError(); };
-  await assert.rejects(gateway('update', { id, status: 'closed', notes: '' }, mock.options), /admin-store-unavailable/);
+  await assert.rejects(gateway('update', { id, status: 'closed', notes: '', revision: 0 }, mock.options), /admin-store-unavailable/);
   assert.equal(JSON.parse(mock.files.get(pathname).body).status, 'new');
 });
 
@@ -234,6 +221,121 @@ test('ten-second timeout aborts stalled operations and late reads cannot write',
   finish(null);
   await new Promise(resolve => queueMicrotask(resolve));
   assert.equal(mock.files.size, 0);
+});
+
+test('only one concurrent notification claim can dispatch and stale completions are fenced', async () => {
+  const mock = fakeBlob();
+  await gateway('create', valid, mock.options);
+  const results = await Promise.all([
+    gateway('claim-notification', { id, claimId }, mock.options),
+    gateway('claim-notification', { id, claimId: nextClaimId }, mock.options),
+  ]);
+  assert.equal(results.filter(result => result.claimed).length, 1);
+  const first = JSON.parse(mock.files.get(pathname).body);
+  assert.equal(first.notification_attempts, 1);
+  assert.equal(first.notification_status, 'sending');
+  await assert.rejects(gateway('delete', { id, revision: first.revision }, mock.options),
+    error => error.code === 'notification-in-progress');
+  const later = { ...mock.options, now: () => time + 61000 };
+  const replacementId = first.notification_claim_id === claimId ? nextClaimId : claimId;
+  const recovered = await gateway('claim-notification', { id, claimId: replacementId }, later);
+  assert.equal(recovered.claimed, true);
+  assert.equal(recovered.lead.notification_attempts, 2);
+  await assert.rejects(gateway('notify', { id, status: 'accepted', claimId: first.notification_claim_id }, later),
+    error => error.code === 'stale-record');
+  const result = await gateway('notify', { id, status: 'accepted', claimId: replacementId }, later);
+  assert.equal(result.lead.notification_status, 'accepted');
+  assert.equal((await gateway('claim-notification', { id, claimId }, later)).claimed, false);
+  assert.equal(Object.hasOwn(JSON.parse(mock.files.get(pathname).body), 'notification_claim_id'), false);
+});
+
+test('notification completion preserves newer operator notes and retries stop after five attempts', async () => {
+  const mock = fakeBlob();
+  await gateway('create', valid, mock.options);
+  for (let attempt = 1; attempt <= 5; attempt += 1) {
+    const claim = await gateway('claim-notification', { id, claimId }, mock.options);
+    assert.equal(claim.claimed, true);
+    if (attempt === 1) await gateway('update', { id, status: 'contacted', notes: 'Phone follow-up agreed', revision: claim.lead.revision }, mock.options);
+    const result = await gateway('notify', { id, status: 'failed', claimId }, mock.options);
+    assert.equal(result.lead.notes, 'Phone follow-up agreed');
+    assert.equal(result.lead.status, 'contacted');
+  }
+  const exhausted = await gateway('claim-notification', { id, claimId }, mock.options);
+  assert.equal(exhausted.claimed, false);
+  assert.equal(exhausted.reason, 'attempt-limit');
+  assert.equal(exhausted.lead.notification_attempts, 5);
+});
+
+test('removal erases personal fields and request hash, hides the record and blocks identity resurrection', async () => {
+  const mock = fakeBlob();
+  await gateway('create', valid, mock.options);
+  assert.deepEqual(await gateway('delete', { id, revision: 0 }, mock.options), { id, deleted: true });
+  assert.deepEqual(JSON.parse(mock.files.get(pathname).body), { kind: 'deleted-lead', id, deleted_at: new Date(time).toISOString() });
+  for (const sensitive of [valid.name, valid.email, valid.country, valid.request_hash]) assert.equal(mock.files.get(pathname).body.includes(sensitive), false);
+  assert.deepEqual(await gateway('list', {}, mock.options), { leads: [] });
+  assert.deepEqual(await gateway('delete', { id, revision: 0 }, mock.options), { id, deleted: true });
+  for (const [action, payload] of [
+    ['create', valid], ['create', { ...valid, request_hash: 'b'.repeat(64), name: 'Different visitor' }],
+    ['update', { id, revision: 0, status: 'new', notes: 'Restore me' }],
+    ['claim-notification', { id, claimId }], ['notify', { id, status: 'accepted', claimId }],
+  ]) await assert.rejects(gateway(action, payload, mock.options), error => error.code === 'record-deleted');
+  assert.equal(Object.keys(JSON.parse(mock.files.get(pathname).body)).length, 3);
+});
+
+test('an in-flight edit cannot recreate a concurrently erased record', async () => {
+  const mock = fakeBlob();
+  await gateway('create', valid, mock.options);
+  const originalPut = mock.sdk.put;
+  let removed = false;
+  mock.sdk.put = async (name, body, options) => {
+    if (options.ifMatch && !removed) {
+      removed = true;
+      mock.seed(name, { kind: 'deleted-lead', id, deleted_at: new Date(time).toISOString() });
+    }
+    return originalPut(name, body, options);
+  };
+  await assert.rejects(gateway('update', { id, status: 'contacted', notes: 'Stale edit', revision: 0 }, mock.options),
+    error => error.code === 'record-deleted');
+  assert.equal(JSON.parse(mock.files.get(pathname).body).kind, 'deleted-lead');
+});
+
+test('stale removal does not erase a newly edited record', async () => {
+  const mock = fakeBlob();
+  await gateway('create', valid, mock.options);
+  await gateway('update', { id, status: 'contacted', notes: 'New information', revision: 0 }, mock.options);
+  await assert.rejects(gateway('delete', { id, revision: 0 }, mock.options), error => error.code === 'stale-record');
+  assert.equal(JSON.parse(mock.files.get(pathname).body).notes, 'New information');
+});
+
+test('legacy stored enquiries gain revisions without losing data or resending accepted notifications', async () => {
+  const mock = fakeBlob();
+  await gateway('create', valid, mock.options);
+  const legacy = JSON.parse(mock.files.get(pathname).body);
+  delete legacy.revision; delete legacy.notification_attempts;
+  legacy.notification_status = 'sent';
+  mock.seed(pathname, legacy);
+  const { leads } = await gateway('list', {}, mock.options);
+  assert.equal(leads[0].revision, 0);
+  assert.equal(leads[0].notification_attempts, 0);
+  assert.equal((await gateway('claim-notification', { id, claimId }, mock.options)).claimed, false);
+  const { lead } = await gateway('update', { id, status: 'contacted', notes: '', revision: 0 }, mock.options);
+  assert.equal(lead.name, valid.name);
+  assert.equal(lead.revision, 1);
+});
+
+test('retired identities do not displace the newest 200 active records from the list', async () => {
+  const mock = fakeBlob();
+  await gateway('create', valid, mock.options);
+  const template = JSON.parse(mock.files.get(pathname).body);
+  mock.files.clear();
+  for (let index = 0; index < 210; index += 1) {
+    const leadId = `00000000-0000-4000-8000-${index.toString().padStart(12, '0')}`;
+    mock.seed(`ito/leads/${leadId}.json`, index >= 200 ? { kind: 'deleted-lead', id: leadId, deleted_at: new Date(time).toISOString() }
+      : { ...template, id: leadId }, time + index * 1000);
+  }
+  const { leads } = await gateway('list', {}, mock.options);
+  assert.equal(leads.length, 200);
+  assert.ok(leads.every(lead => Number(lead.id.slice(-12)) < 200));
 });
 
 test('client import trees do not include the store adapter or storage credentials', async () => {
@@ -274,4 +376,17 @@ test('client import trees do not include the store adapter or storage credential
   const clients = [...contents].filter(([, source]) => /^\s*['"]use client['"]/.test(source));
   assert.ok(clients.length > 0);
   for (const [file] of clients) await inspect(file);
+});
+
+test('existing enquiries remain visible and editable after their public interest is retired', async () => {
+  for (const interest of ['Medical Tourism', 'Investment / Real Estate', 'Business']) {
+    const mock = fakeBlob();
+    await gateway('create', valid, mock.options);
+    mock.seed(pathname, { ...JSON.parse(mock.files.get(pathname).body), interest });
+    const { leads } = await gateway('list', {}, mock.options);
+    assert.equal(leads[0].interest, interest);
+    const { lead } = await gateway('update', { id, status: 'closed', notes: 'Request handled', revision: 0 }, mock.options);
+    assert.equal(lead.interest, interest);
+    assert.equal(lead.status, 'closed');
+  }
 });

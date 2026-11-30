@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import type { FormEvent, ReactNode } from 'react';
+import ArticleFeedbackSummary from './ArticleFeedbackSummary';
 import './admin.css';
 
 type LeadStatus = 'new' | 'contacted' | 'closed';
@@ -21,9 +22,16 @@ type Lead = {
   status: LeadStatus;
   notes: string;
   notification_status?: string;
+  notification_attempts?: number;
+  revision: number;
 };
 
 const statuses: Record<LeadStatus, string> = { new: 'Yeni', contacted: 'İletişime geçildi', closed: 'Tamamlandı' };
+const notificationLabels: Record<string, string> = {
+  pending: 'Bildirim bekliyor', sending: 'Bildirim denemesi sürüyor veya sonuç kaydı bekliyor',
+  failed: 'Son bildirim denemesi başarısız', accepted: 'Bildirim sağlayıcı tarafından kabul edildi',
+  sent: 'Önceki sistemde gönderildi olarak kaydedildi',
+};
 
 function formatDate(value: string, short = false) {
   const date = new Date(value);
@@ -53,12 +61,14 @@ function Brand() {
   return <Link className="admin-brand" href="/"><span className="admin-brand-mark">İ</span><span>Itinerary <em>of Türkiye</em><small>YÖNETİM ALANI</small></span></Link>;
 }
 
-function LeadDetail({ lead, onSave, onExpired }: { lead: Lead; onSave: (lead: Lead) => void; onExpired: () => void }) {
+function LeadDetail({ lead, onSave, onDeleted, onExpired }: { lead: Lead; onSave: (lead: Lead) => void; onDeleted: (id: string) => void; onExpired: () => void }) {
   const [status, setStatus] = useState(lead.status);
   const [notes, setNotes] = useState(lead.notes || '');
   const [saving, setSaving] = useState(false);
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  const [deleteWord, setDeleteWord] = useState('');
   const digits = lead.phone.replace(/\D/g, '');
   const changed = status !== lead.status || notes !== (lead.notes || '');
 
@@ -71,16 +81,58 @@ function LeadDetail({ lead, onSave, onExpired }: { lead: Lead; onSave: (lead: Le
     try {
       const response = await fetch(`/api/admin/leads/${encodeURIComponent(lead.id)}`, {
         method: 'PATCH', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ status, notes }), signal: AbortSignal.timeout(15000),
+        body: JSON.stringify({ status, notes, revision: lead.revision }), signal: AbortSignal.timeout(15000),
       });
       if (response.status === 401) { onExpired(); return; }
       const result = await response.json();
+      if (response.status === 409) { setError('Bu kayıt başka bir işlemde değişti. Notlarını kopyalayıp listeyi yenile; güncel kayıt üzerinden tekrar dene.'); return; }
       if (!response.ok || !result.lead) throw new Error('save');
       onSave(result.lead);
       setMessage('Değişiklikler kaydedildi.');
     } catch {
       setError('Değişiklikler kaydedilemedi. Notların burada duruyor; tekrar deneyebilirsin.');
     } finally { setSaving(false); }
+  }
+
+  async function retryNotification() {
+    if (saving || changed) return;
+    setSaving(true); setMessage(''); setError('');
+    try {
+      const response = await fetch(`/api/admin/leads/${encodeURIComponent(lead.id)}/notification`, {
+        method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ revision: lead.revision }), signal: AbortSignal.timeout(30000),
+      });
+      if (response.status === 401) { onExpired(); return; }
+      const result = await response.json();
+      if (response.status === 409) { setError('Kayıt değişti veya kaldırıldı. Listeyi yenileyip tekrar kontrol et.'); return; }
+      if (!response.ok || !result.lead) throw new Error('retry');
+      onSave(result.lead);
+      if (result.trackingPending) setError('Sağlayıcı denemesinin durum kaydı tamamlanamadı. Hemen yeniden gönderme; bir dakika sonra listeyi yenileyip kontrol et.');
+      else if (result.reason === 'attempt-limit') setError('Beş bildirim denemesi kullanıldı. Başvuruyu bu panelden takip et ve bildirim hizmetini kontrol et.');
+      else if (result.lead.notification_status === 'failed') setError('Bildirim sağlayıcı tarafından kabul edilmedi. Başvuru kayıtlı; iletişimi bu panelden sürdürebilirsin.');
+      else setMessage(result.attempted ? 'Sağlayıcı bildirimi kabul etti. Alıcının gelen kutusuna teslim ayrıca doğrulanmış değildir.' : 'Bildirimin güncel durumu aşağıda. Devam eden deneme varsa bir dakika sonra yenile.');
+    } catch { setError('Bildirim işleminin sonucu doğrulanamadı. Yeniden göndermeden önce listeyi yenile.'); }
+    finally { setSaving(false); }
+  }
+
+  async function removePersonalDetails() {
+    if (saving || deleteWord !== 'SİL') return;
+    setSaving(true); setMessage(''); setError('');
+    try {
+      const response = await fetch(`/api/admin/leads/${encodeURIComponent(lead.id)}`, {
+        method: 'DELETE', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ revision: lead.revision }), signal: AbortSignal.timeout(15000),
+      });
+      if (response.status === 401) { onExpired(); return; }
+      const result = await response.json();
+      if (response.status === 409) {
+        setError(result.error === 'notification-in-progress' ? 'Bildirim denemesi devam ediyor. Bir dakika sonra listeyi yenileyip kaldırmayı tekrar dene.' : 'Bu kayıt değişti. Listeyi yenileyip güncel kayıt için kaldırmayı yeniden onayla.');
+        return;
+      }
+      if (!response.ok || result.deleted !== true) throw new Error('delete');
+      onDeleted(lead.id);
+    } catch { setError('Kaldırma işlemi doğrulanamadı. Listeyi yenileyerek kaydın durumunu kontrol et.'); }
+    finally { setSaving(false); }
   }
 
   return <section className="admin-detail" aria-labelledby="lead-detail-title">
@@ -100,7 +152,12 @@ function LeadDetail({ lead, onSave, onExpired }: { lead: Lead; onSave: (lead: Le
       <div><dt>Form dili</dt><dd>{lead.locale ? lead.locale.toUpperCase() : 'Belirtilmedi'}</dd></div>
       <div><dt>Gönderildiği sayfa</dt><dd>{lead.page || 'Belirtilmedi'}</dd></div>
     </dl>
-    {lead.notification_status === 'failed' && <p className="admin-notice">Başvuru kaydedildi; e-posta bildirimi iletilemedi. İletişimi buradan sürdürebilirsin.</p>}
+    <div className="admin-notification">
+      <p><strong>{notificationLabels[lead.notification_status ?? 'pending'] ?? 'Bildirim durumu bilinmiyor'}</strong></p>
+      <p>Başvuru kayıtlı. Bildirim denemesi: {lead.notification_attempts ?? 0}/5. Sağlayıcının kabulü gelen kutusuna teslimi doğrulamaz.</p>
+      {['pending', 'sending', 'failed'].includes(lead.notification_status ?? 'pending') && <button type="button" className="admin-secondary" onClick={() => void retryNotification()} disabled={saving || changed || (lead.notification_attempts ?? 0) >= 5}>Bildirimi yeniden dene</button>}
+      {changed && <p>Bildirimden önce not ve durum değişikliğini kaydet.</p>}
+    </div>
     <form onSubmit={save} className="admin-detail-form">
       <label htmlFor="lead-status">Başvuru durumu</label>
       <select id="lead-status" value={status} onChange={event => { setStatus(event.target.value as LeadStatus); setMessage(''); }} disabled={saving}>
@@ -112,6 +169,16 @@ function LeadDetail({ lead, onSave, onExpired }: { lead: Lead; onSave: (lead: Le
       <div aria-live="polite">{error && <p className="admin-error" role="alert">{error}</p>}{message && <p className="admin-success"><Glyph name="check" />{message}</p>}</div>
       <button className="admin-primary" type="submit" disabled={saving || !changed}>{saving ? 'Kaydediliyor…' : 'Değişiklikleri kaydet'}<Glyph name="check" /></button>
     </form>
+    <div className="admin-removal">
+      <h3>Kişisel alanları kaldır</h3>
+      <p>Ad, iletişim bilgileri, talep ayrıntıları ve ekip notu aktif kayıttan kaldırılır. Eski formun yeniden kayıt oluşturmasını önlemek için yalnız teknik kayıt kimliği ve kaldırılma tarihi tutulur.</p>
+      <p>Bildirim sağlayıcısındaki kopyalar ve yedekler için veri silme süreci ayrıca tamamlanmalıdır.</p>
+      {!confirmDelete ? <button className="admin-secondary" type="button" disabled={saving} onClick={() => setConfirmDelete(true)}>Kaldırma adımını aç</button> : <div className="admin-removal-confirm">
+        <label htmlFor="lead-delete-confirm">Kaldırmak için SİL yaz</label>
+        <input id="lead-delete-confirm" value={deleteWord} maxLength={3} autoComplete="off" onChange={event => setDeleteWord(event.target.value)} disabled={saving} />
+        <div><button className="admin-danger" type="button" disabled={saving || deleteWord !== 'SİL'} onClick={() => void removePersonalDetails()}>Kişisel alanları kaldır</button><button className="admin-secondary" type="button" disabled={saving} onClick={() => { setConfirmDelete(false); setDeleteWord(''); }}>Vazgeç</button></div>
+      </div>}
+    </div>
   </section>;
 }
 
@@ -127,6 +194,8 @@ export default function AdminPanel({ initialAuthenticated, configured }: { initi
   const [revision, setRevision] = useState(0);
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<LeadStatus | 'all'>('all');
+  const [notificationFilter, setNotificationFilter] = useState(false);
+  const [notice, setNotice] = useState('');
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [updatedAt, setUpdatedAt] = useState('');
 
@@ -186,7 +255,9 @@ export default function AdminPanel({ initialAuthenticated, configured }: { initi
   }
 
   const normalizedQuery = query.toLocaleLowerCase('tr-TR').trim();
-  const visibleLeads = leads.filter(lead => (filter === 'all' || lead.status === filter) && (!normalizedQuery || [lead.name, lead.email, lead.phone, lead.country, lead.interest].join(' ').toLocaleLowerCase('tr-TR').includes(normalizedQuery)));
+  const visibleLeads = leads.filter(lead => (filter === 'all' || lead.status === filter)
+    && (!notificationFilter || ['pending', 'sending', 'failed'].includes(lead.notification_status ?? 'pending'))
+    && (!normalizedQuery || [lead.name, lead.email, lead.phone, lead.country, lead.interest].join(' ').toLocaleLowerCase('tr-TR').includes(normalizedQuery)));
   const selected = visibleLeads.find(lead => lead.id === selectedId) || visibleLeads[0];
 
   if (!configured || !authenticated) return <main className="admin-shell admin-auth-shell" lang="tr">
@@ -205,13 +276,15 @@ export default function AdminPanel({ initialAuthenticated, configured }: { initi
       <header className="admin-topbar"><span>YÖNETİM / BAŞVURULAR</span><span className="admin-private"><Glyph name="lock" />Özel çalışma alanı</span></header>
       <div className="admin-page-content"><div className="admin-page-heading"><div><span className="admin-eyebrow">İLETİŞİMİ TAKİP ET</span><h1>Başvurular</h1><p>Yeni tanışmalar, özenle planlanacak yolculuklar.</p></div><button type="button" className="admin-secondary admin-refresh" onClick={() => setRevision(value => value + 1)} disabled={loading}><Glyph name="refresh" />{loading ? 'Yükleniyor…' : 'Yenile'}</button></div>
         <div className="admin-metrics" aria-label="Yüklenen başvuruların özeti">{[{ label: 'Toplam başvuru', value: leads.length, type: 'total' }, { label: 'Yeni başvuru', value: leads.filter(lead => lead.status === 'new').length, type: 'new' }, { label: 'İletişime geçildi', value: leads.filter(lead => lead.status === 'contacted').length, type: 'contacted' }, { label: 'Tamamlandı', value: leads.filter(lead => lead.status === 'closed').length, type: 'closed' }].map(item => <div className={`admin-metric is-${item.type}`} key={item.type}><span>{item.label}</span><strong>{loading && !leads.length ? '—' : item.value}</strong><span className="admin-metric-dot" aria-hidden="true" /></div>)}</div>
-        <div className="admin-load-note"><span>Son oluşturulan veya güncellenen 200 kayıt gösterilir. Sayılar yüklenen kayıtları kapsar.</span>{updatedAt && <span>Son yenileme: {formatDate(updatedAt, true)}</span>}</div>
+        <div className="admin-load-note"><span>Son oluşturulan veya güncellenen 200 aktif kayıt gösterilir. Sayılar yüklenen kayıtları kapsar.</span>{updatedAt && <span>Son yenileme: {formatDate(updatedAt, true)}</span>}</div>
+        {notice && <p className="admin-notice" role="status">{notice}</p>}
         {error && <div className="admin-error admin-load-error" role="alert">{error}<button type="button" onClick={() => setRevision(value => value + 1)} disabled={loading}>Tekrar dene</button></div>}
         <section className="admin-inbox" id="submissions" aria-labelledby="submissions-heading" aria-busy={loading}>
           <div className="admin-inbox-toolbar"><h2 id="submissions-heading">Başvuru kutusu <span>{visibleLeads.length}</span></h2><div className="admin-search"><Glyph name="search" /><label className="admin-sr-only" htmlFor="admin-search">Ad, e-posta, telefon, ülke veya hizmet ara</label><input id="admin-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Başvurularda ara…" /></div></div>
-          <div className="admin-filters" aria-label="Başvuru durumuna göre filtrele">{(['all', 'new', 'contacted', 'closed'] as const).map(value => <button key={value} type="button" aria-pressed={filter === value} onClick={() => setFilter(value)}>{value === 'all' ? 'Tümü' : statuses[value]}</button>)}</div>
-          {loading && !leads.length ? <div className="admin-empty" role="status"><span className="admin-empty-icon"><Glyph name="refresh" /></span><h3>Başvurular yükleniyor</h3><p>Başvuru kutun hazırlanıyor.</p></div> : !leads.length ? <div className="admin-empty"><span className="admin-empty-icon"><Glyph name="inbox" /></span><span className="admin-eyebrow">YENİ BİR BAŞLANGIÇ</span><h3>{error ? 'Başvurular şu anda görüntülenemiyor' : 'Henüz başvuru yok'}</h3><p>{error ? 'Yukarıdaki tekrar dene düğmesiyle yeniden yükleyebilirsin.' : 'Başvuru kaydı etkinleştirildikten sonra gönderilen yeni formlar burada görünecek.'}</p>{!error && <p className="admin-empty-note">Daha önce yalnızca e-postaya gönderilen formlar bu listeye otomatik aktarılmaz.</p>}</div> : !visibleLeads.length ? <div className="admin-empty"><span className="admin-empty-icon"><Glyph name="search" /></span><h3>Eşleşen başvuru yok</h3><p>Farklı bir arama veya durum filtresi deneyebilirsin.</p><button className="admin-secondary" onClick={() => { setQuery(''); setFilter('all'); }} type="button">Filtreleri temizle</button></div> : <div className="admin-inbox-grid"><div className="admin-lead-list" aria-label="Başvurular">{visibleLeads.map(lead => <button type="button" className={`admin-lead-row ${selected?.id === lead.id ? 'is-selected' : ''}`} key={lead.id} onClick={() => setSelectedId(lead.id)} aria-pressed={selected?.id === lead.id}><span className="admin-lead-row-top"><strong>{lead.name || 'İsimsiz başvuru'}</strong><time dateTime={lead.created_at}>{formatDate(lead.created_at, true)}</time></span><span className="admin-lead-service">{lead.interest || 'Genel başvuru'}</span><span className="admin-lead-row-bottom"><span className={`admin-status is-${lead.status}`}>{statuses[lead.status]}</span><span>{lead.country || lead.email || 'Ülke belirtilmedi'}</span><span aria-hidden="true">↗</span></span></button>)}</div>{selected && <LeadDetail key={`${selected.id}:${updatedAt}`} lead={selected} onSave={updated => setLeads(current => current.map(lead => lead.id === updated.id ? updated : lead))} onExpired={expireSession} />}</div>}
+          <div className="admin-filters" aria-label="Başvuru durumuna göre filtrele">{(['all', 'new', 'contacted', 'closed'] as const).map(value => <button key={value} type="button" aria-pressed={filter === value} onClick={() => setFilter(value)}>{value === 'all' ? 'Tümü' : statuses[value]}</button>)}<button type="button" aria-pressed={notificationFilter} onClick={() => setNotificationFilter(value => !value)}>Bildirim kontrolü gerekenler</button></div>
+          {loading && !leads.length ? <div className="admin-empty" role="status"><span className="admin-empty-icon"><Glyph name="refresh" /></span><h3>Başvurular yükleniyor</h3><p>Başvuru kutun hazırlanıyor.</p></div> : !leads.length ? <div className="admin-empty"><span className="admin-empty-icon"><Glyph name="inbox" /></span><span className="admin-eyebrow">YENİ BİR BAŞLANGIÇ</span><h3>{error ? 'Başvurular şu anda görüntülenemiyor' : 'Henüz başvuru yok'}</h3><p>{error ? 'Yukarıdaki tekrar dene düğmesiyle yeniden yükleyebilirsin.' : 'Başvuru kaydı etkinleştirildikten sonra gönderilen yeni formlar burada görünecek.'}</p>{!error && <p className="admin-empty-note">Daha önce yalnızca e-postaya gönderilen formlar bu listeye otomatik aktarılmaz.</p>}</div> : !visibleLeads.length ? <div className="admin-empty"><span className="admin-empty-icon"><Glyph name="search" /></span><h3>Eşleşen başvuru yok</h3><p>Farklı bir arama veya durum filtresi deneyebilirsin.</p><button className="admin-secondary" onClick={() => { setQuery(''); setFilter('all'); setNotificationFilter(false); }} type="button">Filtreleri temizle</button></div> : <div className="admin-inbox-grid"><div className="admin-lead-list" aria-label="Başvurular">{visibleLeads.map(lead => <button type="button" className={`admin-lead-row ${selected?.id === lead.id ? 'is-selected' : ''}`} key={lead.id} onClick={() => setSelectedId(lead.id)} aria-pressed={selected?.id === lead.id}><span className="admin-lead-row-top"><strong>{lead.name || 'İsimsiz başvuru'}</strong><time dateTime={lead.created_at}>{formatDate(lead.created_at, true)}</time></span><span className="admin-lead-service">{lead.interest || 'Genel başvuru'}</span><span className="admin-lead-row-bottom"><span className={`admin-status is-${lead.status}`}>{statuses[lead.status]}</span><span>{lead.country || lead.email || 'Ülke belirtilmedi'}</span><span aria-hidden="true">↗</span></span></button>)}</div>{selected && <LeadDetail key={`${selected.id}:${updatedAt}`} lead={selected} onSave={updated => setLeads(current => current.map(lead => lead.id === updated.id ? updated : lead))} onDeleted={id => { setLeads(current => current.filter(lead => lead.id !== id)); setSelectedId(null); setNotice('Kişisel alanlar aktif kayıttan kaldırıldı. Sağlayıcı kopyaları ve yedekler için silme sürecini ayrıca tamamla.'); }} onExpired={expireSession} />}</div>}
         </section>
+        <ArticleFeedbackSummary />
         <footer className="admin-workspace-footer">Itinerary of Türkiye <span>·</span> Başvurular yalnızca yetkili ekip üyelerine görünür.</footer>
       </div>
     </div>

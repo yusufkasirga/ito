@@ -114,5 +114,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Editorial source check on 2026-10-24. Current corpus titles/excerpts and closest transport, business-travel, itinerary and tourism bodies reviewed: this intent is intercity ticket/station preparation. No fare, exact journey time, sales window or guaranteed assistance claims. TCDD/ALO123 evidence obtained via official search excerpts; direct fetches were unavailable. Draft pending independent editorial review; score is editorial judgement, not automated evidence of correctness. Full es localization prepared on 2026-10-24; independent agent localization review completed against the English master on 2026-10-24. Original source URLs, cautious qualifications and article intent preserved; draft remains subject to root publication review; this is AI editorial review, not a human or native-speaker certification. Root independent check: full ALO123 page retrieved at the www hostname and İETT official YHT station-access page read on 2026-10-24. Operator overview station text independently matched in the indexed official page; direct operator fetch returns a JavaScript shell. No current schedule or fare is asserted."
-  }
+  },
+  "quickAnswer": "Elige la estación exacta de salida en Estambul antes de comparar billetes YHT a Ankara. Suma el trayecto del hotel a la estación, un margen de tiempo allí y el recorrido desde la estación de llegada hasta tu dirección final. Comprueba las paradas de la salida que vas a reservar y guarda los nombres completos de las estaciones y las condiciones del billete. Un esquema de la ruta no significa que todos los trenes paren en todas las estaciones.",
+  "updatedISO": "2026-11-30"
 }

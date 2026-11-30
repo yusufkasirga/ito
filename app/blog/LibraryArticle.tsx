@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import type { LibraryArticle as Article } from '@/lib/library-content.mjs';
 import { librarySection } from '@/lib/library-content.mjs';
 import { SITE_URL } from '@/lib/config';
-import { getBlogEntries } from './blogCatalog';
+import { getBlogAlternates, getBlogEntries } from './blogCatalog';
 import ArticleLayout, { relatedEntries, type ArticleBlock } from './ArticleLayout';
 
 const SECTION_CRUMB = {
@@ -25,7 +25,7 @@ export function libraryMetadata(article: Article): Metadata {
     description: article.metaDescription,
     keywords: [article.focusKeyword],
     authors: [{ name: 'Itinerary of Türkiye', url: `${SITE_URL}/about` }],
-    alternates: { canonical: url },
+    alternates: librarySection(article) === 'blog' ? getBlogAlternates(article.slug) : { canonical: url, languages: {} },
     openGraph: {
       title: article.title, description: article.metaDescription, url, siteName: 'Itinerary of Türkiye', type: 'article', locale: 'en_US',
       publishedTime: article.dateISO, modifiedTime: article.updatedISO ?? article.dateISO, images: [image],

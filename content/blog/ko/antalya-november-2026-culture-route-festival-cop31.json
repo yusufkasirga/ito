@@ -5,7 +5,7 @@
   "locale": "ko",
   "status": "published",
   "title": "2026년 10월 31일~11월 20일 안탈리아 여행: 문화의 길 축제, COP31 교통 통제일, 언제 가야 할까",
-  "excerpt": "안탈리아는 2026년 10월 31일~11월 8일 문화의 길 축제를, 11월 9~20일 유엔 기후총회 COP31을 개최하며 11월 9~13일에는 도로·시외버스 조정이 예정되어 있습니다. 날짜 고르는 법과 공항 이동 시간 계획을 정리했습니다.",
+  "excerpt": "이 글에서 다루는 여행 기간인 2026년 10월 31일~11월 20일은 이미 지났습니다. 행사와 교통 관련 날짜는 당시의 여행 계획을 이해하기 위한 정보이며 현재의 통제 안내가 아닙니다. 앞으로 안탈리아를 여행한다면 최신 행사 프로그램과 공식 교통 공지를 확인하고, 호텔 이동편을 확정하며, 큰 회의나 축제로 붐비는 날에 쓸 유연한 대안을 마련하세요.",
   "category": "여행",
   "cover": "/images/dest/antalya.jpg",
   "dateISO": "2026-10-27",
@@ -145,5 +145,6 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent review 2026-10-27. Festival dates 31 Oct–8 Nov checked on GoTürkiye event page (primary; no year shown, 2026 justified by its box-office link 'antalya-kultur-yolu-festivali-2026' and kulturyolufestivali.com listing Antalya in its 2026 programme). COP31 9–20 Nov 2026 in Antalya confirmed on UNFCCC page. Programme (9 free concerts at Konyaaltı Beach Park, Anna Karenina 31 Oct and Attila 3 Nov at Haşim İşcan, children's play, exhibitions at Mevlevihane/Türkan Şoray) checked against Haber Antalya (21 Oct) and free vs ticketed against Akdeniz Gerçek (20 Oct). Traffic measures 9–13 Nov (D-400 Dikmen–Altınova two-way on Antalya–Alanya-bound carriageway, intercity coaches 22:00–06:00, district buses adjusted, freight asked to plan around 22:00–06:00) checked against Haberler.com/IHA and Yeni Şafak (16 Oct), attributed to the Governorship and hedged as announced/may change. Hotel pressure framed as expectation only; November beach-hotel closures consistent with site month-by-month guide. Independent reviewer fixes applied 2026-10-27: added 2026 dating rationale, 'announced; details may change' hedge, corrected carriageway/freight/district-bus wording, fixed zh-CN/KO 'off-season' mistranslation."
-  }
+  },
+  "updatedISO": "2026-11-30"
 }

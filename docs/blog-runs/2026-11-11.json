@@ -298,7 +298,24 @@
         "https://turkeytravelplanner.com/religion/ramazan_dates.html",
         "https://www.dunya.com/gundem/2027-ramazan-ayi-baslangici-2027de-ramazan-ayi-ne-zaman-baslayacak-haberi-830140",
         "https://www.evrensel.net/haber/5997565/diyanet-2027-takvimini-duyurdu-ramazan-ne-zaman-basliyor",
-        "https://www.milligazete.com.tr/ramazan-bayrami-tatili-9-gun-mu-2027de-ne-zaman-kac-gun-surecek"
+        "https://www.milligazete.com.tr/ramazan-bayrami-tatili-9-gun-mu-2027de-ne-zaman-kac-gun-surecek",
+        "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154"
+      ],
+      "amendments": [
+        {
+          "date": "2026-11-30",
+          "type": "source-verification-correction",
+          "scope": "Diyanet calendar dates and new quick-answer passage only; not a new whole-article or human specialist review.",
+          "previousSourceUrls": [
+            "https://goturkiye.com/ramadan-in-turkiye",
+            "https://turkeytravelplanner.com/religion/ramazan_dates.html",
+            "https://www.dunya.com/gundem/2027-ramazan-ayi-baslangici-2027de-ramazan-ayi-ne-zaman-baslayacak-haberi-830140",
+            "https://www.evrensel.net/haber/5997565/diyanet-2027-takvimini-duyurdu-ramazan-ne-zaman-basliyor",
+            "https://www.milligazete.com.tr/ramazan-bayrami-tatili-9-gun-mu-2027de-ne-zaman-kac-gun-surecek"
+          ],
+          "addedSourceUrl": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+          "evidence": "Opened the official 2027 religious-days calendar: Ramadan starts 8 February; Ramazan Bayrami is 9–11 March. Replaced the previous source-unavailable paragraph in all five locales. Original publication decision and collection statistics are retained."
+        }
       ]
     },
     {

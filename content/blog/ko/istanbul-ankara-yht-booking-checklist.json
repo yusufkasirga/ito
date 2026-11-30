@@ -114,5 +114,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "2026-10-24 영어 주원고와 공식 자료를 기준으로 한국어 전체 현지화 검토. 한국 철도 규정의 적용을 전제하지 않음. 정액 운임·소요 시간·판매 개시일·지원 보장 없음. 의미 중복 검토 범위는 영어 원고와 같음. 동시 배치 한국어 내부 링크는 함께 발행할 때 유효. 공식 검색 발췌 확인, 직접 페이지 요청 실패는 증거 기록에 기재. 독립 검토 전 초안. Root independent check: full ALO123 page retrieved at the www hostname and İETT official YHT station-access page read on 2026-10-24. Operator overview station text independently matched in the indexed official page; direct operator fetch returns a JavaScript shell. No current schedule or fare is asserted."
-  }
+  },
+  "quickAnswer": "앙카라행 YHT 표를 비교하기 전에 이스탄불의 정확한 출발역을 고르세요. 호텔에서 역까지의 이동, 역에서의 여유 시간, 도착역에서 최종 주소까지의 여정도 더해야 합니다. 실제 예약할 열차의 정차역을 확인하고, 역 전체 이름과 승차권 조건을 저장하세요. 노선 안내에 나온 역에 모든 열차가 서는 것은 아닙니다.",
+  "updatedISO": "2026-11-30"
 }

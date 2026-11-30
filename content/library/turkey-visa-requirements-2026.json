@@ -9,7 +9,7 @@
   "seoTitle": "Türkiye Visa & e-Visa Rules 2026: UK, US, EU, Canada & Gulf",
   "metaDescription": "Check 2026 Türkiye visa-free rules for US, UK, EU, Canada and Gulf passports, official evisa.gov.tr warnings, 150-day validity and 90/180 rules.",
   "imageIdeas": [],
-  "quickAnswer": "In 2026, ordinary passport holders from the UK, US, Canada, Australia, nearly all EU states, and all six GCC Gulf countries enter Türkiye visa-free for up to 90 days in 180 days ([MFA](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)). Nationalities still needing an e-Visa must apply only at [evisa.gov.tr](https://evisa.gov.tr/register/) and carry at least 150 days of passport validity.",
+  "quickAnswer": "Visa requirements depend on nationality, passport type and purpose. Ordinary US passports and ordinary passports from the six GCC states have short-visit exemptions in the [MFA country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa); check the country-specific stay limit. If a visa is required, check eligibility at [evisa.gov.tr](https://evisa.gov.tr/). Passport-validity requirements depend on the permitted stay and listed exceptions.",
   "category": "Practical Travel Logistics, Money, Visas & Transport",
   "focusKeyword": "turkey visa requirements 2026",
   "cover": "",
@@ -20,7 +20,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Entry rules for Türkiye shifted significantly in recent years, yet outdated blogs and aggressive third-party agencies still charge visa-exempt travelers $80–$120 for documents they do not need. Always confirm your passport rules directly against the [Republic of Türkiye Ministry of Foreign Affairs](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) schedule."
+      "text": "Check current entry rules before paying for a visa. Match your nationality, passport type and purpose to the [Republic of Türkiye Ministry of Foreign Affairs country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa), then use the official application route if required."
     },
     {
       "type": "h2",
@@ -28,7 +28,7 @@
     },
     {
       "type": "p",
-      "text": "Ordinary passport holders from the United States, Canada, United Kingdom, Australia, New Zealand, Japan, South Korea, Singapore, all six Gulf Cooperation Council (GCC) states (UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman), and the vast majority of European Union member states enter Türkiye visa-free for tourism up to 90 days in any 180-day window."
+      "text": "The [MFA list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) includes exemptions for many ordinary passports. Check the exact country entry and travel purpose: British nationality categories, official passports and other travel documents can have different conditions. Gulf residence is not the same as GCC citizenship."
     },
     {
       "type": "table",
@@ -40,46 +40,52 @@
       ],
       "rows": [
         [
-          "US, Canada & UK",
-          "Visa-free (ordinary passports)",
-          "90 / 180 days",
-          "No e-Visa needed ([MFA](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa))"
+          "US and Canada, ordinary passports",
+          "Visa-exempt",
+          "Up to 90 days in any 180 days",
+          "[MFA country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)"
         ],
         [
-          "Gulf (UAE, Saudi, Qatar, Kuwait, Bahrain, Oman)",
-          "Visa-free (ordinary passports)",
-          "90 / 180 days",
-          "Exempt for tourism ([MFA](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa))"
+          "UK, ordinary British citizen passport",
+          "Tourist visits are visa-exempt",
+          "Up to 90 days in any 180 days",
+          "Other British nationality categories require a separate check"
         ],
         [
-          "EU & Schengen States",
-          "Visa-free (most EU states)",
-          "90 / 180 days",
-          "Check Cyprus exceptions on [MFA](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)"
+          "Saudi Arabia, UAE, Bahrain, Kuwait and Oman, ordinary passports",
+          "Visa-exempt",
+          "Up to 90 days in any 180 days",
+          "Check the purpose and passport category"
         ],
         [
-          "Australia & New Zealand",
-          "Visa-free (tourism & transit)",
-          "90 / 180 days",
-          "Australia e-Visa ended ([MFA](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa))"
+          "Qatar, ordinary passport",
+          "Tourism and transit are visa-exempt",
+          "Up to 90 days within six months from first entry",
+          "Check the country-specific conditions"
         ],
         [
-          "China (PRC), Vietnam, Mexico",
-          "e-Visa required",
-          "30 days",
-          "Apply only at [evisa.gov.tr](https://evisa.gov.tr/register/)"
+          "EU passports",
+          "Check the individual country entry",
+          "Varies by applicable rule",
+          "Do not assume that all EU passports have the same conditions"
         ],
         [
-          "India, Egypt, Pakistan, Philippines",
-          "Conditional e-Visa or Sticker",
-          "30 days",
-          "Needs valid US, UK, Ireland, or Schengen visa"
+          "China (PRC), ordinary passport",
+          "Visa-exempt from 2 January 2026",
+          "Up to 90 days in any 180 days",
+          "[MFA country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)"
+        ],
+        [
+          "Other nationalities or travel documents",
+          "Check whether an exemption, e-Visa or consular visa applies",
+          "Per the applicable country and document conditions",
+          "[Official e-Visa portal](https://evisa.gov.tr/)"
         ]
       ]
     },
     {
       "type": "p",
-      "text": "These exemptions cover tourism and short business visits on ordinary passports only; work, study, and journalism still require consular visas via [www.visa.gov.tr](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa)."
+      "text": "This table is for short-visit planning. Check the country entry for your purpose and passport; do not assume that an exemption permits work, study or medical treatment. See the [MFA visa-purpose guidance](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa) and ask the relevant Turkish consulate when necessary."
     },
     {
       "type": "h2",
@@ -87,19 +93,19 @@
     },
     {
       "type": "p",
-      "text": "Travelers holding ordinary passports from countries such as China (PRC) ([Turkish Embassy Beijing](https://beijing-emb.mfa.gov.tr/Mission/ShowAnnouncement/411690)), Vietnam, Mexico, and South Africa, as well as conditional-eligibility nationals like India (who must hold a valid US, UK, Ireland, or Schengen visa or residence permit per the [Turkish Embassy in New Delhi](https://newdelhi-emb.mfa.gov.tr/Mission/ShowAnnouncement/361514)), still require an electronic visa before boarding."
+      "text": "Use the [MFA country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) to check whether a visa is required, then check the application criteria at [evisa.gov.tr](https://evisa.gov.tr/). Eligibility can depend on passport type, age and supporting documents. Do not infer eligibility from nationality alone."
     },
     {
       "type": "p",
-      "text": "Copycat sites buy top search ads and charge two to four times the government fee—or issue invalid PDFs. Follow four strict rules:"
+      "text": "Before entering personal information or paying, check the application route and the website address:"
     },
     {
       "type": "ul",
       "items": [
-        "Use only .gov.tr: The sole official portal is [evisa.gov.tr](https://evisa.gov.tr/register/) (FAQs at [evisa.gov.tr/faq](https://evisa.gov.tr/faq/)). Avoid every .com or .org lookalike.",
-        "Check if you are already exempt: Unscrupulous brokers still bill US, UK, Canadian, and Australian citizens who need no visa.",
-        "Carry original supporting visas: Airlines and border officers inspect physical US/UK/Schengen visas on arrival ([Turkish Embassy New Delhi](https://newdelhi-emb.mfa.gov.tr/Mission/ShowAnnouncement/361514)).",
-        "Apply 72 hours early: Never leave payment or downloads to airport check-in."
+        "Use the [official e-Visa portal](https://evisa.gov.tr/) when an electronic visa is required and you meet its conditions.",
+        "Check the [MFA country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) before paying; you may qualify for an exemption.",
+        "Follow the current application instructions for supporting documents, payment and the visa copy.",
+        "Allow time to resolve document questions before booking or travel."
       ]
     },
     {
@@ -108,11 +114,11 @@
     },
     {
       "type": "p",
-      "text": "Under Article 7.1b of Law No. 6458, your passport must remain valid for at least 60 days beyond the duration of stay granted by your visa or exemption ([MFA Passport Validity Rules](https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa)). For a 90-day visa-free entry, the strict legal minimum at border control is 150 days (90 + 60 days) from arrival."
+      "text": "The general [MFA passport-validity rule](https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa) is 60 days beyond the permitted stay, with specified exceptions. Its examples give 150 days for a 90-day stay and 90 days for a 30-day stay. Check which rule or exemption applies to your travel document."
     },
     {
       "type": "p",
-      "text": "Even so, the Ministry of Foreign Affairs advises holding at least 6 months of validity on arrival, and many airlines enforce a flat 6-month boarding cutoff. If your passport sits between 5 and 6 months, renew before flying, and keep at least one blank page for stamps."
+      "text": "The Ministry also recommends six months of validity on arrival. Confirm your document requirements with your carrier and the relevant Turkish authority before travel; do not treat the six-month recommendation or the 150-day example as a universal rule."
     },
     {
       "type": "h2",
@@ -138,7 +144,7 @@
     },
     {
       "q": "Do UK and EU citizens need a visa to visit Türkiye?",
-      "a": "UK citizens and nearly all EU nationals enter visa-free for 90 days in 180 days. Republic of Cyprus passport holders should check current rules on [mfa.gov.tr](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)."
+      "a": "Check the [MFA country list](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) for your passport. Ordinary British citizen passports have a tourist exemption; other British nationality categories and individual EU countries need separate checks."
     },
     {
       "q": "Do cruise passengers stopping in Kuşadası or Istanbul need a visa?",
@@ -146,7 +152,7 @@
     },
     {
       "q": "Can I enter Türkiye with an expired European passport?",
-      "a": "Although narrow bilateral rules exist for select European states ([MFA](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa)), airlines routinely deny boarding on expired passports—always travel with a valid document."
+      "a": "The [MFA lists specific document exceptions](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa). Do not assume that an exception covers your passport or journey. Confirm the document with the relevant Turkish authority and your carrier before travel."
     },
     {
       "q": "What if I want to stay longer than 90 days?",
@@ -159,33 +165,25 @@
   ],
   "sources": [
     {
-      "title": "Republic of Türkiye Ministry of Foreign Affairs",
-      "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+      "title": "Republic of Türkiye MFA — country-specific visa information",
+      "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+      "accessedISO": "2026-11-30"
     },
     {
-      "title": "www.visa.gov.tr",
-      "url": "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+      "title": "Republic of Türkiye MFA — visa purposes and general conditions",
+      "url": "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa",
+      "accessedISO": "2026-11-30"
     },
     {
-      "title": "Turkish Embassy Beijing",
-      "url": "https://beijing-emb.mfa.gov.tr/Mission/ShowAnnouncement/411690"
+      "title": "Republic of Türkiye MFA — passport validity",
+      "url": "https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa",
+      "accessedISO": "2026-11-30"
     },
     {
-      "title": "Turkish Embassy in New Delhi",
-      "url": "https://newdelhi-emb.mfa.gov.tr/Mission/ShowAnnouncement/361514"
-    },
-    {
-      "title": "MFA Passport Validity Rules",
-      "url": "https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa"
-    },
-    {
-      "title": "evisa.gov.tr",
-      "url": "https://evisa.gov.tr/register/"
-    },
-    {
-      "title": "evisa.gov.tr/faq",
-      "url": "https://evisa.gov.tr/faq/"
+      "title": "Official Republic of Türkiye e-Visa application portal",
+      "url": "https://evisa.gov.tr/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-11-30"
 }

@@ -1,11 +1,12 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { SITE_URL, WHATSAPP_E164_NUMBER } from '@/lib/config';
+import { WHATSAPP_E164_NUMBER } from '@/lib/config';
+import { getStaticPageAlternates } from '@/lib/site-seo';
 
 export const metadata: Metadata = {
   title: 'Impressum — Itinerary of Türkiye',
   description: 'Anbieterkennzeichnung und Kontaktangaben von Itinerary of Türkiye: Unternehmen, Sitz, Steuernummer, E-Mail und Telefon.',
-  alternates: { canonical: `${SITE_URL}/de/impressum`, languages: { en: `${SITE_URL}/legal-notice`, de: `${SITE_URL}/de/impressum` } },
+  alternates: getStaticPageAlternates('/de/impressum'),
 };
 
 const S: Record<string, React.CSSProperties> = {

@@ -114,5 +114,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Editorial source check on 2026-10-24. Current corpus titles/excerpts and closest transport, business-travel, itinerary and tourism bodies reviewed: this intent is intercity ticket/station preparation. No fare, exact journey time, sales window or guaranteed assistance claims. TCDD/ALO123 evidence obtained via official search excerpts; direct fetches were unavailable. Draft pending independent editorial review; score is editorial judgement, not automated evidence of correctness. Full de localization prepared on 2026-10-24; independent agent localization review completed against the English master on 2026-10-24. Original source URLs, cautious qualifications and article intent preserved; draft remains subject to root publication review; this is AI editorial review, not a human or native-speaker certification. Root independent check: full ALO123 page retrieved at the www hostname and İETT official YHT station-access page read on 2026-10-24. Operator overview station text independently matched in the indexed official page; direct operator fetch returns a JavaScript shell. No current schedule or fare is asserted."
-  }
+  },
+  "quickAnswer": "Wählen Sie den genauen Abfahrtsbahnhof in Istanbul, bevor Sie YHT-Tickets nach Ankara vergleichen. Rechnen Sie die Fahrt vom Hotel zum Bahnhof, einen Zeitpuffer am Bahnhof und den Weg vom Ankunftsbahnhof zur Zieladresse hinzu. Prüfen Sie die Halte genau der Verbindung, die Sie buchen, und speichern Sie die vollständigen Bahnhofsnamen und Ticketbedingungen. Eine Streckenübersicht bedeutet nicht, dass jeder Zug überall hält.",
+  "updatedISO": "2026-11-30"
 }

@@ -137,7 +137,7 @@
       "title": "Sıkça Sorulan Sorular (IMEI)",
       "url": "https://123.gov.tr/sayfa?s=sss",
       "publisher": "BTK central device register (123.gov.tr)",
-      "accessedISO": "2026-11-15"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "BTK IMEI Kayıt user guide",
@@ -179,5 +179,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Korean localization 2026-11-15 from the English master, checked block by block (intro, 5 sections, 4 lists, closing paragraph): no omissions or added facts; all prices (TRY 1,800, 320, 420, 550, ~54,260, ~69,360), data/minute/SMS amounts, 7/28/60/120-day periods, three-year limit and dates (11 May 2026, 31 Dec 2026, March 2025, 3 Nov 2026) unchanged. Registration fee rendered as 등록 수수료; bank SMS codes as 은행 인증 문자. Customs link rewritten to /ko/blog; scams guide kept at /blog/ and labelled (영문); /contact kept; sources identical. English master notes: Independent fact-check 2026-11-15 (separate agent opened all ten sources including the BTK decision PDF and the e-Devlet IMEI guide PDF). Verified EU roam-like-at-home country list (Türkiye excluded), Vodafone pack contents and passport form, 60-day passport prepaid closure, Turkcell 1,800 TL/28 days to 31 Dec 2026, Türk Telekom pack prices, 120-day rule (123.gov.tr), registration requirements, Webrazzi 2027 estimate marked not final. Fixes applied: BTK limit is one line per operator, registration-right page described correctly, three-year and repeat-registration limits added, 2026 fee rounded given source inconsistency, unconfirmed 'Turist Kolay' name removed, excerpt now says data packs. Reviewer pre-fix score 80. Risk low: attributed practical information, readers told to confirm officially; not legal advice. Follow-up: customs article's older 2025 fee wording could be reconciled in a later update."
-  }
+  },
+  "quickAnswer": "본국 유심에 합리적인 가격의 튀르키예 로밍 용량이 포함되어 있다면 그대로 사용할 수 있습니다. 현지 통화가 필요하면 튀르키예 관광객용 유심이나 eSIM을 비교하고, 데이터만 필요하며 휴대폰이 지원한다면 여행용 eSIM을 살펴보세요. 공식 ALO 123 안내에 따르면 해외에서 가져온 휴대폰은 등록 없이 120일 동안 사용할 수 있습니다. 새 현지 회선에 의존하기 전에 기기의 IMEI 상태와 재방문·장기 체류에 적용되는 현행 규정을 확인하세요.",
+  "updatedISO": "2026-11-30"
 }

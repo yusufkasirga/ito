@@ -13,11 +13,11 @@
   "body": [
     {
       "type": "p",
-      "text": "Entry to Türkiye’s state museums and archaeological sites is getting more expensive for foreign visitors in 2027 — but not on 1 January, as some early summaries assumed. The fee schedules sent out by the Culture and Tourism Ministry’s revolving-fund directorate (DÖSİMM) in September 2026, as reposted by Turkish trade sites, carry an effective date of 1 April 2027. If your trip falls in the first quarter, you pay the tariff currently published; if it runs across the start of April, part of your trip is priced on each side. This guide sets out the confirmed figures, the points that remain open, and a simple way to budget."
+      "text": "Reports of new foreign-visitor prices for Türkiye’s state museums and archaeological sites give an effective date of 1 April 2027. They refer to fee schedules attributed to the Culture and Tourism Ministry’s revolving-fund directorate (DÖSİMM) and reposted by trade sites in September 2026. We have not verified an original 2027 price list hosted by the ministry. This guide therefore compares reported figures as a planning scenario; confirm the tariff that applies to your actual visit date on the official sales page."
     },
     {
       "type": "h2",
-      "text": "What is confirmed, and from when"
+      "text": "What is reported, and from when"
     },
     {
       "type": "p",
@@ -25,15 +25,15 @@
     },
     {
       "type": "p",
-      "text": "One caveat: the original letter does not appear on the ministry’s own websites, and the official ticket pages on muze.gov.tr load prices dynamically, so we could not see the new amounts there. Treat the figures below as reported, announced tariffs, not as an official ministry price list, and confirm the price for your visit date on muze.gov.tr before you buy."
+      "text": "We have not verified the original 2027 letter on a ministry-hosted page. Official ticket prices can also depend on the selected product and visit date. Treat the figures below as reported tariffs, not confirmed checkout prices or a ministry-verified price list, and check muze.gov.tr before buying."
     },
     {
       "type": "h2",
-      "text": "Main sites: foreign-visitor prices from 1 April 2027"
+      "text": "Reported foreign-visitor prices from 1 April 2027"
     },
     {
       "type": "p",
-      "text": "Figures as reported by Turizm Güncel and FTNnews (which agree). In brackets, the price shown in the tariff table currently published in the [ministry directive on muze.gov.tr](https://muze.gov.tr/document/bakanlik_yonergesi_tr.pdf), where we could find the same site."
+      "text": "The following figures are reported by Turizm Güncel and FTNnews. Bracketed figures refer to the [ministry directive on muze.gov.tr](https://muze.gov.tr/document/bakanlik_yonergesi_tr.pdf) consulted for the original October article; this comparison is not a fresh check of every current ticket price."
     },
     {
       "type": "ul",
@@ -55,7 +55,7 @@
     },
     {
       "type": "p",
-      "text": "From 1 April 2027 the MuseumPass schedule lists MuseumPass Türkiye at €185 (15 days, more than 300 museums and sites) and MuseumPass İstanbul at €120 (5 days, Istanbul only). Regional cards are MuseumPass Cappadocia €75 (3 days), Aegean €105 (7 days) and Mediterranean €100 (7 days). These are separate products, listed individually on the official [MuseumPass page](https://muze.gov.tr/MuseumPass); an Istanbul card will not get you into Ephesus or Göreme. Coverage of individual sites, such as the Terrace Houses or Galata Tower, should be confirmed on each product’s detail page before you buy. If your question is only whether a pass pays off in Istanbul, use our [Istanbul pass-or-single-tickets method](/blog/istanbul-museum-pass-or-single-tickets) instead."
+      "text": "For 1 April 2027, the reposted MuseumPass schedule reports MuseumPass Türkiye at €185 (15 days, more than 300 museums and sites) and MuseumPass İstanbul at €120 (5 days, Istanbul only). It reports regional cards at €75 for Cappadocia (3 days), €105 for the Aegean (7 days) and €100 for the Mediterranean (7 days). These amounts remain reported figures pending confirmation on the official sales page. The products are listed separately on the official [MuseumPass page](https://muze.gov.tr/MuseumPass); an Istanbul card does not cover Ephesus or Göreme. Confirm each product’s current price, duration and site coverage before buying. For an Istanbul-only decision, use our [pass-or-single-tickets method](/blog/istanbul-museum-pass-or-single-tickets)."
     },
     {
       "type": "h2",
@@ -64,9 +64,9 @@
     {
       "type": "ul",
       "items": [
-        "Date every paid visit. Put each site on your itinerary with its date; anything before 1 April uses the current table, anything from 1 April the new one.",
-        "Find the sites that dominate cost. On a classic route — Galata Tower, the Istanbul Archaeology Museums, Göreme, one underground city, Zelve, Pamukkale and Ephesus — single tickets add up to €181 at the 2027 prices, compared with €160 at today’s published prices. Ephesus, Pamukkale and Galata alone make up €115 of the 2027 total.",
-        "Compare with a pass only after the sum. On that example, MuseumPass Türkiye (€185) roughly matches single tickets; swap Ephesus for the €57 Ephesus–Terrace Houses ticket and singles reach €193. Whether the pass wins depends on what it actually covers and whether your visits fit its 15 days.",
+        "Date every paid visit. The reported change takes effect on 1 April; verify the applicable official tariff for each visit instead of assuming the reported schedule is final.",
+        "Use the totals as a scenario. For Galata Tower, the Istanbul Archaeology Museums, Göreme, one underground city, Zelve, Pamukkale and Ephesus, the reported 2027 prices total €181, compared with €160 in the earlier comparison table. These are budgeting figures, not a current quote.",
+        "Compare with a pass after checking the actual prices. In that reported scenario, MuseumPass Türkiye (€185) roughly matches €181 in single tickets; substituting the reported €57 Ephesus–Terrace Houses ticket makes singles €193. Actual value depends on the prices, coverage and validity confirmed when you buy.",
         "Don’t assume early purchase locks in the old price. We found no rule on whether a ticket bought before 1 April for a later date is honoured at the old tariff. Check the terms at checkout.",
         "Add a currency buffer. Under the [ministry directive](https://muze.gov.tr/document/bakanlik_yonergesi_tr.pdf) euro tariffs are collected in Turkish lira at the Central Bank’s previous-day effective selling rate, so the lira amount you pay moves with the exchange rate.",
         "Check eligibility for reductions rather than counting on them. The directive allows separate tariffs by age, profession or MüzeKart and lists free-entry exceptions in an annex; whether any applies to you depends on documents you carry. Budget at full price."
@@ -173,5 +173,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent review 2026-10-27. Opened all 9 sources. 2027 foreign-visitor site prices checked against Turizm Güncel and FTNnews (agree; Anatolian Civilizations conflicts: free vs €13, flagged). 1 April 2027 date and MuseumPass prices/validity (Türkiye €185/15d, İstanbul €120/5d, Aegean €105/7d, Mediterranean €100/7d, Cappadocia €75/3d) and Ephesus+Terrace Houses €57/72h checked against alomaliye.com reposts of DÖSİMM schedules III and II (letter E-21871808-166.06.99-8860139) and FTNnews; presented as reported/announced with an instruction to confirm on muze.gov.tr. Current prices (Ephesus 40, Pamukkale 30, Galata 30, Göreme 20, Zelve 12, Kaymaklı/Derinkuyu 13, Istanbul Archaeology 15, Bodrum Underwater 20, Anatolian Civilizations 12, Mevlana free) match the tariff table in the muze.gov.tr directive PDF and are labelled as the currently published table; TL collection at previous-day CBRT rate (Art. 6(4)), night-museum separate pricing/no exemptions (Art. 4(ç), 8(4)) from the directive; Experience Museum inclusion from the muze.gov.tr Ephesus page; Göreme night programme to 1 Nov from muze.gov.tr homepage. Worked totals (€160/€181/€115/€193) recomputed. Hedged: ministry original not on ministry sites, pre-purchase price lock, per-site pass coverage, discount eligibility. Independent reviewer fixes applied 2026-10-27: hedged excerpt/intro attribution, explicit muze.gov.tr confirmation, added current Derinkuyu/Bodrum/Anatolian Civilizations prices, corrected discount wording (no residence-card rule in directive), removed ES gate-word false positives."
-  }
+  },
+  "quickAnswer": "The reported change is a new foreign-visitor tariff from 1 April 2027, affecting individual-site tickets and MuseumPass products. The guide has not verified an original 2027 price list hosted by the ministry; its tables contain reported figures, not confirmed checkout prices. For travel spanning April, compare the applicable prices on each visit date, then confirm your visitor category, pass coverage and any separate night ticket on the official sales page.",
+  "updatedISO": "2026-11-30"
 }

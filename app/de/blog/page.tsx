@@ -49,14 +49,18 @@ export async function generateMetadata({ searchParams }: GermanGuideProps): Prom
   const metadata = contentIndexMetadata('de');
   const filtered = Boolean(first(params.q)?.trim() || first(params.category)?.trim());
   const page = filtered ? 1 : listingPage(params.p, Math.max(1, Math.ceil(articles.length / pageSize)));
-  if (!filtered && page === 1) return metadata;
+  const requestedPage = first(params.p);
+  const invalidPage = !filtered && Boolean(requestedPage) && (!/^\d+$/.test(requestedPage!) || Number(requestedPage) !== page);
+  if (!filtered && page === 1 && !invalidPage) return metadata;
 
   const canonical = `${SITE_URL}${listingHref('', '', page)}`;
+  const title = `Reiseratgeber${page > 1 ? ` — Seite ${page}` : ''} — Itinerary of Türkiye`;
   return {
     ...metadata,
-    alternates: { canonical },
-    openGraph: { ...metadata.openGraph, url: canonical },
-    ...(filtered ? { robots: { index: false, follow: true } } : {}),
+    title,
+    alternates: { canonical, languages: {} },
+    openGraph: { ...metadata.openGraph, title, url: canonical },
+    ...(filtered || invalidPage ? { robots: { index: false, follow: true } } : {}),
   };
 }
 

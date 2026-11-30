@@ -6,10 +6,6 @@ import { contentIndexMetadata } from '../../blog/contentPresentation';
 type Props = { params: Promise<{ locale: string }> };
 const paths = ['zh-cn', 'ko', 'es'];
 
-export function generateStaticParams() {
-  return paths.filter((path) => getBlogEntries(localeFromPath(path)!).length).map((locale) => ({ locale }));
-}
-
 export async function generateMetadata({ params }: Props) {
   const { locale: path } = await params;
   const locale = localeFromPath(path);

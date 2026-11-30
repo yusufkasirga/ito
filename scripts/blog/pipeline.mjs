@@ -221,6 +221,7 @@ export function validateRecords(records, options = {}) {
     if (!LOCALES.includes(article.locale) || (article._localeFolder && article._localeFolder !== article.locale)) error(article, 'unsupported or mismatched locale');
     if (!SLUG.test(article.slug ?? '') || (article._file && path.basename(article._file) !== `${article.slug}.json`)) error(article, 'safe ASCII slug must match filename');
     for (const field of ['id', 'title', 'excerpt', 'category', 'cover', 'readTime']) if (!nonempty(article[field])) error(article, `${field} is required`);
+    if (article.quickAnswer !== undefined && (!nonempty(article.quickAnswer) || article.quickAnswer.length > 1600)) error(article, 'quickAnswer must be nonempty text of at most 1600 characters');
     if (article.author && (!nonempty(article.author.name) || !nonempty(article.author.url) || (article.author.type && !['Person', 'Organization'].includes(article.author.type)))) error(article, 'invalid author');
     if (!validDate(article.dateISO) || article.dateISO > today) error(article, 'publication date must be a real date no later than Istanbul today');
     if (date && article.dateISO !== date) error(article, `publication date must match ${date}`);

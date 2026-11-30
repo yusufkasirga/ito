@@ -114,5 +114,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "2026-10-24依据官方来源及英文主稿核对，完整改写为简体中文，保留土耳其语站名并避免套用中国铁路规则。未写固定票价、时长、预售天数或保证协助。语义审查范围同英文主稿；本地化交叉链接指向同批稿件，须整批发布才形成可访问链接。TCDD与ALO123依据官方搜索摘要，直接抓取失败已记入证据。草稿待独立审阅。 Root independent check: full ALO123 page retrieved at the www hostname and İETT official YHT station-access page read on 2026-10-24. Operator overview station text independently matched in the indexed official page; direct operator fetch returns a JavaScript shell. No current schedule or fare is asserted."
-  }
+  },
+  "quickAnswer": "比较前往安卡拉的YHT车票前，先选准伊斯坦布尔的出发车站。把酒店到车站、站内缓冲时间，以及到达站至最终地址的行程都算进去。核对实际要订班次的停靠站，再保存车站全名与票务条件。线路概览列出了某站，并不表示每班车都停靠。",
+  "updatedISO": "2026-11-30"
 }

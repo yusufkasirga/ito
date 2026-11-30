@@ -137,7 +137,7 @@
       "title": "Sıkça Sorulan Sorular (IMEI)",
       "url": "https://123.gov.tr/sayfa?s=sss",
       "publisher": "BTK central device register (123.gov.tr)",
-      "accessedISO": "2026-11-15"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "BTK IMEI Kayıt user guide",
@@ -179,5 +179,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "zh-CN localization 2026-11-15, checked block by block against the English master: all 17 body blocks rendered in full with no omissions or added facts; 20 GB/750/250, 60 days, TRY 1,800/28 days to 31 Dec 2026, Türk Telekom TRY 320/420/550 packs, 11 May 2026 BTK decision, 120 days, three-year limit, TRY 54,260 and 69,360 and *#06# unchanged. eSIM, IMEI, e-Devlet and roam-like-at-home explained. Customs link points to /zh-cn/blog/; scams link labelled 英文. Sources copied unchanged."
-  }
+  },
+  "quickAnswer": "如果本国SIM卡已含价格合适的土耳其漫游额度，可以继续使用。需要本地通话时，比较土耳其游客SIM卡或eSIM；只需流量且手机支持时，则可考虑旅行eSIM。官方ALO 123指南允许从境外带入的手机在未登记的情况下使用120天。再次入境或长期停留时，在依赖新办的本地号码前，应核对设备的IMEI状态和现行规定。",
+  "updatedISO": "2026-11-30"
 }

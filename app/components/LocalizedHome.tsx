@@ -2,7 +2,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 import SiteHeader from './SiteHeader';
 import LeadForm from './LeadForm';
-import LocalizedDocumentLanguage from './LocalizedDocumentLanguage';
 import styles from './LocalizedHome.module.css';
 
 type Locale = 'de' | 'ru';
@@ -90,7 +89,6 @@ const placePhotos = ['/images/dest/istanbul.jpg', '/images/dest/cappadocia.jpg',
 export default function LocalizedHome({ locale }: { locale: Locale }) {
   const t = copy[locale];
   return <div className={styles.home} lang={locale} id="top">
-    <LocalizedDocumentLanguage locale={locale} />
     <a className={styles.skip} href="#localized-main">{t.skip}</a>
     <SiteHeader locale={locale} />
     <main id="localized-main" tabIndex={-1}>

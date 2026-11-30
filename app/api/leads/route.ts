@@ -1,25 +1,10 @@
 import { acceptsMutation } from '@/lib/admin-auth.mjs';
 import { gateway } from '@/lib/admin-store.mjs';
-import { adminConfigured, allowedRequest, digest, privateJson, readJson, validId } from '@/lib/admin-server';
+import { adminConfigured, allowedRequest, digest, notifyStoredLead, privateJson, readJson, storeErrorResponse, validId } from '@/lib/admin-server';
 import { normalizeLead, validateLeadStep } from '@/lib/lead-form.mjs';
-import { WEB3FORMS_ACCESS_KEY, SITE_URL } from '@/lib/config';
 
 export const runtime = 'nodejs';
-export const maxDuration = 30;
-
-async function notify() {
-  const response = await fetch('https://api.web3forms.com/submit', {
-    method: 'POST', cache: 'no-store', signal: AbortSignal.timeout(8000),
-    headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: SITE_URL },
-    body: JSON.stringify({
-      access_key: WEB3FORMS_ACCESS_KEY,
-      subject: 'New enquiry in the ITO inbox',
-      from_name: 'Itinerary of Türkiye',
-      message: `An enquiry was saved. Sign in to the ITO inbox to review it: ${SITE_URL}/admin`,
-    }),
-  });
-  if (!response.ok || (await response.json())?.success !== true) throw new Error('notification-failed');
-}
+export const maxDuration = 60;
 
 export async function POST(request: Request) {
   if (!acceptsMutation(request)) return privateJson({ error: 'forbidden' }, 403);
@@ -37,16 +22,13 @@ export async function POST(request: Request) {
       || typeof body.page !== 'string' || !body.page.startsWith('/') || body.page.startsWith('//') || body.page.length > 512) return privateJson({ error: 'invalid-input' }, 400);
     if (!(await allowedRequest(request, 'form'))) return privateJson({ error: 'try-later' }, 429);
     const payload = { ...data, locale: body.locale, page: body.page, requestId: body.requestId };
-    const saved = await gateway('create', { ...payload, request_hash: digest(JSON.stringify(payload)) }) as { id?: string; inserted?: boolean };
+    const saved = await gateway('create', { ...payload, request_hash: digest(JSON.stringify(payload)) }) as { id?: string; inserted?: boolean; notification_status?: string };
     if (!saved.id) throw new Error('not-saved');
-    if (saved.inserted) {
-      let status = 'sent';
-      try { await notify(); }
-      catch { status = 'failed'; }
-      try { await gateway('notify', { id: saved.id, status }); }
-      catch { console.error('ITO notification status could not be updated'); }
+    if (saved.inserted || ['pending', 'sending'].includes(saved.notification_status ?? '')) {
+      try { await notifyStoredLead(saved.id); }
+      catch { console.error('ITO notification needs operator review'); }
     }
     // A saved enquiry is accepted even if its secondary email notification fails.
-    return privateJson({ success: true });
-  } catch { return privateJson({ error: 'unavailable' }, 503); }
+    return privateJson({ success: true, status: 'recorded' });
+  } catch (error) { return storeErrorResponse(error); }
 }

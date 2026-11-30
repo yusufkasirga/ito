@@ -1,21 +1,27 @@
 import type { Metadata } from 'next';
+import { getStaticPageAlternates } from '@/lib/site-seo';
+import DocumentLayout, { documentMetadata, documentViewport } from '@/app/components/DocumentLayout';
+
+export const viewport = documentViewport;
 
 const title = 'Itinerary of Türkiye — Private Reiseplanung und Türkei-Ratgeber';
 const description = 'Praktische Reiseratgeber und individuelle Planung für private Reisen in die Türkei.';
 
 export const metadata: Metadata = {
+  ...documentMetadata,
   title,
   description,
   openGraph: {
+    ...documentMetadata.openGraph,
     title,
     description,
     url: 'https://itineraryofturkiye.com/de',
     locale: 'de_DE',
     type: 'website',
   },
-  alternates: { canonical: 'https://itineraryofturkiye.com/de', languages: { en: 'https://itineraryofturkiye.com/', de: 'https://itineraryofturkiye.com/de', ru: 'https://itineraryofturkiye.com/ru', 'x-default': 'https://itineraryofturkiye.com/' } },
+  alternates: getStaticPageAlternates('/de'),
 };
 
 export default function DeLayout({ children }: { children: React.ReactNode }) {
-  return <div lang="de">{children}</div>;
+  return <DocumentLayout lang="de">{children}</DocumentLayout>;
 }

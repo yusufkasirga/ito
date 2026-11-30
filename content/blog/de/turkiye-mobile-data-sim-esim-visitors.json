@@ -137,7 +137,7 @@
       "title": "Sıkça Sorulan Sorular (IMEI)",
       "url": "https://123.gov.tr/sayfa?s=sss",
       "publisher": "BTK central device register (123.gov.tr)",
-      "accessedISO": "2026-11-15"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "BTK IMEI Kayıt user guide",
@@ -179,5 +179,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Deutsche Fassung Block für Block mit dem englischen Master abgeglichen (19 Blöcke): Roaming, alle drei Netzbetreiberangebote, BTK-Beschluss, 120-Tage-Regel und Entscheidungsliste vollständig übertragen, keine Auslassungen oder neuen Fakten. Paketgrößen, Laufzeiten und Preise (1.800, 320, 420, 550, 54.260, 69.360 TRY), 60 Tage, drei Jahre und Daten im deutschen Zahlen- und Datumsformat geprüft; Paket- und Dienstnamen beibehalten. Interne Links nach /de/blog umgestellt (Zollfreimengen, Touristenfallen), /contact beibehalten; Quellen identisch."
-  }
+  },
+  "quickAnswer": "Nutzen Sie Ihre bisherige SIM weiter, wenn sie ein preislich angemessenes Roamingpaket für die Türkei enthält. Vergleichen Sie türkische Touristen-SIMs oder eSIM-Pakete, wenn Sie vor Ort telefonieren möchten, und Reise-eSIMs, wenn Ihnen reine Datennutzung genügt und Ihr Handy sie unterstützt. Laut den offiziellen Hinweisen von ALO 123 dürfen aus dem Ausland mitgebrachte Handys 120 Tage ohne Registrierung genutzt werden. Prüfen Sie den IMEI-Status Ihres Geräts und die aktuellen Regeln für wiederholte oder längere Aufenthalte, bevor Sie sich auf einen neuen lokalen Mobilfunkanschluss verlassen.",
+  "updatedISO": "2026-11-30"
 }

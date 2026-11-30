@@ -204,5 +204,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Draft by a writer subagent; independent reviewer re-opened every source: DHMİ PDF row \"İstanbul (*)\" confirmed as Istanbul Airport via the minister's figures (HDN, Yeni Asır), Wikipedia-only M11 claims removed and the M11 Wikipedia source dropped, M4 Wikipedia source kept for one minor transfer claim, Havaist fare contradiction disclosed and no fare quoted; no hours, fares or journey times given. Translation review of DE, zh-CN, KO, ES: faithful, links verified. Editorial attestation, not native-speaker certification."
-  }
+  },
+  "quickAnswer": "항공권 가격만 보지 말고 숙소 위치와 전체 이동을 기준으로 공항을 고르세요. 아시아 쪽 숙소에는 SAW가, 유럽 쪽 북부 지역에는 IST가 편리한 경우가 많습니다. 구시가지나 탁심은 도착 시간과 연결편에 따라 어느 쪽이든 가능할 수 있습니다. 특히 항공권을 따로 예약한다면 공항 코드, 막차 등 마지막 교통편, 짐을 들고 이동할 환승 동선까지 결제 전에 확인하세요.",
+  "updatedISO": "2026-11-30"
 }

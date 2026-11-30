@@ -104,5 +104,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Live primary product and DÖSİM tariff pages read on 2026-10-24. No fixed price, coverage list, queue-skipping guarantee or assumed discount. Closest itinerary, Hagia Sophia and tourism article bodies reviewed; this is an admission-decision framework rather than a destination list. Draft pending independent review. The live product’s included-museum section was not extracted; no coverage for specific monuments is asserted. Full es localization prepared on 2026-10-24; independent agent localization review completed against the English master on 2026-10-24. Original source URLs, cautious qualifications and article intent preserved; draft remains subject to root publication review; this is AI editorial review, not a human or native-speaker certification."
-  }
+  },
+  "quickAnswer": "Compra un pase de museos solo si el total actual de entradas individuales para tus visitas confirmadas e incluidas supera el precio del pase y todas caben dentro de su periodo de validez. No cuentes las visitas cuya cobertura no hayas confirmado, los recintos cerrados ni los lugares a los que no irías de todos modos. Comprueba por separado las exclusiones de secciones y sesiones nocturnas: los productos con nombres parecidos no cubren necesariamente los mismos lugares.",
+  "updatedISO": "2026-11-30"
 }

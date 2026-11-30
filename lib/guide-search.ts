@@ -15,6 +15,9 @@ export function normalizeGuideSearch(value: string): string {
 // Small, explicit equivalences help ordinary questions without treating unrelated
 // procedures, countries or clinical conditions as interchangeable.
 const WORD_GROUPS = [
+  ['istanbulkart', 'istanbulcard'],
+  ['read', 'reads', 'reading'],
+  ['apply', 'applying', 'application', 'applications'],
   ['verify', 'verified', 'verifying', 'verification', 'check', 'checking'],
   ['authentic', 'authenticity', 'genuine', 'traceability'],
   ['licence', 'license', 'licensed', 'licenced', 'licensing', 'credentials', 'credential'],
@@ -103,6 +106,13 @@ function directGuideSlug(query: string): string | undefined {
     && /\b(?:midnight|late night|after dark|[1-5] ?am)\b/.test(words)
     && /\b(?:airport|flight|arrival|arrive|arriving|arrives|land|lands|landing)\b/.test(words);
   if (overnightArrival) return 'late-night-arrival-istanbul';
+
+  // Preserve explicit transport exclusions: removing "without" as a stop word
+  // must not turn a no-flight itinerary request into a flight recommendation.
+  const noFlightRoute = /\bturkiye\b/.test(words)
+    && /\b(?:travel|route|itinerary|trip|around)\b/.test(words)
+    && /\b(?:(?:without|no|avoid|avoiding|skip|skipping) (?:domestic )?flights?|flight free|no fly)\b/.test(words);
+  if (noFlightRoute) return 'no-fly-turkey-itinerary';
 }
 
 export function rankGuideSearch<T extends SearchDocument>(entries: readonly T[], query: string): T[] {

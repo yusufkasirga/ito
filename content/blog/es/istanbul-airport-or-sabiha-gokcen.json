@@ -204,5 +204,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Draft by a writer subagent; independent reviewer re-opened every source: DHMİ PDF row \"İstanbul (*)\" confirmed as Istanbul Airport via the minister's figures (HDN, Yeni Asır), Wikipedia-only M11 claims removed and the M11 Wikipedia source dropped, M4 Wikipedia source kept for one minor transfer claim, Havaist fare contradiction disclosed and no fare quoted; no hours, fares or journey times given. Translation review of DE, zh-CN, KO, ES: faithful, links verified. Editorial attestation, not native-speaker certification."
-  }
+  },
+  "quickAnswer": "Elige según tu hotel y el traslado completo, no solo por el precio del vuelo. SAW suele convenir para alojarse en la parte asiática; IST, para los barrios del norte de la parte europea. Ambos pueden servir para el casco antiguo o Taksim según la hora de llegada y las conexiones. Antes de reservar, comprueba el código del aeropuerto, las últimas opciones de transporte y si tendrás que cambiar de medio con el equipaje, especialmente con billetes separados.",
+  "updatedISO": "2026-11-30"
 }

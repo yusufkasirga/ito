@@ -17,7 +17,7 @@
     },
     {
       "type": "p",
-      "text": "Esta guía cubre los cuatro recintos con los que se encuentra la mayoría de los visitantes internacionales, a partir de la página de accesos de cada recinto y del operador de transporte urbano İETT (consultadas el 15 de noviembre de 2026). Para elegir un barrio de negocios en general, consulta nuestra [guía para quienes viajan por negocios a Estambul por primera vez (en inglés)](/blog/business-travellers-guide-istanbul)."
+      "text": "Esta guía cubre los cuatro recintos con los que se encuentra la mayoría de los visitantes internacionales, a partir de la página de accesos de cada recinto y del operador de transporte urbano İETT (consultadas el 15 de noviembre de 2026). Para elegir un barrio de negocios en general, consulta nuestra [guía para quienes viajan por negocios a Estambul por primera vez (en inglés)](/blog/first-time-business-traveller-guide-istanbul)."
     },
     {
       "type": "h2",
@@ -176,5 +176,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent fact-check 2026-11-15 (separate agent opened all ten sources: İETT metrobus and 34BZ pages, Tüyap transport and calendar, IFM access/news/calendar, ICC location, GoTürkiye Lütfi Kırdar, Haliç). Verified 52 km/44 stations, six 24-hour lines, Beylikdüzü Son Durak vs 'Tüyap' naming, 95-minute 34BZ time, IFM M1A stop name and HVIST-10 route, ICC 7-minute walk and taxi times, Haliç sea/road access and times, all fair dates. Fixes applied: unsupported 'on-site hotel' replaced by IFM accommodation listing, IFM location tied to M1A, carpet expo moved to Tüyap listing, M2 hotel range narrowed to Taksim-Şişli. Reviewer pre-fix score 82. Hotel-area advice is labelled synthesis; metro.istanbul pages could not be opened. Risk low. Spanish localization 2026-11-15: title, excerpt, every body block, SEO intent/keywords/uniqueValue localized; block-by-block self-check against the English master found no omissions or added facts; all numbers, dates, prices and hours unchanged; sources, URLs and external links identical; internal links point to /es/blog/ only where a Spanish version exists, others kept on the English URL and labelled (en inglés)."
-  }
+  },
+  "quickAnswer": "Elige el hotel después de confirmar el recinto en la reserva de tu evento. Para Tüyap conviene una base al oeste, en Beylikdüzü o Büyükçekmece; para Istanbul Expo Center necesitas acceso a Yeşilköy. El ICC está en Harbiye y Haliç Congress Center requiere planificar por separado el traslado al Cuerno de Oro. Compara el recorrido real de puerta a puerta antes de elegir un hotel céntrico pensado para hacer turismo.",
+  "updatedISO": "2026-11-30"
 }

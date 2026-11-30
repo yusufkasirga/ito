@@ -21,7 +21,7 @@
     },
     {
       "type": "p",
-      "text": "Turkish news reports citing the religious-days calendar of the Presidency of Religious Affairs (Diyanet) give the following dates. We could not open Diyanet’s own calendar page while preparing this article, so treat them as expected dates and confirm them closer to travel. [Evrensel](https://www.evrensel.net/haber/5997565/diyanet-2027-takvimini-duyurdu-ramazan-ne-zaman-basliyor) and [Dünya](https://www.dunya.com/gundem/2027-ramazan-ayi-baslangici-2027de-ramazan-ayi-ne-zaman-baslayacak-haberi-830140) both report a start on 8 February and a first holiday day on 9 March, and the independent [Turkey Travel Planner](https://turkeytravelplanner.com/religion/ramazan_dates.html) lists the same range."
+      "text": "The Presidency of Religious Affairs (Diyanet) publishes the [official 2027 religious-days calendar](https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154). Checked on 30 November 2026, it lists Ramadan beginning on 8 February and Ramazan Bayramı on 9–11 March. These are religious-calendar dates; check separate announcements for any additional public-sector leave, venue closures or transport arrangements."
     },
     {
       "type": "ul",
@@ -136,6 +136,12 @@
       "url": "https://turkeytravelplanner.com/religion/ramazan_dates.html",
       "publisher": "Turkey Travel Planner",
       "accessedISO": "2026-11-11"
+    },
+    {
+      "title": "Diyanet: 2027 religious-days calendar",
+      "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+      "publisher": "Presidency of Religious Affairs",
+      "accessedISO": "2026-11-30"
     }
   ],
   "seo": {
@@ -157,5 +163,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Draft by a writer subagent; independent reviewer could not open Diyanet's own calendar (server error/permission timeout) so dates are framed as expected per Diyanet's calendar as reported by Evrensel and Dünya (also CNN Türk); arife/holiday-length claims checked against Milli Gazete; etiquette aligned with GoTürkiye; travel-demand claims marked as inference; first-day closures not stated as fact. Translation review of DE, zh-CN, KO, ES done, links verified. Editorial attestation, not native-speaker certification."
-  }
+  },
+  "quickAnswer": "Diyanet's 2027 calendar lists 8 February as the start of Ramadan and 9–11 March as Ramazan Bayramı. Plan dinners around iftar demand, allow extra transfer time near sunset and reserve intercity journeys ahead of Bayram. Check each venue's opening arrangements for your dates; the religious calendar does not establish its holiday opening hours.",
+  "updatedISO": "2026-11-30"
 }

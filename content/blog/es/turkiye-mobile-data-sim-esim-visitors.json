@@ -137,7 +137,7 @@
       "title": "Sıkça Sorulan Sorular (IMEI)",
       "url": "https://123.gov.tr/sayfa?s=sss",
       "publisher": "BTK central device register (123.gov.tr)",
-      "accessedISO": "2026-11-15"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "BTK IMEI Kayıt user guide",
@@ -179,5 +179,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent fact-check 2026-11-15 (separate agent opened all ten sources including the BTK decision PDF and the e-Devlet IMEI guide PDF). Verified EU roam-like-at-home country list (Türkiye excluded), Vodafone pack contents and passport form, 60-day passport prepaid closure, Turkcell 1,800 TL/28 days to 31 Dec 2026, Türk Telekom pack prices, 120-day rule (123.gov.tr), registration requirements, Webrazzi 2027 estimate marked not final. Fixes applied: BTK limit is one line per operator, registration-right page described correctly, three-year and repeat-registration limits added, 2026 fee rounded given source inconsistency, unconfirmed 'Turist Kolay' name removed, excerpt now says data packs. Reviewer pre-fix score 80. Risk low: attributed practical information, readers told to confirm officially; general guidance only. Follow-up: customs article's older 2025 fee wording could be reconciled in a later update. Spanish localization 2026-11-15: title, excerpt, every body block, SEO intent/keywords/uniqueValue localized; block-by-block self-check against the English master found no omissions or added facts; all numbers, dates, prices and hours unchanged; sources, URLs and external links identical; internal links point to /es/blog/ only where a Spanish version exists, others kept on the English URL and labelled (en inglés)."
-  }
+  },
+  "quickAnswer": "Conserva la SIM de tu país si incluye un paquete de roaming para Turquía a un precio razonable. Compara las SIM turísticas turcas o los paquetes eSIM si necesitas llamadas locales, y una eSIM de viaje si te basta con datos y tu móvil la admite. Según la información oficial de ALO 123, los teléfonos traídos del extranjero pueden utilizarse durante 120 días sin registro. Comprueba el estado del IMEI de tu dispositivo y las normas vigentes para estancias repetidas o más largas antes de depender de una nueva línea local.",
+  "updatedISO": "2026-11-30"
 }

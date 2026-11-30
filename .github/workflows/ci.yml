@@ -11,7 +11,7 @@ permissions:
 jobs:
   quality:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -27,10 +27,37 @@ jobs:
       - name: Lint changed files
         if: github.event_name == 'pull_request'
         shell: bash
+        env:
+          BASE_REF: ${{ github.base_ref }}
         run: |
-          files="$(git diff --name-only --diff-filter=ACMRT "origin/${{ github.base_ref }}"...HEAD -- '*.js' '*.jsx' '*.mjs' '*.ts' '*.tsx')"
-          if [ -n "$files" ]; then
-            npx eslint $files
+          mapfile -d '' files < <(git diff --name-only -z --diff-filter=ACMRT "origin/$BASE_REF"...HEAD -- '*.js' '*.jsx' '*.mjs' '*.ts' '*.tsx')
+          if [ "${#files[@]}" -gt 0 ]; then
+            npx eslint "${files[@]}"
           fi
       - name: Build
         run: npm run build
+      - name: Route compatibility tests
+        run: node --test scripts/seo/*.test.mjs
+      - name: Production dependency audit
+        run: npm audit --omit=dev --audit-level=high
+      - name: Search acceptance scenarios
+        run: npm run search:acceptance
+      - name: Audit rendered production pages
+        shell: bash
+        run: |
+          mkdir -p quality-results
+          npm run start -- --hostname 127.0.0.1 > quality-results/server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:3000/ > /dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/seo/audit.mjs --base http://127.0.0.1:3000 --output quality-results/rendered-audit.json
+      - name: Preserve quality evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rendered-quality-evidence
+          path: quality-results/
+          if-no-files-found: ignore

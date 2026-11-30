@@ -204,5 +204,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Draft by a writer subagent; independent reviewer re-opened every source: DHMİ PDF row \"İstanbul (*)\" confirmed as Istanbul Airport via the minister's figures (HDN, Yeni Asır), Wikipedia-only M11 claims removed and the M11 Wikipedia source dropped, M4 Wikipedia source kept for one minor transfer claim, Havaist fare contradiction disclosed and no fare quoted; no hours, fares or journey times given. Translation review of DE, zh-CN, KO, ES: faithful, links verified. Editorial attestation, not native-speaker certification."
-  }
+  },
+  "quickAnswer": "选机场要看酒店位置和完整接驳行程，不能只比机票价格。住亚洲区时，SAW往往更方便；住欧洲区北部时，IST往往更合适。老城或塔克西姆则要结合抵达时间与换乘条件，两座机场都有可能适用。预订前确认机场代码、末班交通以及携带行李时的换乘路线，尤其是分开购买机票时。",
+  "updatedISO": "2026-11-30"
 }

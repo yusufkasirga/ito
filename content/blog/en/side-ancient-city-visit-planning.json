@@ -33,7 +33,7 @@
     },
     {
       "type": "p",
-      "text": "The Roman theatre is the building most people picture when they think of Side, and it is the one to check before you go. Both official museum portals, [the ministry's ticket site](https://muze.gov.tr/muze-detay?SectionId=SDO01&DistId=SDO) and the [Turkish Museums page for the site](https://www.turkishmuseums.com/museum/detail/1971-antalya-side-archeological-site/1971/4), currently list the theatre as closed for restoration; the latter gives the closure date as 29 November 2024. Even GoTürkiye's Side page still describes performances there, so treat that as background, not a programme. No reopening date had been announced when we checked. If seeing the inside of the theatre is the reason for your trip, wait for an official reopening notice."
+      "text": "The Roman theatre needs a separate access check. On 30 November 2026, the [Turkish Museums page](https://www.turkishmuseums.com/museum/detail/1971-antalya-side-archeological-site/1971/4) still carried a theatre restoration closure dated 29 November 2024, while [the ministry's site page](https://muze.gov.tr/muze-detay?SectionId=SDO01&DistId=SDO) described Side Archaeological Site as open. These statements cover different scopes and do not establish that the theatre interior has reopened. Confirm theatre-specific access with the site before making it the reason for your trip; a general opening-hours listing is not a reopening notice."
     },
     {
       "type": "h2",
@@ -42,7 +42,7 @@
     {
       "type": "ul",
       "items": [
-        "Ancient site: the ministry's ticket site lists 08:00–17:00 daily, with the ticket office closing at 16:30, and a foreign visitor ticket of €7. Note that the ministry lists this ticket under the name 'Side Theatre', and neither official page says which parts of the ancient city (such as the colonnaded street, the temples or the harbour) are inside the ticketed area, so ask at the ticket office what the ticket currently covers while the theatre is closed. The Turkish Museums page gives longer summer hours (until 21:30 from mid-March to 2 October, then until 19:30 for the rest of October) and does not list separate hours for November to mid-March, so plan on the shorter daytime schedule in winter.",
+        "Ancient site: the ministry's ticket site lists 08:00–17:00 daily, with the ticket office closing at 16:30, and a foreign visitor ticket of €7. Note that the ministry lists this ticket under the name 'Side Theatre', and neither official page says which parts of the ancient city (such as the colonnaded street, the temples or the harbour) are inside the ticketed area. Ask at the ticket office what the ticket currently covers without assuming that the theatre interior is accessible. The Turkish Museums page gives longer summer hours (until 21:30 from mid-March to 2 October, then until 19:30 for the rest of October) and does not list separate hours for November to mid-March, so plan on the shorter daytime schedule in winter.",
         "Side Museum: the [Turkish Museums page for the museum](https://www.turkishmuseums.com/museum/detail/1959-antalya-side-museum/1959/4) gives winter hours (2 October–30 April) of 08:30–17:30 and a foreign adult ticket of €5. The ministry's [Side Museum page](https://muze.gov.tr/muze-detay?sectionId=SDM01&distId=SDO) shows 08:30–19:00 (ticket office 18:30), and its page for the ancient site says the €7 site ticket is also valid for Side Museum entry. The two pages do not agree, so check at the ticket office whether one or two tickets are needed.",
         "Night visits: Side has been part of the ministry's summer night museum programme, which [GZT](https://www.gzt.com/seyahat/gece-muzeciligi-2026da-20-muze-gece-acik-4237085) reported ran from 1 June to 1 October in 2026, with the site open until 22:00. The 2026 conditions published for night entry were aimed at MüzeKart holders, so check what applies to you. From November, plan only on daytime opening.",
         "2027 prices: new ministry tariffs are scheduled to apply from 1 April 2027, according to fee schedules reported in September 2026. Our [2027 museum fees guide](/blog/turkiye-museum-site-fees-2027) explains what changes and how to budget."
@@ -76,8 +76,8 @@
       "type": "ul",
       "items": [
         "Check the ministry ticket site on the morning of your visit for hours and any closure notices.",
-        "Do not plan around the theatre interior until an official reopening is announced.",
-        "Ask what the site ticket covers while the theatre is closed, and whether the museum needs a separate ticket.",
+        "Confirm the current theatre-specific access status before including the interior in your plan.",
+        "Ask what the current site ticket covers and whether museum admission needs a separate ticket.",
         "In winter, arrive before midday so you are not racing the 16:30 ticket cut-off.",
         "If you are staying in Belek or Antalya, see our [Belek trip planner](/blog/belek-antalya-golf-trip-season-planning) for how Side fits a coastal stay, and our [Side destination page](/destinations/side) for the town itself."
       ]
@@ -104,13 +104,13 @@
       "title": "Side Örenyeri — museum detail and tickets",
       "url": "https://muze.gov.tr/muze-detay?SectionId=SDO01&DistId=SDO",
       "publisher": "T.C. Kültür ve Turizm Bakanlığı",
-      "accessedISO": "2026-11-10"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "Antalya Side Archaeological Site",
       "url": "https://www.turkishmuseums.com/museum/detail/1971-antalya-side-archeological-site/1971/4",
       "publisher": "Turkish Museums (Ministry of Culture and Tourism)",
-      "accessedISO": "2026-11-10"
+      "accessedISO": "2026-11-30"
     },
     {
       "title": "Antalya Side Museum",
@@ -180,5 +180,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Prepared 2026-11-10 from a research fact sheet. Independent EN fact check re-opened all cited sources (HDN 6 Nov 2026 and 29 Jun 2026, muze.gov.tr site and museum pages, turkishmuseums.com site/museum/Aspendos pages, three GoTürkiye pages) and required fixes were applied: Athena temple claim sourced to HDN Mar 2025 and placed at the harbour entrance; night-season dates attributed to GZT with the MüzeKart condition; muze.gov.tr museum page cited; ticket coverage hedged ('Side Theatre' ticket name, ask what it covers); October hours added; 2027 tariff wording softened; Perge sentence reworded; title changed to 'as restoration continues'. Official pages conflict on museum hours and ticket rules; the article shows both. No first-hand visit, Apollo temple status or theatre reopening date claimed. Independent translation review of DE/zh-CN/KO/ES with fixes applied (restored 'reported' hedges and GoTürkiye attribution, grammar). Not a human or native-speaker certification."
-  }
+  },
+  "quickAnswer": "Plan an unhurried half day around the museum, colonnaded street and harbour, using routes confirmed open. On 30 November 2026, Turkish Museums still listed the theatre as closed for restoration, while the ministry's site page described the archaeological site as open. Do not infer theatre access from general site hours: confirm its status, museum access and ticket coverage before including the interior in your plan.",
+  "updatedISO": "2026-11-30"
 }

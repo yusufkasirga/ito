@@ -109,5 +109,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Prepared 2026-10-24. Facts checked against the Transport Ministry project page (229 km, 153 km first stage, Ispartakule–Çerkezköy under construction in June 2026, 1.5 h projection) and CNBC-e launch report of 10 Oct 2026 (stations, 54 min, Halkalı transfer, few regional connections). Independent reviewer fixes applied 2026-10-24. Exact departure times and fares deliberately omitted; operator homepage linked for checking, not cited as evidence. No border-entry guidance given. Independent review recorded in the daily ledger."
-  }
+  },
+  "quickAnswer": "The rail journey described here connects through Çerkezköy; do not plan it as a guaranteed direct high-speed departure from central Istanbul. Check both train legs for the same travel date, their transfer margin and the last workable return. If those connections leave too little time in Edirne, compare a coach journey or an overnight stay.",
+  "updatedISO": "2026-11-30"
 }

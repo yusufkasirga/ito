@@ -179,5 +179,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Korean localization 2026-11-15 from the English master, checked block by block (2 intro paragraphs, 7 sections, 3 lists): no omissions or added facts; all hours (08:30-17:30, 17:00 box office), fees (€20, €3, €10), distances (15 km, 35 km, 44 km, 55 km), times (30-40 min, 45 min) and dates (9600-8200 BCE, 4 March 2026) unchanged. Internal links rewritten to /ko/blog for museum-fees-2027 and gaziantep-food-weekend; /contact kept; sources array identical. Place names given in Korean transliteration; Korean SEO keywords. English master notes: Independent fact-check 2026-11-15 (separate agent opened all nine sources: four muze.gov.tr site pages, museumpass page, combined-ticket catalogue entry, UNESCO 1572, Sabah 2026-03-04, Urfanatik). Hours 08:30-17:30/17:00, €20 ticket valid for Karahantepe, €3 Karahantepe ticket and its ambiguous 'Closed' label, €10 museum, Harran 44 km and ambiguous label, ~55 km to Karahantepe, airport distance attribution confirmed. Fixes applied: UNESCO framing narrowed, bus stop corrected to the city junction, unsourced Haleplibahçe combined-ticket claim removed, 'fees change every 1 April' removed, Harran status caveat added, travel-time realism added. Reviewer pre-fix score 72. Risk low: travel logistics only. No first-hand visit claimed. MuseumPass coverage of Göbeklitepe left explicitly unverified."
-  }
+  },
+  "quickAnswer": "샨르우르파를 거점으로 잡고 괴베클리테페는 이른 시간에 방문하되, 시내 고고학 박물관을 볼 시간도 남겨 두세요. 카라한테페와 하란까지 여유 있게 둘러보려면 하루를 더 배정하는 편이 좋습니다. 출발 전에 입장 가능 여부, 통합 입장권의 적용 범위와 입장 시간을 확인하세요. 운영 시간이 게시되어 있다고 해서 모든 유적이 방문객에게 개방되어 있다는 뜻은 아닙니다.",
+  "updatedISO": "2026-11-30"
 }

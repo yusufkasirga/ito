@@ -148,5 +148,7 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Full Korean localization of the EN master record of 2026-11-09; every section, list item, figure and caveat carried over without additions. Facts, figures and sources identical to EN (HDN visitor data, ministry portal hours/fees presented as references to confirm, KGM bridge facts). Korean search terms adapted; fees guide linked in Korean, the two itinerary guides linked in English and labelled (영문)."
-  }
+  },
+  "quickAnswer": "트로이 유적과 트로이 박물관은 함께 계획하고, 박물관에서 유적의 여러 시대를 이해할 시간을 남겨 두세요. 아소스는 트로이 옆에 잠깐 들르는 곳이 아니라 별도의 이동이 필요한 목적지로 보세요. 하루를 더 배정하면 여유가 생깁니다. 각 장소의 입장권, 마지막 입장 시각과 계절별 운영 시간을 확인한 뒤 차나칼레 숙소에서의 운전 시간도 일정에 넣으세요.",
+  "updatedISO": "2026-11-30"
 }
