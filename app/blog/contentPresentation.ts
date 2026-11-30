@@ -37,6 +37,6 @@ export function contentIndexMetadata(locale: ContentLocale): Metadata {
     title: `${copy.journal} — Itinerary of Türkiye`, description: copy.intro,
     alternates: getBlogIndexAlternates(locale),
     openGraph: { title: copy.journal, description: copy.intro, url: `${SITE_URL}${blogPath(locale)}`, siteName: 'Itinerary of Türkiye', locale: copy.ogLocale, type: 'website' },
-    twitter: { card: 'summary_large_image', title: copy.journal, description: copy.intro, images: ['/og-image.png'] },
+    twitter: { card: 'summary_large_image', title: copy.journal, description: copy.intro, images: ['/images/hero-poster-1920x1080.jpg'] },
   };
 }

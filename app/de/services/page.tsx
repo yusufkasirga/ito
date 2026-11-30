@@ -4,11 +4,13 @@ export default function ServicesPage() {
   const services = [
     {
       number: '01',
-      title: 'Tourismus',
+      title: 'Private Reiseplanung',
       icon: '🏛️',
       image: '/images/pexels-2325446-1920x1080.jpg',
-      desc: 'Die Türkei ist ein Land unendlicher Entdeckungen — und wir helfen Ihnen, sie in vollen Zügen zu erleben. Ob privater Guide, kuratierte Reiserouten, Hotelempfehlungen oder jede andere Reiseunterstützung: Itinerary of Türkiye kümmert sich um alles. Kontaktieren Sie uns einfach per Telefon, WhatsApp oder E-Mail — den Rest übernehmen wir.',
-      link: '/#tourism',
+      desc: 'Wir planen private Routen nach Ihren Interessen und Reisedaten. Den Umfang der Unterstützung, etwa bei Unterkunft, Guides oder Transfer, und die Servicegebühr vereinbaren wir vorab schriftlich.',
+      link: '/de#tourism',
+      action: 'Private Reiseplanung ansehen',
+      language: 'de',
       tags: [
         { label: 'Private Guides', href: '/de#tourism' },
         { label: 'Kuratierte Routen', href: '/de/blog/7-day-turkey-itinerary-istanbul-cappadocia' },
@@ -20,24 +22,21 @@ export default function ServicesPage() {
     },
     {
       number: '02',
-      title: 'Medizintourismus',
+      title: 'Ratgeber zu Gesundheitsreisen',
       icon: '🏥',
       image: '/images/pexels-3764013-700x900.jpg',
-      desc: 'Den richtigen Arzt oder die richtige Klinik für einen Eingriff im Ausland zu finden, kann überfordern. Wir nehmen Ihnen diese Last ab — und verbinden Sie mit erfahrenen, akkreditierten Spezialisten in Kliniken, die zu Ihrem Budget passen, damit Sie sich ganz auf Gesundheit und Genesung konzentrieren können.',
-      link: '/#health',
+      desc: 'Allgemeine Informationen zur Planung einer Gesundheitsreise. Erfahren Sie, welche Angaben Sie bei einer Klinik prüfen und welche Fragen Sie vorab mit Ihrem Behandlungsteam klären können.',
+      link: '/services/medical-tourism',
+      action: 'Gesundheitsratgeber lesen (Englisch)',
+      language: 'en',
       tags: [
-        { label: 'Haartransplantation', href: '/de/blog/hair-transplant-turkey-cost-guide-2026' },
-        { label: 'Zahnbehandlung', href: '/de/blog/dental-veneers-implants-turkey-cost-guide-2026' },
-        { label: 'Nasenkorrektur', href: '/de/blog/rhinoplasty-turkey-cost-process-recovery-2026' },
-        { label: 'Ästhetische Chirurgie', href: '/de/blog/cosmetic-surgery-consultation-questions' },
-        { label: 'Sicherheit & Verifizierung', href: '/de/blog/is-medical-tourism-turkey-safe' },
-        { label: 'Planungs-Checkliste', href: '/de/blog/medical-travel-turkey-planning-checklist' },
+        { label: 'Deutschsprachige Artikel', href: '/de/blog?q=Gesundheitsreisen' },
       ],
     },
   ];
 
   return (
-    <main style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
+    <main lang="de" style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
       <style>{`
         * { box-sizing: border-box; margin: 0; padding: 0; }
         :root {
@@ -139,7 +138,7 @@ export default function ServicesPage() {
           <div className="eyebrow">Was wir tun</div>
           <h1>Unsere <span>Leistungen.</span></h1>
           <p>
-            Von kuratierten Reiseerlebnissen bis zur vollständigen medizinischen Koordination — Business- und Investment-Beratung auf Anfrage.
+            Individuelle Planung für private Reisen und praktische Ratgeber zur Vorbereitung Ihres Türkei-Besuchs.
           </p>
         </div>
       </section>
@@ -157,7 +156,7 @@ export default function ServicesPage() {
                   <a key={tag.label} className="service-tag" href={tag.href}>{tag.label} →</a>
                 ))}
               </div>
-              <a className="btn-primary" href={s.link}>Mehr erfahren</a>
+              <Link className="btn-primary" href={s.link} hrefLang={s.language}>{s.action}</Link>
             </div>
             <div className="service-image">
               <img src={s.image} alt={s.title} loading="lazy" decoding="async" />
@@ -170,14 +169,14 @@ export default function ServicesPage() {
       <section className="cta-section">
         <div className="cta-inner">
           <h2>Bereit anzufangen?</h2>
-          <p>Sagen Sie uns, was Sie in der Türkei brauchen — wir kümmern uns um den Rest.</p>
+          <p>Erzählen Sie uns von Ihrer privaten Reise und der Planungshilfe, die Sie suchen.</p>
           <Link className="btn-primary" href="/de#contact">Beratung anfragen</Link>
         </div>
       </section>
 
       {/* FOOTER */}
       <footer className="footer">
-        <p>© {new Date().getFullYear()} Itinerary of Türkiye. All rights reserved. · <Link href="/de/privacy" style={{color:'inherit'}}>Datenschutz</Link> · <Link href="/de/terms" style={{color:'inherit'}}>AGB</Link> · <Link href="/de/impressum" style={{color:'inherit'}}>Impressum</Link> · <Link href="/de/future-services" style={{color:'inherit'}}>Weitere Leistungen</Link> · <Link href="/de/blog" style={{color:'inherit'}}>Ratgeber</Link></p>
+        <p>© {new Date().getFullYear()} Itinerary of Türkiye. All rights reserved. · <Link href="/de/privacy" style={{color:'inherit'}}>Datenschutz</Link> · <Link href="/de/terms" style={{color:'inherit'}}>AGB</Link> · <Link href="/de/impressum" style={{color:'inherit'}}>Impressum</Link> · <Link href="/de/future-services" style={{color:'inherit'}}>Weitere Reisethemen</Link> · <Link href="/de/blog" style={{color:'inherit'}}>Ratgeber</Link></p>
       </footer>
     </main>
   );

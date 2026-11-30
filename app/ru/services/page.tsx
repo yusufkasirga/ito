@@ -4,11 +4,13 @@ export default function ServicesPage() {
   const services = [
     {
       number: '01',
-      title: 'Туризм',
+      title: 'Планирование частных поездок',
       icon: '🏛️',
       image: '/images/pexels-2325446-1920x1080.jpg',
-      desc: 'Турция — страна бесконечных открытий, и мы поможем вам прожить её в полной мере. Частный гид, продуманные маршруты, подбор отелей или любая другая помощь в путешествии: Itinerary of Türkiye берёт всё на себя. Просто свяжитесь с нами по телефону, в WhatsApp или по электронной почте — остальное мы сделаем сами.',
+      desc: 'Мы планируем частные маршруты с учётом ваших интересов и дат. Объём помощи с размещением, гидами или трансфером и стоимость услуги согласуем письменно до начала работы.',
       link: '/ru#tourism',
+      action: 'О планировании частной поездки',
+      language: 'ru',
       tags: [
         { label: 'Частные гиды', href: '/ru#tourism' },
         { label: 'Продуманные маршруты', href: '/blog/7-day-turkey-itinerary-istanbul-cappadocia' },
@@ -20,24 +22,21 @@ export default function ServicesPage() {
     },
     {
       number: '02',
-      title: 'Медицинский туризм',
+      title: 'Материалы о поездках на лечение',
       icon: '🏥',
       image: '/images/pexels-3764013-700x900.jpg',
-      desc: 'Найти подходящего врача или клинику для процедуры за рубежом бывает непросто. Мы снимаем с вас эту нагрузку — и связываем вас с опытными аккредитованными специалистами в клиниках под ваш бюджет, чтобы вы могли полностью сосредоточиться на здоровье и восстановлении.',
-      link: '/ru#health',
+      desc: 'Общая информация о подготовке к поездке на лечение. Узнайте, какие сведения о клинике можно проверить и какие вопросы заранее обсудить с лечащим специалистом.',
+      link: '/services/medical-tourism',
+      action: 'Читать материалы (на английском)',
+      language: 'en',
       tags: [
-        { label: 'Пересадка волос', href: '/blog/hair-transplant-turkey-cost-guide-2026' },
-        { label: 'Стоматология', href: '/blog/dental-veneers-implants-turkey-cost-guide-2026' },
-        { label: 'Ринопластика', href: '/blog/rhinoplasty-turkey-cost-process-recovery-2026' },
-        { label: 'Эстетическая хирургия', href: '/blog/cosmetic-surgery-consultation-questions' },
-        { label: 'Безопасность и проверка', href: '/blog/is-medical-tourism-turkey-safe' },
-        { label: 'Чек-лист планирования', href: '/blog/medical-travel-turkey-planning-checklist' },
+        { label: 'Все статьи по теме (на английском)', href: '/blog?topic=health' },
       ],
     },
   ];
 
   return (
-    <main style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
+    <main lang="ru" style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
       <style>{`
         * { box-sizing: border-box; margin: 0; padding: 0; }
         :root {
@@ -140,7 +139,7 @@ export default function ServicesPage() {
           <div className="eyebrow">Чем мы занимаемся</div>
           <h1>Наши <span>услуги.</span></h1>
           <p>
-            От продуманных путешествий до полной медицинской координации — консультации по бизнесу и инвестициям по запросу.
+            Индивидуальное планирование частных поездок и практические материалы для подготовки к визиту в Турцию.
           </p>
         </div>
       </section>
@@ -158,7 +157,7 @@ export default function ServicesPage() {
                   <a key={tag.label} className="service-tag" href={tag.href}>{tag.label} →</a>
                 ))}
               </div>
-              <a className="btn-primary" href={s.link}>Узнать больше</a>
+              <Link className="btn-primary" href={s.link} hrefLang={s.language}>{s.action}</Link>
             </div>
             <div className="service-image">
               <img src={s.image} alt={s.title} loading="lazy" decoding="async" />
@@ -171,14 +170,14 @@ export default function ServicesPage() {
       <section className="cta-section">
         <div className="cta-inner">
           <h2>Готовы начать?</h2>
-          <p>Расскажите, что вам нужно в Турции, — об остальном позаботимся мы.</p>
+          <p>Расскажите о частной поездке и о том, какая помощь с планированием вам нужна.</p>
           <Link className="btn-primary" href="/ru#contact">Запросить консультацию</Link>
         </div>
       </section>
 
       {/* FOOTER */}
       <footer className="footer">
-        <p>© {new Date().getFullYear()} Itinerary of Türkiye. All rights reserved. · <Link href="/ru/privacy" style={{color:'inherit'}}>Конфиденциальность</Link> · <Link href="/ru/terms" style={{color:'inherit'}}>Условия</Link> · <Link href="/ru/future-services" style={{color:'inherit'}}>Другие услуги</Link> · <Link href="/blog" style={{color:'inherit'}}>Статьи</Link></p>
+        <p>© {new Date().getFullYear()} Itinerary of Türkiye. All rights reserved. · <Link href="/privacy" hrefLang="en" style={{color:'inherit'}}>Конфиденциальность (на английском)</Link> · <Link href="/terms" hrefLang="en" style={{color:'inherit'}}>Условия (на английском)</Link> · <Link href="/ru/future-services" style={{color:'inherit'}}>Другие темы поездок</Link> · <Link href="/blog" style={{color:'inherit'}}>Статьи</Link></p>
       </footer>
     </main>
   );

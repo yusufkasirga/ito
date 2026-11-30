@@ -5,7 +5,7 @@ import { SITE_URL } from '@/lib/config';
 
 export const metadata: Metadata = {
   title: 'The ITO Standard — How We Choose, and What We Refuse',
-  description: 'Our published commitments: we are paid by our clients only, we never take provider commissions, and every plan includes what we advise against — and why.',
+  description: 'ITO’s client-paid private trip planning commitments: written scope, separate fees and practical provider criteria.',
   alternates: { canonical: `${SITE_URL}/standard` },
 };
 
@@ -34,65 +34,62 @@ export default function StandardPage() {
         <p style={S.lede}>
           Trust is not something we ask for. It is something we put in writing — and let you hold us to.
         </p>
-        <p style={S.meta}>Published 21 July 2026 · These commitments apply to every client, every trip.</p>
+        <p style={S.meta}>These commitments apply to our private trip planning service.</p>
 
         <div style={S.card}>
           <div style={S.cardTitle}><span style={S.num}>1</span>We are paid by you — and only you.</div>
           <p style={{ ...S.p, marginBottom: 0 }}>
             Our revenue is our clients&apos; advisory fee. We do not accept commissions, referral payments or
-            hidden margins from hotels, clinics, guides, restaurants or anyone else we recommend.
-            No provider can pay us to appear in your plan. This is the entire reason you can trust our advice:
-            we have nothing to sell you except our judgment.
+            hidden margins from the hotels, guides, restaurants or others we recommend for private trips.
+            No provider can pay us to appear in your plan. We explain the information considered and the
+            questions that still need confirmation so you can assess the proposed options. Our health travel guides are general information. ITO does not accept clinic referrals or arrange medical care.
           </p>
         </div>
 
         <div style={S.card}>
-          <div style={S.cardTitle}><span style={S.num}>2</span>Every plan includes what we advise against.</div>
+          <div style={S.cardTitle}><span style={S.num}>2</span>We explain options, limits and open questions.</div>
           <p style={{ ...S.p, marginBottom: 0 }}>
-            A recommendation only means something if we are also willing to say no. Your written plan includes
-            a section most advisories will never show you: the hotels, tours, and experiences we considered
-            and rejected for your trip — and the reason for each. If a famous option is overpriced, crowded
-            beyond enjoyment, or simply wrong for you, we will say so in writing.
+            Your written scope defines the planning work you commission. Within that work, we explain the
+            relevant options, practical trade-offs and information still needed. You decide whether to
+            proceed with a provider after considering their written information and terms.
           </p>
         </div>
 
         <div style={S.card}>
           <div style={S.cardTitle}><span style={S.num}>3</span>We recommend providers by published criteria.</div>
           <p style={{ ...S.p, marginBottom: 0 }}>
-            Before anyone enters our network we assess accreditation and licensing, operational reliability,
-            communication quality, and how they respond when something goes wrong — because something always,
-            eventually, goes wrong. Providers who cannot meet the standard are not listed, whatever they offer us.
+            Relevant review questions include the provider&apos;s identity, applicable authorisations,
+            communication arrangements, written costs and the provider&apos;s process for handling questions
+            or concerns. The checks depend on the service and agreed scope; information that still needs
+            confirmation should be identified. These criteria do not certify a provider or guarantee an outcome.
           </p>
         </div>
 
         <div style={S.card}>
-          <div style={S.cardTitle}><span style={S.num}>4</span>We promise process, not outcomes.</div>
+          <div style={S.cardTitle}><span style={S.num}>4</span>We agree the work and responsibilities in writing.</div>
           <p style={{ ...S.p, marginBottom: 0 }}>
-            No honest advisor can guarantee a medical result, a sunrise balloon flight, or perfect weather.
-            What we guarantee is the process: a written plan within 72 hours of your consultation, a named
-            person who knows your file, responses within hours — not days — and our physical presence on the
-            days that matter most. If a planning consultation brings you no value, we refund the fee.
+            The proposal sets out the agreed work, service fee, delivery and communication arrangements
+            before paid work begins. Provider charges are separate. ITO provides private trip planning and
+            coordination within the written scope.
           </p>
         </div>
 
         <div style={S.card}>
           <div style={S.cardTitle}><span style={S.num}>5</span>Your privacy is handled like it matters.</div>
           <p style={{ ...S.p, marginBottom: 0 }}>
-            Health details, travel documents and family circumstances move only through controlled channels —
-            never through web forms, never stored on our servers. We will tell you where to send sensitive
-            information, and we will never ask for it in a first message.
+            Please leave medical records, identity documents and payment details out of your first enquiry.
+            Share the broad purpose of your visit and the practical support you need. How enquiry details
+            are handled is explained in our <Link href="/privacy" style={{ color: '#8a6d33', fontWeight: 600 }}>privacy policy</Link>.
           </p>
         </div>
 
         <h2 style={S.h2}>Why we publish this</h2>
         <p style={S.p}>
-          Most travel and medical-travel services in Türkiye are paid by the providers they recommend.
-          There is nothing illegal about that model — but it means their advice has two customers, and you
-          are only one of them. We chose the other model. Publishing these commitments makes them easy to
-          verify and expensive for us to break — which is exactly the point.
+          Understanding who pays ITO, what the service covers and which decisions belong to you or your
+          providers helps you assess the relationship before committing. Our <Link href="/how-we-work" style={{ color: '#8a6d33', fontWeight: 600 }}>process and fee explanation</Link> describes how a written scope is agreed.
         </p>
 
-        <Link href="/#contact" style={S.cta}>Start with a planning consultation</Link>
+        <Link href="/contact" style={S.cta}>Ask for scope and fees</Link>
 
         <p style={{ ...S.p, marginTop: '34px', fontSize: '13px', color: '#647889' }}>
           See also: <Link href="/about" style={{ color: '#8a6d33', fontWeight: 600 }}>About us</Link> ·{' '}

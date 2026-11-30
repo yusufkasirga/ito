@@ -83,6 +83,19 @@ test('two concurrent creates save one immutable record', async () => {
   assert.equal(mock.files.size, 1);
 });
 
+test('existing enquiries remain visible and editable after their public interest is retired', async () => {
+  for (const interest of ['Medical Tourism', 'Investment / Real Estate', 'Business']) {
+    const mock = fakeBlob();
+    await gateway('create', valid, mock.options);
+    mock.seed(pathname, { ...JSON.parse(mock.files.get(pathname).body), interest });
+    const { leads } = await gateway('list', {}, mock.options);
+    assert.equal(leads[0].interest, interest);
+    const { lead } = await gateway('update', { id, status: 'closed', notes: 'Request handled' }, mock.options);
+    assert.equal(lead.interest, interest);
+    assert.equal(lead.status, 'closed');
+  }
+});
+
 test('notification and admin edits retry conditional conflicts and preserve each other', async () => {
   const mock = fakeBlob();
   await gateway('create', valid, mock.options);

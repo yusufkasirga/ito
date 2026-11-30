@@ -1,11 +1,14 @@
 import type { Metadata } from 'next';
 
+const title = 'Itinerary of Türkiye — Private Reiseplanung und Türkei-Ratgeber';
+const description = 'Praktische Reiseratgeber und individuelle Planung für private Reisen in die Türkei.';
+
 export const metadata: Metadata = {
-  title: 'Itinerary of Türkiye — Beratung für Medizinreisen & private Türkei-Erlebnisse',
-  description: 'Unabhängige Beratung für Medizinreisen und private Türkei-Erlebnisse. Wir planen die Reise, prüfen jeden Anbieter und begleiten Sie — bezahlt von unseren Klienten, niemals durch Provisionen.',
+  title,
+  description,
   openGraph: {
-    title: 'Itinerary of Türkiye — Private Reiseberatung für die Türkei',
-    description: 'Unabhängige Beratung für Medizinreisen und private Türkei-Erlebnisse. Bezahlt von unseren Klienten, niemals durch Provisionen.',
+    title,
+    description,
     url: 'https://itineraryofturkiye.com/de',
     locale: 'de_DE',
     type: 'website',

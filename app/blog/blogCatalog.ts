@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
 import { BLOG_SLUG_ALIASES, getCanonicalBlogSlug } from '@/lib/blog-aliases.mjs';
 import { CONTENT_LOCALES, CONTENT_LOCALE_PATHS, getContentArticles, type ContentArticle, type ContentLocale } from '@/lib/blog-content.mjs';
-import { getLibraryArticles } from '@/lib/library-content.mjs';
+import { getLibraryArticles, healthGuideDescription } from '@/lib/library-content.mjs';
+import { getGuideTopic } from '@/lib/guide-topics';
 import { blogArticles, type BlogAuthor } from './blogPosts';
 import { blogPosts } from '../blogs/blogData';
 import { blogPostsDe } from '../blogs/blogDataDe';
@@ -78,7 +79,9 @@ function contentEntry(article: ContentArticle): BlogEntry {
 }
 
 const entriesByLocale = new Map<ContentLocale, BlogEntry[]>();
-const contentByLocale = new Map(CONTENT_LOCALES.map((locale) => [locale, getContentArticles(locale)]));
+const contentByLocale = new Map(CONTENT_LOCALES.map((locale) => [locale, getContentArticles(locale).map((article) =>
+  getGuideTopic(article).id === 'health' ? { ...article, excerpt: healthGuideDescription(article.excerpt) } : article,
+)]));
 for (const locale of CONTENT_LOCALES) {
   const legacyEntries: BlogEntry[] = locale === 'en' ? legacyEnglishEntries : locale === 'de'
     ? blogPostsDe.map((post) => ({
@@ -105,7 +108,7 @@ for (const locale of CONTENT_LOCALES) {
   entriesByLocale.set(locale, canonicalEntries
     .map((entry, insertionOrder) => ({ entry, insertionOrder }))
     .sort((a, b) => b.entry.dateISO.localeCompare(a.entry.dateISO) || b.insertionOrder - a.insertionOrder)
-    .map(({ entry }) => entry));
+    .map(({ entry }) => getGuideTopic(entry).id === 'health' ? { ...entry, excerpt: healthGuideDescription(entry.excerpt) } : entry));
 }
 
 // Translations share the English slug and identity; no placeholder or orphan routes.

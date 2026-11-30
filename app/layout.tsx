@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
-import { Analytics } from "@vercel/analytics/react";
+import SiteAnalytics from "./components/SiteAnalytics";
 import WhatsAppTracker from "./components/WhatsAppTracker";
+import { SITE_URL } from "@/lib/config";
+import { isSearchPreview } from "@/lib/site-seo";
 import "./globals.css";
 
 // Fontlar derleme sırasında indirilip sitemizden sunulur (Google'a istek yok,
@@ -26,63 +28,52 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://itineraryofturkiye.com"),
-  alternates: { canonical: "https://itineraryofturkiye.com/", languages: { en: "https://itineraryofturkiye.com/", de: "https://itineraryofturkiye.com/de", ru: "https://itineraryofturkiye.com/ru", "x-default": "https://itineraryofturkiye.com/" } },
+  metadataBase: new URL(SITE_URL),
   verification: { google: "TnMT4ipicMyjRooHW9Oub_W1Dp7BxLIz5tn_5Bqk_-A" },
-  title: "Itinerary of Türkiye — Medical Travel & Private Türkiye Experiences Advisory",
-  description: "Independent advisory for medical travel and private Türkiye experiences. We plan the journey, verify every provider and stay with you — paid by our clients, never by commissions. Serving clients from UK, UAE, Europe and beyond.",
+  title: "Itinerary of Türkiye — Travel Guides & Private Trip Planning",
+  description: "Independent private trip planning and practical guides to Türkiye, including travel information for visitors considering medical care.",
   openGraph: {
     title: "Itinerary of Türkiye",
-    description: "Your trusted local partner for medical travel and private Türkiye experiences.",
-    url: "https://itineraryofturkiye.com",
+    description: "Travel guides and independent planning for visits to Türkiye.",
     siteName: "Itinerary of Türkiye",
     locale: "en_US",
     type: "website",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Itinerary of Türkiye — Medical Travel & Private Türkiye Experiences" }],
+    images: [{ url: "/images/hero-poster-1920x1080.jpg", width: 1920, height: 1080, alt: "The historic peninsula and coastline of Istanbul" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Itinerary of Türkiye",
-    description: "Your trusted local partner in Türkiye.",
-    images: ["/og-image.png"],
+    description: "Travel guides and independent planning for visits to Türkiye.",
+    images: ["/images/hero-poster-1920x1080.jpg"],
   },
-  robots: { index: true, follow: true },
+  robots: { index: !isSearchPreview(), follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${playfair.variable} ${inter.variable}`}>
       <head>
+        {/* Child routes may override Metadata. Keep a preview-wide noindex rule
+            independently of their production indexing preferences. */}
+        {isSearchPreview() && <meta name="robots" content="noindex, follow" />}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "TravelAgency",
+              "@type": "Organization",
               "@id": "https://itineraryofturkiye.com/#organization",
               "name": "Itinerary of Türkiye",
               "alternateName": "ITO",
-              "description": "Medical travel coordination and private Türkiye experiences, with investment and business advisory available on request.",
+              "description": "Independent, client-paid private trip planning and travel guides to Türkiye. Our health travel guides provide general information.",
               "url": "https://itineraryofturkiye.com",
               "logo": "https://itineraryofturkiye.com/logo.png",
-              "image": "https://itineraryofturkiye.com/og-image.png",
-              "telephone": process.env.NEXT_PUBLIC_WHATSAPP_E164_NUMBER ?? "",
+              "image": "https://itineraryofturkiye.com/images/hero-poster-1920x1080.jpg",
+              ...(/^\+[1-9]\d{6,14}$/.test(process.env.NEXT_PUBLIC_WHATSAPP_E164_NUMBER ?? "")
+                ? { telephone: process.env.NEXT_PUBLIC_WHATSAPP_E164_NUMBER } : {}),
               "email": "itineraryofturkiye@gmail.com",
               "address": { "@type": "PostalAddress", "addressCountry": "TR" },
-              "areaServed": [
-                { "@type": "Country", "name": "Türkiye" },
-                { "@type": "Country", "name": "United Kingdom" },
-                { "@type": "Country", "name": "Germany" },
-                { "@type": "Country", "name": "United Arab Emirates" },
-                { "@type": "Country", "name": "Russia" }
-              ],
-              "knowsLanguage": ["en", "tr", "de", "ru"],
-              "priceRange": "Flat planning fee, quoted in advance",
-              "makesOffer": [
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Medical travel coordination", "serviceType": "Hair restoration, dental care and aesthetic surgery coordination with verified partner clinics" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Private Türkiye experiences", "serviceType": "Tailor-made itineraries, guides and travel coordination" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business and investment advisory", "serviceType": "Real estate and business travel advisory, available on request" } }
-              ],
+              "areaServed": { "@type": "Country", "name": "Türkiye" },
               "sameAs": ["https://www.instagram.com/itineraryofturkiye"]
             })
           }}
@@ -96,14 +87,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               "@id": "https://itineraryofturkiye.com/#website",
               "url": "https://itineraryofturkiye.com",
               "name": "Itinerary of Türkiye",
-              "description": "Independent advisory for medical travel and private Türkiye experiences.",
-              "inLanguage": ["en", "de", "ru"],
+              "description": "Travel guides and independent private trip planning in Türkiye.",
+              "inLanguage": ["en", "de", "ru", "zh-CN", "ko", "es"],
               "publisher": { "@id": "https://itineraryofturkiye.com/#organization" }
             })
           }}
         />
       </head>
-      <body style={{margin:0, padding:0}}>{children}<Analytics /><WhatsAppTracker /></body>
+      <body style={{margin:0, padding:0}}>{children}<SiteAnalytics /><WhatsAppTracker /></body>
     </html>
   );
 }

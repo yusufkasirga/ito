@@ -206,6 +206,17 @@ test('public intake rejects invalid payloads before database or notification wor
   }
 });
 
+test('public intake remains unavailable until the private inbox is configured', async () => {
+  for (const options of [{ configured: false }, { env: { ITO_ADMIN_PASSWORD_HASH: '' } }]) {
+    const host = harness(options);
+    const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
+    assert.equal(response.status, 503);
+    assert.deepEqual(await response.json(), { error: 'unavailable' });
+    assert.equal(host.calls.length, 0);
+    assert.equal(host.emails.length, 0);
+  }
+});
+
 test('every interest offered by the real public form is accepted by the intake route', async () => {
   const source = ts.createSourceFile('LeadForm.tsx', readFileSync(new URL('../../app/components/LeadForm.tsx', import.meta.url), 'utf8'), ts.ScriptTarget.ES2022, true, ts.ScriptKind.TSX);
   let interests;
@@ -238,6 +249,35 @@ test('public intake never emails an enquiry that failed to save', async () => {
   assert.equal(response.status, 503);
   assert.equal(host.emails.length, 0);
   assert.deepEqual(host.calls.map(call => call.operation), ['rate', 'create']);
+});
+
+test('new enquiries outside private trips and general interest are declined without storage or notification', async () => {
+  for (const interest of ['Medical Tourism', 'Investment / Real Estate', 'Business']) {
+    const host = harness();
+    const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', { ...validLead, interest }));
+    assert.equal(response.status, 400);
+    assert.deepEqual(await response.json(), { error: 'invalid-input' });
+    assert.equal(host.calls.length, 0);
+    assert.equal(host.emails.length, 0);
+  }
+});
+
+test('private trip enquiries trigger an alert without forwarding enquiry details', async () => {
+  const host = harness();
+  const form = { ...validLead, interest: 'Tourism', page: '/services/tourism' };
+  const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', form));
+  assert.equal(response.status, 200);
+  const create = host.calls.find(call => call.operation === 'create');
+  assert.equal(create.data.interest, form.interest);
+  assert.equal(create.data.email, form.email);
+  assert.equal(host.emails.length, 1);
+  assert.deepEqual(JSON.parse(host.emails[0].init.body), {
+    access_key: 'test-only-public-form-key',
+    subject: 'New enquiry in the ITO inbox',
+    from_name: 'Itinerary of Türkiye',
+    message: `An enquiry was saved. Sign in to the ITO inbox to review it: ${origin}/admin`,
+  });
+  assert.equal(host.calls.at(-1).data.status, 'sent');
 });
 
 test('saved enquiries remain accepted when secondary email fails and record failed notification', async () => {

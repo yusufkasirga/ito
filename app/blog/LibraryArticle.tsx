@@ -19,7 +19,7 @@ export function libraryUrl(article: Article) {
 
 export function libraryMetadata(article: Article): Metadata {
   const url = libraryUrl(article);
-  const image = article.cover ? new URL(article.cover, SITE_URL).toString() : `${SITE_URL}/og-image.png`;
+  const image = article.cover ? new URL(article.cover, SITE_URL).toString() : { url: `${SITE_URL}/images/hero-poster-1920x1080.jpg`, width: 1920, height: 1080 };
   return {
     title: { absolute: article.seoTitle },
     description: article.metaDescription,
@@ -77,9 +77,10 @@ export default function LibraryArticle({ article }: { article: Article }) {
   return (
     <ArticleLayout view={{
       locale: 'en', slug: article.slug, title: article.title, category: article.category, accent: '#10243a',
-      heroPrimary: article.cover || `/images/dest/${article.slug}.jpg`, heroFallback: '',
+      heroPrimary: article.cover || `/images/dest/${article.slug}.jpg`, heroFallback: article.cover,
       dateISO: article.dateISO, updatedISO: article.updatedISO, readTime: article.readTime,
       author: { name: 'Itinerary of Türkiye', url: '/about' },
+      excerpt: article.metaDescription, section: crumb,
       quickAnswer: article.quickAnswer, coverCredit: article.coverCredit,
       blocks, faq: article.faq, sources: article.sources,
       related: relatedEntries(getBlogEntries('en'), article.slug, article.category),

@@ -1,138 +1,77 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import SiteHeader from '../../components/SiteHeader';
 import { SITE_URL } from '@/lib/config';
-import LeadForm from '../../components/LeadForm';
+import { ServiceBreadcrumb, ServiceEnquiry, ServiceGuides, ServiceShell } from '../_components/ServiceShell';
+import s from '../_components/ServicePages.module.css';
 
 export const metadata: Metadata = {
   title: 'Private Türkiye Travel — Culture, History, Gastronomy & Coast',
-  description: 'A private, paid travel advisory for Türkiye across four kinds of journey: history & heritage, culture & arts, gastronomy, and nature & coast. Planned around you, with someone beside you.',
+  description: 'Client-paid private travel planning for Türkiye. Explore a tailored route, stay and experience options, with an agreed ITO service fee and separate provider costs.',
   alternates: { canonical: `${SITE_URL}/services/tourism` },
 };
 
-const categories = [
-  {
-    key: 'history',
-    title: 'History & Heritage',
-    image: '/images/pexels-1549326-800x1200.jpg',
-    desc: 'Ephesus, Hagia Sophia, the Lycian coast, Nemrut — ten thousand years of Anatolia, walked at the right hour with a guide who makes the stones speak.',
-    tags: ['Ancient cities', 'Byzantine & Ottoman', 'Museums'],
-    href: '/blog/best-things-to-do-istanbul-first-time',
-  },
-  {
-    key: 'culture',
-    title: 'Culture & Arts',
-    image: '/images/pexels-3889742-1920x1080.jpg',
-    desc: 'Living crafts and covered bazaars, whirling dervishes and contemporary galleries, hammams and neighbourhood rituals — the Türkiye that happens between the monuments.',
-    tags: ['Bazaars & crafts', 'Music & dance', 'Modern art'],
-    href: '/blog/7-day-turkey-itinerary-istanbul-cappadocia',
-  },
-  {
-    key: 'gastronomy',
-    title: 'Gastronomy',
-    image: '/images/pexels-3338497-800x1200.jpg',
-    desc: 'One of the world\'s great cuisines, region by region: a Gaziantep kitchen, an Aegean meze table, a Black Sea village breakfast, a chef\'s table you would never find alone.',
-    tags: ['Regional kitchens', 'Meze & wine', 'Street food'],
-    href: '/blog/best-things-to-do-istanbul-first-time',
-  },
-  {
-    key: 'nature',
-    title: 'Nature & Coast',
-    image: '/images/pexels-2419278-800x1200.jpg',
-    desc: 'Turquoise coves and gulet decks, Cappadocia\'s valleys at dawn, highland yaylas and fishing towns — the coastline and landscapes that most first visits never reach.',
-    tags: ['Aegean & Med coast', 'Cappadocia valleys', 'Gulet cruises'],
-    href: '/blog/turkish-riviera-antalya-bodrum-fethiye-guide',
-  },
+const experiences = [
+  { title: 'History, with context.', image: 'ephesus', alt: 'Ancient stone buildings and columns at Ephesus', copy: 'A route through the places that interest you, with room to consider the right guide, the pace of each day and what to leave for another visit.', href: '/destinations/ephesus', label: 'Explore Ephesus' },
+  { title: 'A place at the table.', image: 'gaziantep', alt: 'A view of Gaziantep in southeastern Türkiye', copy: 'Regional food, local neighbourhoods and time for a meal to become part of the journey. Share your preferences and dietary requirements in the planning brief.', href: '/destinations/gaziantep', label: 'Explore Gaziantep' },
+  { title: 'A little breathing space.', image: 'kas', alt: 'Kaş and the turquoise water of the Lycian coast', copy: 'Coastal towns and slower days, balanced with the practicalities of getting there. Your interests help decide how much to fit into the time you have.', href: '/destinations/kas', label: 'Explore Kaş' },
 ];
 
-const S: Record<string, React.CSSProperties> = {
-  main: { fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh', color: '#3a4654' },
-  hero: { background: 'linear-gradient(165deg, #071726 0%, #0c3555 100%)', color: '#fffaf1', padding: '48px 0 60px' },
-  wrap: { maxWidth: '1100px', margin: '0 auto', padding: '0 32px' },
-  wrapN: { maxWidth: '1100px', margin: '0 auto', padding: '56px 32px 20px' },
-  back: { display: 'inline-block', color: '#c9a96a', fontWeight: 700, textDecoration: 'none', marginBottom: '22px', fontSize: '13px' },
-  eyebrow: { color: '#c9a96a', fontSize: '11px', fontWeight: 900, letterSpacing: '.18em', textTransform: 'uppercase' },
-  h1: { fontFamily: "var(--font-playfair), serif", fontSize: 'clamp(34px,6vw,56px)', margin: '10px 0 14px', lineHeight: 1.04 },
-  lede: { fontSize: '16.5px', lineHeight: 1.8, color: 'rgba(255,250,241,.82)', maxWidth: '660px' },
-  h2: { fontFamily: "var(--font-playfair), serif", fontSize: '30px', color: '#081f35', marginBottom: '6px' },
-  sub: { fontSize: '15px', color: '#647889', marginBottom: '30px' },
-  grid: { display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '20px' },
-  card: { position: 'relative', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', minHeight: '380px', borderRadius: '20px', overflow: 'hidden', textDecoration: 'none', color: '#fffaf1', border: '1px solid rgba(8,31,53,.1)' },
-  cardImg: { position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' },
-  cardOverlay: { position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(7,23,38,.1) 0%, rgba(7,23,38,.5) 55%, rgba(7,23,38,.94) 100%)' },
-  cardBody: { position: 'relative', padding: '26px 26px 28px' },
-  cardTitle: { fontFamily: "var(--font-playfair), serif", fontSize: '26px', fontWeight: 800, marginBottom: '8px' },
-  cardDesc: { fontSize: '14px', lineHeight: 1.6, color: 'rgba(255,250,241,.86)', marginBottom: '14px' },
-  tagRow: { display: 'flex', flexWrap: 'wrap', gap: '7px', marginBottom: '14px' },
-  tag: { fontSize: '11px', fontWeight: 700, padding: '5px 10px', borderRadius: '999px', background: 'rgba(255,255,255,.12)', border: '1px solid rgba(255,255,255,.18)' },
-  more: { fontSize: '13px', fontWeight: 800, color: '#c9a96a' },
-  ctaBand: { background: 'linear-gradient(165deg, #071726 0%, #0c3555 100%)', color: '#fffaf1', marginTop: '54px', padding: '54px 0' },
-  ctaGrid: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '40px', alignItems: 'center' },
-  a: { color: '#8a6d33', fontWeight: 600 },
-};
-
 export default function TourismServicePage() {
-  return (
-    <main style={S.main}>
-      <SiteHeader />
-      <section style={S.hero}>
-        <div style={S.wrap}>
-          <Link href="/services" style={S.back}>← All services</Link>
-          <span style={S.eyebrow}>Private Türkiye Experiences</span>
-          <h1 style={S.h1}>Four ways to travel Türkiye — one way to plan it.</h1>
-          <p style={S.lede}>
-            However you want to experience the country, we build it privately, arrange every moving part,
-            and stay with you while you are here. Choose the kind of journey that pulls at you.
-          </p>
+  return <ServiceShell>
+    <section className={`${s.wrap} ${s.hero}`} aria-labelledby="private-title">
+      <ServiceBreadcrumb current="Private journeys" />
+      <div className={s.privateHero}>
+        <div className={s.heroCopy}>
+          <p className={s.eyebrow}>Private journey planning</p>
+          <h1 id="private-title">Your time in Türkiye.<br />{' '}<span>Thoughtfully put together.</span></h1>
+          <p className={s.lede}>For visitors who want a journey shaped around their interests and pace. ITO brings a proposed route, stay options and practical arrangements into one personal planning brief.</p>
+          <div className={s.heroActions}><a className={s.primary} href="#enquire">Discuss your private journey</a><a className={s.textLink} href="#example-plan">See an example brief</a></div>
+          <p className={s.feeLine}>You pay ITO a service fee. Scope and fee are agreed in writing before paid work begins; accommodation, guides and transport are separate provider costs.</p>
         </div>
-      </section>
-
-      <section style={S.wrapN}>
-        <h2 style={S.h2}>Choose your kind of journey</h2>
-        <p style={S.sub}>Most trips blend two or three of these — tell us the mix and we design around it.</p>
-        <div style={S.grid}>
-          {categories.map((c) => (
-            <a key={c.key} href={c.href} style={S.card}>
-              <img src={c.image} alt={c.title} loading="lazy" style={S.cardImg} />
-              <span style={S.cardOverlay} />
-              <div style={S.cardBody}>
-                <div style={S.cardTitle}>{c.title}</div>
-                <div style={S.cardDesc}>{c.desc}</div>
-                <div style={S.tagRow}>
-                  {c.tags.map((t) => <span key={t} style={S.tag}>{t}</span>)}
-                </div>
-                <span style={S.more}>Explore guides →</span>
-              </div>
-            </a>
-          ))}
-        </div>
-      </section>
-
-      <section style={S.ctaBand}>
-        <div style={{ ...S.wrap }}>
-          <div style={S.ctaGrid} className="ct-cta-grid">
-            <div>
-              <span style={S.eyebrow}>Start here</span>
-              <h2 style={{ ...S.h2, color: '#fffaf1', margin: '10px 0 12px' }}>Tell us how you like to travel.</h2>
-              <p style={{ fontSize: '15.5px', lineHeight: 1.8, color: 'rgba(255,250,241,.82)' }}>
-                A short message is enough to begin. A real person replies within hours. What you get and how we
-                charge is set out in <Link href="/how-we-work" style={{ color: '#c9a96a', fontWeight: 600 }}>How we work</Link>.
-              </p>
-            </div>
-            <LeadForm />
-          </div>
-        </div>
-      </section>
-
-      <div style={{ ...S.wrap, padding: '30px 32px 70px', textAlign: 'center' }}>
-        <p style={{ fontSize: '13px', color: '#647889' }}>
-          See also: <Link href="/all-turkiye-destinations" style={S.a}>All Türkiye Destinations</Link> ·{' '}
-          <Link href="/services/medical-tourism" style={S.a}>Medical travel</Link> ·{' '}
-          <Link href="/standard" style={S.a}>The ITO Standard</Link>
-        </p>
+        <figure className={s.heroPhoto}><Image src="/images/dest/cappadocia.jpg" alt="Hot-air balloons over the rock formations of Cappadocia" fill preload sizes="(max-width: 760px) 100vw, 46vw" style={{ objectFit: 'cover' }} /><figcaption>Cappadocia · A different kind of dawn</figcaption></figure>
       </div>
+    </section>
 
-      <style>{`@media (max-width: 820px){ .ct-cta-grid{ grid-template-columns: 1fr !important; gap: 28px !important; } }`}</style>
-    </main>
-  );
+    <section className={`${s.wrap} ${s.atAGlance}`} aria-label="Private journey planning at a glance">
+      <div><h2>Who this is for</h2><p>International visitors who want help turning their interests, available time and practical needs into a workable route.</p></div>
+      <div><h2>What ITO brings together</h2><p>A planning brief, options to compare and coordination of the arrangements included in your agreed scope.</p></div>
+      <div><h2>How the relationship works</h2><p>Client-paid advice, no provider commissions, and a clear distinction between the ITO fee and third-party costs.</p></div>
+    </section>
+
+    <section className={s.section} aria-labelledby="experience-title">
+      <div className={s.sectionHeading}><div><p className={s.eyebrow}>Begin with what you enjoy</p><h2 id="experience-title">One country.<br />{' '}<span>Your own way through it.</span></h2></div><p>These are starting points for a conversation. Your itinerary can blend different interests and leave space for a slower day.</p></div>
+      <div className={s.experienceGrid}>{experiences.map(item => <article className={s.experienceCard} key={item.image}>
+        <div className={s.experiencePhoto}><Image src={`/images/dest/${item.image}.jpg`} alt={item.alt} fill sizes="(max-width: 760px) 100vw, 33vw" style={{ objectFit: 'cover' }} /></div>
+        <h3>{item.title}</h3><p>{item.copy}</p><Link className={s.textLink} href={item.href}>{item.label}</Link>
+      </article>)}</div>
+    </section>
+
+    <section id="example-plan" className={`${s.section} ${s.example}`} aria-labelledby="example-title">
+      <div className={s.exampleIntro}><p className={s.eyebrow}>A useful plan is something you can act on</p><h2 id="example-title">See what comes<br /><span>together.</span></h2><p>A brief makes the route, open questions and next decisions easier to see in one place.</p><p className={s.exampleNote}>Illustrative format only. This is an example of a planning deliverable, rather than a booked itinerary or a fixed package. Your brief depends on the agreed scope and provider availability.</p></div>
+      <div className={s.brief}><div className={s.briefTop}><h3>Your journey brief</h3><span className={s.exampleTag}>Illustrative example</span></div><dl>
+        <div><dt>Your priorities</dt><dd>Culture, regional food and an unhurried pace, with time to explore independently.</dd></div>
+        <div><dt>A suggested route</dt><dd>Istanbul and Cappadocia, with the sequence considered around your dates and connections.</dd></div>
+        <div><dt>Options to compare</dt><dd>Stay locations, guiding requirements and transfer options, with provider costs shown separately.</dd></div>
+        <div><dt>A clear next step</dt><dd>What you want to select, what still needs confirmation, and the responsibilities and ITO fee for the agreed work.</dd></div>
+      </dl></div>
+    </section>
+
+    <section className={`${s.section} ${s.process}`} aria-labelledby="private-process-title">
+      <div className={s.sectionHeading}><div><p className={s.eyebrow}>From an idea to agreed arrangements</p><h2 id="private-process-title">Plan with the<br /><span>whole picture in view.</span></h2></div></div>
+      <ol className={s.stepGrid}>
+        <li><h3>Start with your brief</h3><p>Tell us your possible dates, who is travelling, what you enjoy and any access or practical requirements you want considered.</p></li>
+        <li><h3>Consider the options</h3><p>Discuss a proposed route and the trade-offs between pace, location and arrangements. We set out the work you would like ITO to take on.</p></li>
+        <li><h3>Agree the coordination</h3><p>Confirm the scope, responsibilities and service fee in writing before paid work starts. Provider arrangements remain subject to their own availability and terms.</p></li>
+      </ol>
+      <div className={s.feeBand}><div><h3>The ITO service fee</h3><p>The fee reflects the planning and coordination you commission. The written scope explains what is included, what remains your responsibility and how any additional work would be agreed.</p></div><div><h3>Separate provider costs</h3><p>Accommodation, guides, activities and transport have their own quotes and terms. A suggested option is available to discuss before you decide to proceed.</p><Link className={s.textLink} href="/how-we-work">How our service works</Link></div></div>
+    </section>
+
+    <ServiceGuides title="Useful before you decide." guides={[
+      { href: '/blog/cappadocia-where-to-stay-base-town', title: 'Choose your Cappadocia base', copy: 'Compare the setting and practical differences between the main base towns.', image: '/images/dest/cappadocia.jpg', tag: 'Stays & experiences' },
+      { href: '/blog/istanbul-museum-access-planning-checklist', title: 'Plan around your access needs', copy: 'Prepare questions about entrances, seating and the route before a museum day.', image: '/images/dest/istanbul.jpg', tag: 'Destinations & itineraries' },
+      { href: '/blog/istanbul-ferry-cancellations-bad-weather', title: 'Leave room for a plan B', copy: 'Know where to check ferry information and consider an alternative route.', image: '/images/hero-poster-1920x1080.jpg', tag: 'Before you travel' },
+    ]} />
+    <ServiceEnquiry />
+  </ServiceShell>;
 }

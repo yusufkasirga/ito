@@ -12,18 +12,18 @@ export default function AboutPage() {
     },
     {
       icon: 'medical',
-      title: 'Medical & Aesthetic',
-      desc: 'Surgical and non-surgical procedure guidance and coordination',
+      title: 'Health travel guides',
+      desc: 'General information on public registers, quotes and questions for your provider',
     },
     {
       icon: 'briefcase',
-      title: 'Business Travel',
-      desc: 'End-to-end support for corporate visits and delegations',
+      title: 'Practical travel guides',
+      desc: 'Arrival, transport, costs and destination choices at your own pace',
     },
     {
       icon: 'globe',
-      title: 'Multilingual Team',
-      desc: 'Experts fluent in a wide range of languages',
+      title: 'Guides in several languages',
+      desc: 'Find the themed English collection and available translations',
     },
   ];
 
@@ -129,13 +129,13 @@ export default function AboutPage() {
         <div className="two-col">
           <div className="section-text">
             <p>
-              Whether you are here for a leisure holiday, exploring medical and aesthetic procedures, or conducting business, we are your dedicated local partner from the moment you arrive.
+              Explore Türkiye with practical guides or ask us to help shape a private itinerary around your dates, interests and needs.
             </p>
             <p>
-              We understand how overwhelming it can be to navigate an unfamiliar country. That is why we have positioned ourselves as a bridge — connecting you seamlessly to the destinations, services, and experiences that match your needs and expectations, without the uncertainty or frustration of going it alone.
+              Our destination and arrival guides help you compare places, travel options and what to prepare before your visit. Private planning starts with a written scope and fee.
             </p>
             <p>
-              Our team brings together specialists across tourism, healthcare coordination, and business facilitation, fluent in a wide range of languages. With deep local knowledge and a genuine commitment to your satisfaction, we are with you every step of the way.
+              For health travel, we publish general information only. Use the guides to find public registers and prepare questions for your own licensed provider.
             </p>
           </div>
           <div className="about-image">
@@ -153,7 +153,7 @@ export default function AboutPage() {
       <section className="features-section">
         <div className="features-inner">
           <div className="eyebrow" style={{color: 'var(--gold)'}}>What We Offer</div>
-          <h2 className="features-title">Everything you need,<br />in one place.</h2>
+          <h2 className="features-title">Ways to plan<br />your visit.</h2>
           <div className="features-grid">
             {features.map((f) => (
               <div key={f.title} className="feature-card">
@@ -170,8 +170,8 @@ export default function AboutPage() {
       <section className="cta-section">
         <div className="cta-inner">
           <h2>Ready to start your journey?</h2>
-          <p>Tell us what you need in Türkiye. We review, recommend the right path, and stay with you through the entire process.</p>
-          <Link className="btn-primary" href="/#contact">Request Advisory</Link>
+          <p>Share the dates, interests and practical priorities for your private trip. We will discuss the part you would like help planning.</p>
+          <Link className="btn-primary" href="/contact">Discuss a private trip</Link>
         </div>
       </section>
 
@@ -179,14 +179,11 @@ export default function AboutPage() {
             <section style={{maxWidth:'860px',margin:'0 auto',padding:'0 32px 64px'}}>
         <h2 style={{fontFamily:"var(--font-playfair), serif",fontSize:'28px',color:'var(--ink, #081f35)',marginBottom:'14px'}}>Who runs Itinerary of Türkiye</h2>
         <p style={{fontSize:'15.5px',lineHeight:1.85,color:'inherit',opacity:.9,marginBottom:'12px'}}>
-          ITO is run by its two founders — not a call centre, not a franchise. We live here, we build every plan ourselves,
-          and on the days that matter we are physically with you: at the airport, at the clinic, at the table we booked
-          because we have eaten there ourselves.
+          Itinerary of Türkiye is based in Istanbul and provides independent private trip planning. You can find our contact details and published company information in the <Link href="/legal-notice">legal notice</Link>.
         </p>
         <p style={{fontSize:'15.5px',lineHeight:1.85,color:'inherit',opacity:.9}}>
-          We are paid by our clients, never by the places we recommend — a commitment we publish in
-          {' '}<Link href="/standard" style={{color:'#8a6d33',fontWeight:600}}>The ITO Standard</Link>. It is a small team by design:
-          our goal is to personally manage the first hundred journeys, and to let the standard — not the headcount — be the thing that scales.
+          Clients pay for the private travel planning they commission. We describe the approach in
+          {' '}<Link href="/standard" style={{color:'#8a6d33',fontWeight:600}}>The ITO Standard</Link>.
         </p>
       </section>
 

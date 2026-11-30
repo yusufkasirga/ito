@@ -1,185 +1,62 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import SiteHeader from '../components/SiteHeader';
 import { SITE_URL } from '@/lib/config';
+import { ServiceBreadcrumb, ServiceShell } from '../services/_components/ServiceShell';
+import s from '../services/_components/ServicePages.module.css';
 
 export const metadata: Metadata = {
-  title: 'How We Work — Private Turkey Travel Advisory',
-  description: 'What a paid planning consultation with Itinerary of Türkiye includes: a written personal plan within 72 hours, what we advise against, full trip coordination and our presence on the days that matter.',
+  title: 'How ITO Works — Planning, Responsibilities & Service Fees',
+  description: 'Understand ITO’s client-paid planning process for private trips: agreed scope, written service fees, separate provider costs and practical responsibilities.',
   alternates: { canonical: `${SITE_URL}/how-we-work` },
 };
 
-const S: Record<string, React.CSSProperties> = {
-  main: { fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh', color: '#3a4654' },
-  wrap: { maxWidth: '820px', margin: '0 auto', padding: '48px 32px 80px' },
-  h1: { fontFamily: "var(--font-playfair), serif", fontSize: 'clamp(30px,5vw,44px)', color: '#081f35', marginBottom: '12px' },
-  lede: { fontSize: '17px', lineHeight: 1.8, marginBottom: '8px' },
-  meta: { fontSize: '13px', color: '#647889', marginBottom: '34px' },
-  h2: { fontFamily: "var(--font-playfair), serif", fontSize: '24px', color: '#081f35', margin: '44px 0 14px' },
-  h3: { fontSize: '16px', fontWeight: 700, color: '#081f35', margin: '0 0 8px' },
-  p: { fontSize: '15.5px', lineHeight: 1.85, marginBottom: '16px' },
-  step: { display: 'flex', gap: '18px', marginBottom: '20px', alignItems: 'flex-start' },
-  stepNum: { fontFamily: "var(--font-playfair), serif", fontSize: '20px', fontWeight: 700, color: '#8a6d33', minWidth: '32px', lineHeight: 1.4 },
-  card: { background: '#fff', border: '1px solid rgba(8,31,53,.1)', borderRadius: '14px', padding: '24px 26px', marginBottom: '16px' },
-  tag: { display: 'inline-block', fontSize: '11px', fontWeight: 800, letterSpacing: '.12em', textTransform: 'uppercase', color: '#8a6d33', marginBottom: '10px' },
-  li: { fontSize: '15px', lineHeight: 1.9, marginBottom: '2px' },
-  note: { fontSize: '13.5px', lineHeight: 1.75, color: '#647889', background: 'rgba(201,169,106,.1)', border: '1px solid rgba(201,169,106,.25)', borderRadius: '12px', padding: '16px 18px', marginTop: '28px' },
-  back: { display: 'inline-block', color: '#8a6d33', fontWeight: 700, textDecoration: 'none', marginBottom: '28px', fontSize: '13px' },
-  cta: { display: 'inline-block', marginTop: '10px', padding: '15px 30px', borderRadius: '999px', background: '#081f35', color: '#fffaf1', fontWeight: 700, fontSize: '14px', textDecoration: 'none' },
-  a: { color: '#8a6d33', fontWeight: 600 },
-};
-
 export default function HowWeWorkPage() {
-  return (
-    <main style={S.main}>
-      <SiteHeader />
-      <div style={S.wrap}>
-        <Link href="/" style={S.back}>← Back to home</Link>
-        <h1 style={S.h1}>How we work</h1>
-        <p style={S.lede}>
-          We are a paid advisory. That single fact shapes everything below — including what we are
-          willing to tell you not to do.
-        </p>
-        <p style={S.meta}>Private Turkey Travel Advisory · Istanbul · Cappadocia · Antalya · Muğla</p>
+  return <ServiceShell>
+    <section className={`${s.wrap} ${s.hero}`} aria-labelledby="process-title">
+      <ServiceBreadcrumb current="How ITO works" />
+      <div className={s.heroCopy}><p className={s.eyebrow}>A clear agreement before paid work begins</p><h1 id="process-title">How ITO works.<br /><span>What you are paying for.</span></h1><p className={s.lede}>You pay ITO for independent planning and practical coordination for your private trip to Türkiye. We agree the work, responsibilities and service fee with you in writing before paid work starts.</p><div className={s.heroActions}><Link className={s.primary} href="/contact">Ask for scope and fees</Link><a className={s.textLink} href="#service-fee">How the fee is determined</a></div><p className={s.feeLine}>Provider costs are separate from the ITO fee. Health travel articles are available as general information.</p></div>
+    </section>
 
-        {/* ADIM ADIM SÜREÇ */}
-        <h2 style={S.h2}>The process</h2>
+    <section className={`${s.wrap} ${s.atAGlance}`} aria-label="The service relationship at a glance">
+      <div><h2>Paid by the client</h2><p>Our service fee covers the work you commission. ITO does not receive commissions from providers we recommend.</p></div>
+      <div><h2>A written scope</h2><p>The proposal sets out the agreed work, delivery arrangements, responsibilities and fee so you can decide whether to proceed.</p></div>
+      <div><h2>Separate provider costs</h2><p>Accommodation, guides and transport services have their own quotes, availability and terms.</p></div>
+    </section>
 
-        <div style={S.step}>
-          <div style={S.stepNum}>01</div>
-          <div>
-            <h3 style={S.h3}>You tell us what you are hoping for</h3>
-            <p style={{ ...S.p, marginBottom: 0 }}>
-              A short form before we speak — dates, who is travelling, what matters to you, what worries you.
-              The preparation is our job, not yours.
-            </p>
-          </div>
-        </div>
+    <section id="the-process" className={s.section} aria-labelledby="steps-title"><div className={s.sectionHeading}><div><p className={s.eyebrow}>From an enquiry to agreed work</p><h2 id="steps-title">Begin with the visit.<br /><span>Define the support.</span></h2></div></div><ol className={s.stepGrid}>
+      <li><h3>Share your starting point</h3><p>Tell us why you are visiting, your possible dates, who is travelling and the practical questions you would like help with. Your first enquiry does not need medical records, identity documents or payment details.</p></li>
+      <li><h3>Define the work together</h3><p>Discuss what you need ITO to research, prepare or coordinate. The written proposal identifies what is included, what needs provider confirmation and what remains your responsibility.</p></li>
+      <li><h3>Agree before proceeding</h3><p>Confirm the scope, service fee, delivery arrangements and terms before paid work begins. If your requirements change, additional work and its fee are discussed and agreed before it starts.</p></li>
+    </ol></section>
 
-        <div style={S.step}>
-          <div style={S.stepNum}>02</div>
-          <div>
-            <h3 style={S.h3}>A paid planning consultation</h3>
-            <p style={{ ...S.p, marginBottom: 0 }}>
-              One hour, by video, with the person who will actually handle your trip — not a sales desk.
-              We ask more than we answer. If your plan is better without us, we will say so in that hour.
-            </p>
-          </div>
-        </div>
+    <section id="service-fee" className={`${s.section} ${s.example}`} aria-labelledby="fee-title"><div className={s.exampleIntro}><p className={s.eyebrow}>A fee based on the agreed work</p><h2 id="fee-title">What determines<br /><span>your service fee?</span></h2><p>The right scope depends on the visit you are planning and the part you want ITO to handle. Ask for a written proposal that explains the fee and its basis before deciding.</p><Link className={s.textLink} href="/contact">Request a scope and fee proposal</Link></div><div className={s.brief}><div className={s.briefTop}><h3>What we consider</h3></div><dl>
+      <div><dt>Planning complexity</dt><dd>The destinations, stages of the visit and range of options or practical questions to work through.</dd></div>
+      <div><dt>Level of coordination</dt><dd>Whether you want a planning brief, help reviewing options or coordination of specified travel arrangements.</dd></div>
+      <div><dt>Visit requirements</dt><dd>Your possible dates, length of stay, travelling party and any language or access arrangements to consider.</dd></div>
+      <div><dt>Agreed delivery</dt><dd>The outputs, delivery dates and contact arrangements included in the proposal.</dd></div>
+    </dl></div></section>
 
-        <div style={S.step}>
-          <div style={S.stepNum}>03</div>
-          <div>
-            <h3 style={S.h3}>A written plan within 72 hours</h3>
-            <p style={{ ...S.p, marginBottom: 0 }}>
-              Yours to keep, whether or not you travel with us. What it contains is listed below.
-            </p>
-          </div>
-        </div>
+    <section className={`${s.section} ${s.process}`} aria-labelledby="agreement-title"><div className={s.sectionHeading}><div><p className={s.eyebrow}>Keep the financial picture clear</p><h2 id="agreement-title">The ITO fee.<br /><span>The provider costs.</span></h2></div></div><div className={s.scopeGrid}>
+      <div className={s.scopePanel}><h3>In your ITO proposal</h3><ul><li>The planning or coordination work you are commissioning, including its limits.</li><li>The service fee, what it covers and the applicable payment and change arrangements.</li><li>The agreed outputs, delivery dates and communication arrangements.</li><li>The responsibilities of ITO, you and the relevant providers.</li></ul></div>
+      <div className={s.scopePanel}><h3>In provider quotes and terms</h3><ul><li>Charges for accommodation, transport, guides or activities.</li><li>What the particular provider includes and what would cost extra.</li><li>Availability, payment arrangements and the provider&apos;s change or cancellation terms.</li><li>Questions that still need the provider&apos;s written confirmation before you commit.</li></ul></div>
+    </div></section>
 
-        <div style={S.step}>
-          <div style={S.stepNum}>04</div>
-          <div>
-            <h3 style={S.h3}>If you want it handled, we handle it</h3>
-            <p style={{ ...S.p, marginBottom: 0 }}>
-              Hotels, transfers, guides, restaurant tables, clinic appointments and timing. You approve;
-              we arrange. Every cost is shown separately from our fee — nothing is bundled to hide a margin.
-            </p>
-          </div>
-        </div>
+    <section className={`${s.section} ${s.example}`} aria-labelledby="brief-title"><div className={s.exampleIntro}><p className={s.eyebrow}>An example of a planning deliverable</p><h2 id="brief-title">A brief you can<br /><span>make decisions with.</span></h2><p>A written brief can bring the options, open questions and next steps together so you can see what has been agreed.</p><p className={s.exampleNote}>Illustrative format only. This is a sample of a planning brief, not a booked itinerary or fixed service package. Your deliverable is defined by your written scope.</p></div><div className={s.brief}><div className={s.briefTop}><h3>Your visit brief</h3><span className={s.exampleTag}>Illustrative example</span></div><dl>
+      <div><dt>Your priorities</dt><dd>The purpose of the visit, possible dates, preferences and practical requirements.</dd></div>
+      <div><dt>Options to consider</dt><dd>A proposed route or practical coordination options, with the relevant provider information and separate costs.</dd></div>
+      <div><dt>Open questions</dt><dd>Availability, written quotes and other information still awaiting confirmation from the responsible provider.</dd></div>
+      <div><dt>Next decisions</dt><dd>What you want to proceed with, who is responsible and what needs to happen next.</dd></div>
+    </dl></div></section>
 
-        <div style={S.step}>
-          <div style={S.stepNum}>05</div>
-          <div>
-            <h3 style={S.h3}>We are there on the days that matter</h3>
-            <p style={{ ...S.p, marginBottom: 0 }}>
-              Arrival day. Surgery day. The morning of the balloon flight. Not a hotline in another
-              country — a person you have already met, in the same city as you.
-            </p>
-          </div>
-        </div>
+    <section className={`${s.section} ${s.process}`} aria-labelledby="responsibilities-title"><div className={s.sectionHeading}><div><p className={s.eyebrow}>Who does what</p><h2 id="responsibilities-title">Clear roles<br /><span>throughout the visit.</span></h2></div></div><div className={s.stepGrid}>
+      <div><h3>ITO</h3><p>Independent practical advice, planning and coordination within the written scope. Provider review questions and limits are explained in our <Link className={s.textLink} href="/standard">provider review criteria</Link>.</p></div>
+      <div><h3>You</h3><p>Your preferences, decisions and approval of the arrangements you choose. Read the written scope and relevant provider terms, and ask about anything that remains unclear.</p></div>
+      <div><h3>Your providers</h3><p>Delivery of their agreed services, subject to their written quotes and terms.</p></div>
+    </div></section>
 
-        {/* PLAN İÇERİĞİ */}
-        <h2 style={S.h2}>What the written plan contains</h2>
-        <div style={S.card}>
-          <ul style={{ margin: 0, paddingLeft: '20px' }}>
-            <li style={S.li}>A day-by-day outline built around your pace — not a template</li>
-            <li style={S.li}>Realistic budget ranges for each part of the trip, in writing</li>
-            <li style={S.li}>Where to stay and why that area suits you specifically</li>
-            <li style={S.li}>Practical timing: what to book first, what can wait, what sells out</li>
-            <li style={S.li}>Named contacts: who you will be dealing with on the ground</li>
-            <li style={S.li}><strong>What we advise against — and the reason for each</strong></li>
-          </ul>
-        </div>
-
-        <p style={S.p}>
-          That last line is the one most advisories will never write down. If a famous hotel is
-          overpriced for what it gives, if a tour is crowded past enjoyment, if a clinic&apos;s package
-          looks cheap because something is missing from it — you will read that in your plan, in plain
-          language, before you spend anything.
-        </p>
-
-        {/* HİZMET KADEMELERİ */}
-        <h2 style={S.h2}>Three ways to work with us</h2>
-
-        <div style={S.card}>
-          <span style={S.tag}>Plan review</span>
-          <h3 style={S.h3}>You have already planned it — we tell you what is wrong with it</h3>
-          <p style={{ ...S.p, marginBottom: 0 }}>
-            You send us the itinerary you built yourself. Within 48 hours you get written notes: what
-            works, what will disappoint you, what is priced badly, and what we would change. The smallest
-            way to use us, and often enough on its own.
-          </p>
-        </div>
-
-        <div style={S.card}>
-          <span style={S.tag}>Planning consultation</span>
-          <h3 style={S.h3}>The full conversation and your written plan</h3>
-          <p style={{ ...S.p, marginBottom: 0 }}>
-            The process described above, steps 1 to 3. A flat fee, agreed before we start. If you then
-            travel with us, the fee is credited toward your trip. If the consultation brings you no
-            value, we refund it.
-          </p>
-        </div>
-
-        <div style={S.card}>
-          <span style={S.tag}>Full coordination &amp; companionship</span>
-          <h3 style={S.h3}>Everything arranged, and someone beside you</h3>
-          <p style={{ ...S.p, marginBottom: 0 }}>
-            Steps 4 and 5. Booked, confirmed, translated, accompanied. Priced per trip and per day of
-            companionship, quoted in advance, always shown separately from what providers charge.
-          </p>
-        </div>
-
-        {/* FİYAT */}
-        <h2 style={S.h2}>About the fee</h2>
-        <p style={S.p}>
-          We publish how we charge rather than a price list, because an honest number depends on where
-          you are going, for how long and how much of it you want handled. What we can promise is the
-          shape of it: a flat fee agreed <em>before</em> any work begins, no percentage taken quietly
-          out of what you pay providers, and no commission from anyone we recommend.
-        </p>
-        <p style={S.p}>
-          If you would rather know the number before talking to us, ask on WhatsApp and we will tell
-          you within hours — no meeting required to get a price.
-        </p>
-
-        <div style={S.note}>
-          Why we charge at all: because the alternative is being paid by hotels and clinics, and then
-          you would never be sure whose interest a recommendation served. Our commitments on this are
-          published in <Link href="/standard" style={S.a}>The ITO Standard</Link>.
-        </div>
-
-        <div style={{ marginTop: '34px' }}>
-          <Link href="/#contact" style={S.cta}>Start with a planning consultation</Link>
-        </div>
-
-        <p style={{ ...S.p, marginTop: '34px', fontSize: '13px', color: '#647889' }}>
-          See also: <Link href="/standard" style={S.a}>The ITO Standard</Link> ·{' '}
-          <Link href="/about" style={S.a}>About us</Link> ·{' '}
-          <Link href="/blog" style={S.a}>Guides &amp; articles</Link>
-        </p>
-      </div>
-    </main>
-  );
+    <section className={s.section} aria-labelledby="support-title"><div className={s.sectionHeading}><div><p className={s.eyebrow}>Explore the support relevant to you</p><h2 id="support-title">Your reason to visit.<br /><span>Your planning scope.</span></h2></div></div><div className={s.scopeGrid}>
+      <div className={s.scopePanel}><h3>Private journeys</h3><p className={s.lede}>Consider a route, stay options and experiences around your interests and preferred pace.</p><Link className={s.textLink} href="/services/tourism">Explore private journey planning</Link></div>
+      <div className={s.scopePanel}><h3>Health travel guides</h3><p className={s.lede}>Read general guidance on provider registers, quotes and questions for your own licensed clinical team.</p><Link className={s.textLink} href="/services/medical-tourism">Browse health travel guides</Link></div>
+    </div><div className={s.feeBand}><div><h3>Want to understand the scope first?</h3><p>Share the private trip you are planning and the support you are considering. Ask what ITO would handle, what it would deliver and how the service fee would be determined.</p></div><div><Link className={s.primary} href="/contact">Ask for scope and fees</Link><p><Link className={s.textLink} href="/standard">Read our service commitments</Link></p></div></div></section>
+  </ServiceShell>;
 }

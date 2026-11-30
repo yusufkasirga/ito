@@ -9,9 +9,9 @@ const UTM = '?utm_source=instagram&utm_medium=links';
 
 export default function LinksPage() {
   const links = [
-    { emoji: 'whatsapp', title: 'Talk to Us on WhatsApp', sub: 'A real person replies within hours', href: whatsAppUrl('Hello! I found you on Instagram and I would like to plan a trip.'), external: true, primary: true },
+    { emoji: 'whatsapp', title: 'Talk to us on WhatsApp', sub: 'Ask about planning a private trip', href: whatsAppUrl('Hello! I would like to ask about private trip planning.'), external: true, primary: true },
     { emoji: 'plan', title: 'Guides & Cost Articles', sub: 'Hair, dental, aesthetics, itineraries — honest 2026 guides', href: `/blog${UTM}` },
-    { emoji: 'medical', title: 'Medical Travel Advisory', sub: 'How we verify clinics before recommending', href: `/${UTM}#health` },
+    { emoji: 'medical', title: 'Health travel guides', sub: 'Public registers, written quotes and questions to ask', href: `/${UTM}#health` },
     { emoji: 'landmark', title: 'Private Türkiye Experiences', sub: 'Cappadocia, Istanbul, the Aegean — tailor-made', href: `/${UTM}#tourism` },
     { emoji: 'sparkle', title: 'How It Works', sub: 'Three steps, zero stress', href: `/${UTM}#contact` },
   ];
@@ -38,7 +38,7 @@ export default function LinksPage() {
       <div className="lk-wrap">
         <Image className="lk-logo" src="/logo.png" alt="Itinerary of Türkiye" width={96} height={96} />
         <h1 className="lk-name">Itinerary of Türkiye</h1>
-        <p className="lk-tag"><b>Independent advisory</b> for medical travel & private Türkiye experiences.<br />We verify. We plan. We stay with you.</p>
+        <p className="lk-tag"><b>Independent private trip planning</b> and practical guides to Türkiye.</p>
         {links.map((l) => (
           <a key={l.title} className={`lk-btn ${l.primary ? 'primary' : ''}`} href={l.href} {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
             <span className="lk-e"><Icon name={l.emoji as never} size={20} /></span>

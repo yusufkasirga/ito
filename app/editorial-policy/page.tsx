@@ -28,12 +28,12 @@ export default function EditorialPolicyPage() {
         <p>Our medical travel pages are general information, not medical advice, diagnosis or a treatment recommendation. Individual suitability, risks, outcomes and prices must be assessed by an appropriately qualified treating professional. We do not guarantee clinical outcomes.</p>
 
         <h2>Commercial independence</h2>
-        <p>Itinerary of Türkiye is an advisory and coordination service, not a clinic, hospital or public authority. Where our own services are relevant, we identify that relationship clearly rather than presenting promotional claims as independent facts.</p>
+        <p>ITO offers independent private trip planning. Health travel articles are published as general information. Where our own services are relevant, we identify that relationship clearly rather than presenting promotional claims as independent facts.</p>
 
         <h2>Corrections</h2>
-        <p>If you find an error or outdated detail, email <a href="mailto:itineraryofturkiye@gmail.com">itineraryofturkiye@gmail.com</a>. We review correction requests against primary sources and update material errors as quickly as practical.</p>
+        <p>If you find an error or outdated detail, email <a href="mailto:info@itineraryofturkiye.com">info@itineraryofturkiye.com</a>. We review correction requests against primary sources and update material errors as quickly as practical.</p>
 
-        <p style={{ marginTop: 42, paddingTop: 20, borderTop: '1px solid rgba(8,31,53,.15)', color: '#687985', fontSize: 14 }}>Last updated: 1 September 2026</p>
+        <p style={{ marginTop: 42, paddingTop: 20, borderTop: '1px solid rgba(8,31,53,.15)', color: '#687985', fontSize: 14 }}>Last updated 28 November 2026</p>
       </article>
     </main>
   );

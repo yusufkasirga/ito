@@ -29,7 +29,7 @@ export type LibraryArticle = {
   medical: boolean;
   body: LibraryBlock[];
   faq: { q: string; a: string }[];
-  sources: { title: string; url: string; publisher?: string }[];
+  sources: { title: string; url: string; publisher?: string; accessedISO?: string }[];
   provenance?: string;
 };
 export const LIBRARY_SECTIONS: LibrarySection[];
@@ -37,3 +37,4 @@ export function libraryProblems(article: unknown, filename: string): string[];
 export function librarySection(article: LibraryArticle): LibrarySection | undefined;
 export function getLibraryArticles(section?: LibrarySection): LibraryArticle[];
 export function getLibraryArticle(section: LibrarySection, slug: string): LibraryArticle | undefined;
+export { healthGuideDescription } from './health-guide-copy.mjs';

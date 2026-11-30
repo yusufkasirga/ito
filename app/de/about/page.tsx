@@ -9,23 +9,23 @@ export default function AboutPage() {
     },
     {
       icon: '🏥',
-      title: 'Medizin & Ästhetik',
-      desc: 'Beratung und Koordination für chirurgische und nicht-chirurgische Behandlungen',
+      title: 'Gesundheitsreisen',
+      desc: 'Allgemeine Informationen zur Vorbereitung, zu schriftlichen Angeboten und zu Fragen für das Behandlungsteam',
     },
     {
       icon: '💼',
-      title: 'Geschäftsreisen',
-      desc: 'Umfassende Unterstützung für Geschäftsbesuche und Delegationen',
+      title: 'Reiseorganisation',
+      desc: 'Informationen zu Anreise, Verkehr und Unterkünften',
     },
     {
       icon: '🌐',
-      title: 'Mehrsprachiges Team',
-      desc: 'Experten, die viele Sprachen sprechen — auch Deutsch',
+      title: 'Deutschsprachige Ratgeber',
+      desc: 'Artikel zu Reisezielen und zur Reisevorbereitung',
     },
   ];
 
   return (
-    <main style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
+    <main lang="de" style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
       <style>{`
         * { box-sizing: border-box; margin: 0; padding: 0; }
         :root {
@@ -141,13 +141,13 @@ export default function AboutPage() {
         <div className="two-col">
           <div className="section-text">
             <p>
-              Ob Urlaubsreise, medizinische oder ästhetische Behandlung oder Geschäftsreise — vom Moment Ihrer Ankunft an sind wir Ihr engagierter Partner vor Ort.
+              Itinerary of Türkiye veröffentlicht Reiseratgeber und bietet individuelle Planung für private Reisen an.
             </p>
             <p>
-              Wir wissen, wie überwältigend es sein kann, sich in einem fremden Land zurechtzufinden. Deshalb verstehen wir uns als Brücke — und verbinden Sie nahtlos mit den Zielen, Leistungen und Erlebnissen, die zu Ihren Bedürfnissen passen, ohne die Unsicherheit des Alleingangs.
+              Für die private Reise besprechen wir Ihre Interessen und Reisezeit. Leistungsumfang und Servicegebühr werden vorab schriftlich vereinbart.
             </p>
             <p>
-              Unser Team vereint Spezialisten für Tourismus, medizinische Koordination und Business-Unterstützung — mehrsprachig und mit tiefer lokaler Expertise. Mit echtem Engagement für Ihre Zufriedenheit begleiten wir Sie bei jedem Schritt.
+              Die <Link href="/services/medical-tourism" hrefLang="en">Ratgeber zu Gesundheitsreisen (auf Englisch)</Link> enthalten allgemeine Informationen. Ihre Behandlung besprechen Sie mit medizinischen Fachkräften.
             </p>
           </div>
           <div className="about-image">
@@ -165,7 +165,7 @@ export default function AboutPage() {
       <section className="features-section">
         <div className="features-inner">
           <div className="eyebrow" style={{color: 'var(--gold)'}}>Was wir bieten</div>
-          <h2 className="features-title">Alles, was Sie brauchen —<br />an einem Ort.</h2>
+          <h2 className="features-title">Private Reiseplanung und Ratgeber</h2>
           <div className="features-grid">
             {features.map((f) => (
               <div key={f.title} className="feature-card">
@@ -182,14 +182,14 @@ export default function AboutPage() {
       <section className="cta-section">
         <div className="cta-inner">
           <h2>Bereit, Ihre Reise zu beginnen?</h2>
-          <p>Sagen Sie uns, was Sie in der Türkei brauchen. Wir prüfen, empfehlen den richtigen Weg und begleiten Sie durch den gesamten Prozess.</p>
+          <p>Erzählen Sie uns von Ihrer privaten Reise und der Planungshilfe, die Sie suchen.</p>
           <Link className="btn-primary" href="/de#contact">Beratung anfragen</Link>
         </div>
       </section>
 
       {/* FOOTER */}
       <footer className="footer">
-        <p>© {new Date().getFullYear()} Itinerary of Türkiye. All rights reserved. · <Link href="/de/privacy" style={{color:'inherit'}}>Datenschutz</Link> · <Link href="/de/terms" style={{color:'inherit'}}>AGB</Link> · <Link href="/de/impressum" style={{color:'inherit'}}>Impressum</Link> · <Link href="/de/future-services" style={{color:'inherit'}}>Weitere Leistungen</Link> · <Link href="/de/blog" style={{color:'inherit'}}>Ratgeber</Link></p>
+        <p>© {new Date().getFullYear()} Itinerary of Türkiye. All rights reserved. · <Link href="/de/privacy" style={{color:'inherit'}}>Datenschutz</Link> · <Link href="/de/terms" style={{color:'inherit'}}>AGB</Link> · <Link href="/de/impressum" style={{color:'inherit'}}>Impressum</Link> · <Link href="/de/future-services" style={{color:'inherit'}}>Weitere Reisethemen</Link> · <Link href="/de/blog" style={{color:'inherit'}}>Ratgeber</Link></p>
       </footer>
     </main>
   );

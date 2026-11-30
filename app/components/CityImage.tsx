@@ -3,14 +3,9 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { destFocus } from '@/lib/imageFocus';
+import { destinationPhotoPaths } from '@/lib/destinationPhotos';
 
-/**
- * Şehir görseli — "foto-hazır", çok katmanlı sistem.
- * Sırasıyla dener: (1) `/images/dest/<slug>.jpg` (sahip stok fotoğrafı),
- * (2) `fallback` (varsa küratörlü kapak), (3) accent-degrade zemin.
- * Böylece asla kırık ya da YANLIŞ şehir fotoğrafı çıkmaz; sahip 60 fotoğrafı
- * /public/images/dest/'e slug adıyla ekledikçe otomatik doğru şehirde belirir.
- */
+/** Uses an explicit primary or a known local city photo, followed by a supplied fallback. */
 export default function CityImage({
   slug,
   accent,
@@ -29,9 +24,16 @@ export default function CityImage({
   /** Görselin ekrandaki genişliği — next/image doğru boyutu seçsin diye */
   sizes?: string;
 }) {
-  const sources = [primary ?? `/images/dest/${slug}.jpg`, ...(fallback ? [fallback] : [])];
-  const [idx, setIdx] = useState(0);
-  const src = idx < sources.length ? sources[idx] : null;
+  const destinationPath = `/images/dest/${slug}.jpg`;
+  const sources = [primary || destinationPath, fallback].filter(
+    (source): source is string => !!source && (!source.startsWith('/images/dest/') || destinationPhotoPaths.has(source)),
+  );
+  const [unavailable, setUnavailable] = useState<string[]>([]);
+  const src = sources.find((source) => !unavailable.includes(source));
+  const recordError = (source: string) =>
+    setUnavailable((failed) => failed.includes(source) ? failed : [...failed, source]);
+  // A supplied regional fallback illustrates the card; its title identifies the exact destination.
+  const regionalFallback = src === fallback && src !== primary && src !== destinationPath && src?.startsWith('/images/dest/');
 
   return (
     <span style={{ position: 'absolute', inset: 0, zIndex: 0, overflow: 'hidden' }}>
@@ -55,17 +57,16 @@ export default function CityImage({
         <Image
           key={src}
           src={src}
-          alt={alt}
+          alt={regionalFallback ? '' : alt}
           fill
           sizes={sizes}
           preload={priority}
-          onError={() => setIdx((i) => i + 1)}
-          // Görsel React hidrasyonundan ÖNCE hata verirse onError hiç tetiklenmez
-          // ve kırık görsel + alt metni köşede kalır; bağlanınca durumu kontrol et.
+          onError={() => recordError(src)}
+          // An image can fail before React attaches the error handler.
           ref={(el) => {
-            if (el && el.complete && el.naturalWidth === 0) setIdx((i) => (sources[i] === src ? i + 1 : i));
+            if (el?.complete && el.naturalWidth === 0) recordError(src);
           }}
-          style={{ objectFit: 'cover', objectPosition: src === `/images/dest/${slug}.jpg` ? destFocus(slug) : '50% 50%' }}
+          style={{ objectFit: 'cover', objectPosition: src === destinationPath ? destFocus(slug) : '50% 50%' }}
         />
       )}
     </span>

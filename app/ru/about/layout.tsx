@@ -1,21 +1,14 @@
 import type { Metadata } from 'next';
+import { getStaticPageAlternates } from '@/lib/site-seo';
 
 export const metadata: Metadata = {
   title: 'О нас — Itinerary of Türkiye',
   description:
-    'Независимый консультант по медицинскому туризму и частным путешествиям по Турции. Мы проверяем каждого партнёра и сопровождаем вас на протяжении всей поездки.',
-  alternates: {
-    canonical: 'https://itineraryofturkiye.com/ru/about',
-    languages: {
-      en: 'https://itineraryofturkiye.com/about',
-      de: 'https://itineraryofturkiye.com/de/about',
-      ru: 'https://itineraryofturkiye.com/ru/about',
-      'x-default': 'https://itineraryofturkiye.com/about',
-    },
-  },
+    'Itinerary of Türkiye публикует путеводители и предлагает индивидуальное планирование частных поездок по Турции.',
+  alternates: getStaticPageAlternates('/ru/about'),
   openGraph: {
     title: 'О нас — Itinerary of Türkiye',
-    description: 'Независимый консультант по медицинскому туризму и частным путешествиям по Турции.',
+    description: 'Путеводители и планирование частных путешествий по Турции.',
     url: 'https://itineraryofturkiye.com/ru/about',
     siteName: 'Itinerary of Türkiye',
     locale: 'ru_RU',

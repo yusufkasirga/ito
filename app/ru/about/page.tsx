@@ -9,23 +9,23 @@ export default function AboutPage() {
     },
     {
       icon: '🏥',
-      title: 'Медицина и эстетика',
-      desc: 'Консультации и координация хирургических и нехирургических процедур',
+      title: 'Поездки на лечение',
+      desc: 'Справочные материалы о подготовке, письменных предложениях и вопросах для лечащего специалиста',
     },
     {
       icon: '💼',
-      title: 'Деловые поездки',
-      desc: 'Комплексная поддержка деловых визитов и делегаций',
+      title: 'Подготовка к поездке',
+      desc: 'Информация о прибытии, транспорте и размещении',
     },
     {
       icon: '🌐',
-      title: 'Многоязычная команда',
-      desc: 'Эксперты, говорящие на многих языках — в том числе на русском',
+      title: 'Путеводители',
+      desc: 'Статьи о направлениях и подготовке к поездке',
     },
   ];
 
   return (
-    <main style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
+    <main lang="ru" style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
       <style>{`
         * { box-sizing: border-box; margin: 0; padding: 0; }
         :root {
@@ -142,13 +142,13 @@ export default function AboutPage() {
         <div className="two-col">
           <div className="section-text">
             <p>
-              Отпуск, медицинская или эстетическая процедура, деловая поездка — с момента вашего прибытия мы ваш преданный партнёр на месте.
+              Itinerary of Türkiye публикует путеводители и помогает планировать частные поездки.
             </p>
             <p>
-              Мы знаем, каким непростым бывает пребывание в чужой стране. Поэтому мы видим себя мостом: связываем вас с местами, услугами и впечатлениями, которые соответствуют вашим потребностям, — без неопределённости самостоятельного пути.
+              Мы обсуждаем ваши интересы и даты частной поездки. Объём работы и стоимость услуги согласуются письменно до начала работы.
             </p>
             <p>
-              Наша команда объединяет специалистов по туризму, медицинской координации и бизнес-поддержке — многоязычных и с глубоким знанием местных реалий. С искренней заботой о вашем комфорте мы сопровождаем вас на каждом шаге.
+              <Link href="/services/medical-tourism" hrefLang="en">Материалы о поездках на лечение (на английском)</Link> содержат общую информацию. Вопросы о вашем лечении обсуждайте с медицинским специалистом.
             </p>
           </div>
           <div className="about-image">
@@ -166,7 +166,7 @@ export default function AboutPage() {
       <section className="features-section">
         <div className="features-inner">
           <div className="eyebrow" style={{color: 'var(--gold)'}}>Что мы предлагаем</div>
-          <h2 className="features-title">Всё, что вам нужно, —<br />в одном месте.</h2>
+          <h2 className="features-title">Частные поездки и путеводители</h2>
           <div className="features-grid">
             {features.map((f) => (
               <div key={f.title} className="feature-card">
@@ -183,14 +183,14 @@ export default function AboutPage() {
       <section className="cta-section">
         <div className="cta-inner">
           <h2>Готовы начать своё путешествие?</h2>
-          <p>Расскажите, что вам нужно в Турции. Мы всё проверим, порекомендуем правильный путь и сопроводим вас на всех этапах.</p>
+          <p>Расскажите о частной поездке и о том, какая помощь с планированием вам нужна.</p>
           <Link className="btn-primary" href="/ru#contact">Запросить консультацию</Link>
         </div>
       </section>
 
       {/* FOOTER */}
       <footer className="footer">
-        <p>© {new Date().getFullYear()} Itinerary of Türkiye. All rights reserved. · <Link href="/ru/privacy" style={{color:'inherit'}}>Конфиденциальность</Link> · <Link href="/ru/terms" style={{color:'inherit'}}>Условия</Link> · <Link href="/ru/future-services" style={{color:'inherit'}}>Другие услуги</Link> · <Link href="/blog" style={{color:'inherit'}}>Статьи</Link></p>
+        <p>© {new Date().getFullYear()} Itinerary of Türkiye. All rights reserved. · <Link href="/privacy" hrefLang="en" style={{color:'inherit'}}>Конфиденциальность (на английском)</Link> · <Link href="/terms" hrefLang="en" style={{color:'inherit'}}>Условия (на английском)</Link> · <Link href="/ru/future-services" style={{color:'inherit'}}>Другие темы поездок</Link> · <Link href="/blog" style={{color:'inherit'}}>Статьи</Link></p>
       </footer>
     </main>
   );
