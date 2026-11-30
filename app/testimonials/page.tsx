@@ -1,3 +1,5 @@
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import Link from 'next/link';
 import SiteHeader from '../components/SiteHeader';
 
@@ -58,6 +60,7 @@ export default function TestimonialsPage() {
         <p>Feedback from past projects. Our current service and scope are described on the private trip planning page.</p>
       </section>
       <section className="content">
+        <EditorialPhoto className={photoStyles.band} src="/images/dest/istanbul.jpg" alt="" sizes="(max-width: 1000px) calc(100vw - 64px), 936px" position="center 53%" />
         <div className="testi-grid">
           {testimonials.map((t) => (
             <div key={t.name} className="testi-card">

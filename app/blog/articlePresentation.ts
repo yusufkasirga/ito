@@ -1,5 +1,9 @@
 import type { ContentLocale } from '@/lib/blog-content.mjs';
-import { cityPhotoSlugs } from '@/lib/destinationPhotos';
+import { cityPhotoSlugs, destinationPhotoPaths } from '@/lib/destinationPhotos';
+import { getGuideTopic } from '@/lib/guide-topics';
+import { destFocus } from '@/lib/imageFocus';
+
+export type ArticlePhotoCredit = { label: string; href: string };
 
 export type ArticleBlock =
   | { type: 'h2'; text: string }
@@ -7,7 +11,7 @@ export type ArticleBlock =
   | { type: 'p'; text: string }
   | { type: 'ul'; items: string[] }
   | { type: 'table'; head: string[]; rows: string[][] }
-  | { type: 'figure'; src: string; alt: string };
+  | { type: 'figure'; src: string; alt: string; credit?: ArticlePhotoCredit };
 
 export type ArticleSource = { title: string; url: string; publisher?: string; accessedISO?: string };
 
@@ -110,11 +114,145 @@ export function articleSources(declared: ArticleSource[], blocks: ArticleBlock[]
   return sources;
 }
 
-/** Missing article-specific slots use an explicitly labelled existing illustration. */
-export function articleIllustration(view: { slug: string; title: string; heroPrimary: string; heroFallback: string }) {
-  if (view.heroFallback) return { src: view.heroFallback, alt: view.title };
-  const city = cityPhotoSlugs.find((name) => view.slug.split('-').includes(name));
-  if (city) return { src: `/images/dest/${city}.jpg`, alt: city.charAt(0).toUpperCase() + city.slice(1) };
-  if (view.heroPrimary && !/^\/images\/(blog|dest)\//.test(view.heroPrimary)) return { src: view.heroPrimary, alt: view.title };
-  return { src: '/images/home/grand-bazaar-lamps.jpg', alt: 'Türkiye' };
+type DestinationPhoto = (typeof cityPhotoSlugs)[number];
+type PhotoDescription = { alt: string; place?: string; position?: string };
+
+const destinationDescriptions: Record<DestinationPhoto, [place: string, alt: string]> = {
+  cappadocia: ['Cappadocia', 'Rock formations in Cappadocia'],
+  istanbul: ['Istanbul', 'The Süleymaniye Mosque above the Istanbul skyline at sunset'],
+  antalya: ['Antalya', 'Kaleiçi harbour beneath Antalya’s old town'],
+  gaziantep: ['Gaziantep', 'Kurtuluş Mosque in Gaziantep'],
+  sanliurfa: ['Şanlıurfa', 'A mosque courtyard in Şanlıurfa'],
+  canakkale: ['Çanakkale', 'The Çanakkale suspension bridge at dawn'],
+  pamukkale: ['Pamukkale', 'The white travertine terraces of Pamukkale'],
+  safranbolu: ['Safranbolu', 'Traditional Ottoman houses in Safranbolu'],
+  marmaris: ['Marmaris', 'The coast of Marmaris'],
+  bozcaada: ['Bozcaada', 'Bozcaada’s castle and harbour from above'],
+  kusadasi: ['Kuşadası', 'The Kuşadası waterfront lit at dusk'],
+  trabzon: ['Uzungöl, Trabzon', 'Uzungöl lake and the surrounding hills in Trabzon'],
+  ephesus: ['Ephesus', 'The façade of the Library of Celsus in Ephesus'],
+  fethiye: ['Ölüdeniz, Fethiye', 'The Blue Lagoon at Ölüdeniz from above'],
+  alanya: ['Alanya', 'The Red Tower beside Alanya’s harbour'],
+  bergama: ['Bergama', 'The ruins of Pergamon in Bergama'],
+  ayvalik: ['Ayvalık', 'Rooftops and a bay in Ayvalık'],
+  bodrum: ['Bodrum', 'A sailboat in front of Bodrum Castle'],
+  ankara: ['Ankara', 'A panorama of the Ankara skyline'],
+  mardin: ['Mardin', 'Historic stone buildings in Mardin'],
+  edirne: ['Edirne', 'The Selimiye Mosque in Edirne from above'],
+  dalyan: ['Dalyan', 'Ancient Lycian rock tombs in Dalyan'],
+  sirince: ['Şirince', 'Traditional Ottoman buildings in Şirince'],
+  olympos: ['Olympos', 'Olympos beach and the Tahtalı Mountains from above'],
+  amasya: ['Amasya', 'Riverside houses below Amasya’s hills'],
+  datca: ['Datça', 'A boat on the water off Datça'],
+  konya: ['Konya', 'The Mevlana Museum’s turquoise dome in Konya'],
+  bursa: ['Bursa', 'Bursa’s cityscape against a mountain backdrop'],
+  izmir: ['İzmir', 'İzmir’s waterfront promenade in summer'],
+  rize: ['Ayder, Rize', 'A green hillside above a village on the Ayder Plateau'],
+  side: ['Side', 'The columns of the Temple of Apollo in Side'],
+  kas: ['Kaş', 'The bay and coastal town of Kaş from above'],
+  van: ['Akdamar, Van', 'Akdamar Island and its Armenian church in Lake Van'],
+};
+
+// Existing stock is documented in docs/launch/image-credits.md.
+const stockDescriptions: Readonly<Record<string, PhotoDescription>> = {
+  '/images/home/aesthetic-clinic.jpg': { alt: 'An empty examination bed in a clinic', position: '50% 58%' },
+  '/images/home/dental-veneers.jpg': { alt: 'A set of dental shade samples' },
+  '/images/home/grand-bazaar-lamps.jpg': { alt: 'Hanging decorative lamps in a market' },
+  '/images/home/turkish-breakfast.jpg': { alt: 'A table with a traditional Turkish breakfast spread' },
+  '/images/home/galata-route.webp': { alt: 'Galata Tower above the rooftops of Istanbul', place: 'Galata, Istanbul' },
+  '/images/home/galata-tower.jpg': { alt: 'Galata Tower above Istanbul under a cloudy sky', place: 'Galata, Istanbul' },
+  '/images/home/uchisar-guide.webp': { alt: 'Uçhisar Castle and the surrounding rock formations', place: 'Uçhisar, Cappadocia' },
+  '/images/hero-galata-1000x1250.jpg': { alt: 'Galata Tower beyond buildings on the Istanbul waterfront', place: 'Galata, Istanbul' },
+  '/images/hero-tram-1000x1250.jpg': { alt: 'A red tram on a pedestrian street in Istanbul', place: 'Istanbul', position: '50% 57%' },
+  '/images/about-bluemosque-1200x1040.jpg': { alt: 'The Blue Mosque framed by trees', place: 'Istanbul' },
+  '/images/heritage-bluemosque-800x1000.jpg': { alt: 'The domes and minarets of the Blue Mosque', place: 'Istanbul' },
+  '/images/hero-poster-1920x1080.jpg': { alt: 'An aerial view over the Sultanahmet district', place: 'Istanbul' },
+  '/images/pexels-2325446-1920x1080.jpg': { alt: 'Hot-air balloons above the valleys of Cappadocia', place: 'Cappadocia' },
+  '/images/pexels-3889742-1200x800.jpg': { alt: 'Travellers watching hot-air balloons at sunrise', place: 'Cappadocia' },
+  '/images/pexels-3889742-1920x1080.jpg': { alt: 'Travellers watching hot-air balloons at sunrise', place: 'Cappadocia' },
+  '/images/pexels-3889742-800x1000.jpg': { alt: 'Travellers watching hot-air balloons at sunrise', place: 'Cappadocia' },
+  '/images/pexels-2076930-1200x800.jpg': { alt: 'A close-up of a hair and scalp demonstration' },
+  '/images/pexels-2076930-700x900.jpg': { alt: 'A close-up of a hair and scalp demonstration' },
+  '/images/pexels-3779709-700x900.jpg': { alt: 'Gloved hands beside a person’s face' },
+  '/images/pexels-3764013-700x900.jpg': { alt: 'A person touching their cheek' },
+  '/images/pexels-1549326-800x1200.jpg': { alt: 'A lit clock tower beside a waterfront bridge', place: 'Istanbul' },
+  '/images/pexels-1268855-800x1200.jpg': { alt: 'A walkway over turquoise water at a coastal resort' },
+  '/images/pexels-2419278-800x1200.jpg': { alt: 'A view of green hills and mountains' },
+  '/images/pexels-2456718-800x500.jpg': { alt: 'Open fields under a cloudy sky' },
+  '/images/pexels-2467285-1200x800.jpg': { alt: 'A city waterfront through a hotel window' },
+  '/images/pexels-3338497-800x1200.jpg': { alt: 'Seasoning falling into a pan of vegetables' },
+  '/images/pexels-1539581-1920x1080.jpg': { alt: 'Colourful painted letters hanging outdoors' },
+  '/images/wedding-cover-1200x800.jpg': { alt: 'A couple dancing outdoors in warm evening light' },
+  '/images/wedding-celebration-1200x800.jpg': { alt: 'A wedding portrait with hot-air balloons in the background', place: 'Cappadocia' },
+  '/images/wedding-dance-1200x800.jpg': { alt: 'A wedding portrait between steep rock walls' },
+  '/images/wedding-feast-1200x800.jpg': { alt: 'A couple in their wedding clothes beside a city waterfront' },
+};
+
+// Contextual photos for areas whose landmarks do not have a dedicated cover.
+// The caption still identifies what is actually pictured.
+const areaPhotos: readonly [RegExp, string][] = [
+  [/^blue-mosque(?:-|$)/, '/images/about-bluemosque-1200x1040.jpg'],
+  [/^(?:galata|galataport|karakoy)(?:-|$)/, '/images/home/galata-tower.jpg'],
+  [/^(?:basilica-cistern|hagia-sophia|topkapi|turkish-islamic-arts)(?:-|$)/, '/images/hero-poster-1920x1080.jpg'],
+  [/^(?:anadolu-kavagi|beylerbeyi|bosphorus|chora|dolmabahce|eyup|istiklal|pera-museum|rumeli-fortress|sadberk|sakip-sabanci)(?:-|$)/, '/images/dest/istanbul.jpg'],
+  [/^(?:cavusin|derinkuyu|goreme|ihlara|kayahisar|soganli|uchisar)(?:-|$)/, '/images/home/uchisar-guide.webp'],
+  [/^(?:adrasan|aspendos|belek|demre|kemer|kekova|termessos)(?:-|$)/, '/images/dest/antalya.jpg'],
+  [/^(?:lycian-way|oludeniz|patara)(?:-|$)/, '/images/dest/fethiye.jpg'],
+  [/^(?:akyaka|bozburun)(?:-|$)/, '/images/dest/marmaris.jpg'],
+  [/^(?:alacati|cesme|urla)(?:-|$)/, '/images/dest/izmir.jpg'],
+  [/^(?:iznik|uludag)(?:-|$)/, '/images/dest/bursa.jpg'],
+  [/^(?:gobeklitepe|halfeti)(?:-|$)/, '/images/dest/sanliurfa.jpg'],
+  [/^(?:selcuk|priene|seven-churches)(?:-|$)/, '/images/dest/ephesus.jpg'],
+  [/^(?:esrefoglu|sufi-rumi)(?:-|$)/, '/images/dest/konya.jpg'],
+  [/^(?:artvin|black-sea(?!-food)|kackar)(?:-|$)/, '/images/dest/rize.jpg'],
+  [/^(?:uzungol|sumela)(?:-|$)/, '/images/dest/trabzon.jpg'],
+  [/^(?:troy|gallipoli|gokceada)(?:-|$)/, '/images/dest/canakkale.jpg'],
+];
+
+export function articlePhotoDescription(src: string): PhotoDescription {
+  if (destinationPhotoPaths.has(src)) {
+    const city = src.slice('/images/dest/'.length, -'.jpg'.length) as DestinationPhoto;
+    const [place, alt] = destinationDescriptions[city];
+    return { place, alt, position: destFocus(city) };
+  }
+  return stockDescriptions[src] ?? { alt: '' };
+}
+
+/** Explicit editorial covers take precedence over topic and destination stock. */
+export function articleIllustration(view: {
+  slug: string; title: string; category?: string; heroPrimary: string; heroFallback: string; coverAlt?: string;
+}) {
+  const primary = view.heroPrimary;
+  const supplied = view.heroFallback || (destinationPhotoPaths.has(primary) || !/^\/images\/(blog|dest)\//.test(primary) ? primary : '');
+  if (supplied) return { src: supplied, ...articlePhotoDescription(supplied), ...(view.coverAlt ? { alt: view.coverAlt } : {}) };
+
+  const topic = getGuideTopic({ ...view, category: view.category ?? '' }).id;
+  const parts = view.slug.split('-');
+  const city = parts.find((part): part is DestinationPhoto => (
+    (part !== 'side' && part !== 'van' || part === parts[0]) && Object.hasOwn(destinationDescriptions, part)
+  ));
+  const areaPhoto = areaPhotos.find(([pattern]) => pattern.test(view.slug))?.[1];
+  let src = '/images/home/galata-tower.jpg';
+  if (topic === 'health') {
+    src = /dental|dentist|veneer|zircon|smile|teeth|all-on-[46]/.test(view.slug)
+      ? '/images/home/dental-veneers.jpg'
+      : '/images/home/aesthetic-clinic.jpg';
+  } else if (city) {
+    src = `/images/dest/${city}.jpg`;
+  } else if (areaPhoto) {
+    src = areaPhoto;
+  } else if (/(?:^|-)(?:food|breakfast|cuisine|eat|ramadan|meze|cheese|desserts|kebabs|restaurants)(?:-|$)/.test(view.slug)) {
+    src = '/images/home/turkish-breakfast.jpg';
+  } else if (/(?:^|-)(?:bazaars?|shopping|markets?|souvenirs?|crafts?)(?:-|$)/.test(view.slug)) {
+    src = '/images/home/grand-bazaar-lamps.jpg';
+  } else if (topic === 'business') {
+    src = '/images/dest/ankara.jpg';
+  } else if (topic === 'planning' && /(?:^|-)(?:transport|ferry|trains?|metros?|trams?)(?:-|$)/.test(view.slug)) {
+    src = '/images/hero-tram-1000x1250.jpg';
+  } else if (/(?:^|-)(?:coast|yachts?|beach(?:es)?|sailing|marinas?|gulet|blue-cruise)(?:-|$)/.test(view.slug)) {
+    src = '/images/dest/bodrum.jpg';
+  } else if (topic === 'seasons' || topic === 'destinations') {
+    src = '/images/home/uchisar-guide.webp';
+  }
+  return { src, ...articlePhotoDescription(src) };
 }

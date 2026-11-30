@@ -4,6 +4,7 @@ import { librarySection } from '@/lib/library-content.mjs';
 import { SITE_URL } from '@/lib/config';
 import { getBlogEntries } from './blogCatalog';
 import ArticleLayout, { relatedEntries, type ArticleBlock } from './ArticleLayout';
+import { articleIllustration } from './articlePresentation';
 
 const SECTION_CRUMB = {
   blog: { name: 'The Journal', path: '/blog' },
@@ -12,6 +13,7 @@ const SECTION_CRUMB = {
 } as const;
 
 const plain = (text: string) => text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+const libraryPhoto = (article: Article) => articleIllustration({ ...article, heroPrimary: '', heroFallback: article.cover });
 
 export function libraryUrl(article: Article) {
   return `${SITE_URL}${article.plannedPath}`;
@@ -19,7 +21,8 @@ export function libraryUrl(article: Article) {
 
 export function libraryMetadata(article: Article): Metadata {
   const url = libraryUrl(article);
-  const image = article.cover ? new URL(article.cover, SITE_URL).toString() : { url: `${SITE_URL}/images/hero-poster-1920x1080.jpg`, width: 1920, height: 1080 };
+  const photo = libraryPhoto(article);
+  const image = { url: new URL(photo.src, SITE_URL).toString(), alt: photo.alt };
   return {
     title: { absolute: article.seoTitle },
     description: article.metaDescription,
@@ -38,12 +41,13 @@ export default function LibraryArticle({ article }: { article: Article }) {
   const url = libraryUrl(article);
   const section = librarySection(article) ?? 'blog';
   const crumb = SECTION_CRUMB[section];
-  const image = article.cover ? new URL(article.cover, SITE_URL).toString() : undefined;
+  const photo = libraryPhoto(article);
+  const image = new URL(photo.src, SITE_URL).toString();
   const organization = { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'Itinerary of Türkiye', url: SITE_URL };
   const jsonLd = [
     {
       '@context': 'https://schema.org', '@type': 'Article', headline: article.title, description: article.metaDescription,
-      ...(image ? { image } : {}), datePublished: article.dateISO, dateModified: article.updatedISO ?? article.dateISO,
+      image, datePublished: article.dateISO, dateModified: article.updatedISO ?? article.dateISO,
       inLanguage: 'en', articleSection: article.category, keywords: article.focusKeyword,
       abstract: plain(article.quickAnswer), author: organization, publisher: organization,
       citation: article.sources.map((s) => s.url), mainEntityOfPage: { '@type': 'WebPage', '@id': url },
@@ -70,14 +74,16 @@ export default function LibraryArticle({ article }: { article: Article }) {
     if (block.type === 'h2') h2 += 1;
     if (block.type === 'p' && figures.length && (h2 === 2 || h2 === 4) && !filled.has(h2)) {
       const next = figures.shift()!;
-      blocks.push({ type: 'figure', src: next.src, alt: next.alt });
+      const creditUrl = next.sourceUrl || next.creditUrl;
+      const credit = next.credit && creditUrl ? { label: next.credit, href: creditUrl } : undefined;
+      blocks.push({ type: 'figure', src: next.src, alt: next.alt, credit });
       filled.add(h2);
     }
   }
   return (
     <ArticleLayout view={{
       locale: 'en', slug: article.slug, title: article.title, category: article.category, accent: '#10243a',
-      heroPrimary: article.cover || `/images/dest/${article.slug}.jpg`, heroFallback: article.cover,
+      heroPrimary: '', heroFallback: photo.src, coverAlt: photo.alt,
       dateISO: article.dateISO, updatedISO: article.updatedISO, readTime: article.readTime,
       author: { name: 'Itinerary of Türkiye', url: '/about' },
       excerpt: article.metaDescription, section: crumb,

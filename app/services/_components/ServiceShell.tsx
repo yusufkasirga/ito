@@ -1,6 +1,6 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
 import Icon from '../../components/Icon';
 import SiteHeader from '../../components/SiteHeader';
 import LeadForm from '../../components/LeadForm';
@@ -51,7 +51,7 @@ export function ServiceGuides({ title, guides, health = false }: { title: string
     <div className={s.sectionHeading}><div><p className={s.eyebrow}>Explore at your own pace</p><h2 id="service-guides-title">{title}</h2></div><Link className={s.textLink} href={health ? '/blog?topic=health' : '/blog'}>{health ? 'All health journey guides' : 'Search all guides'}</Link></div>
     <div className={`${s.guideGrid} ${health ? s.textGuides : ''}`}>
       {guides.map(guide => <Link href={guide.href} key={guide.href} className={s.guideCard}>
-        {guide.image && <div className={s.guidePhoto}><Image src={guide.image} alt={guide.alt || ''} fill sizes="(max-width: 700px) 100vw, 33vw" style={{ objectFit: 'cover' }} /></div>}
+        {guide.image && <EditorialPhoto className={s.guidePhoto} src={guide.image} alt={guide.alt ?? ''} sizes="(max-width: 480px) calc(100vw - 40px), (max-width: 760px) calc(100vw - 64px), (max-width: 1380px) 29vw, 410px" />}
         <p className={s.guideTag}>{guide.tag}</p><h3>{guide.title}</h3><p>{guide.copy}</p><span className={s.guideAction}>Explore the guide</span>
       </Link>)}
     </div>

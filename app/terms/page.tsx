@@ -1,3 +1,5 @@
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getStaticPageAlternates } from '@/lib/site-seo';
@@ -25,6 +27,7 @@ export default function TermsPage() {
         <Link href="/" style={S.back}>← Back to home</Link>
         <h1 style={S.h1}>Terms of Service</h1>
         <p style={S.meta}>Last updated: 30 November 2026</p>
+        <EditorialPhoto className={photoStyles.band} src="/images/dest/datca.jpg" alt="" sizes="(max-width: 920px) calc(100vw - 56px), 820px" position="center 58%" />
 
         <h2 style={S.h2}>1. Who we are</h2>
         <p style={S.p}>Itinerary of Türkiye (Yenibosna Tax Office, Tax No. 76003842, Istanbul, Türkiye) publishes guides for visitors to Türkiye and offers paid planning and coordination for private trips. We agree the scope and service fee in writing.</p>

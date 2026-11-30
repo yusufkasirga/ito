@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
-import { cityPhotoSlugs } from '@/lib/destinationPhotos';
 import { getGuideReferenceEntries, getGuideSearchCatalog, guideIndexEntries, type GuideSearchEntry } from '@/lib/guide-search-catalog';
 import {
   GUIDE_HEALTH_FOCUSES,
@@ -12,11 +11,13 @@ import {
   type GuideSearchParams,
   type GuideTopicId,
 } from '@/lib/guide-topics';
-import SiteHeader from '../components/SiteHeader';
-import CityImage from '../components/CityImage';
-import { blogEntries, getBlogIndexAlternates, type BlogEntry } from './blogCatalog';
-import BlogLanguageLinks from './BlogLanguageLinks';
-import styles from './GuideIndex.module.css';
+import SiteHeader from '@/app/components/SiteHeader';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
+import { articleIllustration } from '@/app/blog/articlePresentation';
+import { blogEntries, getBlogIndexAlternates } from '@/app/blog/blogCatalog';
+import BlogLanguageLinks from '@/app/blog/BlogLanguageLinks';
+import styles from '@/app/blog/GuideIndex.module.css';
 
 const openGraph = {
   title: 'Türkiye Guides — Itinerary of Türkiye',
@@ -61,24 +62,14 @@ export async function generateMetadata({ searchParams }: GuideIndexProps): Promi
   };
 }
 
-const TOPIC_VISUALS: Record<GuideTopicId, { src: string; alt: string }> = {
-  health: { src: '/images/dest/istanbul.jpg', alt: 'Istanbul, used as an illustration for the health journeys collection' },
-  destinations: { src: '/images/dest/cappadocia.jpg', alt: 'Cappadocia, used as an illustration for the destinations collection' },
-  experiences: { src: '/images/home/turkish-breakfast.jpg', alt: 'Turkish breakfast, used as an illustration for the experiences collection' },
-  planning: { src: '/images/hero-tram-1000x1250.jpg', alt: 'An Istanbul tram, used as an illustration for the travel planning collection' },
-  seasons: { src: '/images/dest/antalya.jpg', alt: 'Antalya, used as an illustration for the seasons collection' },
-  business: { src: '/images/home/galata-tower.jpg', alt: 'Istanbul, used as an illustration for the business and living collection' },
+const TOPIC_VISUALS: Record<GuideTopicId, string> = {
+  health: '/images/home/aesthetic-clinic.jpg',
+  destinations: '/images/home/uchisar-guide.webp',
+  experiences: '/images/home/turkish-breakfast.jpg',
+  planning: '/images/hero-tram-1000x1250.jpg',
+  seasons: '/images/dest/antalya.jpg',
+  business: '/images/dest/ankara.jpg',
 };
-
-function guideVisual(entry: BlogEntry) {
-  if (entry.cover) return { src: entry.cover, alt: entry.title };
-  const city = cityPhotoSlugs.find((destination) => entry.slug.split('-').includes(destination));
-  if (city) {
-    const label = city === 'ephesus' ? 'Ephesus' : city.charAt(0).toUpperCase() + city.slice(1);
-    return { src: `/images/dest/${city}.jpg`, alt: `${label}, used as an illustration for this guide` };
-  }
-  return TOPIC_VISUALS[getGuideTopic(entry).id];
-}
 
 function publishedDate(dateISO: string) {
   const date = new Date(dateISO.length === 10 ? `${dateISO}T12:00:00Z` : dateISO);
@@ -96,16 +87,18 @@ const RESOURCE_ACTIONS: Record<GuideSearchEntry['resourceType'], string> = {
   Help: 'View help',
 };
 
-function GuideCard({ entry }: { entry: GuideSearchEntry }) {
+function GuideCard({ entry, featured }: { entry: GuideSearchEntry; featured: boolean }) {
   const topic = getGuideTopic(entry);
-  const visual = guideVisual(entry);
+  const visual = articleIllustration({ ...entry, heroPrimary: entry.primaryImage, heroFallback: entry.cover });
   const date = publishedDate(entry.dateISO);
+  const photoSizes = featured
+    ? '(max-width: 620px) calc(100vw - 36px), (max-width: 1000px) 50vw, (max-width: 1200px) 33vw, 64vw'
+    : '(max-width: 620px) calc(100vw - 36px), (max-width: 1000px) 50vw, 33vw';
   return (
     <article className={styles.card}>
       <Link href={entry.href} prefetch={false} className={styles.cardLink}>
         <div className={styles.cardImage}>
-          <CityImage slug={entry.slug} accent={entry.accent} primary={visual.src} alt={visual.alt}
-            sizes="(max-width: 620px) 100vw, (max-width: 1000px) 50vw, 33vw" />
+          <EditorialPhoto className={photoStyles.cover} src={visual.src} alt="" position={visual.position} sizes={photoSizes} />
           <span className={styles.cardTopic}>{topic.label}</span>
         </div>
         <div className={styles.cardBody}>
@@ -187,18 +180,9 @@ export default async function BlogIndex({ searchParams }: GuideIndexProps) {
               <Link href={guideListingHref({ collection: 'references' })} aria-current={referenceMode ? 'page' : undefined}>Travel references</Link>
             </nav>
           </div>
-          {isUnfiltered && <div className={styles.visualStage}>
-            <figure className={styles.introImage}>
-              <CityImage slug="istanbul" accent="#10243A" primary="/images/dest/istanbul.jpg"
-                alt="Istanbul’s skyline at sunset" priority sizes="(max-width: 760px) 85vw, 40vw" />
-              <figcaption>Istanbul, just before dusk.</figcaption>
-            </figure>
-            <figure className={styles.introDetail}>
-              <CityImage slug="cappadocia" accent="#10243A" primary="/images/dest/cappadocia.jpg"
-                alt="The landscape of Cappadocia" sizes="(max-width: 760px) 38vw, 16vw" />
-              <figcaption>Cappadocia</figcaption>
-            </figure>
-          </div>}
+          {isUnfiltered && <EditorialPhoto className={styles.guidePhoto} src="/images/home/galata-tower.jpg"
+            alt="Galata Tower and rooftops in Istanbul" caption="Galata, Istanbul"
+            sizes="(max-width: 760px) calc(100vw - 48px), 44vw" priority />}
         </section>
 
         <section className={styles.topics} aria-labelledby="topics-title">
@@ -211,10 +195,10 @@ export default async function BlogIndex({ searchParams }: GuideIndexProps) {
               <Link key={topic.id} href={guideListingHref({ collection, q: listing.q, topic: topic.id })}
                 className={`${styles.topicCard} ${listing.topic === topic.id ? styles.topicActive : ''}`}
                 aria-current={listing.topic === topic.id ? 'page' : undefined}>
-                {isUnfiltered && <span className={styles.topicPhoto} aria-hidden="true">
-                  <CityImage slug={`topic-${topic.id}`} accent="#10243A" primary={TOPIC_VISUALS[topic.id].src}
+                {isUnfiltered && <div className={styles.topicPhoto} aria-hidden="true">
+                  <EditorialPhoto className={photoStyles.cover} src={TOPIC_VISUALS[topic.id]}
                     alt="" sizes="(max-width: 620px) 40vw, 110px" />
-                </span>}
+                </div>}
                 <span className={styles.topicCopy}>
                   <span className={styles.topicLabel}>{topic.label}</span>
                   <span className={styles.topicDescription}>{topic.description}</span>
@@ -247,7 +231,9 @@ export default async function BlogIndex({ searchParams }: GuideIndexProps) {
             <span className={styles.sortNote}>{listing.q ? 'Most relevant first' : 'Newest published first'}</span>
           </div>
           {listing.entries.length ? (
-            <div className={styles.cardGrid}>{listing.entries.map((entry) => <GuideCard key={entry.href} entry={entry} />)}</div>
+            <div className={styles.cardGrid}>
+              {listing.entries.map((entry, index) => <GuideCard key={entry.href} entry={entry} featured={isUnfiltered && index === 0} />)}
+            </div>
           ) : (
             <div className={styles.emptyState}>
               <h3>Let’s find another way in.</h3>

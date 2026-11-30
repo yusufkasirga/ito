@@ -123,19 +123,21 @@
   pointer-events: none;
   content: "";
 }
-.heroImage figcaption, .teamPhoto figcaption {
+.heroImage figcaption {
   position: absolute;
   z-index: 1;
   inset: auto 13px 13px auto;
-  padding: 3px 10px;
   border: 1px solid rgb(250 247 240 / 45%);
   border-radius: 4px;
   color: #fffdf8;
   background: rgb(12 31 49 / 86%);
   font-size: .73rem;
   line-height: 1.55;
+  display: flex;
+  gap: 9px 15px;
+  align-items: center;
+  padding: 0 10px;
 }
-.heroImage figcaption { display: flex; gap: 9px 15px; align-items: center; padding: 0 10px; }
 .heroImage figcaption a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: inherit; text-underline-offset: 3px; }
 .heroImage figcaption a:hover { color: var(--ito-mint); }
 .hero :is(a, button):focus-visible, .agreement :is(a, button):focus-visible, .contactCopy a:focus-visible { outline-color: var(--ito-mint); }
@@ -168,7 +170,7 @@
 }
 .experience:nth-child(2) .experiencePhoto { min-height: clamp(220px, 23.9vw, 380px); }
 .experience:nth-child(3) .experiencePhoto { min-height: clamp(220px, 25.75vw, 406px); }
-.experiencePhoto img, .teamPhoto img, .contactImage img, .filmFrame img { object-fit: cover; }
+.experiencePhoto img, .contactImage img, .filmFrame img { object-fit: cover; }
 .experience:last-child .experiencePhoto img { object-position: 62% center; }
 .experiencePhoto > span {
   display: grid;
@@ -193,14 +195,6 @@
 
 .sample { background: #ebf2eb; border-block: 1px solid #dbe6dc; }
 .sample:focus-visible { outline: 2px solid var(--ito-link); outline-offset: -2px; }
-
-.team { display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: clamp(22px, 6.6vw, 105px); }
-.teamPhoto { position: relative; min-width: 0; overflow: clip; aspect-ratio: 1.32; border-radius: 6px; box-shadow: 0 12px 32px rgb(16 36 58 / 13%); }
-.teamPhoto img { object-position: 47% 48%; }
-.teamCopy h2 { margin-top: 10px !important; }
-.teamCopy h3 { margin-top: 17px !important; font-size: 1.05rem; }
-.teamCopy > p:not(.eyebrow) { margin-top: 15px; max-width: 50ch; color: var(--ito-muted); }
-.teamCopy h3 + p:not(.eyebrow) { margin-top: 5px; }
 
 .agreement { background: #10243a; color: var(--ito-paper); }
 .agreement .eyebrow, .films .eyebrow { color: var(--ito-mint); }
@@ -268,9 +262,18 @@
 .contactCopy .eyebrow { color: var(--ito-mint); }
 .contactCopy h2 { margin-top: 8px !important; }
 .contactCopy h2 em { color: var(--home-sky) !important; }
-.contactCopy h3 { margin-top: 17px !important; font-size: 1.06rem; }
-.contactCopy > p:not(.eyebrow) { max-width: 49ch; margin-top: 5px; color: #e5edef; }
 .contactCopy .textLink { color: var(--ito-mint); }
+.planningTeam {
+  margin-top: clamp(12px, 2vw, 23px);
+  padding: clamp(16px, 2.2vw, 29px);
+  border: 1px solid rgb(204 213 220 / 42%);
+  border-inline-start: 3px solid var(--ito-mint);
+  border-radius: 7px;
+  background: rgb(16 36 58 / 82%);
+}
+.planningTeam h3 { font-size: clamp(1.13rem, 2vw, 1.42rem); line-height: 1.25; }
+.planningTeam > p { max-width: 51ch; margin-top: 8px; color: #e5edef; font-size: .95rem; }
+.planningTeam .inlineLinks { margin-top: 7px; }
 .contactForm { min-width: 0; padding: clamp(16px, 3.1vw, 40px); border: 1px solid #dce5dc; border-radius: 7px; background: #faf7f0; color: var(--ito-ink); box-shadow: 0 15px 45px rgb(0 0 0 / 28%); scroll-margin-top: 12px; }
 .contactForm:focus-visible { outline: 2px solid var(--ito-mint); outline-offset: 4px; }
 .contactForm .formNote { padding-bottom: 12px; margin-bottom: 17px; border-bottom: 1px solid var(--ito-line); color: var(--ito-muted); font-size: .88rem; line-height: 1.5; }
@@ -355,14 +358,12 @@
   .heroImage { position: relative; inset: auto; aspect-ratio: 2.12; }
   .heroImage img { object-position: center 59%; }
   .heroImage::after { background: linear-gradient(180deg, rgb(16 36 58 / 25%), transparent 39%); }
-  .experienceGrid, .team, .agreementGrid, .contactInner { grid-template-columns: minmax(0, 1fr); }
+  .experienceGrid, .agreementGrid, .contactInner { grid-template-columns: minmax(0, 1fr); }
   .experienceGrid { gap: 23px; }
   .experience:nth-child(n) { margin-top: 0; }
   .experience:nth-child(n) .experiencePhoto { min-height: clamp(183px, 51vw, 340px); }
   .experienceCopy { padding-top: 10px; }
   .experienceCopy .textLink { margin-top: 0; }
-  .teamPhoto { aspect-ratio: 1.65; }
-  .teamCopy { order: -1; }
   .health { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .healthVisual { min-height: 162px; }
   .healthCopy { padding: 15px 16px 21px; }

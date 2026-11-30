@@ -1,3 +1,5 @@
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getStaticPageAlternates } from '@/lib/site-seo';
@@ -25,6 +27,7 @@ export default function PrivacyPage() {
         <Link href="/" style={S.back}>← Back to home</Link>
         <h1 style={S.h1}>Privacy Policy</h1>
         <p style={S.meta}>Last updated: 30 November 2026</p>
+        <EditorialPhoto className={photoStyles.band} src="/images/dest/antalya.jpg" alt="" sizes="(max-width: 920px) calc(100vw - 56px), 820px" position="center 54%" />
 
         <h2 style={S.h2}>Who we are</h2>
         <p style={S.p}>Itinerary of Türkiye (Yenibosna Tax Office, Tax No. 76003842, Istanbul, Türkiye) (&quot;we&quot;, &quot;us&quot;) operates itineraryofturkiye.com. We act as the data controller for the processing described below. You can contact us through the contact section of our website.</p>

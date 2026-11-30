@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
-import SiteHeader from '../../components/SiteHeader';
-import styles from '../../TravelTools.module.css';
+import SiteHeader from '@/app/components/SiteHeader';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import { destFocus } from '@/lib/imageFocus';
+import styles from '@/app/TravelTools.module.css';
 
 export const metadata: Metadata = {
   title: 'Compare Türkiye Destinations | Itinerary of Türkiye',
@@ -86,9 +87,7 @@ export default async function CompareDestinations({ searchParams }: {
                 <th scope="col">What matters to you</th>
                 {selected.map((place) => (
                   <th scope="col" key={place.slug}>
-                    <div className={styles.destinationPhoto}>
-                      <Image src={`/images/dest/${place.slug}.jpg`} alt="" fill sizes="(max-width: 650px) 40vw, 36vw" />
-                    </div>
+                    <EditorialPhoto className={styles.destinationPhoto} src={`/images/dest/${place.slug}.jpg`} alt="" position={destFocus(place.slug)} sizes="(max-width: 650px) 36vw, (max-width: 1100px) 32vw, 300px" />
                     <Link href={`/destinations/${place.slug}`}>{place.name}</Link>
                     <span className={styles.region}>{place.region}</span>
                   </th>

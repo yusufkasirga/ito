@@ -2,10 +2,12 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
 import { getBlogEntries } from '../../blog/blogCatalog';
+import { articleIllustration } from '../../blog/articlePresentation';
 import BlogLanguageLinks from '../../blog/BlogLanguageLinks';
 import { contentIndexMetadata } from '../../blog/contentPresentation';
 import SiteHeader from '../../components/SiteHeader';
-import CityImage from '../../components/CityImage';
+import EditorialPhoto from '../../components/EditorialPhoto';
+import photoStyles from '../../components/EditorialPhoto.module.css';
 import styles from '../../blog/GuideIndex.module.css';
 
 type GermanGuideParams = { q?: string | string[]; category?: string | string[]; p?: string | string[] };
@@ -87,12 +89,13 @@ export default async function BlogPage({ searchParams }: GermanGuideProps) {
   const from = (page - 1) * pageSize;
   const visible = results.slice(from, from + pageSize);
   const resultHref = (target: number) => `${listingHref(query, category, target)}#guide-results`;
+  const showCover = !query && !category;
 
   return (
     <div className={`${styles.page} ${styles.filtered}`} lang="de">
       <SiteHeader locale="de" />
       <main className={styles.wrap}>
-        <section className={styles.intro} aria-labelledby="guides-title">
+        <section className={`${styles.intro} ${showCover ? styles.introWithPhoto : ''}`} aria-labelledby="guides-title">
           <div className={styles.introCopy}>
             <p className={styles.eyebrow}>Itinerary of Türkiye</p>
             <h1 id="guides-title">Reiseratgeber für die Türkei</h1>
@@ -115,6 +118,9 @@ export default async function BlogPage({ searchParams }: GermanGuideProps) {
               </div>
             </form>
           </div>
+          {showCover && <EditorialPhoto className={styles.guidePhoto} src="/images/home/galata-tower.jpg"
+            alt="Galataturm und die Dächer Istanbuls" caption="Galata, Istanbul"
+            sizes="(max-width: 760px) calc(100vw - 48px), 44vw" priority />}
         </section>
         <section id="guide-results" className={styles.results} aria-labelledby="results-title">
           <div className={styles.resultsHeading}>
@@ -128,22 +134,25 @@ export default async function BlogPage({ searchParams }: GermanGuideProps) {
           </div>
           {visible.length > 0 ? (
             <div className={styles.cardGrid}>
-              {visible.map((article) => (
-                <article key={article.slug} className={styles.card}>
-                  <Link className={styles.cardLink} href={`/de/blog/${article.slug}`} prefetch={false}>
-                    {article.cover && <div className={styles.cardImage}>
-                      <CityImage slug={article.slug} accent={article.accent} primary={article.cover} alt=""
-                        sizes="(max-width: 620px) 100vw, (max-width: 1000px) 50vw, 33vw" />
-                    </div>}
-                    <div className={styles.cardBody}>
-                      <h3>{article.title}</h3>
-                      <p className={styles.excerpt}>{article.excerpt}</p>
-                      <p className={styles.cardMeta}>{article.category}</p>
-                      <span className={styles.readGuide}>Ratgeber lesen</span>
-                    </div>
-                  </Link>
-                </article>
-              ))}
+              {visible.map((article) => {
+                const visual = articleIllustration({ ...article, heroPrimary: article.primaryImage, heroFallback: article.cover });
+                return (
+                  <article key={article.slug} className={styles.card}>
+                    <Link className={styles.cardLink} href={`/de/blog/${article.slug}`} prefetch={false}>
+                      <div className={styles.cardImage}>
+                        <EditorialPhoto className={photoStyles.cover} src={visual.src} alt="" position={visual.position}
+                          sizes="(max-width: 620px) 100vw, (max-width: 1000px) 50vw, 33vw" />
+                      </div>
+                      <div className={styles.cardBody}>
+                        <h3>{article.title}</h3>
+                        <p className={styles.excerpt}>{article.excerpt}</p>
+                        <p className={styles.cardMeta}>{article.category}</p>
+                        <span className={styles.readGuide}>Ratgeber lesen</span>
+                      </div>
+                    </Link>
+                  </article>
+                );
+              })}
             </div>
           ) : (
             <div className={styles.emptyState}>

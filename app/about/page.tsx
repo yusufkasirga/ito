@@ -1,3 +1,4 @@
+import EditorialPhoto from '@/app/components/EditorialPhoto';
 import Link from 'next/link';
 import SiteHeader from '../components/SiteHeader';
 
@@ -52,7 +53,7 @@ export default function AboutPage() {
         /* HERO */
         .hero { background: linear-gradient(135deg, #071726 0%, #0c3555 100%); color: #fff; padding: 80px 0 70px; position: relative; overflow: hidden; }
         .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 80% 20%, rgba(142,216,220,.12), transparent 40%); }
-        .hero-inner { max-width: 1240px; margin: 0 auto; padding: 0 32px; position: relative; z-index: 1; }
+        .hero-inner { max-width: 1240px; margin: 0 auto; padding: 0 32px; position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: clamp(24px, 5vw, 72px); }
         .eyebrow { display: inline-flex; align-items: center; color: var(--gold); font-size: 11px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 20px; }
         .eyebrow::before { content: ''; width: 34px; height: 1px; margin-right: 12px; background: currentColor; }
         .hero h1 { font-family: var(--font-playfair), serif; font-size: clamp(42px, 7vw, 90px); line-height: .88; color: #fff; margin-bottom: 24px; }
@@ -66,8 +67,7 @@ export default function AboutPage() {
         .section-text p:last-child { margin-bottom: 0; }
 
         /* IMAGE */
-        .about-image { border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-lg); height: 520px; }
-        .about-image img { width: 100%; height: 100%; object-fit: cover; }
+
 
         /* FEATURES GRID */
         .features-section { background: linear-gradient(135deg, var(--navy), var(--navy-2)); padding: 80px 0; }
@@ -91,7 +91,7 @@ export default function AboutPage() {
 
         @media (max-width: 900px) {
           .two-col { grid-template-columns: 1fr; gap: 40px; }
-          .about-image { height: 340px; }
+          .hero-inner { grid-template-columns: 1fr; }
           .features-grid { grid-template-columns: repeat(2, 1fr); }
           .nav-links { gap: 16px; }
         }
@@ -116,11 +116,14 @@ export default function AboutPage() {
       {/* HERO */}
       <section className="hero">
         <div className="hero-inner">
-          <div className="eyebrow">Who We Are</div>
-          <h1>Your trusted guide<br /><span>to Türkiye.</span></h1>
-          <p>
-            Itinerary of Türkiye was founded with a single purpose — to ensure that every visitor to this remarkable country finds exactly what they are looking for.
-          </p>
+          <div>
+            <div className="eyebrow">Who We Are</div>
+            <h1>Your trusted guide<br /><span>to Türkiye.</span></h1>
+            <p>
+              Itinerary of Türkiye was founded with a single purpose — to ensure that every visitor to this remarkable country finds exactly what they are looking for.
+            </p>
+          </div>
+          <EditorialPhoto src="/images/dest/istanbul.jpg" alt="The Süleymaniye Mosque above the Istanbul skyline at dusk" caption="Istanbul" sizes="(max-width: 900px) calc(100vw - 64px), 46vw" priority />
         </div>
       </section>
 
@@ -138,14 +141,7 @@ export default function AboutPage() {
               For health travel, we publish general information only. Use the guides to find public registers and prepare questions for your own licensed provider.
             </p>
           </div>
-          <div className="about-image">
-            <img
-              loading="lazy"
-              decoding="async"
-              src="/images/pexels-3889742-800x1000.jpg"
-              alt="Türkiye"
-            />
-          </div>
+          <EditorialPhoto src="/images/home/uchisar-guide.webp" alt="Uçhisar Castle and the surrounding village rooftops in Cappadocia" caption="Uçhisar, Cappadocia" sizes="(max-width: 900px) calc(100vw - 64px), 44vw" />
         </div>
       </section>
 

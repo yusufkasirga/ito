@@ -1,0 +1,64 @@
+.frame {
+  display: block;
+  min-width: 0;
+  margin: 0;
+}
+
+.media {
+  position: relative;
+  aspect-ratio: var(--editorial-photo-ratio, 16 / 9);
+  overflow: hidden;
+  border: 1px solid rgb(16 36 58 / 18%);
+  border-radius: 7px;
+  background: #ccd5dc;
+  box-shadow: 0 8px 22px rgb(16 36 58 / 12%);
+}
+
+.media img {
+  object-fit: cover;
+  object-position: center;
+  filter: saturate(.91) contrast(1.035);
+}
+
+.media::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgb(16 36 58 / 16%), transparent 44%);
+  pointer-events: none;
+  content: "";
+}
+
+.caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 14px;
+  padding-block: 8px 2px;
+  color: inherit;
+  font-size: .79rem;
+  line-height: 1.5;
+}
+
+.credit a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+.band {
+  --editorial-photo-ratio: 3.7;
+  margin-block: clamp(16px, 2.5vw, 28px);
+}
+
+.cover { position: absolute; inset: 0; }
+
+.cover .media {
+  height: 100%;
+  aspect-ratio: auto;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+@media (max-width: 620px) {
+  .band { --editorial-photo-ratio: 2.55; }
+}

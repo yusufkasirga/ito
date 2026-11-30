@@ -1,7 +1,7 @@
-import Image from 'next/image';
 import Link from 'next/link';
-import { ServiceBreadcrumb, ServiceGuides, ServiceShell } from '../_components/ServiceShell';
-import s from '../_components/ServicePages.module.css';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import { ServiceBreadcrumb, ServiceGuides, ServiceShell } from '@/app/services/_components/ServiceShell';
+import s from '@/app/services/_components/ServicePages.module.css';
 
 const officialDirectories = [
   {
@@ -32,10 +32,7 @@ export default function MedicalTravelGuidesPage() {
                 <a className={s.textLink} href="#enquire">Open official directories</a>
               </div>
             </div>
-            <figure className={s.heroPhoto}>
-              <Image src="/images/home/galata-tower.jpg" alt="Galata Tower and the surrounding Istanbul neighbourhood" fill preload sizes="(max-width: 760px) 100vw, 44vw" style={{ objectFit: 'cover' }} />
-              <figcaption>Istanbul, Türkiye</figcaption>
-            </figure>
+            <EditorialPhoto className={s.heroPhoto} src="/images/home/aesthetic-clinic.jpg" alt="An empty blue examination bed in a clinic room" caption="Illustrative healthcare setting" sizes="(max-width: 480px) calc(100vw - 40px), (max-width: 760px) calc(100vw - 64px), (max-width: 1380px) 42vw, 528px" priority />
           </div>
           <p className={s.healthScope}>ITO currently offers health travel information and guides only. Discuss treatment, suitability and recovery directly with your licensed medical team.</p>
         </div>

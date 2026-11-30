@@ -416,8 +416,8 @@ export default function SiteHeader({
           ))}
         </nav>
         <Link className={styles.mobileContact} href={contact.href} onNavigate={() => {
-          if (pathname === '/' && planningLink?.href.startsWith('/#')) {
-            focusAfterClose.current = document.getElementById(planningLink.href.slice(2));
+          if (pathname === '/' && planningLink?.href.startsWith('#')) {
+            focusAfterClose.current = document.getElementById(planningLink.href.slice(1));
           }
           closeNavigation();
         }}>{contact.label}{englishLabel(contact.href)}</Link>

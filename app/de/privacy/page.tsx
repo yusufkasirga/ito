@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import { getStaticPageAlternates } from '@/lib/site-seo';
 
 export const metadata: Metadata = {
@@ -28,6 +30,12 @@ export default function PrivacyPageDe() {
         <p style={S.meta}>Zuletzt aktualisiert: 30. November 2026</p>
         <p style={S.note}>Diese Übersetzung dient Ihrer Information. Rechtlich maßgeblich ist die <Link href="/privacy" style={{color:'#8a6d33'}}>englische Fassung</Link>.</p>
 
+        <EditorialPhoto
+          src="/images/dest/istanbul.jpg"
+          alt=""
+          sizes="(max-width: 760px) calc(100vw - 64px), 696px"
+          className={photoStyles.band}
+        />
         <h2 style={S.h2}>Wer wir sind</h2>
         <p style={S.p}>Itinerary of Türkiye (Finanzamt Yenibosna, Steuernr. 76003842, Istanbul, Türkei) („wir“) betreibt itineraryofturkiye.com. Wir sind Verantwortliche für die unten beschriebene Verarbeitung. Sie erreichen uns über den Kontaktbereich unserer Website.</p>
 

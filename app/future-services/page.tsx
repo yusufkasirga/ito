@@ -1,3 +1,4 @@
+import EditorialPhoto from '@/app/components/EditorialPhoto';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getStaticPageAlternates } from '@/lib/site-seo';
@@ -15,13 +16,16 @@ export default function FutureServicesPage() {
     <ServiceShell>
       <section className={`${styles.wrap} ${styles.hero}`} aria-labelledby="more-topics-title">
         <ServiceBreadcrumb current="Business and longer stays" />
-        <div className={styles.heroCopy}>
-          <h1 id="more-topics-title">Business and <span>longer stays.</span></h1>
-          <p className={styles.lede}>Start with our published guides to travel, work and everyday life in Türkiye.</p>
-          <div className={styles.heroActions}>
-            <Link className={styles.primary} href="/blog?topic=business">Browse business and living guides</Link>
-            <Link className={styles.textLink} href="/services/tourism">Explore private trip planning</Link>
+        <div className={styles.privateHero}>
+          <div className={styles.heroCopy}>
+            <h1 id="more-topics-title">Business and <span>longer stays.</span></h1>
+            <p className={styles.lede}>Start with our published guides to travel, work and everyday life in Türkiye.</p>
+            <div className={styles.heroActions}>
+              <Link className={styles.primary} href="/blog?topic=business">Browse business and living guides</Link>
+              <Link className={styles.textLink} href="/services/tourism">Explore private trip planning</Link>
+            </div>
           </div>
+          <EditorialPhoto src="/images/dest/izmir.jpg" alt="The seaside promenade in İzmir" caption="İzmir waterfront" sizes="(max-width: 760px) calc(100vw - 36px), 45vw" priority />
         </div>
       </section>
       <section className={styles.section} aria-label="Guide topics">

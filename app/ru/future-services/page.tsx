@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import { SITE_URL } from '@/lib/config';
 import { getStaticPageAlternates } from '@/lib/site-seo';
 
@@ -53,7 +55,7 @@ export default function FutureServicesPage() {
 
         .page { max-width: 760px; margin: 0 auto; padding: 72px 32px 96px; }
         h1 { font-family: var(--font-playfair), serif; font-size: clamp(32px, 5vw, 54px); color: var(--navy); line-height: 1.05; margin-bottom: 18px; }
-        .lede { color: var(--muted); font-size: 16px; line-height: 1.8; margin-bottom: 56px; }
+        .lede { color: var(--muted); font-size: 16px; line-height: 1.8; }
         .lede a { color: var(--gold); font-weight: 700; text-decoration: none; }
         .lede a:hover { text-decoration: underline; }
 
@@ -98,6 +100,12 @@ export default function FutureServicesPage() {
       <div className="page">
         <h1>Другие темы для поездки в Турцию</h1>
         <p className="lede">Читайте о подготовке к деловой поездке или длительному пребыванию. Если вам нужна помощь с маршрутом отпуска, узнайте больше о <Link href="/ru#tourism">планировании частной поездки</Link>.</p>
+        <EditorialPhoto
+          src="/images/dest/ankara.jpg"
+          alt="Панорама Анкары"
+          sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 760px) calc(100vw - 64px), 696px"
+          className={photoStyles.band}
+        />
 
         <section className="svc" id="business" aria-labelledby="business-h">
           <h2 id="business-h">Деловые поездки</h2>

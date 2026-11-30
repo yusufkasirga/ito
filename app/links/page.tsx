@@ -1,3 +1,5 @@
+import EditorialPhoto from '@/app/components/EditorialPhoto';
+import photoStyles from '@/app/components/EditorialPhoto.module.css';
 import Link from 'next/link';
 import Image from 'next/image';
 import { whatsAppUrl } from '@/lib/config';
@@ -48,6 +50,7 @@ export default function LinksPage() {
             </span>
           </a>
         ))}
+        <EditorialPhoto className={photoStyles.band} src="/images/dest/kas.jpg" alt="" sizes="(max-width: 520px) calc(100vw - 40px), 480px" position="center 57%" />
         <p className="lk-foot"><Link href="/">itineraryofturkiye.com</Link> · @itineraryofturkiye</p>
       </div>
     </main>

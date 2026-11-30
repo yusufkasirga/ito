@@ -23,9 +23,7 @@
 .textLink { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); text-decoration: underline; text-underline-offset: 6px; font-size: 16px; line-height: 1.5; }
 .textLink:hover { text-decoration-thickness: 2px; }
 .feeLine { margin-top: 22px !important; max-width: 540px; font-size: 14px; line-height: 1.65; color: var(--muted); }
-.heroPhoto { position: relative; min-height: 525px; border-radius: 12px; overflow: hidden; background: var(--line); }
-.heroPhoto img { object-position: center; }
-.heroPhoto figcaption { position: absolute; left: 22px; right: 22px; bottom: 22px; padding: 10px 14px; width: fit-content; max-width: calc(100% - 44px); border-radius: 999px; background: rgb(16 36 58 / 68%); color: #faf7f0; font-size: 14px; line-height: 1.5; }
+.heroPhoto { --editorial-photo-ratio: 1.25; color: var(--muted); }
 .atAGlance { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 35px; padding-block: 32px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .atAGlance h2 { font-size: 16px; font-weight: 600; letter-spacing: -.01em; margin-bottom: 10px; }
 .atAGlance p { font-size: 16px; line-height: 1.65; color: var(--muted); }
@@ -36,8 +34,7 @@
 .section h2 > span { color: var(--muted); }
 .experienceGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
 .experienceCard { min-width: 0; }
-.experiencePhoto { position: relative; aspect-ratio: .98; border-radius: 10px; overflow: hidden; background: var(--line); }
-.experienceCard:nth-child(2) .experiencePhoto { aspect-ratio: 1.13; }
+.experiencePhoto { --editorial-photo-ratio: 1.17; }
 .experienceCard h3 { margin-top: 24px; margin-bottom: 12px; font-size: 26px; font-weight: 500; letter-spacing: -.04em; line-height: 1.15; }
 .experienceCard p { color: var(--muted); font-size: 16px; line-height: 1.65; }
 .experienceCard .textLink { margin-top: 13px; }
@@ -71,7 +68,7 @@
 .healthHero .primary:hover { background: #b3d9f2; }
 .healthHero .textLink { color: #faf7f0; }
 .healthHero .privateHero { grid-template-columns: 1.12fr .88fr; }
-.healthHero .heroPhoto { min-height: 470px; }
+.healthHero .heroPhoto { color: #ccd5dc; }
 .healthHero :is(a,button):focus-visible { outline-color: var(--mint); }
 .healthScope { margin-top: 34px !important; padding-top: 24px; border-top: 1px solid #405467; font-size: 16px; line-height: 1.65; color: #ccd5dc; max-width: 730px; }
 .scopeGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
@@ -84,7 +81,7 @@
 .healthExample .brief { background: var(--paper); }
 .guideGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 26px; }
 .guideCard { min-width: 0; color: inherit; text-decoration: none; }
-.guidePhoto { position: relative; height: 240px; border-radius: 10px; overflow: hidden; background: var(--line); }
+.guidePhoto { --editorial-photo-ratio: 1.65; }
 .guidePhoto img { transition: transform 200ms ease; }
 .guideCard:hover img { transform: scale(1.025); }
 .guideTag { margin-top: 23px !important; margin-bottom: 12px !important; color: var(--muted); font-size: 14px; }
@@ -112,30 +109,27 @@
   .wrap, .section, .enquiry, .footer { width: calc(100% - 64px); }
   .privateHero, .healthHero .privateHero { grid-template-columns: 1fr 1fr; gap: 32px; }
   .heroCopy h1 { font-size: clamp(43px,5.8vw,62px); }
-  .heroPhoto { min-height: 500px; }
   .section { padding-block: 70px; }
   .example { gap: 35px; }
   .brief { padding: 26px; }
   .brief dl > div { grid-template-columns: 1fr; gap: 7px; padding-block: 17px; }
   .healthExample { padding: 36px; }
   .enquiry { padding: 38px; gap: 35px; }
-  .guidePhoto { height: 210px; }
 }
 @media (max-width: 760px) {
   .privateHero, .healthHero .privateHero { grid-template-columns: 1fr; }
-  .heroPhoto, .healthHero .heroPhoto { min-height: 0; height: 370px; }
+  .heroPhoto { --editorial-photo-ratio: 1.65; }
   .heroCopy h1 { max-width: 650px; font-size: clamp(45px,8vw,65px); }
   .atAGlance { grid-template-columns: 1fr; gap: 24px; }
   .atAGlance p { max-width: 560px; }
   .sectionHeading { display: block; }
   .sectionHeading > p, .sectionHeading > .textLink { margin-top: 22px; max-width: 550px; }
   .experienceGrid, .guideGrid, .stepGrid { grid-template-columns: 1fr; gap: 32px; }
-  .experiencePhoto, .experienceCard:nth-child(2) .experiencePhoto { aspect-ratio: 1.4; }
+  .experiencePhoto { --editorial-photo-ratio: 1.5; }
   .experienceCard h3 { margin-top: 21px; }
   .example, .scopeGrid, .enquiry { grid-template-columns: 1fr; gap: 34px; }
   .brief dl > div { grid-template-columns: .7fr 1.3fr; gap: 20px; }
   .feeBand { grid-template-columns: 1fr; gap: 30px; }
-  .guidePhoto { height: 290px; }
   .textGuides { gap: 16px; }
   .footer nav { width: 100%; margin: 0; }
 }
@@ -149,13 +143,10 @@
   .lede { font-size: 17px; margin-top: 22px !important; }
   .heroActions { gap: 8px 16px; }
   .heroActions .primary { width: 100%; }
-  .heroPhoto, .healthHero .heroPhoto { height: 330px; }
-  .heroPhoto figcaption { left: 16px; bottom: 16px; max-width: calc(100% - 32px); padding: 9px 12px; }
   .section { padding-block: 54px; }
   .section h2, .enquiry h2 { font-size: 36px; }
   .atAGlance { padding-block: 26px; }
   .experienceGrid { gap: 37px; }
-  .experiencePhoto, .experienceCard:nth-child(2) .experiencePhoto { aspect-ratio: 1.1; }
   .exampleIntro > p:not(.eyebrow) { font-size: 17px; }
   .brief { padding: 24px 20px; }
   .brief dl > div { grid-template-columns: 1fr; gap: 8px; }
@@ -163,7 +154,6 @@
   .healthHero { padding-top: 10px; padding-bottom: 35px; }
   .healthExample { padding: 28px 20px; }
   .healthScope { margin-top: 27px !important; }
-  .guidePhoto { height: 260px; }
   .enquiry { padding: 32px 22px; gap: 34px; }
   .enquiryIntro > p:not(.eyebrow) { font-size: 17px; }
   .footer { gap: 23px; }

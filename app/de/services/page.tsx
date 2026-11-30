@@ -1,12 +1,14 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import EditorialPhoto from '@/app/components/EditorialPhoto';
 export default function ServicesPage() {
   const services = [
     {
       number: '01',
       title: 'Private Reiseplanung',
       icon: '🏛️',
-      image: '/images/pexels-2325446-1920x1080.jpg',
+      image: '/images/dest/kas.jpg',
+      imageAlt: 'Boote in der Bucht von Kaş an der lykischen Küste',
       desc: 'Wir planen private Routen nach Ihren Interessen und Reisedaten. Den Umfang der Unterstützung, etwa bei Unterkunft, Guides oder Transfer, und die Servicegebühr vereinbaren wir vorab schriftlich.',
       link: '/de#tourism',
       action: 'Private Reiseplanung ansehen',
@@ -24,7 +26,9 @@ export default function ServicesPage() {
       number: '02',
       title: 'Ratgeber zu Gesundheitsreisen',
       icon: '🏥',
-      image: '/images/pexels-3764013-700x900.jpg',
+      image: '/images/home/aesthetic-clinic.jpg',
+      imageAlt: 'Ein leerer Behandlungsraum mit weiß-blauer Liege',
+      imageCaption: 'Symbolbild eines Behandlungsraums',
       desc: 'Allgemeine Informationen zur Planung einer Gesundheitsreise. Erfahren Sie, welche Angaben Sie bei einer Klinik prüfen und welche Fragen Sie vorab mit Ihrem Behandlungsteam klären können.',
       link: '/services/medical-tourism',
       action: 'Gesundheitsratgeber lesen (Englisch)',
@@ -79,9 +83,6 @@ export default function ServicesPage() {
         .service-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
         .service-tag { padding: 7px 15px; border-radius: 999px; background: rgba(201,169,106,.1); color: var(--gold); font-size: 12px; font-weight: 700; border: 1px solid rgba(201,169,106,.2); text-decoration: none; transition: all .25s ease; display: inline-block; }
         .service-tag:hover { background: var(--gold); color: #fff; border-color: var(--gold); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(201,169,106,.35); }
-        .service-image { border-radius: 20px; overflow: hidden; height: 320px; box-shadow: var(--shadow-md); }
-        .service-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
-        .service-card:hover .service-image img { transform: scale(1.04); }
 
         /* CTA */
         .cta-section { background: linear-gradient(135deg, var(--navy), var(--navy-2)); padding: 80px 0; text-align: center; }
@@ -95,7 +96,6 @@ export default function ServicesPage() {
         @media (max-width: 900px) {
           .service-card { grid-template-columns: 1fr; gap: 32px; }
           .service-card.reverse { direction: ltr; }
-          .service-image { height: 240px; }
           .nav-links { gap: 16px; }
         }
         @media (max-width: 600px) {
@@ -158,9 +158,12 @@ export default function ServicesPage() {
               </div>
               <Link className="btn-primary" href={s.link} hrefLang={s.language}>{s.action}</Link>
             </div>
-            <div className="service-image">
-              <img src={s.image} alt={s.title} loading="lazy" decoding="async" />
-            </div>
+            <EditorialPhoto
+              src={s.image}
+              alt={s.imageAlt}
+              caption={s.imageCaption}
+              sizes="(max-width: 600px) calc(100vw - 98px), (max-width: 900px) calc(100vw - 162px), (max-width: 1240px) 41vw, 512px"
+            />
           </div>
         ))}
       </div>
