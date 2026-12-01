@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": true,
   "body": [
     {
@@ -114,6 +114,18 @@
       "text": "Run by its two founders in Türkiye, [Itinerary of Türkiye](https://itineraryofturkiye.com/) is paid by our clients and independent of provider commissions, and never promotes any named clinic or hospital as a partner. Through our [medical travel coordination service](https://itineraryofturkiye.com/services/medical-tourism), we match you with an unconflicted interpreter aligned to your appointments. We coordinate your visit. Your licensed medical team makes clinical decisions. Read [about our founders](https://itineraryofturkiye.com/about) for more on our flat-fee model."
     },
     {
+      "type": "h2",
+      "text": "Agree how to pause and clarify during an interpreted appointment"
+    },
+    {
+      "type": "p",
+      "text": "When booking interpretation, confirm which appointments it covers and who can be reached if the appointment time or plan changes. Ask how much time is set aside for questions."
+    },
+    {
+      "type": "p",
+      "text": "At the beginning of the appointment, agree on a simple phrase such as “Could we pause and go back over that?” Ask the interpreter and clinician to use it when a term or instruction needs clarification."
+    },
+    {
       "type": "p",
       "text": "To arrange independent language support for upcoming consultations in Türkiye, contact [Itinerary of Türkiye](https://itineraryofturkiye.com/). Please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     },
@@ -160,7 +172,12 @@
     {
       "title": "NIH StatPearls review on informed consent",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK430827/"
+    },
+    {
+      "title": "NHS — Cosmetic Surgery Abroad",
+      "url": "https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/advice/cosmetic-surgery-abroad/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

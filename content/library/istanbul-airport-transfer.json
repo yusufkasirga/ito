@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -143,6 +143,30 @@
       "text": "Two quirks catch visitors off guard: both airports enforce double security screening (first at the terminal entrance door, then airside after passport control per [IST Check-in Guide](https://www.istairport.com/en/services/discover/airport-facilities/check-in-counters?locale=en)), and walking to outer IST gates takes 15 to 20 minutes. Leave European-side hotels four to four and a half hours ahead during rush hour, and add thirty minutes if crossing from Asia."
     },
     {
+      "type": "h2",
+      "text": "Confirm the family vehicle before paying"
+    },
+    {
+      "type": "p",
+      "text": "List each child’s age and size, the folded pushchair and the number of full-size cases. Ask the provider to confirm the restraint and vehicle capacity for your particular booking. If the operator cannot confirm the equipment, choose a different vehicle or provider. Save the driver contact and agreed meeting point, and check how waiting works if the flight arrives on time but baggage is delayed."
+    },
+    {
+      "type": "h2",
+      "text": "When your pre-booked airport driver is missing"
+    },
+    {
+      "type": "p",
+      "text": "Wait at the designated meeting point or a staffed airport desk and contact dispatch using the number on your confirmation. Ask for the driver's location and vehicle details, and check the booking's missed-pickup procedure before buying a replacement ride. If you need another option, ask the official airport desk where to find it and agree the destination and fare basis before departing."
+    },
+    {
+      "type": "h2",
+      "text": "Confirming a child seat for a private airport transfer"
+    },
+    {
+      "type": "p",
+      "text": "Give the provider the child’s age, height and weight before booking. Ask it to confirm the seat type and fit in the actual vehicle, who will install it and what happens if the company substitutes the vehicle. If the suitable seat and installation cannot be confirmed at pickup, arrange another suitable ride before setting off."
+    },
+    {
       "type": "p",
       "text": "Want an arrival and departure plan matched to your exact flights and hotel? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, flat-fee travel and medical travel advisory run by its two founders in Türkiye—paid by our clients, independent of provider commissions. In a first enquiry, please do not send passport/ID scans, medical records, or payment details."
     }
@@ -211,5 +235,6 @@
       "url": "https://istanbultour24.com/sabiha-gokcen-airport-to-taksim-guide/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

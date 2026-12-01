@@ -107,6 +107,18 @@
       "text": "Under the official [KVKK Data Protection in Türkiye guide](https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/2f6c83f6-de4f-4843-9d50-d0cdef5512c1.pdf), controllers must answer requests free of charge within 30 days. If refused or unanswered, you may complain to the Personal Data Protection Board within 30 days of the response (or 60 days of your request). While marketing consent and promotional photos can be withdrawn, statutory Turkish health rules require hospitals to archive core clinical charts; consult qualified legal counsel or the KVKK authority for formal legal guidance. Read [about our founders](https://itineraryofturkiye.com/about) for our privacy-first approach."
     },
     {
+      "type": "h2",
+      "text": "Ask where a treatment photograph could appear"
+    },
+    {
+      "type": "p",
+      "text": "If a provider asks for permission to publish a photo, ask whether the document names the intended channels, such as its website, social media or a partner's listing. Ask whether it specifies how long those uses are planned and who can explain the scope."
+    },
+    {
+      "type": "p",
+      "text": "If the wording is broader than the use discussed, ask for a version that describes the intended use and keep a copy for your own reference."
+    },
+    {
       "type": "p",
       "text": "For independent, flat-fee travel coordination in Türkiye, contact [Itinerary of Türkiye](https://itineraryofturkiye.com/). Please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     },
@@ -157,7 +169,12 @@
     {
       "title": "KVKK Data Protection in Türkiye guide",
       "url": "https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/2f6c83f6-de4f-4843-9d50-d0cdef5512c1.pdf"
+    },
+    {
+      "title": "Türkiye Ministry of Health — Patient Rights",
+      "url": "https://tiredh.saglik.gov.tr/EN-558175/patient-rights.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

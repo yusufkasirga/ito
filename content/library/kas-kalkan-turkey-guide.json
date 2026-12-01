@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -118,6 +118,14 @@
       "text": "[Meis Ferry Lines, Meis Express](https://www.ferryhopper.com/en/ferries/turkey/kas), and [Ertürk Lines](https://www.erturk.com.tr/en/kas-meis-timetable) run morning crossings (09:30–10:00) returning around 16:00, with reduced off-season schedules. Per [Ferryhopper](https://www.ferryhopper.com/en/ferry-routes/direct/kas-kastellorizo) and [crossing notes](https://www.getyourguide.com/kas-l1382/5-hour-ferry-from-kas-to-kastellorizo-t17825/), carry small cash for harbor taxes. On arrival, take a water taxi to the Blue Grotto before noon, then linger over lunch on the waterfront."
     },
     {
+      "type": "h2",
+      "text": "Walk the Kaş or Kalkan route in the return direction"
+    },
+    {
+      "type": "p",
+      "text": "Pin the property door and your preferred swimming access or restaurant. Check the slope from the shore back to the room, especially after dinner. If the uphill leg is awkward, ask where a vehicle can collect you and how you would request it at the time you expect to return. Compare specific accommodation addresses, then decide which plan you could repeat comfortably over several days."
+    },
+    {
       "type": "p",
       "text": "Planning a Kaş, Kalkan, and Kekova route alongside the wider Lycian coast? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—paid by our clients and independent of provider commissions. Reach out with your dates, group size, and preferred pace to map out your route, stays, and boat days; for your privacy, please do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -186,5 +194,6 @@
       "url": "https://kaspeninsulagardens.com/discover-kekova-sunken-city-your-ultimate-guide-to-turkeys-underwater-lycian-wonder-from-kas/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

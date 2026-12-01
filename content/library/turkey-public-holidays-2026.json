@@ -18,7 +18,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -155,6 +155,22 @@
       "text": "Note that working mosques such as the Blue Mosque and Süleymaniye Mosque remain open daily but pause non-worshipper entry for 30–45 minutes around each of the five daily prayer times, and for roughly two hours around Friday midday prayers."
     },
     {
+      "type": "h2",
+      "text": "Checking museum tickets and last admission on a holiday"
+    },
+    {
+      "type": "p",
+      "text": "Use the venue's notice for your exact date before arranging the rest of the day. Check the last admission time, the entrance to use and whether your pass or existing reservation covers the room you want to see. Work back from last admission to account for the transfer and entry queue. If that leaves too little visit time, move the museum to another day."
+    },
+    {
+      "type": "h2",
+      "text": "Planning the first and last legs of a Bayram journey"
+    },
+    {
+      "type": "p",
+      "text": "Confirm the airport, station or coach terminal transfer for your exact departure day as well as the intercity ticket. Check the local connection again for your return, including evening services. If arriving earlier leaves you with nowhere to check in or store bags, verify the lodging arrangements before changing plans. Review the change terms for essential tickets while you still have another option."
+    },
+    {
       "type": "p",
       "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders sequence Istanbul museum days, Cappadocia flights, and coastal stays around these exact closure calendars—strictly on an independent flat fee (Paid by our clients. Independent of provider commissions.). Please do not send passport or ID scans, medical records, or payment details in a first enquiry; share your preferred month and route to get started."
     }
@@ -211,5 +227,6 @@
       "url": "https://istanbul.com/grand-bazaar"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

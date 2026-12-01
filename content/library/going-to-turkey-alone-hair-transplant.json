@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -122,6 +122,18 @@
       "text": "Through our [medical tourism coordination service](https://itineraryofturkiye.com/services/medical-tourism), we vet hotel room-service hours, coordinate reliable private transfers, arrange bilingual check-ins after your procedure evening and Day-2 wash, and help troubleshoot delayed flights or pharmacy runs. We coordinate your visit. Your licensed medical team makes clinical decisions. Itinerary of Türkiye does not diagnose, prescribe, or guarantee clinical outcomes. Read how our founders work on our [About page](https://itineraryofturkiye.com/about)."
     },
     {
+      "type": "h2",
+      "text": "Make a contact plan for a solo booking"
+    },
+    {
+      "type": "p",
+      "text": "If you are travelling on your own, write down a direct contact for each booking. Start with airport pickup, hotel check-in and the treatment facility's appointment desk. Beside each contact, note what to do if the booking changes or the usual contact is unavailable."
+    },
+    {
+      "type": "p",
+      "text": "Ask the facility which arrangements it expects you to make and who will tell you if those arrangements change. Keep those answers separate from any hotel or transport service listed in a package."
+    },
+    {
       "type": "p",
       "text": "If you are planning a solo hair transplant visit to Istanbul and want independent, flat-fee logistical support, contact [Itinerary of Türkiye](https://itineraryofturkiye.com/) with your planned dates. For your privacy and safety, please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     },
@@ -172,7 +184,12 @@
     {
       "title": "UK FCDO Turkey Health Advice",
       "url": "https://www.gov.uk/foreign-travel-advice/turkey/health"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

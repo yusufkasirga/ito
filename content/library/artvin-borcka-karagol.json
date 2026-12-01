@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -119,6 +119,18 @@
       "text": "In Şavşat, wooden bungalow lodges along the Ardahan road and above Yavuzköy place you within 25 to 45 minutes of Şavşat Karagöl while offering home-cooked breakfasts of kuymak (melted cheese and cornmeal), mountain butter, and raw highland honey. Around Borçka, staying in a small riverside timber lodge near Heba or Macahel avoids backtracking to Hopa and lets you wake directly inside the mist-filled valley. For winter mountain trips elsewhere in Türkiye once Artvin's passes close under snow, see our [winter travel guide to Türkiye](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)."
     },
     {
+      "type": "h2",
+      "text": "Treat Trabzon and Artvin as two separate stays"
+    },
+    {
+      "type": "p",
+      "text": "If you want to see Trabzon as well as Borçka Karagöl, reserve a separate night for each part. Check the trip between your two hotel doors and the later journey to your actual departure airport. Keep that hotel-change day light and decide which stop you would drop if the drive or check-in takes longer."
+    },
+    {
+      "type": "p",
+      "text": "Separate the coastal driving leg from the local approach to your Artvin outing. Check current work or closures in the [General Directorate of Highways road bulletin](https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/YolDanisma/gunlukyoldurumubulteni.aspx) and ask your host about the final approach to the places you will visit. If either stay only leaves time for arrival and departure, choose one base and save the other for a longer trip."
+    },
+    {
       "type": "p",
       "text": "Planning an Artvin autumn escape or a multi-valley Black Sea route? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. When you send your first enquiry, please share your rough travel dates and route goals only; do not include passport or ID scans, medical or financial records, or payment details."
     }
@@ -165,7 +177,12 @@
     {
       "title": "Go Türkiye's Black Sea Highlands route",
       "url": "https://goturkiye.com/routes/discover-the-black-sea-highlands-in-2-weeks"
+    },
+    {
+      "title": "General Directorate of Highways: road bulletin",
+      "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/YolDanisma/gunlukyoldurumubulteni.aspx"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

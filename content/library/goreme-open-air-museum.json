@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -119,6 +119,14 @@
       "text": "Do the math before buying a pass. If Cappadocia is your only archaeological stop in Türkiye, the core four sites (Göreme €20 + Zelve–Paşabağ €12 + one underground city €13 + Ihlara Valley €15) total €60—making single e-tickets cheaper than the €65 regional pass. By contrast, if your 10–14 day trip also includes Ephesus (€40), Pamukkale (€30), and major Istanbul state museums, the €165 nationwide pass pays for itself quickly and skips ticket-desk lines (each pass allows one entry per site). For southern-corridor planning, compare underground sites in our [Derinkuyu vs Kaymaklı guide](https://itineraryofturkiye.com/blog/derinkuyu-vs-kaymakli)."
     },
     {
+      "type": "h2",
+      "text": "Plan a short Göreme visit with a pushchair"
+    },
+    {
+      "type": "p",
+      "text": "Ask the site which approach and sections can take your pushchair on the day. Choose one part you want to see and check the path before buying extra tickets. If two adults plan to take turns visiting a stepped interior, agree on a meeting point and ask whether staff have a designated place to leave the pushchair. [Göreme archaeological site visitor information](https://muze.gov.tr/muze-detay?distId=GRM&lang=en&sectionId=GRM01)"
+    },
+    {
       "type": "p",
       "text": "Want a museum and valley schedule built around real crowd patterns? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—Paid by our clients. Independent of provider commissions. We calculate whether a MuseumPass actually saves you money and time every entrance to miss coach congestion. When sending your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -173,7 +181,12 @@
     {
       "title": "muze.gov.tr",
       "url": "https://muze.gov.tr/ETicket"
+    },
+    {
+      "title": "Göreme archaeological site visitor information",
+      "url": "https://muze.gov.tr/muze-detay?distId=GRM&lang=en&sectionId=GRM01"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

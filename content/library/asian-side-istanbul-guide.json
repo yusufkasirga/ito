@@ -7,9 +7,9 @@
   "status": "published",
   "title": "Asian Side of Istanbul: Kadıköy, Moda, Kuzguncuk & Üsküdar",
   "seoTitle": "Asian Side of Istanbul Guide: Kadıköy, Moda & Üsküdar",
-  "metaDescription": "Plan a full day on Istanbul's Asian side: ₺65 ferries to Kadıköy Market and Moda, Üsküdar sunset views, Kuzguncuk streets, and Beylerbeyi Palace.",
+  "metaDescription": "Plan an Asian-side Istanbul day across Kadıköy Market, Moda, and Üsküdar, with ferry timetables and optional stops in Kuzguncuk and Beylerbeyi.",
   "imageIdeas": [],
-  "quickAnswer": "Cross to Istanbul's Asian side by 20-minute Şehir Hatları ferry from Karaköy, Eminönü, or Beşiktaş for ₺65.21 on an Istanbulkart. Spend your morning in Kadıköy Market and Moda's waterfront parks, ride north to Beylerbeyi Palace (800 TL, closed Mondays) and Kuzguncuk's wooden lanes, and finish with sunset facing Maiden's Tower in Üsküdar.",
+  "quickAnswer": "Use the Şehir Hatları timetable to choose a ferry to Kadıköy or Üsküdar. Start with Kadıköy Market and Moda, then cross to Üsküdar for the Salacak waterfront if the connections fit. Treat Kuzguncuk and Beylerbeyi Palace as optional extensions. Check your return before crossing.",
   "category": "Istanbul Deep-Dive & Neighborhood Guides",
   "focusKeyword": "asian side istanbul guide",
   "cover": "",
@@ -31,49 +31,34 @@
     },
     {
       "type": "p",
-      "text": "Take a municipal [Şehir Hatları ferry](https://sehirhatlari.istanbul/en/timetables/domestic-trips) from Karaköy, Eminönü, or Beşiktaş directly to Kadıköy or Üsküdar. Boats depart every 15 to 20 minutes from early morning until late evening, take 15 to 25 minutes across the Bosphorus, and cost ₺65.21 per ride with an Istanbulkart ([Şehir Hatları Price List](https://sehirhatlari.istanbul/en/price-list))."
+      "text": "Şehir Hatları runs services from European-side piers including Karaköy, Eminönü, and Beşiktaş. Check the departure pier, where the boat stops, and the fare on your travel date. [Şehir Hatları timetables](https://sehirhatlari.istanbul/en/timetables/domestic-trips) · [Şehir Hatları price list](https://sehirhatlari.istanbul/en/price-list)"
     },
     {
       "type": "p",
-      "text": "Skip bridge taxis during daytime—ferries dodge road gridlock and double as a mini [Bosphorus cruise](https://itineraryofturkiye.com/blog/bosphorus-cruise-istanbul). In storms, the undersea Marmaray links Sirkeci to Üsküdar in four minutes."
+      "text": "A ferry crossing is a practical way to see the Bosphorus. If boats are suspended, check Marmaray services between Sirkeci and Üsküdar. For time on the water, see our [Bosphorus cruise guide](/blog/bosphorus-cruise-istanbul)."
     },
     {
       "type": "table",
       "head": [
-        "Ferry Route",
-        "Duration",
-        "Daytime Frequency",
-        "2026 Istanbulkart Fare",
-        "Best Use"
+        "Crossing to check",
+        "Best fit"
       ],
       "rows": [
         [
-          "Karaköy → Kadıköy",
-          "~20 min",
-          "Every 15–20 min",
-          "₺65.21 ([Şehir Hatları](https://sehirhatlari.istanbul/en/price-list))",
-          "Fast hop from Beyoğlu/Galata"
+          "Karaköy to Kadıköy",
+          "Start from Galata or the Karaköy waterfront"
         ],
         [
-          "Eminönü → Kadıköy",
-          "~20–25 min",
-          "Every 20 min",
-          "₺65.21 ([Şehir Hatları](https://sehirhatlari.istanbul/en/price-list))",
-          "Direct from Sultanahmet"
+          "Eminönü to Kadıköy",
+          "Start from the Old City and visit the market"
         ],
         [
-          "Beşiktaş → Üsküdar",
-          "~15 min",
-          "Every 15–20 min",
-          "~₺62–₺65",
-          "Quick start for Beylerbeyi"
+          "Beşiktaş to Üsküdar",
+          "Start near Beşiktaş and visit Salacak or Kuzguncuk"
         ],
         [
-          "Eminönü → Üsküdar",
-          "~15–20 min",
-          "Every 15–20 min",
-          "~₺62–₺65",
-          "Direct to Salacak sunset"
+          "Eminönü to Üsküdar",
+          "Start from the Old City and walk the Üsküdar waterfront"
         ]
       ]
     },
@@ -99,6 +84,18 @@
     },
     {
       "type": "h2",
+      "text": "Kadıköy and Üsküdar in one day"
+    },
+    {
+      "type": "p",
+      "text": "If you have one day for the Asian side, start with the market and lunch in Kadıköy. From the old Kadıköy pier, check the [Şehir Hatları Ortaköy–Üsküdar–Kadıköy timetable](https://sehirhatlari.istanbul/en/timetables/domestic-trips/bogaz-hatlari/ortakoy-uskudar-kadikoy-173) for a sailing that calls at Üsküdar. The operator separates weekday and weekend schedules. Once in Üsküdar, leave enough time for the Salacak waterfront and the walk back to the pier."
+    },
+    {
+      "type": "p",
+      "text": "Choose the final return before leaving Kadıköy. Check which sailings on the [Üsküdar–Karaköy–Eminönü timetable](https://sehirhatlari.istanbul/en/timetables/domestic-trips/lines/uskudar-eminonu-164) actually stop at the pier you need. If the connection leaves little time in Üsküdar, spend the afternoon in Moda and return from Kadıköy. If sailings are disrupted, check the [Istanbul ferry disruption guide](/blog/istanbul-ferry-cancellations-bad-weather) for rail and road alternatives."
+    },
+    {
+      "type": "h2",
       "text": "Where are the best sunset views in Üsküdar?"
     },
     {
@@ -107,7 +104,7 @@
     },
     {
       "type": "p",
-      "text": "Unlike European rooftops with steep drink minimums, Salacak stays relaxed and inexpensive. Grab a ₺40 black tea by the stone steps or walk five minutes north to Şemsi Paşa Mosque, a 16th-century Mimar Sinan jewel on the seawall. Üsküdar is conservative and rarely serves alcohol along the promenade, so save wine or rakı for Moda or Kuzguncuk."
+      "text": "Stop for tea by the stone steps or walk north to Şemsi Paşa Mosque, a 16th-century Mimar Sinan building on the seawall."
     },
     {
       "type": "h2",
@@ -115,21 +112,21 @@
     },
     {
       "type": "p",
-      "text": "Pair Beylerbeyi Palace and Kuzguncuk in a single three-hour northbound loop from Üsküdar Pier using bus 15 (or a ten-minute taxi) along the coastal road. Visit Beylerbeyi Palace first before last admission, then walk or hop one stop south back into Kuzguncuk for late-afternoon coffee."
+      "text": "From Üsküdar Pier, take local transport along the coastal road to Beylerbeyi or Kuzguncuk. If you want to see both, visit the palace first while admissions are open and leave Kuzguncuk for a short walk or coffee afterwards."
     },
     {
       "type": "p",
-      "text": "Built in the 1860s under Sultan Abdülaziz, [Beylerbeyi Palace](https://www.millisaraylar.gov.tr/Lokasyon/4/Beylerbeyi-Sarayi) is quieter than Dolmabahçe and takes an hour to tour. Foreign entry is 800 TL (100 TL gardens only), open Tuesday–Sunday 09:00–17:30 (last entry 17:00), closed Mondays ([Beylerbeyi Info](https://topkapi-palace.com/beylerbeyi-palace/)). Five minutes south, Kuzguncuk pairs pastel wooden houses and community gardens (Kuzguncuk Bostanı) with a mosque, church, and synagogue standing blocks apart. Flying via SAW? Combine this day with our [IST vs SAW airport transfer guide](https://itineraryofturkiye.com/blog/istanbul-airport-transfer)."
+      "text": "Beylerbeyi Palace was built under Sultan Abdülaziz in the 1860s. Check current ticket prices, visitor hours, and last admission before making the detour. To its south, Kuzguncuk has wooden houses, the Kuzguncuk Bostanı community garden, and a mosque, church, and synagogue within a short walk of each other. [Milli Saraylar visitor information](https://www.millisaraylar.gov.tr/Lokasyon/4/Beylerbeyi-Sarayi) · [Istanbul airport transfer guide](/blog/istanbul-airport-transfer)"
     },
     {
       "type": "p",
-      "text": "Want an Asian-side route timed to ferries, palace hours, and local kitchens? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, flat-fee travel and medical travel advisory run by its two founders in Türkiye—paid by our clients, independent of provider commissions. In a first enquiry, please do not send passport/ID scans, medical records, or payment details."
+      "text": "Want help fitting the Asian side into a longer Istanbul route? [Itinerary of Türkiye](/about) offers independent, client-paid planning for private trips. We agree the scope and service fee in writing before paid work begins. Share your approximate dates, group size, and interests in a first enquiry. Keep passport or ID scans, medical records, and payment details private."
     }
   ],
   "faq": [
     {
       "q": "Can I visit Kadıköy, Kuzguncuk, Beylerbeyi Palace, and Üsküdar in one day?",
-      "a": "Yes, if you start at 09:30 and avoid Mondays when Beylerbeyi Palace is closed. Spend the morning in Kadıköy and Moda, ride north to Beylerbeyi by 14:30, stroll Kuzguncuk at 16:00, and reach Üsküdar's Salacak promenade before sunset."
+      "a": "Plan around current ferry departures and palace admission. Kadıköy and Üsküdar make a straightforward one-day plan. Add Kuzguncuk or Beylerbeyi only if you still have time for the return, especially if you want to reach Salacak before sunset."
     },
     {
       "q": "Is the Asian side of Istanbul cheaper than the European side?",
@@ -137,11 +134,11 @@
     },
     {
       "q": "How do I get from Kadıköy to Üsküdar without taking a taxi?",
-      "a": "Take the Marmaray commuter rail one stop from Ayrılık Çeşmesi to Üsküdar, or ride the direct Şehir Hatları Üsküdar–Kadıköy ferry (₺62.70) or municipal bus 12 along the coast. The rail link takes under ten minutes total."
+      "a": "Take Marmaray from Ayrılık Çeşmesi to Üsküdar or check for a sailing from the old Kadıköy pier that calls at Üsküdar. [Şehir Hatları timetable](https://sehirhatlari.istanbul/en/timetables/domestic-trips/bogaz-hatlari/ortakoy-uskudar-kadikoy-173)"
     },
     {
       "q": "Is Beylerbeyi Palace included in MuseumPass Istanbul?",
-      "a": "No. Beylerbeyi Palace is managed by Milli Saraylar and excluded from the Ministry of Culture's MuseumPass Istanbul. You buy the 800 TL foreign visitor ticket directly at the palace gate—card payments are accepted and queues are rarely longer than ten minutes."
+      "a": "Beylerbeyi is managed by Milli Saraylar. Check the palace’s visitor information for admission options, current prices, and opening hours. [Milli Saraylar](https://www.millisaraylar.gov.tr/Lokasyon/4/Beylerbeyi-Sarayi)"
     },
     {
       "q": "Can you go inside Maiden's Tower from Üsküdar?",
@@ -149,7 +146,7 @@
     },
     {
       "q": "Is the Asian side worth visiting in winter?",
-      "a": "Absolutely. Heated ferry salons, steamy lokanta stews in Kadıköy Market, and quiet weekday rooms inside Beylerbeyi Palace make the Asian side one of Istanbul's strongest cold-weather days—especially paired with tips from our [Türkiye winter travel guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)."
+      "a": "Yes. Kadıköy Market and the cafés are options for a cold day, and you can pair the waterfront with an indoor stop at Beylerbeyi. Check ferry updates before crossing if wind or fog is forecast."
     }
   ],
   "sources": [
@@ -166,9 +163,14 @@
       "url": "https://www.millisaraylar.gov.tr/Lokasyon/4/Beylerbeyi-Sarayi"
     },
     {
-      "title": "Beylerbeyi Info",
-      "url": "https://topkapi-palace.com/beylerbeyi-palace/"
+      "title": "Şehir Hatları Ortaköy–Üsküdar–Kadıköy timetable",
+      "url": "https://sehirhatlari.istanbul/en/timetables/domestic-trips/bogaz-hatlari/ortakoy-uskudar-kadikoy-173"
+    },
+    {
+      "title": "Şehir Hatları Üsküdar–Karaköy–Eminönü timetable",
+      "url": "https://sehirhatlari.istanbul/en/timetables/domestic-trips/lines/uskudar-eminonu-164"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

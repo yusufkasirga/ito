@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -101,6 +101,14 @@
       "text": "In Beşiktaş, arrive before 09:30 on Saturdays or Sundays to beat university students and families queuing for Çakmak or neighbour cafés. Across the water, Kadıköy's side streets and Fatih's traditional bakeries (fırınlar) deliver honest local pricing with zero tourist markups—especially pleasant during crisp off-season mornings covered in our [Türkiye in winter travel guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)."
     },
     {
+      "type": "h2",
+      "text": "Ordering Turkish breakfast for one"
+    },
+    {
+      "type": "p",
+      "text": "Ask “Tek kişilik kahvaltı var mı?” (Is there breakfast for one?) and compare the single plate with any full spread you are offered. Check whether the egg or drink you want is included in the plate price. If you have a timed pickup, ask how soon the kitchen can serve it before sitting down for a spread."
+    },
+    {
       "type": "p",
       "text": "Want a food-focused Türkiye route with unpaid, locally vetted neighbourhood recommendations? Speak with our two founders at [Itinerary of Türkiye](https://itineraryofturkiye.com/about) for a flat-fee written plan. Privacy note: please do not send passport/ID scans, medical records, or payment details in your first enquiry."
     }
@@ -157,5 +165,6 @@
       "url": "https://goturkiye.com/van/taste"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

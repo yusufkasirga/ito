@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -130,6 +130,18 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Mark the second visit as proposed or confirmed"
+    },
+    {
+      "type": "p",
+      "text": "When a clinic gives you two dates, ask what each appointment is for and whether the second date is confirmed or a placeholder. Note who will confirm it and how the facility will contact you if the booking changes."
+    },
+    {
+      "type": "p",
+      "text": "Ask whether a travel booking or payment already made for the second visit would carry over if the date moves. Keep the latest appointment confirmation beside its corresponding flights and hotel booking."
+    },
+    {
       "type": "p",
       "text": "Mapping out both trips to Türkiye? Contact [Itinerary of Türkiye](https://itineraryofturkiye.com/) for flat-fee, independent travel coordination across Visit 1 and Visit 2, including clinic-proximal hotels and realistic flight buffers. For your privacy, please do not include passport or ID scans, medical or financial records, or payment details in your first enquiry."
     }
@@ -172,7 +184,16 @@
     {
       "title": "U.S. Embassy in Türkiye",
       "url": "https://tr.usembassy.gov/medical-tourism/"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+    },
+    {
+      "title": "FDA — Dental Implants",
+      "url": "https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

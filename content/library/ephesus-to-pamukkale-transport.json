@@ -115,6 +115,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Decide whether a rail day trip leaves enough time at Pamukkale"
+    },
+    {
+      "type": "p",
+      "text": "For a same-day return to Selçuk, check both rail legs and the ride from Denizli station to your chosen Pamukkale gate. Set the time you would have to leave the site to catch the train. If little time remains for the terraces and ruins, compare one night nearby and ask where luggage can wait before check-in or after checkout. [TCDD train search](https://ebilet.tcddtasimacilik.gov.tr/) · [Pamukkale and Hierapolis visitor information](https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en)"
+    },
+    {
       "type": "p",
       "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders in Türkiye run an independent, client-paid, flat-fee travel, business, and medical travel advisory—\"Paid by our clients. Independent of provider commissions.\" Visit our [About page](https://itineraryofturkiye.com/about) if you would like help sequencing Ephesus, Aphrodisias, Pamukkale, and onward DNZ flights or Mediterranean drives. When sending a first enquiry, please do not share passport or ID scans, medical or financial records, or payment details."
     }
@@ -173,7 +181,12 @@
     {
       "title": "AJet",
       "url": "https://ajet.com/en/flights-from-denizli-to-istanbul"
+    },
+    {
+      "title": "Pamukkale and Hierapolis visitor information",
+      "url": "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

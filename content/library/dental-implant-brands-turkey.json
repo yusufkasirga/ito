@@ -119,6 +119,18 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Check the final device record separately from the estimate"
+    },
+    {
+      "type": "p",
+      "text": "The brand in an estimate describes the proposal. After the appointment, check that the device information you receive refers to the item actually used. Ask the practice to explain how the recorded manufacturer, model or lot identifier matches the line on the final invoice."
+    },
+    {
+      "type": "p",
+      "text": "If a label is missing or lists a different component, ask the practice which record identifies it and how to obtain a corrected copy. Keep the estimate and final record as separate documents."
+    },
+    {
       "type": "p",
       "text": "Clear paperwork protects your future dental care at home far more than verbal assurances. Explore our [medical tourism coordination](https://itineraryofturkiye.com/services/medical-tourism) or read [about our two-founder advisory](https://itineraryofturkiye.com/about) for independent trip planning. Paid by our clients. Independent of provider commissions. We coordinate your visit. Your licensed medical team makes clinical decisions. When sending a first enquiry through [Itinerary of Türkiye](https://itineraryofturkiye.com/), please do not attach passport or ID scans, medical or financial records, or payment details."
     }
@@ -161,7 +173,12 @@
     {
       "title": "Ivoclar IPS e.max ZirCAD",
       "url": "https://www.ivoclar.com/en_ca/products/digital-processes/ips-e.max-zircad"
+    },
+    {
+      "title": "FDA — Dental Implants",
+      "url": "https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

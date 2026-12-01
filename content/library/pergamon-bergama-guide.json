@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -114,6 +114,14 @@
       "text": "If you are continuing north toward [Troy and Gallipoli](https://itineraryofturkiye.com/blog/troy-gallipoli-itinerary), sleeping in Ayvalık or Assos breaks up the drive cleanly and avoids backtracking to İzmir."
     },
     {
+      "type": "h2",
+      "text": "Plan the Aliağa change for Pergamon"
+    },
+    {
+      "type": "p",
+      "text": "For a day trip by public transport, check İZBAN to Aliağa and the ESHOT 835 connection towards Bergama. From the bus stop in Bergama, plan the remaining trip to the Acropolis entrance. Choose a return bus that leaves time for the onward train. If you need to be in İzmir that evening, keep the Asclepion optional and check the Acropolis box office before you go. [İZBAN timetables](https://www.izban.com.tr/sayfalar/SeferSaatleri.aspx?MenuId=22) · [ESHOT 835 timetable](https://www.eshot.gov.tr/tr/UlasimSaatleri/835/288) · [Bergama Acropolis visitor information](https://muze.gov.tr/muze-detay?distid=akr&sectionid=akr01)"
+    },
+    {
       "type": "p",
       "text": "Building a North Aegean archaeological route that balances Pergamon, Ephesus, and coastal downtime? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—paid by our clients and independent of provider commissions. When you enquire about private drivers, licensed archaeological guides, or coastal pacing, share only your dates and travel priorities; do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -164,7 +172,20 @@
     {
       "title": "Bergama Asclepion",
       "url": "https://muze.gov.tr/muze-detay?SectionId=ASK01&DistId=ASK"
+    },
+    {
+      "title": "İZBAN timetables",
+      "url": "https://www.izban.com.tr/sayfalar/SeferSaatleri.aspx?MenuId=22"
+    },
+    {
+      "title": "ESHOT 835 timetable",
+      "url": "https://www.eshot.gov.tr/tr/UlasimSaatleri/835/288"
+    },
+    {
+      "title": "Bergama Acropolis visitor information",
+      "url": "https://muze.gov.tr/muze-detay?distid=akr&sectionid=akr01"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

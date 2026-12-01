@@ -140,6 +140,54 @@
       "text": "Using clear filenames—such as 2026-Operative-Report-Istanbul.pdf and 2026-Implant-Serial-Cards.pdf—makes retrieval fast in a stressful ER waiting room. Keep offline copies accessible even without mobile data during your flight. To see how we build document-review checkpoints into your trip schedule, visit our [medical travel coordination](https://itineraryofturkiye.com/services/medical-tourism) page or read [about Itinerary of Türkiye](https://itineraryofturkiye.com/about)."
     },
     {
+      "type": "h2",
+      "text": "Record the device identifier for each side"
+    },
+    {
+      "type": "p",
+      "text": "If your operation record lists a device for each side, ask the records office how the labels or device cards correspond to those entries. Verify that the names and identifiers are readable and record the date of the operation beside them."
+    },
+    {
+      "type": "p",
+      "text": "If a card gives one identifier without stating which side it refers to, ask the facility to clarify rather than inferring the match from the order of the labels."
+    },
+    {
+      "type": "h2",
+      "text": "Track outstanding documents with the records office"
+    },
+    {
+      "type": "p",
+      "text": "If a requested document is unavailable when you ask, record its title, which department handles it and whether a request number or expected delivery date is available. Ask the facility how to follow up if the date passes."
+    },
+    {
+      "type": "p",
+      "text": "Keep a private list of what you have received and what remains outstanding. If a document needs correction, use the records office contact to ask which version replaces the original."
+    },
+    {
+      "type": "h2",
+      "text": "Check which pages are available in English"
+    },
+    {
+      "type": "p",
+      "text": "If you ask for an English discharge summary, ask whether it will be a translated copy or a separately issued summary. Check which attachments are included in English and which will remain in the original language."
+    },
+    {
+      "type": "p",
+      "text": "Keep the date and title of the English document beside those of the original. Ask the records office to identify any separately issued pages so the two versions remain easy to distinguish."
+    },
+    {
+      "type": "h2",
+      "text": "Distinguish a prior proposal from a record of the procedure"
+    },
+    {
+      "type": "p",
+      "text": "If you cannot obtain a previous operation report, make a short list of the documents you do have and who issued each one. Mark any brochure, estimate or proposed plan with its original date. Ask the former facility's records office whether it can confirm which document describes the procedure that took place."
+    },
+    {
+      "type": "p",
+      "text": "Leave any missing detail marked as unknown. Ask the office handling your new appointment what format it accepts and whether the appointment can be confirmed while the request is pending."
+    },
+    {
       "type": "p",
       "text": "Want calm, commission-free visit logistics for your upcoming trip to Türkiye? Reach out to [Itinerary of Türkiye](https://itineraryofturkiye.com/). Please do not share passport or ID scans, medical records, financial documents, or payment details in your first enquiry. We coordinate your visit. Your licensed medical team makes clinical decisions."
     }
@@ -182,7 +230,20 @@
     {
       "title": "NaTHNaC TravelHealthPro Medical Tourism Guidance",
       "url": "https://travelhealthpro.org.uk/factsheets/travelling-for-treatment-medical-tourism"
+    },
+    {
+      "title": "FDA — Risks and Complications of Breast Implants",
+      "url": "https://www.fda.gov/medical-devices/breast-implants/risks-and-complications-breast-implants"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+    },
+    {
+      "title": "Türkiye Ministry of Health — Patient Rights",
+      "url": "https://tiredh.saglik.gov.tr/EN-558175/patient-rights.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

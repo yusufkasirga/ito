@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "6 min read",
+  "readTime": "5 min read",
   "medical": true,
   "body": [
     {
@@ -124,6 +124,30 @@
       "text": "Under the [Republic of Türkiye Ministry of Trade Passenger Transactions Guide](https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/english/passenger-transactions), personal prescription medicines are permitted when supported by a prescription or physician's document stating the traveller must use them during travel. General border entry guidance is also published by the [Ministry of Foreign Affairs](https://www.mfa.gov.tr/turkiye_ye-ait-gumruk-bilgileri.en.mfa). Pack temperature-sensitive gonadotropins in an insulated medical cooler with gel packs approved by your airline, carry a separate sharps/needle letter for airport security, and confirm whether your Turkish treating team prefers you to purchase stimulation medications locally at licensed Turkish pharmacies after your Day 2 scan."
     },
     {
+      "type": "h2",
+      "text": "Give each requested document a status and contact"
+    },
+    {
+      "type": "p",
+      "text": "Ask the clinic for a dated list of the documents it expects to check at the appointment. For each item, note who issues it, whether the clinic has confirmed the format it accepts, and which office can answer questions about it."
+    },
+    {
+      "type": "p",
+      "text": "If a copy, original or translation is mentioned, ask for that distinction in writing before you pay for a replacement or translation. Mark any unanswered item as pending alongside the appointment date."
+    },
+    {
+      "type": "h2",
+      "text": "Confirm who sends storage-account updates"
+    },
+    {
+      "type": "p",
+      "text": "If the clinic gives you a storage agreement, ask which office manages the account and sends notices. Check where the agreement lists any payment or renewal dates and ask how to confirm a change of contact details once you have returned home."
+    },
+    {
+      "type": "p",
+      "text": "Keep the name of the office and the date shown on its latest reply alongside your agreement so you can tell which version of the arrangements you are referring to."
+    },
+    {
       "type": "p",
       "text": "If you want flat-fee, commission-free help organizing Istanbul lodging, airport transfers, sworn translation timing, and non-clinical visit logistics around your appointments, reach out to [Itinerary of Türkiye](https://itineraryofturkiye.com/). Please do not include passport scans, civil ID copies, medical records, lab PDFs, financial statements, or payment details in your first enquiry."
     }
@@ -178,7 +202,12 @@
     {
       "title": "Ministry of Foreign Affairs",
       "url": "https://www.mfa.gov.tr/turkiye_ye-ait-gumruk-bilgileri.en.mfa"
+    },
+    {
+      "title": "HFEA — Fertility Treatment Abroad",
+      "url": "https://www.hfea.gov.uk/treatments/explore-all-treatments/fertility-treatment-abroad/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

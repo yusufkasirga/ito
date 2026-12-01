@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -106,6 +106,22 @@
       "text": "Tickets open 30 days ahead on TCDD's booking portal, and weekend Business Class seats sell out fast. Bring your physical passport for boarding verification and arrive 20 minutes early, as YHT platform doors lock two minutes before departure. From Konya's central station, a 10-minute taxi drops you straight at Alaeddin Hill or the Mevlana quarter."
     },
     {
+      "type": "h2",
+      "text": "A Mevlana Museum visit between two trains"
+    },
+    {
+      "type": "p",
+      "text": "Start from your onward boarding time and work back. Check the station on both tickets, where you will keep your luggage and whether you can collect it before boarding. Allow time in both directions between the station and the museum, then check the museum's entry hours for that day. If the visit depends on every transfer taking its shortest estimate, keep the break near your departure station."
+    },
+    {
+      "type": "h2",
+      "text": "Booking a Sema ceremony without a dinner package"
+    },
+    {
+      "type": "p",
+      "text": "Read the organizer and venue names on the ticket, then check admission time, photography guidance and how you will get back from the actual venue. If a package adds dinner or transport, price those parts separately and keep only what you need. For a ceremony-only ticket, make sure your return still works after the scheduled finish."
+    },
+    {
       "type": "p",
       "text": "If you want Konya woven cleanly into a rail or private-driver route without tourist-trap stops, work with [Itinerary of Türkiye](https://itineraryofturkiye.com/), an independent, flat-fee advisory run by its two founders. Paid by our clients. Independent of provider commissions. We time your YHT tickets, Saturday Sema seating, and Cappadocia-to-coast driving legs around your pace. For your privacy, please do not include passport or ID scans, medical records, or payment details in your first enquiry."
     },
@@ -178,5 +194,6 @@
       "url": "https://www.guidedistanbultours.com/en/blog/turkiyes-high-speed-train-routes-2026-update"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

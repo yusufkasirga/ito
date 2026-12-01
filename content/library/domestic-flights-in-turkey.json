@@ -116,6 +116,42 @@
       "text": "If your international flight arrives at IST on Turkish Airlines, book your onward domestic leg on the same single PNR ticket. That way your luggage checks straight through to your final Turkish destination (you clear passport control in Istanbul, then walk to the domestic concourse), and Turkish Airlines is legally obligated to rebook you onto the next departure if an inbound delay causes a misconnection. For separate-ticket transfers into the city first, review our [Istanbul taxi and private transfer guide](https://itineraryofturkiye.com/blog/istanbul-taxi-tips-scams)."
     },
     {
+      "type": "h2",
+      "text": "A domestic self-transfer on two separate tickets"
+    },
+    {
+      "type": "p",
+      "text": "Compare the airport codes on both tickets before you pay. For a same-airport connection, ask the onward airline when bag drop closes. If you need to collect a checked bag, include the time from arrival through baggage reclaim and back to departures. With hand luggage, confirm you can get the onward boarding pass without a check-in desk visit. Two domestic legs have a different airport path from a connection that begins abroad. See [Turkish Airlines’ transfer information](https://www.turkishairlines.com/en-ie/any-questions/transfer-transit-passengers/) for the distinction."
+    },
+    {
+      "type": "p",
+      "text": "Ask what each airline will do if the previous flight is late. Keep the two booking references available and compare a later departure with a single through itinerary. If you need to change airports, include the airport-to-airport journey and the onward carrier’s [check-in requirements](https://www.turkishairlines.com/en-int/any-questions/check-in/) before choosing the flight."
+    },
+    {
+      "type": "h2",
+      "text": "Checking a foreign passport against a domestic booking"
+    },
+    {
+      "type": "p",
+      "text": "Keep the original passport available for check-in. Before departure, check that the booking is for the traveller named in that passport. If the form truncated a name or the passenger details differ, ask the operating airline how it wants the booking corrected. Confirm which identification it accepts for each traveller, and share document details only through the airline's verified channel."
+    },
+    {
+      "type": "h2",
+      "text": "Connecting from an intercity coach to a domestic flight"
+    },
+    {
+      "type": "p",
+      "text": "Start with your airline's baggage-drop or check-in deadline, as applicable. Work back through the correct airport, the trip from the coach's actual arrival terminal and the time to retrieve your luggage. Compare your separate tickets' change terms. If a modest coach delay would erase the remaining margin, take an earlier coach, a later flight or an overnight near the airport."
+    },
+    {
+      "type": "h2",
+      "text": "If a flight lands at a different airport"
+    },
+    {
+      "type": "p",
+      "text": "Ask the operating airline where to collect checked bags and what onward transport it is arranging to your ticketed destination. Before paying for your own transfer, ask in writing what the airline will cover and get a record of its answer. If the trip remains unresolved, keep the flight notice and the airline’s reply and consult the civil aviation authority’s passenger rights information."
+    },
+    {
       "type": "p",
       "text": "Need help stitching international arrivals, domestic hops, and regional transfers into a realistic schedule without airport roulette? Work with [Itinerary of Türkiye](https://itineraryofturkiye.com/). We are an independent, client-paid, flat-fee advisory run by its two founders—\"Paid by our clients. Independent of provider commissions.\" When sending your first enquiry, please do not attach passport or ID scans, medical records, or payment details."
     }
@@ -178,7 +214,28 @@
     {
       "title": "ajet.com",
       "url": "https://ajet.com/en/corporate/rules-and-conditions/fare-notes"
+    },
+    {
+      "title": "Turkish Airlines transfer passenger information",
+      "url": "https://www.turkishairlines.com/en-ie/any-questions/transfer-transit-passengers/"
+    },
+    {
+      "title": "Turkish Airlines check-in guidance",
+      "url": "https://www.turkishairlines.com/en-int/any-questions/check-in/"
+    },
+    {
+      "title": "Turkish Airlines — travel documents for domestic flights",
+      "url": "https://www.turkishairlines.com/en-tr/any-questions/visa-and-travel-requirements"
+    },
+    {
+      "title": "Pegasus — check-in and accepted documents",
+      "url": "https://www.flypgs.com/en/useful-info/info-about-flights/check-in"
+    },
+    {
+      "title": "Türkiye Directorate General of Civil Aviation — passenger rights",
+      "url": "https://web.shgm.gov.tr/en/s/3934-how-can-we-help-you"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

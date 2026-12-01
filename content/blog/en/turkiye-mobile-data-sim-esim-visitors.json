@@ -57,6 +57,30 @@
     },
     {
       "type": "h2",
+      "text": "Checking a travel eSIM along a regional route"
+    },
+    {
+      "type": "p",
+      "text": "Ask which Turkish network or networks the plan uses, then compare the available coverage information with your actual overnight towns and important stops. Ask the seller if the plan can use more than one network on those dates. If a remote leg has uncertain service, agree in advance how to confirm the next pickup or check-in from a place with a known connection."
+    },
+    {
+      "type": "h2",
+      "text": "Checking for a carrier lock before buying a SIM"
+    },
+    {
+      "type": "p",
+      "text": "On an iPhone, look in Settings, General, About for Carrier Lock or Network Provider Lock. Apple's “No SIM restrictions” status means the device is unlocked. If the device is locked, ask the current carrier whether it can unlock that phone before departure. For Android, check the device maker's and carrier's instructions for your model. If you cannot confirm compatibility, compare a Türkiye roaming option on your existing line before paying for a second SIM. [Apple Support — carrier lock and unlocking](https://support.apple.com/en-ie/109316)"
+    },
+    {
+      "type": "h2",
+      "text": "If your travel eSIM stops connecting"
+    },
+    {
+      "type": "p",
+      "text": "Use a trusted Wi-Fi connection to check the plan's validity, balance and provider instructions. Confirm that the travel line is enabled and selected for mobile data, and use the roaming setting specified for that line. Try reconnecting or restarting the phone. If it still fails, note the location, error message and phone model for the provider. Keep the profile installed until the provider confirms how you can reinstall or replace it. [Apple Support — using eSIM abroad](https://support.apple.com/en-us/118227)"
+    },
+    {
+      "type": "h2",
       "text": "The 120-day phone rule, in plain terms"
     },
     {
@@ -93,6 +117,14 @@
     {
       "type": "p",
       "text": "Public Wi-Fi in hotels, cafés and airports is common, but treat it as a backup. Our [tourist scams guide](/blog/turkey-tourist-scams-how-to-avoid) covers the sensible precautions for card payments and unfamiliar networks. If you are travelling with us, [ask us](/contact) to have a local contact number ready before you land."
+    },
+    {
+      "type": "h2",
+      "text": "Save an offline route card for the first day"
+    },
+    {
+      "type": "p",
+      "text": "Save the hotel address, the station exit or pier you need and the return route before you leave Wi-Fi. Keep a copy of your booking details, and check with the ticket provider whether the ticket will open offline or needs a live code. If your group separates, agree on a named meeting point and time that each person can find using the saved directions."
     }
   ],
   "sources": [
@@ -179,5 +211,6 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent fact-check 2026-11-15 (separate agent opened all ten sources including the BTK decision PDF and the e-Devlet IMEI guide PDF). Verified EU roam-like-at-home country list (Türkiye excluded), Vodafone pack contents and passport form, 60-day passport prepaid closure, Turkcell 1,800 TL/28 days to 31 Dec 2026, Türk Telekom pack prices, 120-day rule (123.gov.tr), registration requirements, Webrazzi 2027 estimate marked not final. Fixes applied: BTK limit is one line per operator, registration-right page described correctly, three-year and repeat-registration limits added, 2026 fee rounded given source inconsistency, unconfirmed 'Turist Kolay' name removed, excerpt now says data packs. Reviewer pre-fix score 80. Risk low: attributed practical information, readers told to confirm officially; not legal advice. Follow-up: customs article's older 2025 fee wording could be reconciled in a later update. Localization: DE, zh-CN, KO, ES written by separate agents and reviewed block by block by another independent agent (2026-11-15); two fixes applied (zh-CN three-year rule wording, KO fee-estimate scope); no omissions or number changes found."
-  }
+  },
+  "updatedISO": "2026-12-01"
 }

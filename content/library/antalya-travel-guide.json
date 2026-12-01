@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "6 min read",
   "medical": false,
   "body": [
     {
@@ -123,6 +123,54 @@
     },
     {
       "type": "p",
+      "text": "If you are choosing a winter destination, compare a Kaleiçi base with a Göreme base in our [three-night Antalya and Cappadocia comparison](/blog/how-can-you-decide-between-antalya-and-cappadocia-for-a-three-night-winter-break)."
+    },
+    {
+      "type": "h2",
+      "text": "Compare two hotel addresses around your actual evenings"
+    },
+    {
+      "type": "p",
+      "text": "If you want several beach mornings and one Old Town dinner, pin the beach entrance and dinner spot first. Check how you would reach them from each hotel and how you would get back after dinner on your date. For a Konyaaltı room, look at the walk between the hotel and the part of the shore you will use. For a Kaleiçi room, ask where a vehicle can collect you if you want a direct trip back."
+    },
+    {
+      "type": "h2",
+      "text": "If a Kaleiçi harbour cruise is cancelled"
+    },
+    {
+      "type": "p",
+      "text": "For an excursion booked from Antalya’s old harbour, record the exact operator and booking reference. Compare its cancellation message with the terms from the seller who took your payment. Ask what happens to each paid item, including pickup or a meal, and whether the new sailing uses the same boarding point."
+    },
+    {
+      "type": "p",
+      "text": "Before accepting a substitute, check what it would displace. If the replacement would overlap with a flight or another paid visit, ask the seller to put your other available options in writing. For the cancelled slot, choose something you can do in [Kaleiçi](https://antalya.bel.tr/tr/kaleici) without another boat booking."
+    },
+    {
+      "type": "h2",
+      "text": "Use a Kaleiçi indoor stop on a rainy day"
+    },
+    {
+      "type": "p",
+      "text": "If you are near Kaleiçi and put off the beach, check the Atatürk House Museum’s opening information for your date and plan lunch nearby. If the group still wants to walk after lunch, choose a short Old Town route with an easy way back to transport. Keep the beach for a different day if the walk to it would be the longest part of a wet outing. [Antalya Atatürk House Museum](https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=AAE01)"
+    },
+    {
+      "type": "h2",
+      "text": "Plan one short Kaleiçi outing with a toddler"
+    },
+    {
+      "type": "p",
+      "text": "Choose a single early outing from your accommodation and check the walk with a pushchair, including road crossings and any stairs. Give lunch and the usual nap their own time. If you reach an exposed queue and it is too hot to wait, the Kaleiçi Toy Museum is a possible indoor alternative if it is open and you can confirm the approach from your current location. Keep the rest of the day flexible. [Antalya Toy Museum](https://oyuncakmuzesi.antalya.bel.tr/)"
+    },
+    {
+      "type": "h2",
+      "text": "Compare a public Konyaaltı beach day with a paid facility"
+    },
+    {
+      "type": "p",
+      "text": "The municipality distinguishes the public beach at Konyaaltı from sections run by individual businesses. Choose an exact approach on the map and check whether the quoted price covers loungers, shade or other facilities. Compare your return transport, food and any equipment hire with a version where you bring what you need. Get the current price and what is included from the specific operator before using a paid section. [Antalya municipality beaches and bays](https://www.antalya.bel.tr/en/plajlar-ve-koylar)"
+    },
+    {
+      "type": "p",
       "text": "Connecting Antalya west along the Turquoise Coast toward [Fethiye and Ölüdeniz](https://itineraryofturkiye.com/blog/fethiye-oludeniz-guide) or inland to Cappadocia requires careful pacing so you do not lose whole days to coastal switchbacks. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders build realistic, flat-fee itineraries—Paid by our clients. Independent of provider commissions. When you reach out via our [contact page](https://itineraryofturkiye.com/contact), share your preferred dates, hotel style, and interests only—please never send passport or ID scans, medical records, or payment details in a first enquiry."
     }
   ],
@@ -184,7 +232,24 @@
     {
       "title": "Termessos",
       "url": "https://muze.gov.tr/muze-detay?DistId=TRM&SectionId=TRM02"
+    },
+    {
+      "title": "Antalya Metropolitan Municipality: Kaleiçi",
+      "url": "https://antalya.bel.tr/tr/kaleici"
+    },
+    {
+      "title": "Antalya Atatürk House Museum",
+      "url": "https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=AAE01"
+    },
+    {
+      "title": "Antalya Toy Museum",
+      "url": "https://oyuncakmuzesi.antalya.bel.tr/"
+    },
+    {
+      "title": "Antalya municipality beaches and bays",
+      "url": "https://www.antalya.bel.tr/en/plajlar-ve-koylar"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

@@ -403,7 +403,8 @@
   @supports (animation-timeline: view()) and (animation-range: entry 0% entry 92%) {
     .filmFrame { view-timeline-name: --photo; }
     .filmFrame img {
-      animation: filmPosterEnter auto ease-out both;
+      animation: filmPosterEnter ease-out both;
+      animation-duration: auto;
       animation-timeline: --photo;
       animation-range: entry 0% entry 92%;
     }
@@ -416,7 +417,8 @@
       pointer-events: none;
       transform-origin: left;
       content: "";
-      animation: readingProgress auto linear both;
+      animation: readingProgress linear both;
+      animation-duration: auto;
       animation-timeline: scroll(root block);
     }
   }

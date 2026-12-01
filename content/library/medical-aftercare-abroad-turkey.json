@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": true,
   "body": [
     {
@@ -62,6 +62,42 @@
     {
       "type": "p",
       "text": "Keep the clinic and local medical contact details somewhere you can reach them. Follow the warning-sign and contact instructions given by your treating clinician. If you think you need urgent care, seek local medical help promptly. Bring your treatment records if they are readily available."
+    },
+    {
+      "type": "h2",
+      "text": "If the clinic has not replied"
+    },
+    {
+      "type": "p",
+      "text": "If your usual contact has not replied, use the treating facility's published phone number or the follow-up contact in your paperwork. Ask who is handling the message and how to check its status. Record the date, channel and any case or reference number so you can continue the same enquiry."
+    },
+    {
+      "type": "p",
+      "text": "Keep this communication record separate from arrangements for care. When time matters, use the local care route or the contact instructions you were given rather than relying on a message thread."
+    },
+    {
+      "type": "h2",
+      "text": "Ask a US practice how to book an appointment after returning"
+    },
+    {
+      "type": "p",
+      "text": "If you plan to return to the United States, contact the practice you would call at home before buying a non-refundable ticket. Ask which office handles appointments for patients returning from care abroad and whether you can book a separate follow-up assessment."
+    },
+    {
+      "type": "p",
+      "text": "If you intend to use insurance, ask the insurer directly how to check the provider and appointment type. Keep the practice's availability and the insurer's written reply as separate parts of the plan."
+    },
+    {
+      "type": "h2",
+      "text": "Check follow-up bookings before changing cities"
+    },
+    {
+      "type": "p",
+      "text": "If an itinerary takes you to another city, put any already planned follow-up appointment on the same calendar as the hotel checkout and transfer. Confirm the appointment address and booking contact directly with the facility named in the written plan."
+    },
+    {
+      "type": "p",
+      "text": "If a booking changes, ask who will confirm the new venue or appointment. Check separately which transport and hotel reservations you would have to change."
     }
   ],
   "faq": [
@@ -111,5 +147,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-11-30"
+  "updatedISO": "2026-12-01"
 }

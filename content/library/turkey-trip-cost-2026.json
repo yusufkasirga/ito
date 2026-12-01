@@ -108,6 +108,30 @@
       "text": "How does a flat-fee independent advisor save money?"
     },
     {
+      "type": "h2",
+      "text": "A seven-day budget with airfare excluded"
+    },
+    {
+      "type": "p",
+      "text": "Build seven rows, one for each date. Enter accommodation by night and add the transfers, meals, admissions and activities you will actually use that day. Record each shared cost once and mark which deposits are paid and which balances remain. Put the reserve for an expensive change on its own line so it stays available until you need it."
+    },
+    {
+      "type": "h2",
+      "text": "Agreeing a shared budget before the first booking"
+    },
+    {
+      "type": "p",
+      "text": "List the costs you both want to share, such as the room and an agreed transfer. Keep solo outings or an upgrade requested by one person separate until you agree otherwise. For each large shared payment, record who pays, the amount and currency, and when reimbursement is due. Review the balance while there is still time to adjust the next booking."
+    },
+    {
+      "type": "h2",
+      "text": "Updating quotes without redoing your whole budget"
+    },
+    {
+      "type": "p",
+      "text": "Mark each cost as paid, quoted or still to be priced. Record when an open quote expires and the currency it uses. Recheck the exact dates and travellers before that deadline, then update only the lines still exposed to a price change. Decide in advance which discretionary booking you would adjust if a higher quote uses up too much of your reserve."
+    },
+    {
       "type": "p",
       "text": "A flat-fee independent advisor saves money by separating planning advice from provider pricing. Instead of burying 25% to 40% commissions inside opaque hotel and tour bundles, you pay one transparent upfront fee and book vetted hotels, licensed guides, and drivers at direct net or transparent local rates—with zero shopping detours."
     },
@@ -188,5 +212,6 @@
       "url": "https://servado.com.tr/en/activities/private-chauffeur-service-turkey"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

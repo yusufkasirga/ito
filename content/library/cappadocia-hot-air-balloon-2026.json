@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -104,6 +104,14 @@
       "text": "Many resellers and hotel desks act as middlemen who place guests into whichever licensed basket has spare seats the night before. Ask for the operating company's exact legal name and cross-check it against the [Directorate General of Civil Aviation (SHGM) Balloon Operators directory](https://web.shgm.gov.tr/en/s/80-balloon-operators). Also check daily flight permissions directly on the [Kapadokya SHM slot and flag page](https://shmkapadokya.kapadokya.edu.tr/en/) the evening before launch ([SHGM flag system explainer](https://www.hotairballooncappadocia.com/balloon-safety/))."
     },
     {
+      "type": "h2",
+      "text": "Check the operator name against the payment request"
+    },
+    {
+      "type": "p",
+      "text": "Ask for the legal name of the company conducting the flight and check it against the official operator list. If a reseller’s name appears on the payment page, get written confirmation of which company takes the payment, issues the booking and handles a weather change. Keep the operator name and booking reference together so you can identify the right contact on the morning of the flight. [Civil Aviation Directorate balloon operators](https://web.shgm.gov.tr/en/s/80-balloon-operators)"
+    },
+    {
       "type": "p",
       "text": "Planning Cappadocia flights, transfers, and hotels together? Read our [Cappadocia towns comparison](https://itineraryofturkiye.com/blog/where-to-stay-in-cappadocia) or work directly with [Itinerary of Türkiye](https://itineraryofturkiye.com/). Paid by our clients. Independent of provider commissions. When writing to our two founders for a flat-fee itinerary, share only your travel dates, group size, and priorities—do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -172,5 +180,6 @@
       "url": "https://epicturkeytravel.com/cappadocia-balloon-safety/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

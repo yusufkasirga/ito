@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -116,6 +116,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Planning meals during Ramadan when you are not fasting"
+    },
+    {
+      "type": "p",
+      "text": "Match meals to the districts where you will already be. Confirm that a reachable lunch spot serves at the time you expect to arrive, and keep one nearby fallback. If an evening transfer overlaps with iftar, decide where you can eat before or after it. Ask the restaurant about its serving schedule and reservation policy for that specific evening."
+    },
+    {
       "type": "p",
       "text": "Planning a spring trip around Ramadan or Bayram? Our two founders at [Itinerary of Türkiye](https://itineraryofturkiye.com/about) build flat-fee, commission-free itineraries timed around local calendars and opening hours. Privacy note: please do not send passport/ID scans, medical records, or payment details in your first enquiry."
     }
@@ -164,5 +172,6 @@
       "url": "https://blog.turkishairlines.com/en/ramadan-in-turkiye-culture-and-traditions/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

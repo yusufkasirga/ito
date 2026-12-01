@@ -27,7 +27,7 @@ for (const filename of files) {
   if (article.cover && !existsSync(path.join(root, 'public', article.cover.slice(1)))) errors.push(`${filename}: cover file missing (${article.cover})`);
   for (const image of article.images ?? []) if (!existsSync(path.join(root, 'public', image.src.slice(1)))) errors.push(`${filename}: image missing (${image.src})`);
   if (/og-image|logo|banner/i.test(article.cover ?? '')) errors.push(`${filename}: cover must be a photo, not a branded/text image`);
-  if (!article.cover) warnings.push(`${filename}: no cover yet`);
+  if (!article.cover && !article.textOnly) warnings.push(`${filename}: no cover yet`);
   if ((article.sources ?? []).length < 2) warnings.push(`${filename}: fewer than 2 external sources`);
 }
 for (const w of warnings.slice(0, 10)) console.warn(`warn  ${w}`);

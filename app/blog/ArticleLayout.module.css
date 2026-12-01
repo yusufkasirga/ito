@@ -52,7 +52,7 @@
 .prose > h3:first-child { margin-top: 0; }
 .prose a, .faq a { color: #246b62; text-decoration-color: #79a297; }
 .prose a:hover, .faq a:hover { text-decoration-color: currentColor; }
-.prose ul { padding-left: 23px; margin: 24px 0 29px; }
+.prose :is(ul, ol) { padding-left: 23px; margin: 24px 0 29px; }
 .prose li { padding-left: 5px; margin: 12px 0; }
 .prose li::marker { color: #568e7d; }
 .tableWrap { overflow-x: auto; margin: 30px 0 34px; border: 1px solid #bbc9c7; border-radius: 12px; scrollbar-width: thin; }

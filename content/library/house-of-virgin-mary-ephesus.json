@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -132,6 +132,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Confirm the ride between Ephesus and the House of the Virgin Mary"
+    },
+    {
+      "type": "p",
+      "text": "When visiting without a rental car, tell the driver which Ephesus gate you expect to leave through and choose a pickup point they can identify. Agree what happens if the ruins take longer than planned and how you will get back to Selçuk after the shrine. If you have only confirmed the ride to Ephesus, keep the shrine for a separate visit until the other legs are arranged. [Ephesus and the nearby shrine](https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS02&lang=en)"
+    },
+    {
       "type": "p",
       "text": "If you are building an Aegean route—whether in spring, autumn, or the quieter off-season covered in our [Turkey in Winter Travel Guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)—[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye (\"Paid by our clients. Independent of provider commissions.\"). See how we advise clients on our [About page](https://itineraryofturkiye.com/about). In your first enquiry, please share only your travel dates, party size, and priorities—do not send passport or ID scans, medical or financial records, or payment details."
     }
@@ -194,7 +202,12 @@
     {
       "title": "Ministry of Culture & Tourism",
       "url": "https://www.ktb.gov.tr/EN-36251/where-to-visit.html"
+    },
+    {
+      "title": "Ephesus and the nearby shrine",
+      "url": "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS02&lang=en"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

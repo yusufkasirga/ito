@@ -38,8 +38,9 @@ export default function MedicalTravelGuidesPage() {
         </div>
       </section>
 
-      <ServiceGuides health title="Start with these three checks" guides={[
+      <ServiceGuides health title="Prepare for a health journey" guides={[
         { href: '/blog/verify-clinic-in-turkey', title: 'Check a clinic or provider', copy: 'Match the facility’s legal name and address with the official directory, then check who will provide your care.', tag: 'Provider checks' },
+        { href: '/services/how-do-you-organize-separate-hotel-and-clinic-bookings', title: 'Organise hotel and clinic bookings', copy: 'Keep the reservations, addresses and cancellation terms clear when they are booked separately.', tag: 'Travel logistics' },
         { href: '/services/reading-medical-quote-turkey', title: 'Compare written quotes', copy: 'Set out what is included, what is charged separately and what could change after assessment.', tag: 'Costs and terms' },
         { href: '/blog/medical-aftercare-abroad-turkey', title: 'Prepare for follow-up at home', copy: 'Agree how to contact your treating team, which records to bring home and whom to ask about local follow-up.', tag: 'Aftercare planning' },
       ]} />

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -128,6 +128,14 @@
       "text": "Fast delivery—such as 200 images dropped onto a phone the same afternoon—usually signals automated batch presets with no individual exposure or skin-tone balancing. By contrast, a thoughtful documentary shooter culls thousands of frames down to 60–120 cohesive, high-resolution files per two-hour session, correcting harsh white-stone glare in Cappadocia and mixed tungsten light in Istanbul's covered bazaars. Confirm your exact delivery format (online gallery download link, print-ready JPEGs, and archive duration) before paying a deposit."
     },
     {
+      "type": "h2",
+      "text": "Planning a photo route from ground level"
+    },
+    {
+      "type": "p",
+      "text": "Choose one ground-level scene you can reach in good light, then walk through the plan from entrance to return transport. For example, frame Istanbul's waterfront from an accessible shore path and choose a second composition during the same walk. Confirm any equipment rules with the venue. If a tripod, exposed approach or early gate opening is uncertain, plan a handheld option nearby."
+    },
+    {
       "type": "p",
       "text": "If you would like independent help matching a documentary or portrait photographer to your route, [Itinerary of Türkiye](https://itineraryofturkiye.com/) plans custom trips on a transparent flat fee—Paid by our clients. Independent of provider commissions. When sending a first enquiry, share your dates, cities, and group size, and please do not include passport or ID scans, medical records, or payment details."
     }
@@ -180,5 +188,6 @@
       "url": "https://www.fixerinturkey.com/blog/filming-permit-in-turkey-how-does-it-work"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

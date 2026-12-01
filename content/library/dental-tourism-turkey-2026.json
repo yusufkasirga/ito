@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -136,6 +136,18 @@
       "text": "Plan a Calm, Commission-Free Dental Trip"
     },
     {
+      "type": "h2",
+      "text": "Keep a dated copy of an amended estimate"
+    },
+    {
+      "type": "p",
+      "text": "When an in-person appointment leads to a different proposal, ask for a dated revision beside the original estimate. Mark what was added, removed or repriced and ask which previously paid amounts, if any, carry over."
+    },
+    {
+      "type": "p",
+      "text": "Before changing flights or hotel dates, check what the new appointment schedule means for each separate booking. Save the revised quote and booking confirmations with their dates."
+    },
+    {
       "type": "p",
       "text": "If you want flat-fee, founder-led assistance verifying Turkish clinic credentials, comparing itemized quotes and organizing unhurried Istanbul or Antalya logistics, explore our [medical tourism advisory service](https://itineraryofturkiye.com/services/medical-tourism). Please do not send passport or ID scans, medical records or payment details in your first enquiry."
     }
@@ -202,7 +214,12 @@
     {
       "title": "Turkish Dental Association (TDB) Find a Dentist directory",
       "url": "https://tdb.org.tr/dishekimi-bul"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

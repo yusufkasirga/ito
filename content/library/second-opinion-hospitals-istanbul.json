@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": true,
   "body": [
     {
@@ -120,6 +120,18 @@
           "JCI-accredited; strategic affiliation with Johns Hopkins Medicine"
         ]
       ]
+    },
+    {
+      "type": "h2",
+      "text": "Confirm how the second-opinion appointment will work"
+    },
+    {
+      "type": "p",
+      "text": "When booking a second opinion, ask whether the appointment is in person or remote, who will conduct it and whether a written report is included in the quoted fee. Confirm if any follow-up conversation would be booked and billed separately."
+    },
+    {
+      "type": "p",
+      "text": "Tell the office which decision you want the appointment to help you consider. Check the appointment date and report availability before making a separate travel booking around it."
     }
   ],
   "faq": [
@@ -180,7 +192,16 @@
     {
       "title": "Anadolu Medical Center",
       "url": "https://www.anadolumedicalcenter.com/institutionals/about-us"
+    },
+    {
+      "title": "Türkiye Ministry of Health — Patient Rights",
+      "url": "https://tiredh.saglik.gov.tr/EN-558175/patient-rights.html"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -112,6 +112,22 @@
     {
       "type": "p",
       "text": "Before committing to any family budget, review our [2026 Türkiye private trip cost breakdown](https://itineraryofturkiye.com/blog/turkey-trip-cost-2026)."
+    },
+    {
+      "type": "h2",
+      "text": "Building sightseeing around a child's afternoon nap"
+    },
+    {
+      "type": "p",
+      "text": "Work back from the time your child usually rests. Include the ride or walk back, lunch and collecting the stroller or bags. Give the morning outing a clear time to leave. If a queue or longer activity would squeeze the return, choose a nearer stop or one an adult can leave early. Put the flexible activity after the nap."
+    },
+    {
+      "type": "h2",
+      "text": "Planning a refill of baby supplies in a smaller town"
+    },
+    {
+      "type": "p",
+      "text": "Carry enough of any difficult-to-replace item to reach the first shop you have checked, allowing for your arrival time and its opening hours. Ask specifically about the size or product you need and confirm whether the shop can hold it. Keep the supplies you need on the journey within reach, and check carrier instructions in advance for anything with transport restrictions."
     }
   ],
   "faq": [
@@ -166,5 +182,6 @@
       "url": "https://theistanbulinsider.com/entrance-fees-of-istanbuls-main-tourist-attractions/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

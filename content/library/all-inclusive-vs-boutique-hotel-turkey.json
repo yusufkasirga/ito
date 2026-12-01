@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -111,6 +111,14 @@
       "text": "Reversing the order rarely works as well: leaving a quiet beachfront lounger to tackle early museum mornings feels abrupt, whereas ending a busy cultural route with pool time lets you decompress. If you are weighing coastal boutique towns before your resort leg, compare them in our [Fethiye vs Kaş vs Bodrum guide](https://itineraryofturkiye.com/blog/fethiye-vs-kas-vs-bodrum) or review how to structure transfers in our [private vs group travel breakdown](https://itineraryofturkiye.com/blog/private-tour-vs-group-tour-turkey)."
     },
     {
+      "type": "h2",
+      "text": "Is hotel breakfast worth adding to your room rate?"
+    },
+    {
+      "type": "p",
+      "text": "Compare the supplement for every guest and morning with what your party would actually order nearby. Include drinks or a ride if those change the total. For an early excursion, confirm when the hotel serves breakfast and ask whether a packed option is available. If only one morning calls for the convenience, ask whether you can add breakfast for that day."
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel and medical travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. Because we take zero hotel kickbacks, we tell you honestly when a Belek resort beats a boutique stay (and when it does not). Read [about our founders](https://itineraryofturkiye.com/about) or send your travel dates via our [contact page](https://itineraryofturkiye.com/contact). Please do not include passport or ID scans, medical records, or payment details in your first enquiry."
     }
@@ -163,5 +171,6 @@
       "url": "https://goturkiye.com/bodrum/taste-bodrum"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

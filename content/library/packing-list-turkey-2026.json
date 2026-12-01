@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -111,6 +111,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Packing for the autumn outing that needs the most gear"
+    },
+    {
+      "type": "p",
+      "text": "List the booked activity most exposed to cold, rain or uneven ground, then check the forecast for its location and time. Build the bag around pieces you can wear on other days, with an accessible outer layer for arrivals. Pack single-use gear only when the outing is confirmed and you need it. Try wheeling or carrying the bag before you leave if your plans include station changes or a walk to the hotel."
+    },
+    {
       "type": "p",
       "text": "Planning a multi-region route or combining leisure with a medical visit? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye. Paid by our clients. Independent of provider commissions. We coordinate your visit. Your licensed medical team makes clinical decisions. Read more on our [About page](https://itineraryofturkiye.com/about) before getting in touch. Privacy note: Please do not share passport or ID scans, medical or financial records, or payment details in your first enquiry."
     }
@@ -163,5 +171,6 @@
       "url": "https://bluemosque.tr/visit/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -110,6 +110,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Get confirmation for the exact cave room"
+    },
+    {
+      "type": "p",
+      "text": "Send the property the room category and rate you intend to book. Ask for the route from the car drop-off, the number of steps before and after reception, and photographs of the bathroom doorway and shower threshold if those matter. Ask whether the room assignment can change and what the property can offer if the replacement has more stairs."
+    },
+    {
       "type": "p",
       "text": "To vet exact Cappadocia suite numbers for genuine rock heritage, sunrise views, and manageable stairs, [contact Itinerary of Türkiye](https://itineraryofturkiye.com/). Please do not share passport/ID scans, financial records, or payment details in your first enquiry."
     }
@@ -186,5 +194,6 @@
       "url": "https://www.kayakapi.com/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

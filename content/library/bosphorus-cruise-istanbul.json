@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -122,6 +122,14 @@
       "text": "Heading north along Europe, spot Dolmabahçe Palace, Çırağan Palace, Ortaköy Mosque, Bebek, and 1452 Rumeli Fortress. Returning along Asia, pass Anadolu Fortress, Küçüksu Pavilion, Beylerbeyi Palace (covered in our [Asian side of Istanbul guide](https://itineraryofturkiye.com/blog/asian-side-istanbul-guide)), Kuzguncuk, and Maiden's Tower. Pair a late-afternoon sailing with a morning loop from our [2026 Istanbul museum ticket strategy](https://itineraryofturkiye.com/blog/istanbul-museum-tickets-2026)."
     },
     {
+      "type": "h2",
+      "text": "Compare the full outing from hotel to return pier"
+    },
+    {
+      "type": "p",
+      "text": "For a scenic ride between two neighbourhoods, look at a scheduled ferry and decide what you want to do at its destination. For a dedicated cruise, ask where it finishes and whether you can get to your next stop from that pier. If boarding steps, a covered seat or a toilet matter, ask about the specific vessel. Get the weather-change terms before fitting a prepaid cruise between other bookings. [Şehir Hatları route and tour timetables](https://sehirhatlari.istanbul/en/seferler)"
+    },
+    {
       "type": "p",
       "text": "Want an unbiased yacht or ferry plan matched to your hotel pier and sunset window? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, flat-fee travel and medical travel advisory run by its two founders in Türkiye—paid by our clients, independent of provider commissions. In a first enquiry, please do not send passport/ID scans, medical records, or payment details."
     }
@@ -172,7 +180,12 @@
     {
       "title": "Şehir Hatları",
       "url": "https://sehirhatlari.istanbul/en/price-list/bosphorus-tours-78"
+    },
+    {
+      "title": "Şehir Hatları route and tour timetables",
+      "url": "https://sehirhatlari.istanbul/en/seferler"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

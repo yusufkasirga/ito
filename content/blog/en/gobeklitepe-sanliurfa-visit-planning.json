@@ -80,6 +80,14 @@
     },
     {
       "type": "h2",
+      "text": "Choose which visit to keep if the transfer runs late"
+    },
+    {
+      "type": "p",
+      "text": "If Göbeklitepe is the priority, start there and confirm the journey back to the Archaeology Museum before you leave. If the museum is the priority, give it the earlier visit and check the archaeological site’s last admission before booking the later transfer. Read each listing separately, then leave out Karahantepe if adding the detour would cut short either main visit. [Göbeklitepe visitor information](https://muze.gov.tr/muze-detay?SectionId=SGT01&DistId=SGT) · [Şanlıurfa Archaeology Museum](https://muze.gov.tr/muze-detay?SectionId=SUM02&DistId=SUM)"
+    },
+    {
+      "type": "h2",
       "text": "Winter and weather"
     },
     {
@@ -179,5 +187,6 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent fact-check 2026-11-15 (separate agent opened all nine sources: four muze.gov.tr site pages, museumpass page, combined-ticket catalogue entry, UNESCO 1572, Sabah 2026-03-04, Urfanatik). Hours 08:30-17:30/17:00, €20 ticket valid for Karahantepe, €3 Karahantepe ticket and its ambiguous 'Closed' label, €10 museum, Harran 44 km and ambiguous label, ~55 km to Karahantepe, airport distance attribution confirmed. Fixes applied: UNESCO framing narrowed, bus stop corrected to the city junction, unsourced Haleplibahçe combined-ticket claim removed, 'fees change every 1 April' removed, Harran status caveat added, travel-time realism added. Reviewer pre-fix score 72. Risk low: travel logistics only. No first-hand visit claimed. MuseumPass coverage of Göbeklitepe left explicitly unverified. Localization: DE, zh-CN, KO, ES written by separate agents and reviewed block by block by another independent agent (2026-11-15); two fixes applied (zh-CN three-year rule wording, KO fee-estimate scope); no omissions or number changes found."
-  }
+  },
+  "updatedISO": "2026-12-01"
 }

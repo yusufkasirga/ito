@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -115,6 +115,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Test the evening return between Çeşme and Alaçatı"
+    },
+    {
+      "type": "p",
+      "text": "For a car-free stay, compare the walk from each potential hotel to dinner and the return from the beach you actually plan to use. If you are relying on the ESHOT corridor between Çeşme and Alaçatı, check whether the listed stop serves the direction you need and how far it is from the hotel. Check the late return separately if you plan to eat in a different town. [ESHOT 760 timetable and stops](https://www.eshot.gov.tr/tr/UlasimSaatleri/760/288)"
+    },
+    {
       "type": "p",
       "text": "Pairing Alaçatı, Urla's wineries, and [Ephesus](https://itineraryofturkiye.com/blog/ephesus-turkey-guide-2026) into one well-paced Aegean route? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders—paid by our clients, independent of provider commissions—so every stone hotel, surf school, and dining table we suggest is chosen strictly for your trip. When you send your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -181,7 +189,12 @@
     {
       "title": "Sun Surf Alaçatı",
       "url": "https://sunsurfalacati.com/windsurf/"
+    },
+    {
+      "title": "ESHOT 760 timetable and stops",
+      "url": "https://www.eshot.gov.tr/tr/UlasimSaatleri/760/288"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -120,6 +120,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Confirm the palace entrance and a separate return pickup"
+    },
+    {
+      "type": "p",
+      "text": "Use the current seasonal calendar and ask about last admission for your visit date. Tell your driver which palace approach staff say is in use and save a specific pickup point before leaving Doğubayazıt. If you have a later intercity booking, choose the time you must be back in town and work backwards to the latest palace pickup. [Ağrı tourism directorate palace hours](https://agri.ktb.gov.tr/TR-370175/ishak-pasa-sarayi-ziyaret-saatleri.html)"
+    },
+    {
       "type": "p",
       "text": "Planning an Eastern Anatolia loop connecting Van, Doğubayazıt, and Kars? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. Learn more on our [About page](https://itineraryofturkiye.com/about) and share your preferred dates and route priorities. For your privacy, please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     }
@@ -162,7 +170,12 @@
     {
       "title": "Muze.gov.tr",
       "url": "https://muze.gov.tr/duyuru-detay?Id=13"
+    },
+    {
+      "title": "Ağrı tourism directorate palace hours",
+      "url": "https://agri.ktb.gov.tr/TR-370175/ishak-pasa-sarayi-ziyaret-saatleri.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

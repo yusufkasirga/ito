@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -125,6 +125,14 @@
       "text": "Unbiased Resort & Route Advice"
     },
     {
+      "type": "h2",
+      "text": "Check what your Belek rate includes on arrival and departure days"
+    },
+    {
+      "type": "p",
+      "text": "Send the hotel the exact rate, dates and guest ages. Ask about the one activity that would change your booking decision and confirm it operates for your group on those dates. Check when meal and facility access starts on arrival day and whether any of it continues after checkout. If you land after dinner, confirm what you can eat before choosing between rates."
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders. Paid by our clients. Independent of provider commissions. Because we take zero hotel kickbacks, we will tell you plainly whether Belek fits your travel style or whether your budget works harder in Kaleiçi, Kaş, or the Bozburun Peninsula. Contact us via our website to discuss your trip—please do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -181,5 +189,6 @@
       "url": "https://www.corneliaresort.com/EN/Cornelia-Golf-Club"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

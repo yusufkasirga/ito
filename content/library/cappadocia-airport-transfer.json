@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -124,6 +124,14 @@
       "text": "If your route links Ephesus (İzmir) or the Turquoise Coast (Antalya) with Cappadocia, booking ASR eliminates a four-hour layover in Istanbul. Just confirm seasonal frequency before locking hotel dates, as winter schedules trim coastal nonstops to select days of the week. Once your flights are set, map out your ground days with our [3-day Cappadocia itinerary](https://itineraryofturkiye.com/blog/3-days-in-cappadocia) and [Göreme Open Air Museum timing guide](https://itineraryofturkiye.com/blog/goreme-open-air-museum)."
     },
     {
+      "type": "h2",
+      "text": "Compare confirmed door-to-door arrivals in Göreme"
+    },
+    {
+      "type": "p",
+      "text": "Put the two flights next to each other with their landing times and estimated hotel arrival. For each, ask whether the confirmed transfer is tied to your flight, waits for other passengers or drops you away from the hotel door. If a pre-dawn flight home leaves from a different airport, arrange that pickup separately. Save both airport codes in the hotel booking notes and any instructions you send to the drivers."
+    },
+    {
       "type": "p",
       "text": "Need help aligning domestic flights and transfers across Türkiye? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—Paid by our clients. Independent of provider commissions. We build realistic domestic flight connections and connect you with vetted fixed-rate transfer operators without markup. When sending your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -196,5 +204,6 @@
       "url": "https://cappadocia.taxi/en/blog/which-airport-is-best-for-cappadocia-nevsehir-or-kayseri"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -115,6 +115,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Keep an Antalya beach outing flexible in December"
+    },
+    {
+      "type": "p",
+      "text": "Choose a beach that also works for a short shoreline walk or lunch. Check local warnings and signs at the beach on the day, even when the weather looks clear from your hotel. If conditions at the waterline are unsuitable, keep the walk or eat nearby and leave the swim for another day. [Turkish State Meteorological Service marine forecast](https://www.mgm.gov.tr/eng/marine-24hours.aspx)"
+    },
+    {
       "type": "p",
       "text": "Planning a December route covering Istanbul, Konya's Şeb-i Arus, Cappadocia, or early ski and thermal resorts? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye—meet us on our [About page](https://itineraryofturkiye.com/about). Paid by our clients. Independent of provider commissions. Please do not include passport or ID scans, medical or financial records, or payment details in your first enquiry."
     }
@@ -177,7 +185,12 @@
     {
       "title": "GoTürkiye Winter Guide",
       "url": "https://goturkiye.com/blog/turkiye-a-winter-wonderland"
+    },
+    {
+      "title": "Turkish State Meteorological Service marine forecast",
+      "url": "https://www.mgm.gov.tr/eng/marine-24hours.aspx"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

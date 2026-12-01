@@ -5,11 +5,11 @@
   "slug": "istanbul-layover-itinerary",
   "plannedPath": "/blog/istanbul-layover-itinerary",
   "status": "published",
-  "title": "Istanbul Layover Guide: 6, 12 or 24 Hours Between Flights",
-  "seoTitle": "Istanbul Layover Guide 2026: 6, 12 or 24 Hours at IST",
-  "metaDescription": "Plan an Istanbul layover itinerary in 2026: minimum hours to leave IST, visa rules, 6 vs 12 hour routes, M11 metro, and luggage storage.",
+  "title": "Istanbul Layover Guide: Airport Transfers and City Stops",
+  "seoTitle": "Istanbul Layover Guide: IST, SAW and Short City Stops",
+  "metaDescription": "Decide whether to leave Istanbul Airport during a layover, compare same-airport and IST–SAW connections, and find entry rules and luggage storage.",
   "imageIdeas": [],
-  "quickAnswer": "You need at least 6 hours between flights to leave Istanbul Airport (IST) for a tight single-stop outing, 8 to 12 hours for Sultanahmet plus the Bosphorus, and 20+ hours for an overnight stopover. Leaving the transit zone requires passport control and a visa if your nationality is not exempt; store bags at IST's 24-hour left-luggage offices.",
+  "quickAnswer": "Check both airport codes, your right to enter Türkiye, and when your airline requires you back at the departure airport. A short city stop can work on a same-airport connection if there is time for border control, the return journey, and delays. If you need to transfer between IST and SAW, make the transfer your priority.",
   "category": "Istanbul Deep-Dive & Neighborhood Guides",
   "focusKeyword": "istanbul layover itinerary",
   "cover": "",
@@ -20,48 +20,43 @@
   "body": [
     {
       "type": "h2",
-      "text": "How many layover hours do you need to leave IST airport?"
+      "text": "How do you decide whether to leave Istanbul Airport?"
     },
     {
       "type": "p",
-      "text": "Budget an absolute minimum of 6 hours between scheduled landing and next departure to exit Istanbul Airport (IST) safely; anything under 6 hours leaves too little buffer once you subtract 45 minutes for arrival immigration, 60 to 90 minutes of round-trip transit, and 2 hours for international security and boarding."
+      "text": "Start from the onward airline’s required airport arrival time and work backwards. Include passport control, baggage collection where required, both ground journeys, and room for delays. Rerun the calculation once you have landed. Stay at the airport if you would need each step to go exactly to plan. Check the instructions for your flight. [Turkish Airlines check-in guide](https://www.turkishairlines.com/en-int/any-questions/check-in/)"
     },
     {
       "type": "p",
-      "text": "IST sits roughly 40 kilometers northwest of central Istanbul, so your transfer choice decides how much city time you actually keep. The [M11 Airport Metro](https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en) runs every 15 minutes from 06:00 to 00:00 and reaches Gayrettepe in 30 minutes (42.34 TL with Istanbulkart after distance refund; [2026 M11 timetable](https://istairportistanbul.com/istanbul-airport-metro/)), where you connect to the M2 line for Taksim or Vezneciler (Old City). Direct [Havaist airport coaches](https://www.hava.ist/sefer-saatleri.php) reach Aksaray (near Sultanahmet) or Taksim in 60 to 90 minutes depending on highway traffic."
+      "text": "From IST, the M11 runs to Gayrettepe, where the M2 serves Taksim and Vezneciler. Havaist also runs airport coaches to central Istanbul. Check current services and the last usable return before you leave. [Istanbul Airport public transport](https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en) · [Havaist airport coaches](https://www.hava.ist/sefer-saatleri.php)"
     },
     {
       "type": "table",
       "head": [
-        "Layover Window",
-        "Usable City Time",
-        "Best Transit Option",
-        "Recommended Scope"
+        "Connection",
+        "What to check",
+        "Practical plan"
       ],
       "rows": [
         [
-          "Under 6 hours",
-          "Too tight",
-          "Stay airside",
-          "Lounges, YotelAir, duty-free"
+          "Tight same-airport connection",
+          "Onward boarding time and airport facilities",
+          "Stay at the airport"
         ],
         [
-          "6 to 8 hours",
-          "2 to 3.5 hours",
-          "M11 metro or Touristanbul",
-          "Sultanahmet exterior loop + lunch"
+          "Same airport with spare time",
+          "Entry eligibility, bags, and a reliable return",
+          "Choose one compact neighbourhood"
         ],
         [
-          "10 to 12 hours",
-          "5.5 to 7 hours",
-          "M11 + M2 or private driver",
-          "Sultanahmet + Spice Bazaar + Bosphorus ferry"
+          "IST to SAW or SAW to IST",
+          "Entry eligibility, baggage, and transfer time",
+          "Go to the departure airport first"
         ],
         [
-          "20 to 24 hours",
-          "1 full day + evening",
-          "Private transfer or M11",
-          "Old City + Karaköy/Galata + overnight hotel"
+          "Overnight connection",
+          "Ground transport hours, airline instructions, and hotel access",
+          "Choose a base you can reach easily in both directions"
         ]
       ]
     },
@@ -71,30 +66,42 @@
     },
     {
       "type": "p",
-      "text": "If you stay inside IST's international transit zone with bags checked through, most nationalities do not need a Turkish entry visa. The moment you pass through passport control to explore Istanbul—even on a free Touristanbul excursion—you formally enter Türkiye and must hold visa-free eligibility or a pre-approved e-Visa."
+      "text": "Staying in the international transit zone and going through passport control are different situations. For a city visit, airport change, or landside baggage collection, check the Turkish entry rules for your passport and the process with both airlines."
     },
     {
       "type": "p",
-      "text": "Check your passport's exact status on the [Republic of Türkiye Ministry of Foreign Affairs portal](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) and [MFA transit FAQ](https://www.mfa.gov.tr/frequently-asked-questions.en.mfa) at least a week before flying. Citizens of visa-exempt nations walk straight to immigration; e-Visa-eligible travellers must apply online in advance rather than relying on airport kiosks, and sticker-visa nationalities cannot obtain entry at the border. Also verify that your passport carries at least six months of remaining validity."
+      "text": "Check your passport validity, visa eligibility, and any conditions for transit or entry before you fly. [Türkiye Ministry of Foreign Affairs visa information](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) · [Ministry transit FAQ](https://www.mfa.gov.tr/frequently-asked-questions.en.mfa)"
     },
     {
       "type": "h2",
-      "text": "What can you see in 6 vs 12 hours?"
+      "text": "A nine-hour layover with a change of airport"
     },
     {
       "type": "p",
-      "text": "In 6 hours, commit strictly to one compact zone—either Sultanahmet Square's exteriors (Hagia Sophia, Blue Mosque, Hippodrome) or a quick Karaköy waterfront lunch—whereas 12 hours allows an interior monument, the Spice Bazaar, a cross-continental ferry to Kadıköy or Üsküdar, and a sit-down meal without watching the clock every ten minutes."
+      "text": "Read the airport codes on both flight bookings before planning any sightseeing. If you land at Istanbul Airport (IST) and leave from Sabiha Gökçen (SAW), or make the journey in reverse, plan the transfer before adding a city stop. Ask the airlines whether you must collect and recheck your bags, and what happens if a delay causes you to miss a separately booked flight. Check your right to enter Türkiye with the [Ministry of Foreign Affairs](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)."
     },
     {
       "type": "p",
-      "text": "For a structured istanbul layover itinerary on Turkish Airlines, passengers connecting between two international flights with a 6-to-24-hour layover can join complimentary [Touristanbul](https://www.turkishairlines.com/en-tr/flights/fly-different/touristanbul/) guided tours by signing up at the Touristanbul Desk after customs ([Touristanbul FAQ](https://www.turkishairlines.com/en-tr/flights/fly-different/touristanbul/faq/)). Travellers with 20 hours or more may instead qualify for Turkish Airlines' [Stopover in Istanbul](https://www.turkishairlines.com/en-tr/flights/stopover/) hotel program (note that you cannot combine free hotel accommodation and Touristanbul on the same layover)."
+      "text": "Work backwards from the onward airline’s required airport arrival time. Use your airline’s instructions, such as the [Turkish Airlines check-in guide](https://www.turkishairlines.com/en-int/any-questions/check-in/), and allow a buffer for baggage and traffic. Check the [Istanbul Airport transport options](https://www.turkishairlines.com/en-ae/reaching-istanbul-airport/) and [Sabiha Gökçen ground transport information](https://www.sabihagokcen.aero/passengers-and-visitors/transport-and-parking/transportation). If you still need to collect bags or the first flight lands late, go to the departure airport and drop the city stop. On a same-airport connection, consider one compact outing only if the time left after landing still covers the return with room for delays."
+    },
+    {
+      "type": "h2",
+      "text": "What can you see on a same-airport layover?"
+    },
+    {
+      "type": "p",
+      "text": "With some spare time, choose Sultanahmet Square for the exteriors of Hagia Sophia and the Blue Mosque, or have lunch by the waterfront in Karaköy. If the return plan still leaves room, add one nearby sight such as the Basilica Cistern or the Spice Bazaar."
+    },
+    {
+      "type": "p",
+      "text": "Turkish Airlines lists Touristanbul for eligible international connections with a scheduled layover from 6 to 24 hours. Match your flights to the current tour timetable and confirm registration and entry requirements. For a longer connection, check the separate stopover hotel programme. [Touristanbul](https://www.turkishairlines.com/en-tr/flights/fly-different/touristanbul/) · [Touristanbul FAQ](https://www.turkishairlines.com/en-tr/flights/fly-different/touristanbul/faq/) · [Stopover in Istanbul](https://www.turkishairlines.com/en-tr/flights/stopover/)"
     },
     {
       "type": "ul",
       "items": [
-        "6-Hour DIY Sprint: Ride M11 to Gayrettepe and M2 to Vezneciler, walk 15 minutes to Sultanahmet Square, visit the Blue Mosque (free outside prayer times), eat köfte near Divanyolu, and head back to IST 3 hours before departure.",
-        "12-Hour Classic Loop: Add Basilica Cistern or Topkapı Palace (closed Tuesdays), walk downhill through the Spice Bazaar to Eminönü, take a 20-minute public ferry to Karaköy or Kadıköy, and return via M2/M11.",
-        "24-Hour Overnight: Check into a Karaköy or Sultanahmet hotel, add our [Galata & Beyoğlu walking route](https://itineraryofturkiye.com/blog/galata-karakoy-istanbul) at dusk, and enjoy an unhurried Turkish breakfast before heading back to IST."
+        "Short outing. Walk the Sultanahmet Square loop and leave indoor visits for another day if there are queues.",
+        "More time in town. Pair one Old City sight with the Spice Bazaar or a waterfront walk. Check your return before adding a ferry.",
+        "Overnight. Pick a hotel with transport that fits your departure. If there is time at dusk, follow our [Galata and Karaköy guide](/blog/galata-karakoy-istanbul)."
       ]
     },
     {
@@ -107,47 +114,43 @@
     },
     {
       "type": "p",
-      "text": "According to [Istanbul Airport's official 2026 tariff](https://www.istairport.com/en/services/discover/airport-facilities/left-luggage-offices-and-storage-lockers?locale=en), 24-hour storage costs 210 TL for small bags, 270 TL for medium cabin bags, 550 TL for large hold suitcases, 690 TL for XL items, and 860 TL for XXL pieces. Keep your passport, boarding pass, and valuables on your person, and allow 15 extra minutes on return to retrieve your bags before security screening."
+      "text": "Check the current locker locations, opening hours, and fees. Keep your passport, boarding pass, and valuables with you and allow time to collect bags before checking in or going through security. [Istanbul Airport left-luggage offices and lockers](https://www.istairport.com/en/services/discover/airport-facilities/left-luggage-offices-and-storage-lockers?locale=en)"
     },
     {
       "type": "p",
-      "text": "Turning a transit stop into a longer Türkiye trip? Pair this layover plan with our [Dolmabahçe Palace & Beşiktaş guide](https://itineraryofturkiye.com/blog/dolmabahce-palace-tickets) or reach out to [Itinerary of Türkiye](https://itineraryofturkiye.com/). Paid by our clients. Independent of provider commissions. When writing to our two founders for a flat-fee itinerary, share only your flight window, party size, and interests—do not send passport or ID scans, medical records, or payment details in a first enquiry."
+      "text": "Turning your connection into a longer Türkiye trip? Our [Dolmabahçe Palace and Beşiktaş guide](/blog/dolmabahce-palace-tickets) covers another part of the city. [Itinerary of Türkiye](/about) offers independent, client-paid planning for private trips. We agree the scope and service fee in writing before paid work begins. Share your approximate dates, group size, and interests in a first enquiry. Keep passport or ID scans, medical records, and payment details private."
     }
   ],
   "faq": [
     {
       "q": "Is 5 hours enough to leave Istanbul Airport?",
-      "a": "No. Five hours leaves barely 60 minutes in the city after immigration, round-trip transit, and international re-entry security—far too risky for missing a long-haul connection."
+      "a": "Five scheduled hours is a narrow window for an airport-to-city return, especially with passport control or baggage. Plan to stay at the airport unless your actual connection allows a reliable outing with time for delays and your airline’s return requirement."
     },
     {
       "q": "Does Touristanbul require advance online booking?",
-      "a": "You can register in person at the Touristanbul Desk in the arrivals hall after clearing passport control, provided your Turkish Airlines international layover is between 6 and 24 hours and matches a tour schedule."
+      "a": "Turkish Airlines directs eligible travellers to the Touristanbul Desk in arrivals. Check your itinerary, tour schedule, and registration requirements on the [official Touristanbul FAQ](https://www.turkishairlines.com/en-tr/flights/fly-different/touristanbul/faq/)."
     },
     {
       "q": "Do I need to collect my checked luggage during a layover?",
-      "a": "Not if both flights are on a single ticket with bags tagged to your final destination. If you booked separate self-transfer tickets, you must clear immigration, claim bags, and re-check them."
+      "a": "Ask the airlines whether your bags will be tagged through to the final destination. Separate tickets and an airport change can require landside collection and check-in, so check before travel."
     },
     {
-      "q": "What is the fastest way from IST to Sultanahmet during rush hour?",
-      "a": "Take the M11 metro to Gayrettepe (30 minutes), transfer to the M2 metro south to Vezneciler, and walk or take the T1 tram two stops. Rail completely bypasses evening highway gridlock."
+      "q": "How do I reach Sultanahmet from IST during rush hour?",
+      "a": "Take the M11 to Gayrettepe and change to the M2 towards Vezneciler for the Old City. Check operating hours and build in time for the transfer and the walk."
     },
     {
-      "q": "Can I pay for IST luggage storage and metro tickets by credit card?",
-      "a": "Yes. Left-luggage desks accept major cards, and metro station kiosks sell Istanbulkart transit cards via contactless card or cash."
+      "q": "Where do I check luggage storage and metro costs at IST?",
+      "a": "Check the airport’s luggage and transport pages for current fees, hours, and payment options before leaving the terminal."
     },
     {
       "q": "What if my layover is overnight between 23:00 and 07:00?",
-      "a": "Stay at the airside or landside Yotel inside IST, or book a quiet hotel near Gayrettepe or Taksim. Most historic sights and the M11 metro close around midnight."
+      "a": "Check whether your connection permits you to use the airside or landside airport hotel. If you plan to sleep in the city, verify the onward airline’s required arrival time and the ground transport available overnight."
     }
   ],
   "sources": [
     {
       "title": "M11 Airport Metro",
       "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en"
-    },
-    {
-      "title": "2026 M11 timetable",
-      "url": "https://istairportistanbul.com/istanbul-airport-metro/"
     },
     {
       "title": "Havaist airport coaches",
@@ -174,9 +177,22 @@
       "url": "https://www.turkishairlines.com/en-tr/flights/stopover/"
     },
     {
-      "title": "Istanbul Airport's official 2026 tariff",
+      "title": "Istanbul Airport left-luggage offices and lockers",
       "url": "https://www.istairport.com/en/services/discover/airport-facilities/left-luggage-offices-and-storage-lockers?locale=en"
+    },
+    {
+      "title": "Turkish Airlines check-in guide",
+      "url": "https://www.turkishairlines.com/en-int/any-questions/check-in/"
+    },
+    {
+      "title": "Istanbul Airport transport options",
+      "url": "https://www.turkishairlines.com/en-ae/reaching-istanbul-airport/"
+    },
+    {
+      "title": "Sabiha Gökçen ground transport information",
+      "url": "https://www.sabihagokcen.aero/passengers-and-visitors/transport-and-parking/transportation"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

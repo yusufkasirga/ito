@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -118,6 +118,14 @@
       "text": "Independent Dive & Coastal Planning in Türkiye"
     },
     {
+      "type": "h2",
+      "text": "Confirm the beginner session before booking a Kaş dive"
+    },
+    {
+      "type": "p",
+      "text": "Ask which dive site and named introductory programme the centre intends to use for your booking. Confirm who directly supervises beginners, how beginners are grouped and which equipment is included. Ask for the participation requirements and forms before paying. If the weather changes, ask what alternative session is offered and whether you can decline it under the booking terms. [PADI beginner experience guidance](https://www.padi.com/us/en/blog/discover-scuba-diving-faqs)"
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye—Paid by our clients. Independent of provider commissions. We help divers, freedivers, and non-diving companions pair vetted Kaş operators with quiet peninsula hotels, private airport transfers from Dalaman or Antalya, and Kekova day charters without commission markups. Read about our model on our [About page](https://itineraryofturkiye.com/about). For your privacy, please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     }
@@ -168,7 +176,12 @@
     {
       "title": "Subaqua Diving Centre",
       "url": "https://www.padi.com/dive-center/turkey/subaqua-diving-centre/"
+    },
+    {
+      "title": "PADI beginner experience guidance",
+      "url": "https://www.padi.com/us/en/blog/discover-scuba-diving-faqs"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

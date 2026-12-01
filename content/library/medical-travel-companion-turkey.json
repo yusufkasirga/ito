@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -112,6 +112,18 @@
       "text": "Because we do not take clinic commissions, our loyalty stays with you and your companion. Through our [independent medical travel coordination service](https://itineraryofturkiye.com/services/medical-tourism), we arrange vetted private drivers, confirm hospital guest-bed policies in writing, select quiet recovery hotels near your clinic, and stay reachable on the ground in Turkish and English. That frees your companion to focus on personal support rather than negotiating logistics, while our [aftercare coordination guide](https://itineraryofturkiye.com/blog/medical-aftercare-abroad-turkey) helps both of you prepare for the trip home."
     },
     {
+      "type": "h2",
+      "text": "Budget for your companion's own bookings"
+    },
+    {
+      "type": "p",
+      "text": "List the companion's fares, room share, meals and local travel separately from the treatment budget. Ask who controls each booking and whether the companion can change a return ticket without changing both travellers' tickets."
+    },
+    {
+      "type": "p",
+      "text": "Compare the cost if the companion goes home first with the cost if they stay longer. This gives you two written scenarios without assuming that a provider or insurer will cover either."
+    },
+    {
       "type": "p",
       "text": "Planning a medical trip to Türkiye with a partner, friend, or family member? Reach out to [Itinerary of Türkiye](https://itineraryofturkiye.com/services/medical-tourism) to map out hotels, transfers, and local support for both of you. Please do not share passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -166,7 +178,12 @@
     {
       "title": "GOV.UK health advice for Türkiye",
       "url": "https://www.gov.uk/foreign-travel-advice/turkey/health"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

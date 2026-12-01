@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "5 min read",
   "medical": false,
   "body": [
     {
@@ -110,6 +110,54 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Comparing ATMs for the same amount of cash"
+    },
+    {
+      "type": "p",
+      "text": "Pick a target amount in lira, then compare how much you would pay to receive that amount at each ATM. If a machine's limit would split the withdrawal, count the operator fee for every transaction and check what your own card issuer charges separately. Read the currency option and final amount before confirming. Cancel the transaction if the fee or currency is unclear."
+    },
+    {
+      "type": "h2",
+      "text": "If an ATM keeps your card"
+    },
+    {
+      "type": "p",
+      "text": "Note the machine operator, location and time, then use your card issuer's official app or phone number to secure the card and ask what to do next. If a staffed branch operates the machine, ask it about its retained-card procedure through a verified contact. Check any withdrawal entry separately and arrange another way to pay for your immediate trip costs."
+    },
+    {
+      "type": "h2",
+      "text": "When a terminal says payment failed"
+    },
+    {
+      "type": "p",
+      "text": "Check the merchant's record before tapping a second time. A pending entry in your app may be an authorization that has yet to settle. Keep the time, currency, amount and any failure or cancellation slip so you can tell the attempts apart. If the same purchase appears twice as completed, ask the merchant to trace it and contact your card issuer if it remains unresolved."
+    },
+    {
+      "type": "h2",
+      "text": "Compare the net amount at exchange counters"
+    },
+    {
+      "type": "p",
+      "text": "When comparing two counters near the Grand Bazaar, ask what you would receive in lira for the exact same note after any charges. Check you are reading the rate for the counter buying your currency. Ask for a receipt and count the amount you actually receive before leaving. If you are comparing with an ATM withdrawal, include both the displayed ATM charge and any charge from your own bank."
+    },
+    {
+      "type": "h2",
+      "text": "Sizing a cash reserve for your own route"
+    },
+    {
+      "type": "p",
+      "text": "Think about the next part of the trip where you would struggle if your main card stopped working. Estimate what it would cost to take an alternative ride, buy essentials and reach a verified way to pay or withdraw again. Use those actual costs to size a reserve and keep some of it apart from the wallet or bag you use every day."
+    },
+    {
+      "type": "h2",
+      "text": "Deciding what to do with leftover lira"
+    },
+    {
+      "type": "p",
+      "text": "Set aside any lira you still need for the last ride or meal. For the rest, compare the amount an exchange counter would hand back after commission and ask which notes or coins it accepts. For a small balance, weigh that net amount against the time it takes to make the exchange. If you keep a larger sum for another trip, check the current currency rules published for the countries you will pass through."
+    },
+    {
       "type": "p",
       "text": "Want transparent budgeting built into your trip plan? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel advisory run by its two founders—paid by our clients, independent of provider commissions. Alongside custom route design and [2026 entry prep](https://itineraryofturkiye.com/blog/turkey-visa-requirements-2026), we provide honest line-by-line cost estimates with zero kickbacks. When sending your first enquiry via [itineraryofturkiye.com](https://itineraryofturkiye.com/), share only your travel dates, group size, and goals—please do not send passport or ID scans, medical records, or payment details in an initial message."
     }
@@ -170,5 +218,6 @@
       "url": "https://www.ziraatbank.com.tr/en/retail/services/dcc-dynamic-currency-conversion"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

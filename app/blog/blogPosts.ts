@@ -3,6 +3,7 @@
 
 export type BlogSection =
   | { type: 'h2'; text: string }
+  | { type: 'h3'; text: string }
   | { type: 'p'; text: string }
   | { type: 'ul'; items: string[] };
 export interface BlogSource {
@@ -1856,7 +1857,7 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     "slug": "istanbul-public-transport-tourist-guide",
-    "updatedISO": "2026-09-01",
+    "updatedISO": "2026-12-01",
     "author": {
       "name": "Itinerary of Türkiye",
       "url": "/about",
@@ -1867,6 +1868,18 @@ export const blogArticles: BlogArticle[] = [
         "title": "T1 Kabataş–Bağcılar Tram Line",
         "url": "https://www.metro.istanbul/en/Hatlarimiz/HatDetay?hat=T1",
         "publisher": "Metro Istanbul"
+      },
+      {
+        "title": "Istanbulkart tariffs and limits",
+        "url": "https://www.istanbulkart.istanbul/ucretler-limitler"
+      },
+      {
+        "title": "Havaist routes and fares",
+        "url": "https://www.hava.ist/duraklar.php?lang=en"
+      },
+      {
+        "title": "Metro İstanbul travel rules",
+        "url": "https://www.metro.istanbul/en/content/yolculuk_kurallari"
       }
     ],
     "relatedSlugs": [
@@ -1981,6 +1994,14 @@ export const blogArticles: BlogArticle[] = [
       {
         "type": "p",
         "text": "Instead of spending the first hours of your holiday trying to understand the system, you can ask Itinerary of Türkiye for practical guidance and start exploring with more confidence."
+      },
+      {
+        "type": "h3",
+        "text": "Check each leg before relying on a bank card"
+      },
+      {
+        "type": "p",
+        "text": "A card that opens a metro gate may still need a different payment process for the airport coach. Check the fare medium and transfer terms for each leg of the actual journey before setting out. If two people are travelling together, check whether each needs their own ticket or tap. Carry a payment alternative you have already tested, especially for the first ride after landing. [Istanbulkart tariffs and limits](https://www.istanbulkart.istanbul/ucretler-limitler) · [Havaist routes and fares](https://www.hava.ist/duraklar.php?lang=en)"
       },
       {
         "type": "h2",
@@ -2113,6 +2134,14 @@ export const blogArticles: BlogArticle[] = [
       {
         "type": "p",
         "text": "Istanbul's public transport is generally straightforward, but tourists should remember that they are sharing the space with millions of local passengers."
+      },
+      {
+        "type": "h3",
+        "text": "Choose the easier route when travelling with large cases"
+      },
+      {
+        "type": "p",
+        "text": "Count how many times each person will have to move a packed case between vehicles and platforms. Check the station you will enter, any interchange and the exit closest to the hotel, including live lift status where the operator publishes it. Metro İstanbul lists luggage limits and conditions for additional items. Consult the operator of any coach or ferry separately. If moving two large cases across a busy interchange would be difficult, compare a direct service with a longer journey. [Metro İstanbul travel rules](https://www.metro.istanbul/en/content/yolculuk_kurallari)"
       },
       {
         "type": "h2",
@@ -2575,12 +2604,28 @@ export const blogArticles: BlogArticle[] = [
         "text": "A shoe-shiner walks past and \"accidentally\" drops his brush. You pick it up, he thanks you warmly, insists on shining your shoes for free — and then asks for a large sum. A polite \"no, thank you\" and walking on is enough."
       },
       {
+        "type": "h3",
+        "text": "When a service starts before you agree"
+      },
+      {
+        "type": "p",
+        "text": "State that you have not agreed to the service and leave the situation if it feels unsafe. If a charge appears on the receipt later, ask the business to identify the specific item and keep the itemized bill, booking details and date. Use those records if you raise the issue with the business or its booking platform."
+      },
+      {
         "type": "h2",
         "text": "4. The Friendly Stranger and the Bar Scam"
       },
       {
         "type": "p",
         "text": "Mostly aimed at men travelling alone or in pairs around Taksim and Sultanahmet. A friendly stranger suggests a drink at a bar he knows; the bill at the end is enormous, and it is hard to leave without paying. Choose your own bars and restaurants, and be wary of invitations from people you have just met."
+      },
+      {
+        "type": "h3",
+        "text": "If you are already at the bar"
+      },
+      {
+        "type": "p",
+        "text": "If an invitation starts to feel pressuring, leave when you can and go to a staffed public place. Let a companion or your accommodation know where you are. If you feel threatened or someone stops you from leaving, call Türkiye's emergency number, 112. Discuss a disputed bill or collect details once you are somewhere safe."
       },
       {
         "type": "h2",
@@ -2624,6 +2669,14 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         "type": "h2",
+        "text": "Keeping your phone secure in a crowded market"
+      },
+      {
+        "type": "p",
+        "text": "Agree a meeting point before entering the busiest lanes. If you need to check directions, step out of the flow and return the phone to a zipped pocket or bag before walking on. Keep hotel and journey details somewhere you can reach without the device. If your phone is taken, move somewhere safe and use another trusted device to secure the account or reach your carrier."
+      },
+      {
+        "type": "h2",
         "text": "Simple Habits That Prevent Almost Every Scam"
       },
       {
@@ -2658,7 +2711,14 @@ export const blogArticles: BlogArticle[] = [
         "q": "What is the emergency number in Türkiye?",
         "a": "112 is the single emergency number for police, ambulance and fire."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Türkiye 112 Emergency Call Centre",
+        "url": "https://www.112.gov.tr/"
+      }
+    ],
+    "updatedISO": "2026-12-01"
   },
   {
     "slug": "best-time-to-visit-turkiye-month-by-month",

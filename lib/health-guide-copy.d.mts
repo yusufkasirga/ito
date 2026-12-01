@@ -1,6 +1,6 @@
 type ReviewBlock =
   | { type: 'h2' | 'h3' | 'p'; text: string }
-  | { type: 'ul'; items: string[] }
+  | { type: 'ul' | 'ol'; items: string[] }
   | { type: 'table'; head: string[]; rows: string[][] }
   | { type: 'figure'; src: string; alt: string };
 

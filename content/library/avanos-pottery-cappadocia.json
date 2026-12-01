@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -106,6 +106,18 @@
       "text": "Learn more about our independent, client-paid advisory model at [Itinerary of Türkiye](https://itineraryofturkiye.com/) and on our [About page](https://itineraryofturkiye.com/about)."
     },
     {
+      "type": "h2",
+      "text": "Measure the packed piece before you buy it"
+    },
+    {
+      "type": "p",
+      "text": "Ask the workshop to show the final box and measure it including its protective packaging. Compare the box’s size and weight with the operating airline’s allowance for your own ticket. The [Turkish Airlines cabin baggage page](https://www.turkishairlines.com/en-qa/any-questions/carry-on-baggage/) is a starting point if it operates the flight. Check every carrier if your route has more than one."
+    },
+    {
+      "type": "p",
+      "text": "Ask for the item description and receipt. For a larger piece, compare the workshop’s written shipping quote, packaging and breakage terms with taking it yourself. Check your destination’s customs instructions before committing to a purchase you need to take across a border."
+    },
+    {
       "type": "p",
       "text": "When sending your first enquiry to Itinerary of Türkiye, share your Cappadocia dates, group size, and craft interests—please do not send passport or ID scans, medical or financial records, or payment details in an initial message."
     }
@@ -160,7 +172,12 @@
     {
       "title": "Güray Museum",
       "url": "https://www.guraymuze.com/en/"
+    },
+    {
+      "title": "Turkish Airlines cabin baggage",
+      "url": "https://www.turkishairlines.com/en-qa/any-questions/carry-on-baggage/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

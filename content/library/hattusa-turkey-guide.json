@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -113,6 +113,14 @@
       "text": "If you prioritize boutique comfort, do not overnight in Boğazkale: structure Hattusa as a transfer day between a five-star Ankara hotel and a Cappadocia cave hotel, or continue 90 minutes north to Çorum or 2.5 hours to Amasya's historic Ottoman riverside mansions. Staying overnight in Boğazkale makes sense primarily for serious archaeology enthusiasts who want dawn light at the Lion Gate and time to add Alacahöyük the next morning."
     },
     {
+      "type": "h2",
+      "text": "Day trip from Ankara or a night near Boğazkale?"
+    },
+    {
+      "type": "p",
+      "text": "Use the same sites to compare both plans. Mark where the first visit starts, where the last one ends and whether your driver can collect you there. Count the return from your final stop, including daylight and the group's pace. Stay near Boğazkale if the extra time lets you see the ruins and Yazılıkaya at a pace that suits you. For a day trip, set a departure time from the area before adding an optional stop."
+    },
+    {
       "type": "p",
       "text": "Want Hattusa folded cleanly between Ankara and Cappadocia with a vetted archaeology guide? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders. Paid by our clients. Independent of provider commissions. We plan realistic driving legs, specialist guiding, and museum sequencing around your interests. For your privacy, please do not send passport or ID scans, medical records, or payment details in your first enquiry."
     },
@@ -177,5 +185,6 @@
       "url": "https://www.booking.com/city/tr/bogazkale.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

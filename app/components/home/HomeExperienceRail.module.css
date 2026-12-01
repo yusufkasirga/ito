@@ -53,7 +53,8 @@
   @supports (animation-timeline: view()) and (animation-range: entry 0% entry 85%) {
     .rail article > a { view-timeline-name: --experience-photo; }
     .rail article > a img {
-      animation: photoEntry auto ease-out both;
+      animation: photoEntry ease-out both;
+      animation-duration: auto;
       animation-timeline: --experience-photo;
       animation-range: entry 0% entry 85%;
     }

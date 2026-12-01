@@ -14,7 +14,7 @@
   "cover": "/images/dest/istanbul.jpg",
   "images": [],
   "dateISO": "2026-11-30",
-  "readTime": "4 min read",
+  "readTime": "2 min read",
   "medical": false,
   "body": [
     {
@@ -27,12 +27,32 @@
     },
     {
       "type": "table",
-      "head": ["Day", "Plan", "Getting there"],
+      "head": [
+        "Day",
+        "Plan",
+        "Getting there"
+      ],
       "rows": [
-        ["1. Old city", "Choose one major sight near Sultanahmet and leave the afternoon open.", "Walk from the hotel or use the T1 tram to Sultanahmet."],
-        ["2. Sirkeci and the waterfront", "Spend time around Gülhane or Sirkeci and head towards the waterfront when it suits your group.", "The T1 serves Gülhane, Sirkeci and Eminönü. Use it to shorten the walk."],
-        ["3. Kadıköy", "Make the ferry part of the outing and explore around the market before deciding whether to go farther.", "Check the Şehir Hatları departure and return at Eminönü or Karaköy. Confirm your chosen sailing calls at your pier."],
-        ["4. Flexible day", "Visit another neighbourhood along the tram or catch up on anything you skipped.", "Stay on your side of the water if ferries are disrupted or the family needs a slower day."]
+        [
+          "1. Old city",
+          "Choose one major sight near Sultanahmet and leave the afternoon open.",
+          "Walk from the hotel or use the T1 tram to Sultanahmet."
+        ],
+        [
+          "2. Sirkeci and the waterfront",
+          "Spend time around Gülhane or Sirkeci and head towards the waterfront when it suits your group.",
+          "The T1 serves Gülhane, Sirkeci and Eminönü. Use it to shorten the walk."
+        ],
+        [
+          "3. Kadıköy",
+          "Make the ferry part of the outing and explore around the market before deciding whether to go farther.",
+          "Check the Şehir Hatları departure and return at Eminönü or Karaköy. Confirm your chosen sailing calls at your pier."
+        ],
+        [
+          "4. Flexible day",
+          "Visit another neighbourhood along the tram or catch up on anything you skipped.",
+          "Stay on your side of the water if ferries are disrupted or the family needs a slower day."
+        ]
       ]
     },
     {
@@ -62,21 +82,73 @@
         "Keep a daytime alternative to a late arrival or a cancelled ferry. For any equipment-dependent route, use our [step-free Istanbul Metro guide](/blog/istanbul-metro-step-free-access).",
         "Check the venue's opening days and the terms for children directly rather than building the day around an assumed ticket price or minimum age."
       ]
+    },
+    {
+      "type": "h2",
+      "text": "Put the tram on the uphill leg of your first day"
+    },
+    {
+      "type": "p",
+      "text": "From a Sirkeci base, consider riding toward the Sultanahmet sights at the start of the day. Choose lunch near the morning visit, then head back at your own pace. If the group plans an afternoon by the water, trace the return from the actual entrance or pier back to your hotel. Save that route and check the station exits beforehand, especially with a pushchair or luggage."
     }
   ],
   "faq": [
-    { "q": "Can we spend the whole family trip in Istanbul without a car?", "a": "Yes. A single base near a T1 stop and a mix of walking, trams and ferries give you a complete short break with fewer hotel changes." },
-    { "q": "Which Istanbul base is most practical for this route?", "a": "Look first at Sirkeci or Sultanahmet. Check the actual hotel entrance and the walking route to the tram if you travel with a pushchair or luggage." },
-    { "q": "Is a car needed for Istanbul to Eskişehir?", "a": "The high-speed train links the cities. Check the departure station, tickets and local connection from Eskişehir railway station before booking stays." },
-    { "q": "Do we need to put the ferry and two museums on the same day?", "a": "Leave the ferry day light. A crossing and a nearby walk or meal can be a full outing for younger children." },
-    { "q": "Can we follow this route step-free?", "a": "Check each hotel entrance, platform, transfer and ferry ramp independently. The itinerary describes transport options and gives you a starting point for those checks." },
-    { "q": "What should we do if there's less time?", "a": "Keep Istanbul as your only base. Use the old city, the waterfront and the Kadıköy outing as three flexible blocks." }
+    {
+      "q": "Can we spend the whole family trip in Istanbul without a car?",
+      "a": "Yes. A single base near a T1 stop and a mix of walking, trams and ferries give you a complete short break with fewer hotel changes."
+    },
+    {
+      "q": "Which Istanbul base is most practical for this route?",
+      "a": "Look first at Sirkeci or Sultanahmet. Check the actual hotel entrance and the walking route to the tram if you travel with a pushchair or luggage."
+    },
+    {
+      "q": "Is a car needed for Istanbul to Eskişehir?",
+      "a": "The high-speed train links the cities. Check the departure station, tickets and local connection from Eskişehir railway station before booking stays."
+    },
+    {
+      "q": "Do we need to put the ferry and two museums on the same day?",
+      "a": "Leave the ferry day light. A crossing and a nearby walk or meal can be a full outing for younger children."
+    },
+    {
+      "q": "Can we follow this route step-free?",
+      "a": "Check each hotel entrance, platform, transfer and ferry ramp independently. The itinerary describes transport options and gives you a starting point for those checks."
+    },
+    {
+      "q": "What should we do if there's less time?",
+      "a": "Keep Istanbul as your only base. Use the old city, the waterfront and the Kadıköy outing as three flexible blocks."
+    }
   ],
   "sources": [
-    { "title": "T1 tram route and stations", "url": "https://www.metro.istanbul/en/Hatlarimiz/HatDetay?hat=T1", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
-    { "title": "Kadıköy, Karaköy and Eminönü ferry timetable", "url": "https://sehirhatlari.istanbul/en/timetables/domestic-trips/inner-istanbul-ferry-lines/kadikoy-karakoy-eminonu-163/", "publisher": "Şehir Hatları", "accessedISO": "2026-11-30" },
-    { "title": "Eskişehir–Istanbul high-speed train timetable", "url": "https://www.tcddtasimacilik.gov.tr/seferler/eskisehir-istanbul-eskisehir-yuksek-hizli-tren", "publisher": "TCDD Taşımacılık", "accessedISO": "2026-11-30" },
-    { "title": "Official train ticket search", "url": "https://ebilet.tcddtasimacilik.gov.tr/", "publisher": "TCDD Taşımacılık", "accessedISO": "2026-11-30" },
-    { "title": "Eskişehir visitor bus stops and times", "url": "https://www.eskisehir.bel.tr/ulasim-hizmetleri-otobus-saatleri-dvm.php?menu_id=57&otobus_hat_id=156", "publisher": "Eskişehir Metropolitan Municipality", "accessedISO": "2026-11-30" }
-  ]
+    {
+      "title": "T1 tram route and stations",
+      "url": "https://www.metro.istanbul/en/Hatlarimiz/HatDetay?hat=T1",
+      "publisher": "Metro İstanbul",
+      "accessedISO": "2026-11-30"
+    },
+    {
+      "title": "Kadıköy, Karaköy and Eminönü ferry timetable",
+      "url": "https://sehirhatlari.istanbul/en/timetables/domestic-trips/inner-istanbul-ferry-lines/kadikoy-karakoy-eminonu-163/",
+      "publisher": "Şehir Hatları",
+      "accessedISO": "2026-11-30"
+    },
+    {
+      "title": "Eskişehir–Istanbul high-speed train timetable",
+      "url": "https://www.tcddtasimacilik.gov.tr/seferler/eskisehir-istanbul-eskisehir-yuksek-hizli-tren",
+      "publisher": "TCDD Taşımacılık",
+      "accessedISO": "2026-11-30"
+    },
+    {
+      "title": "Official train ticket search",
+      "url": "https://ebilet.tcddtasimacilik.gov.tr/",
+      "publisher": "TCDD Taşımacılık",
+      "accessedISO": "2026-11-30"
+    },
+    {
+      "title": "Eskişehir visitor bus stops and times",
+      "url": "https://www.eskisehir.bel.tr/ulasim-hizmetleri-otobus-saatleri-dvm.php?menu_id=57&otobus_hat_id=156",
+      "publisher": "Eskişehir Metropolitan Municipality",
+      "accessedISO": "2026-11-30"
+    }
+  ],
+  "updatedISO": "2026-12-01"
 }

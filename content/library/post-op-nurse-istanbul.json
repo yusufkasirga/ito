@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": true,
   "body": [
     {
@@ -106,6 +106,18 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Record who books the next dressing appointment"
+    },
+    {
+      "type": "p",
+      "text": "If your written plan includes a dressing appointment, ask the facility who books it and where it will take place. Check whether the visit is already in the written estimate and who can confirm a change in the booking."
+    },
+    {
+      "type": "p",
+      "text": "Keep the location, appointment confirmation and contact together. If the appointment will be with a different service, ask which office can confirm that it has accepted the booking."
+    },
+    {
       "type": "p",
       "text": "Pricing varies by neighborhood, night-shift surcharges, and consumable supplies. Through our [medical travel coordination](https://itineraryofturkiye.com/services/medical-tourism), Itinerary of Türkiye—paid by our clients, independent of provider commissions—helps you schedule hotel-friendly logistics, pharmacy deliveries, and recovery-ready rooms with zero markup or provider kickbacks."
     },
@@ -160,7 +172,16 @@
     {
       "title": "Regulation on International Health Tourism",
       "url": "https://adiyamaneah.saglik.gov.tr/EN-419655/regulation-on-international-health-tourism-and-tourist-health.html"
+    },
+    {
+      "title": "Cambridge University Hospitals — Caring for Your Surgical Wound",
+      "url": "https://www.cuh.nhs.uk/patient-information/caring-for-your-surgical-wound/"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

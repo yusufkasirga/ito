@@ -66,12 +66,23 @@ export default function TourismServicePage() {
         <li><h3>Agree the coordination</h3><p>Confirm the scope, responsibilities and service fee in writing before paid work starts. Provider arrangements remain subject to their own availability and terms.</p></li>
       </ol>
       <div className={s.feeBand}><div><h3>The ITO service fee</h3><p>The fee reflects the planning and coordination you commission. The written scope explains what is included, what remains your responsibility and how any additional work would be agreed.</p></div><div><h3>Separate provider costs</h3><p>Accommodation, guides, activities and transport have their own quotes and terms. A suggested option is available to discuss before you decide to proceed.</p><Link className={s.textLink} href="/how-we-work">How our service works</Link></div></div>
+      <div className={s.scopeGrid}>
+        <div className={s.scopePanel}>
+          <h3>Transport-only and guided days</h3>
+          <p>Ask the transport provider to quote the route, waiting time, extra stops and any tolls. If you want a guided museum or archaeological visit, ask for a separate quote that lists the sites, hours and language. Check which admissions you need to arrange.</p>
+        </div>
+        <div className={s.scopePanel}>
+          <h3>Keeping options open on a private itinerary</h3>
+          <p>Ask which stops can move and when a change costs more. Plan a nearby alternative for a weather-dependent outing. If you have a guide or driver for a set period, check how moving a stop would affect their time and your total cost.</p>
+        </div>
+      </div>
     </section>
 
     <ServiceGuides title="Useful before you decide." guides={[
       { href: '/blog/cappadocia-where-to-stay-base-town', title: 'Choose your Cappadocia base', copy: 'Compare the setting and practical differences between the main base towns.', image: '/images/dest/cappadocia.jpg', tag: 'Stays & experiences' },
       { href: '/blog/istanbul-museum-access-planning-checklist', title: 'Plan around your access needs', copy: 'Prepare questions about entrances, seating and the route before a museum day.', image: '/images/dest/istanbul.jpg', tag: 'Destinations & itineraries' },
       { href: '/blog/istanbul-ferry-cancellations-bad-weather', title: 'Leave room for a plan B', copy: 'Know where to check ferry information and consider an alternative route.', image: '/images/hero-poster-1920x1080.jpg', tag: 'Before you travel' },
+      { href: '/services/how-do-you-compare-airport-transfer-prices-for-a-large-group', title: 'Compare group transfer quotes', copy: 'Check seats, luggage space, waiting time and the total across all vehicles.', tag: 'Airport transfers' },
     ]} />
     <ServiceEnquiry />
   </ServiceShell>;

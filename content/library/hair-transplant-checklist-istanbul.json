@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -131,6 +131,18 @@
       "text": "Book Neutral Coordination Before You Commit"
     },
     {
+      "type": "h2",
+      "text": "Compare the package by supplier and by date"
+    },
+    {
+      "type": "p",
+      "text": "Split each written package into rows for the facility, transfers, hotel nights and any planned follow-up appointment. Beside each row, note who provides it, who takes payment and the dates or limits stated in writing. A shared package name can cover different bookings."
+    },
+    {
+      "type": "p",
+      "text": "Ask what changes if the appointment moves. Confirm whether hotel and transfer bookings move with it or require separate changes."
+    },
+    {
       "type": "p",
       "text": "If you want flat-fee, founder-led help organizing 2 to 3 independent clinic consultations and calm Istanbul logistics, visit our [medical tourism advisory page](https://itineraryofturkiye.com/services/medical-tourism). We coordinate your visit. Your licensed medical team makes clinical decisions. Please do not share passport or ID scans, medical records or payment details in your first enquiry."
     }
@@ -189,7 +201,16 @@
     {
       "title": "HealthTürkiye portal",
       "url": "https://www.turkiyetoday.com/lifestyle/turkiye-launches-new-health-tourism-portal-to-standardize-services-149806"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+    },
+    {
+      "title": "NHS — Cosmetic Surgery Abroad",
+      "url": "https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/advice/cosmetic-surgery-abroad/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

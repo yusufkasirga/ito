@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "6 min read",
+  "readTime": "5 min read",
   "medical": false,
   "body": [
     {
@@ -138,6 +138,14 @@
       "text": "Plan Your Taurus Mountain Route Independently"
     },
     {
+      "type": "h2",
+      "text": "Check the Termessos walk from the current drop-off"
+    },
+    {
+      "type": "p",
+      "text": "Ask site staff where vehicles stop for your date and describe the walking distance, gradient and surfaces your party can manage. Ask which feature you can see with a shorter walk and where you can turn back on the same route. If part of the party continues, agree on a pickup time and a staffed or clearly identifiable meeting point before separating. [Termessos archaeological site visitor information](https://muze.gov.tr/muze-detay?DistId=TRM&SectionId=TRM02)"
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel advisory run by its two founders. Paid by our clients. Independent of provider commissions. We build realistic Taurus Mountain and Antalya itineraries tailored to your fitness level, season, and transport preferences. To start planning, message us through our site—please do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -188,7 +196,12 @@
     {
       "title": "Burdur Mehmet Akif Ersoy University",
       "url": "https://mehmetakif.edu.tr/en/content/12253/1/sagalassosta-1800-year-old-hadrianus-fountain-is-coming-to-light"
+    },
+    {
+      "title": "Termessos archaeological site visitor information",
+      "url": "https://muze.gov.tr/muze-detay?DistId=TRM&SectionId=TRM02"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

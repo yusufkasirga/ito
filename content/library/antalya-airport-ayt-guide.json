@@ -132,6 +132,22 @@
       "text": "Planning Your Arrival With Itinerary of Türkiye"
     },
     {
+      "type": "h2",
+      "text": "Test the Antalya airport tram route with your luggage"
+    },
+    {
+      "type": "p",
+      "text": "Start with the terminal named on your arrival details. Trace the walk to the AntRay platform and the final leg from your stop to the hotel, checking lifts and crossings where needed. Ask the operator about your bag sizes if you are carrying large cases or a pushchair. If the plan needs one person to manage more bags than they can handle at the barriers or platform, price a direct ride before travelling. [Antalya Airport public transport](https://www.antalya-airport.aero/passengers-visitors/transportation/buses-and-mass-transport)"
+    },
+    {
+      "type": "h2",
+      "text": "Plan for leaving Antalya arrivals after the last service"
+    },
+    {
+      "type": "p",
+      "text": "Estimate when you will reach the public terminal after baggage, then check the last service for that terminal and day. Message reception in advance if a late arrival could affect key collection. For a pre-booked vehicle, save the pickup point and the driver’s contact and ask how waiting works if you reach arrivals after midnight. [Antalya Airport transport options](https://www.antalya-airport.aero/passengers-visitors/transportation)"
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye. Paid by our clients. Independent of provider commissions. Learn more on our [About page](https://itineraryofturkiye.com/about) or reach out when you need vetted airport logistics, multi-stop coastal routing, or coordinated family transfers without commission-driven markups. Please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     }
@@ -188,5 +204,6 @@
       "url": "https://www.welcomepickups.com/antalya/airport-to-city/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }
