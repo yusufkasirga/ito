@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -116,6 +116,18 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Check the company before paying a tour deposit"
+    },
+    {
+      "type": "p",
+      "text": "Get the company name, website and registration number from the quote. Compare them in the [TÜRSAB travel-agency directory](https://online.tursab.org.tr/publicpages/embedded/agencysearch/en/), which offers separate name or registration and website searches. If the quote, checkout page or requested payee gives a different name, ask for a written explanation and verify it independently before paying."
+    },
+    {
+      "type": "p",
+      "text": "Ask who runs the day, who can change it and who handles cancellation or refund requests. Save the quote and agreed terms with the payment receipt. The directory helps identify the company. For what is included on your trip, use the terms of your own booking."
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel and medical travel advisory run by its two founders in Türkiye. Paid by our clients. Independent of provider commissions. Read [about our founders and flat-fee model](https://itineraryofturkiye.com/about) or send your rough dates and group size through our [contact page](https://itineraryofturkiye.com/contact) to start a custom plan. Please do not share passport or ID scans, medical records, or payment details in your first enquiry."
     }
@@ -170,7 +182,12 @@
     {
       "title": "TÜRSAB-licensed transport operators",
       "url": "https://www.tursab.org.tr/application-for-new-business-certificate"
+    },
+    {
+      "title": "TÜRSAB travel agency directory",
+      "url": "https://online.tursab.org.tr/publicpages/embedded/agencysearch/en/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": true,
   "body": [
     {
@@ -113,6 +113,18 @@
       "text": "We map nearby pharmacies, arrange soft-food delivery or kitchen stocking before you leave the hospital, and help companions plan calm outings nearby without leaving you unsupported. For broader trip timing, see our guide on [combining medical treatment with private travel in Türkiye](https://itineraryofturkiye.com/blog/combine-medical-trip-and-holiday-turkey). We coordinate your visit. Your licensed medical team makes clinical decisions."
     },
     {
+      "type": "h2",
+      "text": "Verify the route to the actual room"
+    },
+    {
+      "type": "p",
+      "text": "When the hotel confirms a room, ask about the route from the planned drop-off point to that particular room. Check whether there is a step at the entrance, on the route to the lift or between the corridor and the bathroom."
+    },
+    {
+      "type": "p",
+      "text": "Ask whether the same entrance and lift are available at your expected arrival time. Request a written description if the answer matters for a booking decision."
+    },
+    {
       "type": "p",
       "text": "To plan a quiet, well-located recovery base in Istanbul with unbiased local support, contact our founders through our [medical tourism services page](https://itineraryofturkiye.com/services/medical-tourism). Please do not share passport or ID scans, medical records, or payment details in your first enquiry."
     }
@@ -159,7 +171,12 @@
     {
       "title": "Australian Smartraveller advice",
       "url": "https://www.smartraveller.gov.au/travel-essentials/travel-health/medical-tourism"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

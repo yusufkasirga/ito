@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -116,6 +116,22 @@
       "text": "As summarized in [LBF Partners' legal brief on the January 2026 regulation](https://www.lbfpartners.com/en/news/new-regulations-in-the-food-and-beverage-services-sector-under-the-regulation-on-price-tags), venues also cannot charge you for unsolicited bread, water, or starters brought to the table before you order. If a tourist-zone restaurant still prints a Servis %10 or Kuver line on your receipt (adisyon), politely point it out and ask for an itemized fiscal receipt (mali fiş) reflecting only what you ordered—and do not add an extra tip on top if an unauthorized fee was already collected."
     },
     {
+      "type": "h2",
+      "text": "Check shared dishes and extras before paying"
+    },
+    {
+      "type": "p",
+      "text": "Ask how a shared dish is priced before you order. A table may order one plate to share while the kitchen counts several portions, so confirm the quantity out loud. If water, bread or a starter arrives unrequested, ask what it is and whether it is listed at a price before accepting it. Request an itemised bill, compare quantities and check the card terminal amount and currency when paying."
+    },
+    {
+      "type": "h2",
+      "text": "Separating a private tour balance from an optional tip"
+    },
+    {
+      "type": "p",
+      "text": "When a booking combines guiding, transport and meals, check the invoice for the agreed balance. If someone quotes an extra amount at the end, ask whether it is part of the booking or a suggested gratuity. Let the group decide separately whether to thank the guide, driver or both. A suggested gratuity is optional."
+    },
+    {
       "type": "p",
       "text": "Want transparent daily budgets—from [MuseumPass math](https://itineraryofturkiye.com/blog/museum-pass-turkey-2026-worth-it) to vetted local guides who never take shopping kickbacks? Reach out to [Itinerary of Türkiye](https://itineraryofturkiye.com/). We are an independent, client-paid, flat-fee advisory run by its two founders—\"Paid by our clients. Independent of provider commissions.\" In your first enquiry, please do not send passport or ID scans, medical records, or payment details."
     }
@@ -168,5 +184,6 @@
       "url": "https://www.lbfpartners.com/en/news/new-regulations-in-the-food-and-beverage-services-sector-under-the-regulation-on-price-tags"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

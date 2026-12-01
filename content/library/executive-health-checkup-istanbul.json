@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -122,6 +122,18 @@
       "text": "Yes. Scheduling your fasting check-up on Day 1 morning frees the rest of a four-day Istanbul stay for business meetings, Bosphorus dining, or museum visits while final lab and radiology reports are compiled. If your panel includes sedated colonoscopy or gastroscopy, keep that afternoon strictly for hotel rest and hold flights or dinners until Day 2."
     },
     {
+      "type": "h2",
+      "text": "Leave time for the report and any follow-up appointment"
+    },
+    {
+      "type": "p",
+      "text": "Before reserving a timed activity, ask the facility when it expects to send the report and whether its service includes a discussion of the results. Confirm whether that discussion takes place at the same site, requires a separate appointment or can be arranged remotely."
+    },
+    {
+      "type": "p",
+      "text": "Use the expected report date and any scheduled appointment when choosing which travel bookings need flexibility."
+    },
+    {
       "type": "p",
       "text": "Paid by our clients. Independent of provider commissions. Through our [medical travel advisory](https://itineraryofturkiye.com/services/medical-tourism), our two founders at [Itinerary of Türkiye](https://itineraryofturkiye.com/about) pair your hospital morning with a well-located hotel, punctual private transfers, and a paced four-day Istanbul itinerary—so diagnostic logistics never crowd out your trip."
     }
@@ -184,7 +196,12 @@
     {
       "title": "King's College Hospital London in Dubai",
       "url": "https://kingscollegehospitaldubai.com/service/health-checkups-dubai/"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

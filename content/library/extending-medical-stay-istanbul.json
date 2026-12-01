@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -115,6 +115,30 @@
       "text": "Learn more about our independent [medical travel coordination](https://itineraryofturkiye.com/services/medical-tourism) or read [about Itinerary of Türkiye](https://itineraryofturkiye.com/about) to see how we structure flexible recovery stays before you book."
     },
     {
+      "type": "h2",
+      "text": "Identify who can change the return ticket"
+    },
+    {
+      "type": "p",
+      "text": "Check whether the airline or your booking agent controls changes to your ticket. Keep the booking reference and fare terms together and ask which channel can issue a new confirmation."
+    },
+    {
+      "type": "p",
+      "text": "When comparing options, request a written breakdown of any change fee and fare difference. Note the deadline alongside your accommodation extension terms so you can make each change separately."
+    },
+    {
+      "type": "h2",
+      "text": "Ask if an extension keeps the same room"
+    },
+    {
+      "type": "p",
+      "text": "When asking a hotel to extend a stay, confirm whether it is extending the existing room booking or issuing a reservation for a different room. If a room change is involved, ask what time it happens and whether any access features you requested will change."
+    },
+    {
+      "type": "p",
+      "text": "Request the rates, charges and payment terms for the extra nights in writing. Keep the hotel reply and the airline's reply as separate parts of your revised itinerary."
+    },
+    {
       "type": "p",
       "text": "Planning a medical trip to Istanbul and want commission-free help organizing flexible logistics? Reach out to [Itinerary of Türkiye](https://itineraryofturkiye.com/). Please do not share passport or ID scans, medical records, financial documents, or payment details in your first enquiry. We coordinate your visit. Your licensed medical team makes clinical decisions."
     }
@@ -169,7 +193,12 @@
     {
       "title": "Göç İdaresi Residence Permit Types",
       "url": "https://en.goc.gov.tr/residence-permit-types"
+    },
+    {
+      "title": "NHS — Going Abroad for Treatment Checklist",
+      "url": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/treatment-abroad-checklist/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

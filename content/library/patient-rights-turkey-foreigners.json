@@ -105,6 +105,42 @@
       "text": "Under Article 11 of KVKK, you have the right to know how your health data is processed, request copies or corrections, ask who received your data, and object to unlawful sharing. Never sign a bundled admission form that combines surgical consent with marketing photo permissions—ask to strike out or decline media-release clauses separately."
     },
     {
+      "type": "h2",
+      "text": "Write a chronology before making a complaint"
+    },
+    {
+      "type": "p",
+      "text": "Use one dated line for each event. Record who was involved, which office handled the question and what the written reply said. Separate what you directly observed from what someone later told you."
+    },
+    {
+      "type": "p",
+      "text": "State the outcome you are asking the provider to consider. Keep booking and correspondence references private and use the provider's formal complaint route so you can ask for a case number."
+    },
+    {
+      "type": "h2",
+      "text": "Keep a payment receipt and a revised proposal separate"
+    },
+    {
+      "type": "p",
+      "text": "If you have already paid a deposit and receive a different proposal, keep the original receipt, the terms supplied at payment and the proposed revision as separate records. Ask which business issued each document and who can explain any change in the booked price or terms."
+    },
+    {
+      "type": "p",
+      "text": "If someone gives you a deadline, ask in writing whether it applies to a payment, accommodation or the appointment. Record that answer alongside the date and version on the relevant document."
+    },
+    {
+      "type": "h2",
+      "text": "Check that the language versions describe the same appointment"
+    },
+    {
+      "type": "p",
+      "text": "If the facility provides more than one language version of a form, ask which document the clinician is using during the discussion. Check that the name of the proposed procedure, the facility and the appointment on the versions you were given match."
+    },
+    {
+      "type": "p",
+      "text": "If there is a discrepancy, ask the facility to explain it and tell you which updated version applies. Ask how to obtain a copy for your own records."
+    },
+    {
       "type": "p",
       "text": "Want an independent local advisor on your side before you book a hospital or clinic in Türkiye? Contact [Itinerary of Türkiye](https://itineraryofturkiye.com/services/medical-tourism) to plan your visit transparently. Please do not share passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -163,7 +199,20 @@
     {
       "title": "Personal Data Protection Authority",
       "url": "https://www.kvkk.gov.tr/Icerik/6586/Personal-Data-Protection-Authority"
+    },
+    {
+      "title": "Türkiye Ministry of Health — Patient Rights",
+      "url": "https://tiredh.saglik.gov.tr/EN-558175/patient-rights.html"
+    },
+    {
+      "title": "NHS — Cosmetic Surgery Abroad",
+      "url": "https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/advice/cosmetic-surgery-abroad/"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

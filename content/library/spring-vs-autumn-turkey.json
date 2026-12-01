@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -115,6 +115,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Pack for the time spent waiting at sunrise"
+    },
+    {
+      "type": "p",
+      "text": "For an autumn morning in Cappadocia, bring a removable warm layer you can put on while you wait outdoors. Pick shoes for the path to the viewpoint, including the walk before daylight. Decide where the layer will go when the day warms. If flying, check what your operator allows you to bring and where larger belongings can stay."
+    },
+    {
       "type": "p",
       "text": "If you want a route timed around port schedules, flight reliability, and local hotel openings, [Itinerary of Türkiye](https://itineraryofturkiye.com/about) builds independent, flat-fee plans run directly by its two founders in Türkiye—paid by our clients and independent of provider commissions. Start a conversation at [itineraryofturkiye.com](https://itineraryofturkiye.com/) with your dates and pace; please do not include passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -179,5 +187,6 @@
       "url": "https://goturkiye.com/blog/cappadocia-hot-air-balloons-things-to-know-before-you-fly"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

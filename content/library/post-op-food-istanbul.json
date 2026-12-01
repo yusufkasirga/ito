@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": true,
   "body": [
     {
@@ -115,6 +115,18 @@
       "text": "The [Mayo Clinic post-surgical diet guide](https://www.mayoclinic.org/tests-procedures/gastric-bypass-surgery/in-depth/gastric-bypass-diet/art-20048472) advises avoiding alcohol and limiting caffeine to prevent dehydration. In Istanbul, watch everyday triggers: black çay and Turkish coffee contain caffeine, salted ayran adds sodium, and soups often arrive with pul biber (chili flakes) unless you specify tuzsuz ve baharatsız (no salt, no spice). Skip straws after dental surgery, and avoid simit, nuts, and raw salads until cleared. For broader recovery planning, consult the [CDC Yellow Book on medical tourism](https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html) and read [about our founders](https://itineraryofturkiye.com/about)."
     },
     {
+      "type": "h2",
+      "text": "Check meal access for a late hotel arrival"
+    },
+    {
+      "type": "p",
+      "text": "If you expect to arrive late, check the kitchen and room-service hours for that day. Ask whether the hotel can arrange a meal after the kitchen closes and whether a delivery can reach your room or must be collected at reception."
+    },
+    {
+      "type": "p",
+      "text": "Ask whether the hotel can provide the storage or reheating facilities you expect to use. If someone travelling with you plans to collect an order, confirm where and when they can do that."
+    },
+    {
       "type": "p",
       "text": "For independent, flat-fee help arranging a recovery-friendly Istanbul hotel and Turkish kitchen notes, contact [Itinerary of Türkiye](https://itineraryofturkiye.com/). Please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     },
@@ -163,5 +175,6 @@
       "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

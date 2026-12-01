@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -104,6 +104,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Compare two eastern bases before adding Kars to a short Van trip"
+    },
+    {
+      "type": "p",
+      "text": "Plan the whole journey from your Van hotel to the Kars hotel before reserving both. Check whether a carrier serves your date or confirm a driver, the road approach and the exact drop-off. Then count the hours left for the stops you came to see. If adding Kars takes away most of your only useful day in Van, choose the place you would most regret missing and keep the other for a longer visit. [Van provincial transport information](https://van.ktb.gov.tr/TR-437546/ulasim.html)"
+    },
+    {
       "type": "p",
       "text": "Fly into Van (VAN) from Istanbul or Ankara, returning from Ağrı or Kars if continuing north. [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—Paid by our clients. Independent of provider commissions.—matching your dates to vetted drivers. Send your travel window and interests via [our contact page](https://itineraryofturkiye.com/contact); do not include passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -162,7 +170,12 @@
     {
       "title": "Van Museum",
       "url": "https://muze.gov.tr/muze-detay?SectionId=VNM01&DistId=MRK"
+    },
+    {
+      "title": "Van provincial transport information",
+      "url": "https://van.ktb.gov.tr/TR-437546/ulasim.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

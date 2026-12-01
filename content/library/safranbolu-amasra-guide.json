@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -108,6 +108,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Check the final lane to your Safranbolu accommodation"
+    },
+    {
+      "type": "p",
+      "text": "Send your host the side of town you are approaching from and ask where the vehicle can actually stop. Check the remaining lane, surface and entry steps for the cases you are bringing. If you are visiting before check-in, ask where luggage can wait while you walk around. Keep the property’s directions to hand because a drop-off pin may differ from the front door."
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—Paid by our clients. Independent of provider commissions.—recommending mansions, restaurants, and saffron growers strictly on merit. Send dates via [our contact page](https://itineraryofturkiye.com/contact); please do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -172,5 +180,6 @@
       "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/safranbolu-safran%C4%B1-saffron-karab%C3%BCk-wins-eu-recognition_en"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "5 min read",
   "medical": false,
   "body": [
     {
@@ -127,6 +127,62 @@
       "text": "A quick ferry to Greece or flight to Georgia does not reset your clock. If you stayed 60 days in spring and return in summer, you have only 30 days left until earlier spring days roll off the 180-day window. Overstaying triggers fines at passport control and potential re-entry bans."
     },
     {
+      "type": "h2",
+      "text": "If you already used a third-party e-Visa site"
+    },
+    {
+      "type": "p",
+      "text": "Save the receipt and any application reference. Open Türkiye's official e-Visa portal directly and use its application enquiry or support channels to ask whether the reference can be verified before paying again. If you suspect an unauthorized payment, contact your card issuer through a verified channel. Avoid sending more passport details to the intermediary while you check."
+    },
+    {
+      "type": "h2",
+      "text": "A passport issued by a different country from your residence"
+    },
+    {
+      "type": "p",
+      "text": "Start with the passport you will present at the border. Check the requirements for its issuing country and document type. If the official application asks for a supporting visa or residence permit, compare the exact issuing country, document type and validity with the displayed conditions. Ask the Turkish mission about an unusual passport or permit before buying travel."
+    },
+    {
+      "type": "h2",
+      "text": "Applying for an e-Visa after booking a flight"
+    },
+    {
+      "type": "p",
+      "text": "Open the official application and check the conditions for your passport before buying a ticket you cannot change. Follow any carrier or supporting-document requirement shown for that passport. If you have flights already, use the application guidance for the nationality and planned entry date rather than treating the booking as proof of eligibility."
+    },
+    {
+      "type": "h2",
+      "text": "A spelling or passport number error on an issued e-Visa"
+    },
+    {
+      "type": "p",
+      "text": "Compare the issued e-Visa with the passport you will carry. If a name or passport number differs, ask the official e-Visa support channel which application steps it requires before travelling. If a payment is still pending, confirm the application status before paying again."
+    },
+    {
+      "type": "h2",
+      "text": "Checking entry and airport transit rules for a connection"
+    },
+    {
+      "type": "p",
+      "text": "Ask the operating airline whether the whole itinerary stays in the airport transit area. Baggage collection, separate check-in or an airport change can affect the process. Ask the Turkish mission which entry or airport transit requirements apply to your passport and onward destination before booking."
+    },
+    {
+      "type": "h2",
+      "text": "Checking a child’s documents individually"
+    },
+    {
+      "type": "p",
+      "text": "Check the entry rules for the passport your child will use. If those rules require a visa, confirm which individual application to make for the child and how the family application option works. Check any additional permission to travel with the departure and transit authorities and the carrier."
+    },
+    {
+      "type": "h2",
+      "text": "Whether a national identity card can replace a passport"
+    },
+    {
+      "type": "p",
+      "text": "Check whether your citizenship and the national identity document you intend to use are covered by Türkiye’s official list. The card used to live in another country is a separate question. Verify that the same document is accepted for boarding and by any transit country before leaving your passport at home."
+    },
+    {
       "type": "p",
       "text": "Planning a 2026 trip to Türkiye? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel advisory run by its two founders—paid by our clients, independent of provider commissions. Alongside custom itineraries, we share practical entry and [currency guidance](https://itineraryofturkiye.com/blog/currency-money-in-turkey-2026). We do not process visas—and when sending your first enquiry via [itineraryofturkiye.com](https://itineraryofturkiye.com/), share only your travel dates, group size, and goals; never send passport or ID scans, medical records, or payment details in an initial message."
     }
@@ -185,7 +241,32 @@
     {
       "title": "evisa.gov.tr/faq",
       "url": "https://evisa.gov.tr/faq/"
+    },
+    {
+      "title": "Republic of Türkiye official e-Visa portal",
+      "url": "https://www.evisa.gov.tr/en/"
+    },
+    {
+      "title": "Republic of Türkiye e-Visa — application guidance",
+      "url": "https://www.evize.gov.tr/en/tour/"
+    },
+    {
+      "title": "Republic of Türkiye e-Visa — when to apply",
+      "url": "https://www.evize.gov.tr/en/info/how-long-before-my-travel-date-should-i-apply-for-e-visa/"
+    },
+    {
+      "title": "Ministry of Foreign Affairs — visa FAQs",
+      "url": "https://www.mfa.gov.tr/frequently-asked-questions.en.mfa"
+    },
+    {
+      "title": "Türkiye Ministry of Foreign Affairs: consular missions",
+      "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+    },
+    {
+      "title": "Türkiye Ministry of Foreign Affairs — national identity cards accepted for entry",
+      "url": "https://www.mfa.gov.tr/countries-whose-citizens-are-allowed-to-enter-T%C3%BCrkiye-with-their-national-id_s.en.mfa"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

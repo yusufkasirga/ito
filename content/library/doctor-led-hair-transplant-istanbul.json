@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -114,6 +114,18 @@
     {
       "type": "p",
       "text": "Looking for independent, commission-free help vetting licensed clinics and organizing your Istanbul trip? Contact our founders via our [medical tourism coordination page](https://itineraryofturkiye.com/services/medical-tourism) with your target dates. For your privacy, please do not include passport or ID scans, medical records, or payment details in your initial message. We coordinate your visit. Your licensed medical team makes clinical decisions."
+    },
+    {
+      "type": "h2",
+      "text": "Confirm the named team for your appointment"
+    },
+    {
+      "type": "p",
+      "text": "Ask for the treatment address and the names and roles of the people assigned to your appointment. Keep the written roster with your booking so you can check it against the names you are given on the day."
+    },
+    {
+      "type": "p",
+      "text": "If the names or roles change, ask the treating facility for the updated roster and what it means for the booking. Confirm whether the previously quoted price and appointment still apply."
     }
   ],
   "faq": [
@@ -166,7 +178,16 @@
     {
       "title": "BAHRS and Turkish guidelines",
       "url": "https://www.bahrs.co.uk/news/uk-and-turkish-medical-associations-unite-to-issue-minimum-guidelines-for-hair-transplant-surgery/"
+    },
+    {
+      "title": "ISHRS — Position Statement on Scalp Surgery",
+      "url": "https://fightthefight.ishrs.org/ishrs-position-statement/"
+    },
+    {
+      "title": "Türkiye Ministry of Health — Authorised Healthcare Providers",
+      "url": "https://shgmturizmdb.saglik.gov.tr/EN%2C69061/authorized-healthcare-providers-and-facilitators.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

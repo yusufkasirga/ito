@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -119,6 +119,30 @@
         "Verify written itemized pricing covering stimulation medications, ICSI, anesthesia, embryo freezing, and annual storage fees",
         "Clarify local rules on single-embryo transfer limits and frozen-embryo storage renewals"
       ]
+    },
+    {
+      "type": "h2",
+      "text": "Ask what an advertised rate actually counts"
+    },
+    {
+      "type": "p",
+      "text": "Before putting two advertised IVF rates side by side, ask whether each figure counts pregnancy or live birth and what it is divided by. A figure per treatment cycle started and a figure per embryo transferred use different denominators."
+    },
+    {
+      "type": "p",
+      "text": "Write down the reporting period and the age or patient group included. If a clinic does not provide a definition, leave that cell blank rather than using the headline percentage to estimate your own chances."
+    },
+    {
+      "type": "h2",
+      "text": "Ask for a separate medicines estimate"
+    },
+    {
+      "type": "p",
+      "text": "If the written IVF package excludes medicines, ask the clinic for a separate estimate and the name of the supplier or pharmacy that would invoice them. Ask whether the estimate is current, which currency it uses and whether any dispensing charges are outside it."
+    },
+    {
+      "type": "p",
+      "text": "Keep the estimate separate from the treatment package. If the clinic changes the plan, request a revised written estimate before comparing it with another quote."
     }
   ],
   "faq": [
@@ -171,7 +195,16 @@
     {
       "title": "Republic of Türkiye Ministry of Health Authorized Health Tourism Facilities and Agencies page",
       "url": "https://shgmturizmdb.saglik.gov.tr/TR-118173/uluslararasi-saglik-turizmi-yetki-belgesi-sahibi-araci-kuruluslar.html"
+    },
+    {
+      "title": "HFEA — Quality and Methodology Report",
+      "url": "https://www.hfea.gov.uk/about-us/publications/research-and-data/fertility-treatment-2024-trends-and-figures/quality-and-methodology-report/"
+    },
+    {
+      "title": "HFEA — Fertility Treatment Abroad",
+      "url": "https://www.hfea.gov.uk/treatments/explore-all-treatments/fertility-treatment-abroad/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

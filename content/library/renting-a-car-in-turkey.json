@@ -108,6 +108,46 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Checking toll charges after rental return"
+    },
+    {
+      "type": "p",
+      "text": "Ask at collection how the rental company lists actual crossings and any handling fee. Keep the car's registration and the rental dates, including the corresponding details for any replacement vehicle. When the statement arrives, match each line to the rental and request an itemized breakdown if a passage or fee is unclear."
+    },
+    {
+      "type": "h2",
+      "text": "Photographs to take at the rental-car handover"
+    },
+    {
+      "type": "p",
+      "text": "Walk around the vehicle with the condition report open. Photograph the whole panel and then any existing mark in close-up. Ask staff to record a discrepancy before you leave, and keep the signed record with the images. If the agreement checks fuel or charge, mileage or supplied equipment on return, record those items at collection and again when you hand the car back."
+    },
+    {
+      "type": "h2",
+      "text": "Booking a one-way rental with a different return branch"
+    },
+    {
+      "type": "p",
+      "text": "Compare quotes for your exact collection and return branches at the hours you need. Check whether the one-way fee is included and whether you can reach your next ride or hotel from the actual return lot. If you may drop the car outside staffed hours, get the key handover and inspection process in writing and keep the return confirmation."
+    },
+    {
+      "type": "h2",
+      "text": "Responding to a damage claim after returning a rental car"
+    },
+    {
+      "type": "p",
+      "text": "Ask the verified rental office for the damage location, when staff recorded it, the amount and the agreement clause it relies on. Compare the claim with both inspection records and your dated photographs, including any after-hours key-return confirmation. Ask for the written process and response deadline if you dispute the charge."
+    },
+    {
+      "type": "h2",
+      "text": "Checking mountain road conditions before a spring drive"
+    },
+    {
+      "type": "p",
+      "text": "Check the exact road or pass on the highways authority’s closure list and read the meteorological warning for the area you will cross. Ask your provider about the vehicle and equipment for the planned route. If road status is unclear, confirm with local authorities or choose a lower route or another day."
+    },
+    {
       "type": "p",
       "text": "Debating where to rent a car versus where to use a private driver or [high-speed YHT train](https://itineraryofturkiye.com/blog/trains-in-turkey-guide)? Ask [Itinerary of Türkiye](https://itineraryofturkiye.com/). We are an independent, client-paid, flat-fee advisory run by its two founders—\"Paid by our clients. Independent of provider commissions.\" When sending your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -162,7 +202,16 @@
     {
       "title": "KGM's violation rules",
       "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteEng/Root/OGSeng.aspx"
+    },
+    {
+      "title": "General Directorate of Highways — road closures",
+      "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/YolDanisma/TrafigeKapaliYollar.aspx"
+    },
+    {
+      "title": "Turkish State Meteorological Service — current warnings",
+      "url": "https://www.mgm.gov.tr/meteouyari/turkiye.aspx"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

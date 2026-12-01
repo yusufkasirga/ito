@@ -10,6 +10,7 @@ export type ArticleBlock =
   | { type: 'h3'; text: string }
   | { type: 'p'; text: string }
   | { type: 'ul'; items: string[] }
+  | { type: 'ol'; items: string[] }
   | { type: 'table'; head: string[]; rows: string[][] }
   | { type: 'figure'; src: string; alt: string; credit?: ArticlePhotoCredit };
 
@@ -114,7 +115,7 @@ export function articleSources(declared: ArticleSource[], blocks: ArticleBlock[]
     } catch { /* Incomplete editorial links are not presented as references. */ }
   };
   declared.forEach(add);
-  const text = blocks.flatMap((block) => block.type === 'ul' ? block.items : block.type === 'table' ? [...block.head, ...block.rows.flat()] : 'text' in block ? [block.text] : []);
+  const text = blocks.flatMap((block) => 'items' in block ? block.items : block.type === 'table' ? [...block.head, ...block.rows.flat()] : 'text' in block ? [block.text] : []);
   for (const value of [...text, ...faq.map((item) => item.a)]) {
     for (const match of value.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g)) add({ title: match[1], url: match[2] });
   }

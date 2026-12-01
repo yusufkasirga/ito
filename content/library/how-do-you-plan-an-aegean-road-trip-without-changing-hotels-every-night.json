@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-400-245",
+  "no": 245,
+  "slug": "how-do-you-plan-an-aegean-road-trip-without-changing-hotels-every-night",
+  "plannedPath": "/blog/how-do-you-plan-an-aegean-road-trip-without-changing-hotels-every-night",
+  "status": "published",
+  "title": "How do you plan an Aegean road trip without changing hotels every night?",
+  "seoTitle": "A Four-Night Aegean Road Trip With Two Bases",
+  "metaDescription": "Use Eski Foça and Selçuk as two overnight bases for a four-night Aegean trip, with one hotel change and time for Ephesus.",
+  "quickAnswer": "For four nights around İzmir, spend two in Eski Foça and two in Selçuk. Use Foça for the northern coast and Selçuk for Ephesus and nearby stops. Make just one hotel change. If your arrival or departure leaves little time, start at the base nearest the part of the trip you most want to keep.",
+  "category": "Aegean",
+  "focusKeyword": "Aegean coast road trip with fewer hotel changes",
+  "cover": "",
+  "textOnly": true,
+  "images": [],
+  "dateISO": "2026-12-01",
+  "readTime": "2 min read",
+  "medical": false,
+  "body": [
+    {
+      "type": "h2",
+      "text": "Nights one and two in Eski Foça"
+    },
+    {
+      "type": "p",
+      "text": "Drive to Eski Foça after arrival. Confirm where you can unload and leave the car before booking a harbour hotel. Spend the next day in town. Leave any boat outing or additional coastal stop flexible, especially if you arrive late. [GoTürkiye’s Foça guide](https://goturkiye.com/sustainable-destinations/foca) introduces the harbour and bays. Our [Eski Foça guide](/destinations/foca-izmir-guide) covers town and public transport options."
+    },
+    {
+      "type": "h2",
+      "text": "Nights three and four in Selçuk"
+    },
+    {
+      "type": "p",
+      "text": "Move to Selçuk after breakfast. Pick one stop for the transfer day, such as the Ephesus Museum in town, and leave the main archaeological site for the next morning. Check the [official Ephesus listing](https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS01&lang=en) for the opening and ticket window. Decide which entrance you will use before driving to the site, particularly if a companion has a shorter walking range."
+    },
+    {
+      "type": "h2",
+      "text": "A road day that leaves room for delays"
+    },
+    {
+      "type": "p",
+      "text": "Pin both hotel entrances and check parking, check-in and the rental return location. Check the [highways road bulletin](https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/YolDanisma/gunlukyoldurumubulteni.aspx) for work on the roads your navigation uses around İzmir. If the transfer day becomes crowded, go straight to Selçuk and keep the museum or a village for the following afternoon. Drive back toward the rental return point with extra time on departure day."
+    },
+    {
+      "type": "h2",
+      "text": "When one hotel is enough"
+    },
+    {
+      "type": "p",
+      "text": "Choose Selçuk for the whole stay if Ephesus is the main reason for the trip and Foça is optional. Choose Foça if a coast stay matters more and you are happy to leave Ephesus for another trip. Use two bases if you want a full day in each area without spending both evenings driving back across the region."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many times do I need to change hotels?",
+      "a": "Once. The sample route uses two nights in Eski Foça and two in Selçuk."
+    },
+    {
+      "q": "Are Eski Foça and Yeni Foça the same place?",
+      "a": "They are distinct towns. For the harbour described in this plan, select Eski Foça when booking the hotel and pin its entrance."
+    },
+    {
+      "q": "Should I visit Ephesus on the transfer day?",
+      "a": "If it is your priority, give it the next morning. A transfer-day visit depends on the final admission window and how long the drive and luggage stop take."
+    },
+    {
+      "q": "What should I confirm before picking a harbour hotel?",
+      "a": "Ask where you can stop to unload and where overnight parking is. Check how far you will walk from the car with luggage."
+    },
+    {
+      "q": "Can I do the trip in reverse?",
+      "a": "Yes. Compare your arrival and departure windows, then place the base that matters most where it gives you a full day."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GoTürkiye: Eski Foça",
+      "url": "https://goturkiye.com/sustainable-destinations/foca"
+    },
+    {
+      "title": "Ministry of Culture and Tourism: Ephesus",
+      "url": "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS01&lang=en"
+    },
+    {
+      "title": "General Directorate of Highways: road bulletin",
+      "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/YolDanisma/gunlukyoldurumubulteni.aspx"
+    }
+  ],
+  "provenance": "ITO 400 English editorial package, article 245"
+}

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -127,6 +127,22 @@
       "text": "Under Turkey's [SHGM Unmanned Aircraft System (UAS) Registry](https://iha.shgm.gov.tr/public/index?language=2) rules (SHT-İHA), operators of drones 500 g and above must register and hold flight permission outside designated green zones, and foreign visitors importing a drone face formal [SHGM importation procedures](https://web.shgm.gov.tr/en/s/2227-importation-of-unmanned-aerial-vehicle). Even sub-250 g drones cannot legally fly in active balloon airspace across Göreme, Uçhisar, and Ürgüp during dawn launches ([Above Cappadocia](https://abovecappadocia.com/blog/cappadocia-balloon-drone-rules-aerial-photography)), and national-park filming generally requires local governorship clearance ([Visit Cappadocia](https://visitcappadocia.net/en/blog/drone-photography-rules-in-turkey)). Leave the drone packed at sunrise and rely on a 24–70 mm or 70–200 mm lens from high ground."
     },
     {
+      "type": "h2",
+      "text": "Plan a sunrise viewing spot without booking a flight"
+    },
+    {
+      "type": "p",
+      "text": "If you want to watch from your accommodation, ask the evening before whether your room or a terrace you may use faces the launch area and when you can enter it. If you plan to go out, choose the spot in daylight first and use an open, permitted approach you can follow in the dark. Keep breakfast or a village walk as a fallback if flights do not go ahead."
+    },
+    {
+      "type": "h2",
+      "text": "Ask how the stable assesses first-time riders"
+    },
+    {
+      "type": "p",
+      "text": "Describe the least experienced rider when you contact the stable. Ask who assesses participants, how horses are matched to riders, and what the guide does if the group contains very different experience levels. Confirm the provider supplies a properly fitted riding helmet and gives a briefing before the group leaves. Ask if you can choose a shorter ride after the assessment and how that affects the booking. [British Horse Society trekking centre criteria](https://www.bhs.org.uk/media/odsbvku2/trekking-centre-criteria-v3.pdf)"
+    },
+    {
       "type": "p",
       "text": "Planning a multi-region route that pairs Cappadocia with [Ephesus](https://itineraryofturkiye.com/blog/ephesus-turkey-guide-2026) or the Aegean coast? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders—paid by our clients, independent of provider commissions—so every stable, driver, and viewpoint we recommend is vetted solely for your trip. When you send your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -185,7 +201,12 @@
     {
       "title": "OurBigJourney",
       "url": "https://www.ourbigjourney.com/where-to-find-the-best-sunset-in-cappadocia/"
+    },
+    {
+      "title": "British Horse Society trekking centre criteria",
+      "url": "https://www.bhs.org.uk/media/odsbvku2/trekking-centre-criteria-v3.pdf"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

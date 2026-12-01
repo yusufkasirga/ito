@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -110,6 +110,14 @@
       "text": "Comparing a 4-person group on shared tours (€65 × 4 = €260/day) against a private vehicle and guide (€260–€300/day total) shows why private routing wins on both time and comfort. You control departure times, skip crowded buffets, and spend those reclaimed 90 minutes inside rock-cut fresco chapels or hiking quiet trails. Travelers combining Cappadocia with western Ottoman history can also see our [Bursa destination guide](https://itineraryofturkiye.com/destinations/bursa) for multi-region pacing."
     },
     {
+      "type": "h2",
+      "text": "Ask for the walking breakdown on a Cappadocia tour"
+    },
+    {
+      "type": "p",
+      "text": "For each stop on the quote, ask where the vehicle drops you, what the visit involves on foot, and where you can rejoin if you skip a section. This is especially useful for a Green Tour that combines a confined underground stop with a valley walk. Confirm whether the advertised return means the first hotel drop-off or your own, especially before booking an evening activity."
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. Learn more [about our flat-fee model](https://itineraryofturkiye.com/about) or send us your dates and group size to design a commission-free Cappadocia itinerary. Please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     }
@@ -158,5 +166,6 @@
       "url": "https://www.kismetgoremetravel.com/en/blog/cappadocia-museum-entrance-fees"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

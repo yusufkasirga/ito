@@ -107,6 +107,18 @@
       "text": "An official Turkish invoice—typically issued electronically as an e-Arşiv Fatura under [Turkish Revenue Administration (GİB)](https://dijital.gib.gov.tr/) rules, explained in [Workon's 2026 e-Arşiv guide](https://workon.com.tr/en/e-archive-invoice-turkey/)—is your legal proof of payment and services received. Informal cash receipts or chat quotes carry no legal weight for insurance reimbursement, tax deductions, or formal complaints."
     },
     {
+      "type": "h2",
+      "text": "Track the refund question against each payment"
+    },
+    {
+      "type": "p",
+      "text": "If a procedure is cancelled, list each payment beside its receipt, recipient and written change or cancellation terms. Keep the clinic deposit separate from accommodation or transfers booked with a different supplier."
+    },
+    {
+      "type": "p",
+      "text": "Ask each recipient for its own written calculation of any refund, credit or retained amount. Use those replies to see what remains unresolved rather than assuming the same rule applies to the entire package."
+    },
+    {
       "type": "p",
       "text": "Ensure the invoice lists your full passport name, the clinic's tax number, the date, the exact clinical procedures, and the total paid in the billing currency. We coordinate your visit. Your licensed medical team makes clinical decisions. At [Itinerary of Türkiye](https://itineraryofturkiye.com/about)—an independent, client-paid, flat-fee advisory run by its two founders in Türkiye (\"Paid by our clients. Independent of provider commissions.\")—you pay your licensed medical provider directly, while our [medical travel advisory](https://itineraryofturkiye.com/services/medical-tourism) stays completely separate from clinic billing. For dispute and record protections, see our guide to [patient rights in Türkiye](https://itineraryofturkiye.com/blog/patient-rights-turkey-foreigners) and [aftercare documentation](https://itineraryofturkiye.com/blog/medical-aftercare-abroad-turkey)."
     },
@@ -173,7 +185,16 @@
     {
       "title": "Workon's 2026 e-Arşiv guide",
       "url": "https://workon.com.tr/en/e-archive-invoice-turkey/"
+    },
+    {
+      "title": "Türkiye Ministry of Health — International Health Tourism",
+      "url": "https://saglikturizmi.saglik.gov.tr/EN-108974/regulation-on-international-health-tourism-and-tourist-health.html"
+    },
+    {
+      "title": "Türkiye Ministry of Health — Patient Rights",
+      "url": "https://tiredh.saglik.gov.tr/EN-558175/patient-rights.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

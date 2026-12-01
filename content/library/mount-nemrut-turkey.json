@@ -7,7 +7,7 @@
   "status": "published",
   "title": "Mount Nemrut Sunrise & Sunset Guide: Adıyaman vs Kahta Base",
   "seoTitle": "Mount Nemrut Sunrise & Sunset Guide: Adıyaman vs Kahta Base",
-  "metaDescription": "Plan Mount Nemrut in Türkiye: sunrise vs sunset, summit climb difficulty, snow-free road months, and Adıyaman vs Kahta base routes.",
+  "metaDescription": "Plan a visit to Mount Nemrut with official access checks, East and West terraces, and options for a sunrise or sunset itinerary.",
   "imageIdeas": [],
   "quickAnswer": "Sunset on Mount Nemrut is warmer, less punishing on sleep, and lights the better-preserved stone heads on the West Terrace directly, whereas sunrise hits the monumental seated thrones of the East Terrace. Base yourself in Kahta or Karadut rather than Adıyaman to cut your mountain transfer time in half.",
   "category": "Eastern, Southeastern Anatolia & Black Sea",
@@ -79,15 +79,15 @@
     },
     {
       "type": "h2",
-      "text": "Which months is the road open without snow?"
+      "text": "How do you check the terrace and road before visiting?"
     },
     {
       "type": "p",
-      "text": "The Mount Nemrut summit road is reliably open and snow-free from late April through late October, with May, June, September, and October offering the cleanest balance of clear skies and manageable afternoon heat. Heavy snowdrifts typically close vehicle access to the upper slopes from mid-November until mid-April."
+      "text": "The [Ministry of Culture and Tourism closure list](https://kvmgm.ktb.gov.tr/TR-46782/gecici-sureyle-kapali-olan-muzeler-ve-bagli-birimler.html) gives separate information for the archaeological site. Check that listing and the [highways road bulletin](https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/YolDanisma/gunlukyoldurumubulteni.aspx) for your date. Ask the visitor office or transport provider about the final approach and current drop-off point before leaving Kahta."
     },
     {
       "type": "p",
-      "text": "Even in late April or early November, sudden mountain squalls can dust the cobblestones in ice and force park rangers to halt the final shuttle. Always check local road clearance from Kahta the afternoon before ascending, and never attempt the upper switchbacks in a low-clearance rental car during winter months."
+      "text": "A change at the final approach can affect both a sunrise outing and the route back to your accommodation. Confirm the date, entrance and return before committing to a pre-dawn pickup."
     },
     {
       "type": "h2",
@@ -104,6 +104,22 @@
         "Nemrut to Şanlıurfa (165 km, ~2.5 hr): Pair a sunset climb with a relaxed morning drive across Nissibi Bridge straight to [Göbekli Tepe](https://whc.unesco.org/en/list/1572/) and Şanlıurfa's bazaar.",
         "Nemrut to Mardin (270 km, ~4 hr): Best driven in daylight via Siverek and Diyarbakır, arriving in Old Mardin before dusk."
       ]
+    },
+    {
+      "type": "h2",
+      "text": "Check the Nemrut approach in pre-dawn conditions"
+    },
+    {
+      "type": "p",
+      "text": "Ask the operator where the vehicle will stop for the terrace you plan to visit. Confirm the walking surface and whether you can go back to the vehicle before the rest of the group. If low light makes the approach a poor fit, ask about a daytime visit and assess that route separately. A summit excursion can be left out if neither approach works for your group."
+    },
+    {
+      "type": "h2",
+      "text": "Check the summit site and its road separately in winter"
+    },
+    {
+      "type": "p",
+      "text": "Use the Adıyaman archaeological site listing for Nemrut Örenyeri near Kahta. Look for a closure note as well as the general hours. Ask the site or driver about the exact road approach after recent weather and check official road notices. If either the road or the visitor site is unconfirmed, keep another plan for the day. [Nemrut archaeological site](https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=ADN01) · [General Directorate of Highways road bulletin](https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/YolDanisma/GunlukYolDurumuBulteni.aspx)"
     },
     {
       "type": "p",
@@ -152,7 +168,24 @@
     {
       "title": "Göbekli Tepe",
       "url": "https://whc.unesco.org/en/list/1572/"
+    },
+    {
+      "title": "Nemrut archaeological site",
+      "url": "https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=ADN01"
+    },
+    {
+      "title": "General Directorate of Highways road bulletin",
+      "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/YolDanisma/GunlukYolDurumuBulteni.aspx"
+    },
+    {
+      "title": "Ministry of Culture and Tourism: temporary visitor closures",
+      "url": "https://kvmgm.ktb.gov.tr/TR-46782/gecici-sureyle-kapali-olan-muzeler-ve-bagli-birimler.html"
+    },
+    {
+      "title": "General Directorate of Highways: road bulletin",
+      "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/YolDanisma/gunlukyoldurumubulteni.aspx"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

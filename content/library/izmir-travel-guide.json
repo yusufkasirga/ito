@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -110,6 +110,14 @@
       "text": "If you plan to visit [Pergamon](https://itineraryofturkiye.com/blog/pergamon-bergama-guide) and continue north toward Ayvalık or Assos, treat İzmir as your starting point rather than doubling back south at night."
     },
     {
+      "type": "h2",
+      "text": "Keep the Agora visit short on a hot İzmir day"
+    },
+    {
+      "type": "p",
+      "text": "Check the Agora’s opening window and plan the approach using the visitor address rather than a pin deep in the site. Choose one part of the ruins you want time to see, and identify a nearby indoor break before setting off. If the walk or queue has already tired the group, pause first and shorten the site visit or move it to another morning. [İzmir Agora visitor information](https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=AGR01)"
+    },
+    {
       "type": "p",
       "text": "Deciding whether to sleep in Alsancak, Urla, or Selçuk on your Aegean route? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—paid by our clients and independent of provider commissions. When you message us for route sequencing and neighborhood matching, share only your dates, pace, and interests; do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -164,7 +172,12 @@
     {
       "title": "Pergamon (Bergama)",
       "url": "https://whc.unesco.org/en/list/1457/"
+    },
+    {
+      "title": "İzmir Agora visitor information",
+      "url": "https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=AGR01"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

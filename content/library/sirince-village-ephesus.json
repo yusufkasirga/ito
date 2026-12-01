@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -115,6 +115,14 @@
       "text": "Check live departures on the [official İZBAN timetable page](https://www.izban.com.tr/sayfalar/SeferSaatleri.aspx?MenuId=22) before landing; the airport-to-Selçuk rail leg takes roughly 65 to 75 minutes including the platform change at Tepeköy. Carry a small amount of Turkish lira cash for the Selçuk–Şirince dolmuş, as minibuses rarely accept foreign cards. If you are combining an Aegean heritage stay with Istanbul or [medical travel planning in Türkiye](https://itineraryofturkiye.com/services/medical-tourism), learn how our two founders structure smooth multi-stop routes on the [Itinerary of Türkiye About page](https://itineraryofturkiye.com/about)."
     },
     {
+      "type": "h2",
+      "text": "Time a Şirince lunch around your return"
+    },
+    {
+      "type": "p",
+      "text": "Pin your arrival and departure stops before sitting down. If you are walking uphill to a tasting or lunch spot, check the route back and leave time to find the stop after the meal. Choose a return with another usable ride in reserve, especially if you have a train or flight after Selçuk. Save the return pin and any confirmed pickup instructions offline."
+    },
+    {
       "type": "p",
       "text": "Planning an Aegean heritage trip around Şirince and Ephesus? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. When sending a first enquiry, please protect your privacy and do not share passport or ID scans, medical or financial records, or payment details."
     }
@@ -163,5 +171,6 @@
       "url": "https://www.izban.com.tr/sayfalar/SeferSaatleri.aspx?MenuId=22"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -110,6 +110,30 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Identify who issues and settles each bill"
+    },
+    {
+      "type": "p",
+      "text": "Ask the facility and insurer how a bill would be handled if you needed an unplanned appointment. Find out who would issue the bill, whether direct billing is available in your case, and whether you would have to pay first and make a claim."
+    },
+    {
+      "type": "p",
+      "text": "Ask your insurer for the contact, any prior-authorisation steps and the documents it would ask for. Compare the answer with your own policy and keep the details with your booking."
+    },
+    {
+      "type": "h2",
+      "text": "Ask the insurer about each event separately"
+    },
+    {
+      "type": "p",
+      "text": "Tell the insurer how the trip is planned and ask it to consider different events separately. Ask which policy clauses apply to an extra clinic appointment, an unplanned hotel night, a changed return ticket and a follow-up appointment after you get home."
+    },
+    {
+      "type": "p",
+      "text": "Keep the answers in separate rows with the clause or exclusion the insurer cites. A reply about an emergency appointment may leave the travel and follow-up questions open."
+    },
+    {
       "type": "p",
       "text": "Through our [medical tourism coordination service](https://itineraryofturkiye.com/services/medical-tourism), our two-founder team helps clients build sensible pre- and post-procedure recovery buffers in Türkiye so travel logistics match clinical realities. Learn more about our independent, flat-fee approach at [About Itinerary of Türkiye](https://itineraryofturkiye.com/about). If you would like non-clinical planning support for an upcoming visit, reach out through our website enquiry form—and please do not share passport or ID scans, medical records, insurance policy documents, financial records, or payment details in your first enquiry."
     }
@@ -168,7 +192,16 @@
     {
       "title": "Medical Travel Shield's dental and surgical plans",
       "url": "https://www.medicaltravelshield.com/dental-treatment"
+    },
+    {
+      "title": "NHS — Cosmetic Surgery Abroad",
+      "url": "https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/advice/cosmetic-surgery-abroad/"
+    },
+    {
+      "title": "NHS — Going Abroad for Medical Treatment",
+      "url": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/going-abroad-for-medical-treatment/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

@@ -82,6 +82,14 @@
     {
       "type": "p",
       "text": "Akdamar is one of those places where the effort of getting there is part of the memory: a short crossing, a small island and a church whose carvings repay slow looking. Plan around the boat and the season, and the rest falls into place."
+    },
+    {
+      "type": "h2",
+      "text": "Confirm the return before boarding for Akdamar"
+    },
+    {
+      "type": "p",
+      "text": "If there is a disruption, ask whether the operator has stopped departures, changed the pier or revised the return. Confirm both legs from the pier you will actually use and leave time for the ride back to Van. If only an outward sailing is confirmed, keep the day onshore and reconsider the island when both legs can be checked. [GoTürkiye’s Akdamar overview](https://goturkiye.com/blog/lake-van-akdamar-island)"
     }
   ],
   "sources": [
@@ -165,5 +173,6 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Prepared 2026-11-10 from a research fact sheet. Independent EN fact check opened all cited sources (HDN 6 Nov 2026, HDN 2025 x2, GoTürkiye blog and Van page, turkishmuseums.com Akdamar and Van Kalesi pages, muze.gov.tr, UNESCO tentative list 6035, DHMİ AIP) and required fixes were applied: Edremit pier and 20–30 minute crossing sourced to HDN June 2025; church identified as the Armenian Church of the Holy Cross (Gagik I of Vaspurakan); liturgy reworded to 'in most years' with the 2025 service as the 13th; 'most visitors fly in' and almond-blossom wording softened; ticket-office cut-off added. No official boat timetable or fare was found and the article says so; official hour pages disagree and both are shown. Independent DE/zh-CN/KO/ES translation review with two wording fixes (zh-CN MP title, KO 'offshore'). Not a human or native-speaker certification."
-  }
+  },
+  "updatedISO": "2026-12-01"
 }

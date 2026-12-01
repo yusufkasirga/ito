@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -122,6 +122,18 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Plan the trip back before booking a late dinner"
+    },
+    {
+      "type": "p",
+      "text": "For 31 December, start with the place where you expect to finish the evening and the room you have booked. Check the event or restaurant’s actual exit and the official [Metro İstanbul information](https://www.metro.istanbul/en/Home/SikcaSorulanSorular) for the stations and dates you will use. Check the last transfer between lines as well as the first line you board. Leave room for a walk or a queue before the station entrance."
+    },
+    {
+      "type": "p",
+      "text": "If your return depends on one uncertain late connection, select a restaurant closer to the hotel or confirm a ride and a reachable pickup point in advance. Keep the hotel address available offline and confirm any check-in or payment deadlines separately."
+    },
+    {
       "type": "p",
       "text": "Planning a late-December Istanbul and Cappadocia trip? See how our two founders structure independent, flat-fee itineraries on our [About page](https://itineraryofturkiye.com/about) or contact [Itinerary of Türkiye](https://itineraryofturkiye.com/). Privacy reminder: Please do not share passport or ID scans, medical records, or payment details in your first enquiry."
     }
@@ -180,7 +192,12 @@
     {
       "title": "Turkish Airlines Istanbul–Kayseri flights",
       "url": "https://www.turkishairlines.com/en-tr/flights-from-istanbul-to-kayseri"
+    },
+    {
+      "title": "Metro İstanbul: timetables and service information",
+      "url": "https://www.metro.istanbul/en/Home/SikcaSorulanSorular"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

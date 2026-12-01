@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -114,6 +114,18 @@
     {
       "type": "p",
       "text": "The [NHS post-surgery recovery framework](https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/) highlights small portions, slow chewing, and ongoing blood-test monitoring for iron, vitamin B12, folate, vitamin D, and calcium. ITO ensures you leave Türkiye with printed and digital copies of your operative summary, discharge medication list, and dietitian contact schedule so your home-country GP or local registered dietitian can continue lab monitoring without gaps."
+    },
+    {
+      "type": "h2",
+      "text": "Budget for appointments after you return home"
+    },
+    {
+      "type": "p",
+      "text": "For the follow-up appointments already listed in your plan, ask the practice you intend to use for a current estimate. Note whether each visit has one fee or whether the location, interpreter or other supplier bills separately."
+    },
+    {
+      "type": "p",
+      "text": "Record the appointments and quoted fees you can confirm. Keep a separate row for anything still unknown, and update it when the office gives you a written price."
     }
   ],
   "faq": [
@@ -166,7 +178,12 @@
     {
       "title": "NHS post-surgery recovery framework",
       "url": "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

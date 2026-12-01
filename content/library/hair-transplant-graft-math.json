@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -120,6 +120,18 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Reconcile the quote and the final record"
+    },
+    {
+      "type": "p",
+      "text": "When comparing the estimate with the final record, write the unit and the stage beside each figure. Ask which number was estimated, which was collected and which was recorded as placed. If the document lists unused grafts separately, ask where that number fits before treating the difference as an error."
+    },
+    {
+      "type": "p",
+      "text": "If the price includes a per-graft charge, ask which recorded figure the invoice uses. Keep the original quote and any written revised price together."
+    },
+    {
       "type": "p",
       "text": "Before booking flights or paying deposits, review how our two-founder team operates at [About Itinerary of Türkiye](https://itineraryofturkiye.com/about). If you would like independent, flat-fee logistics coordination for a consultation trip to Istanbul or another Turkish city, reach out through our enquiry page. Please do not include passport or ID scans, medical records, diagnostic images, financial documents, or payment details in your first enquiry."
     }
@@ -166,7 +178,16 @@
     {
       "title": "ISHRS donor harvesting standards",
       "url": "https://ishrs.org/harvesting-of-donor-hair-for-hair-transplants/"
+    },
+    {
+      "title": "ISHRS — Glossary of Hair Restoration Terms",
+      "url": "https://ishrs.org/patients/glossary/"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

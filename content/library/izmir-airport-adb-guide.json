@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -132,6 +132,14 @@
       "text": "Planning Your Arrival With Itinerary of Türkiye"
     },
     {
+      "type": "h2",
+      "text": "Compare the İZBAN and regional rail options after landing"
+    },
+    {
+      "type": "p",
+      "text": "Check the Adnan Menderes Airport to Selçuk journey from the time you expect to leave baggage claim. For İZBAN, look at the southern line and check whether the itinerary requires a change at Tepeköy. Check TCDD separately for any regional service that calls at both the airport and Selçuk on your day. If a late arrival leaves a long wait, compare a confirmed transfer with the next rail departure. [İZBAN journey times](https://www.izban.com.tr/sayfalar/SeferSaatleri.aspx?MenuId=22) · [TCDD regional train search](https://ebilet.tcddtasimacilik.gov.tr/)"
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye. Paid by our clients. Independent of provider commissions. Visit our [About page](https://itineraryofturkiye.com/about) to see how we structure Aegean itineraries, private Ephesus touring, and Alaçatı stays with transparent local logistics. Please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     }
@@ -190,7 +198,12 @@
     {
       "title": "İzmir Adnan Menderes Airport portal",
       "url": "https://izmirairport.com/en"
+    },
+    {
+      "title": "TCDD regional train search",
+      "url": "https://ebilet.tcddtasimacilik.gov.tr/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

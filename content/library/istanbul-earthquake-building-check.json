@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -123,6 +123,14 @@
       "text": "Because Istanbul rebuilding and replacement costs frequently exceed the statutory DASK maximum cap, homeowners typically pair DASK with a voluntary private home policy (konut sigortası). Private policies can bridge the gap above DASK's statutory ceiling, insure interior fixtures and contents, and add cover for water damage, fire, or liability. Buyers can verify whether an existing policy is active using [DASK's policy inquiry tool](https://dask.gov.tr/tr/police-sorgulama). Learn how [our two-founder advisory team](https://itineraryofturkiye.com/about) coordinates neutral Istanbul neighborhood visits and specialist scheduling without developer ties."
     },
     {
+      "type": "h2",
+      "text": "Read the hotel’s earthquake instructions when you check in"
+    },
+    {
+      "type": "p",
+      "text": "Ask reception where to find the room’s emergency instructions and where guests assemble if directed to leave. If you need help moving, ask what arrangements the hotel has for your room. AFAD advises people indoors to drop, cover and hold on during shaking and to stay away from stairs and exits until it stops. Check local instructions for your situation once the shaking has ended."
+    },
+    {
       "type": "p",
       "text": "Planning an Istanbul Property Visit?If you need neutral neighborhood comparisons, logistics coordination, or introductions to independent engineers and attorneys in Istanbul, contact [Itinerary of Türkiye](https://itineraryofturkiye.com/). For your privacy and security, please do not share passport or ID scans, financial records, or payment details in your first enquiry."
     }
@@ -181,7 +189,12 @@
     {
       "title": "DASK's policy inquiry tool",
       "url": "https://dask.gov.tr/tr/police-sorgulama"
+    },
+    {
+      "title": "AFAD — earthquake preparation and actions during shaking",
+      "url": "https://en.afad.gov.tr/be-prepared-during-earthquake-preparedness-week-between-march-1-7-press-release"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -113,6 +113,22 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Choose the right Düden pin for an independent visit"
+    },
+    {
+      "type": "p",
+      "text": "For the cliff-to-sea waterfall, search for Aşağı Düden on the coast toward Lara and use the land-side viewpoint as your destination. For the inland park, search for Yukarı Düden. Check the walk from your chosen bus stop or vehicle drop-off to that exact pin and decide where you will be collected again. Choose one waterfall first if the return options for the two parks do not line up. [Antalya municipality waterfall visitor guide](https://ge.antalya.bel.tr/bilgi_edin.html)"
+    },
+    {
+      "type": "h2",
+      "text": "Plan a short Manavgat Waterfall visit with children"
+    },
+    {
+      "type": "p",
+      "text": "Ask the venue or driver where your vehicle can stop and whether the route to the designated viewing area suits your pushchair. Agree on a clear meeting point near the entrance and check where you can take a seated break. Keep an earlier pickup option if the viewing area is busy or the children have had enough after the first stop."
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) plans accessible, multi-generational Antalya days with vetted drivers and zero commission markups—paid strictly by our clients on a flat fee. Meet our two founders on our [About page](https://itineraryofturkiye.com/about)."
     },
@@ -163,7 +179,12 @@
     {
       "title": "KÜRE",
       "url": "https://kureansiklopedi.com/en/detay/kursunlu-waterfall-00745"
+    },
+    {
+      "title": "Antalya municipality waterfall visitor guide",
+      "url": "https://ge.antalya.bel.tr/bilgi_edin.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

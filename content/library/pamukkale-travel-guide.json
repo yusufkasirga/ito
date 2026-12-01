@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -113,6 +113,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Plan a Pamukkale exit that works with young children"
+    },
+    {
+      "type": "p",
+      "text": "Choose the terraces or one part of Hierapolis as the family’s first visit. Ask what facilities and resting places you can reach from your chosen gate. Agree where one adult can go with a tired child while others finish, and share a pickup point the driver can actually reach. Keep the time of that ride fixed and treat the second part as optional. [Pamukkale and Hierapolis visitor information](https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en)"
+    },
+    {
       "type": "p",
       "text": "Working out whether Pamukkale deserves an overnight stop between Ephesus and the coast? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders—paid by our clients, independent of provider commissions—so we design your route around light, driving stamina, and zero shopping detours. When you send your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -183,7 +191,12 @@
     {
       "title": "TurkeyTravel",
       "url": "https://www.turkeytravel.com/en/blog/pamukkale/how-to-get-from-antalya-to-pamukkale"
+    },
+    {
+      "title": "Pamukkale and Hierapolis visitor information",
+      "url": "https://muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01&lang=en"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

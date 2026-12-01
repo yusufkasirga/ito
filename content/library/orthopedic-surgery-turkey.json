@@ -116,6 +116,18 @@
       "text": "As outlined in [AAOS Total Knee Replacement guidance](https://www.orthoinfo.org/bodypart/kneelower-leg/total-knee-replacement/), joint prostheses contain metal components that may trigger airport security detectors, making an implant card useful alongside standard screening. Store digital copies on an encrypted USB drive and carry printed originals in your cabin bag."
     },
     {
+      "type": "h2",
+      "text": "Compare rehabilitation lines as separately billed services"
+    },
+    {
+      "type": "p",
+      "text": "For each rehabilitation item in a joint replacement quote, ask who provides it, where it takes place and whether the quote lists a set number of visits or a separate charge for each visit. Record transport and equipment rental separately if either is billed by another supplier."
+    },
+    {
+      "type": "p",
+      "text": "Ask for separate prices for any appointments outside the quoted package. This lets you compare the written scope without treating two different rehabilitation plans as interchangeable."
+    },
+    {
       "type": "p",
       "text": "Planning an orthopedic stay in Istanbul, Ankara, or Izmir? Meet the two founders behind our client-paid advisory on our [About page](https://itineraryofturkiye.com/about) or review how we organize medical travel on our [Medical Tourism Services page](https://itineraryofturkiye.com/services/medical-tourism). Privacy reminder: Please do not include passport or ID scans, medical records, X-rays, or payment details in your first enquiry."
     }
@@ -178,7 +190,16 @@
     {
       "title": "AAOS Total Knee Replacement guidance",
       "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/total-knee-replacement/"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+    },
+    {
+      "title": "NHS — Going Abroad for Treatment Checklist",
+      "url": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/treatment-abroad-checklist/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

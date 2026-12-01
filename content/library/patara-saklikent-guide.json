@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -110,6 +110,14 @@
       "text": "Even better: turn this day route into a smart transfer day when moving between Fethiye/Göcek and Kaş/Kalkan—detailed in our [Kaş & Kalkan guide](https://itineraryofturkiye.com/blog/kas-kalkan-turkey-guide) and [Göcek sailing guide](https://itineraryofturkiye.com/blog/gocek-turkey-sailing)—so you never backtrack twice along the D400."
     },
     {
+      "type": "h2",
+      "text": "Agree where the beach bags go at Patara"
+    },
+    {
+      "type": "p",
+      "text": "Choose whether the ancient city or the beach is your priority and ask how to move between them on your visit date. If you are travelling with a driver, agree where to meet and where to leave swimming gear before entering the ruins. Keep the return pickup fixed and shorten the second visit if the first takes longer. [Patara archaeological site visitor information](https://muze.gov.tr/muze-detay?distId=PTR&sectionId=PTR01)"
+    },
+    {
       "type": "p",
       "text": "Want to stitch Xanthos, Saklıkent Gorge, and Patara into a coastal road trip or transfer day between Göcek and Kaş? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—paid by our clients and independent of provider commissions. Share your travel dates, starting town, and driving preference; for your privacy, please do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -184,7 +192,12 @@
     {
       "title": "Rome2Rio",
       "url": "https://www.rome2rio.com/s/Fethiye/Sakl%C4%B1kent-National-Park"
+    },
+    {
+      "title": "Patara archaeological site visitor information",
+      "url": "https://muze.gov.tr/muze-detay?distId=PTR&sectionId=PTR01"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

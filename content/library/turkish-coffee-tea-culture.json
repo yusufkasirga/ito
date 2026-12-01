@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -114,6 +114,14 @@
       "text": "Watch out for \"apple tea\" (elma çayı) sold in tourist bazaars. Locals almost never drink sugary instant apple granules at home; it is largely a hospitality shortcut for foreign shoppers. If you want an herbal gift that Turks actually brew, pick dried ıhlamur (linden blossom) or adaçayı (Anatolian sage) from a neighborhood aktar (spice herbalist). Pair your coffee with a quick read of our [Turkish carpet and craft buying guide](https://itineraryofturkiye.com/blog/buying-carpet-in-turkey-tips) before shopping in Eminönü or the Grand Bazaar."
     },
     {
+      "type": "h2",
+      "text": "Confirming what comes with a tea or coffee order"
+    },
+    {
+      "type": "p",
+      "text": "Before ordering, ask whether the listed price is for a glass, a cup or a pot. If water, sweets or a refill are offered, ask whether they are included. At a shared table, compare an unfamiliar line on the bill with what you ordered and ask the server to clarify it before paying."
+    },
+    {
       "type": "p",
       "text": "Want neighborhood café stops, roasteries, and unhurried Bosphorus tea gardens woven into your Istanbul days? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders—Paid by our clients. Independent of provider commissions. Get in touch via [itineraryofturkiye.com](https://itineraryofturkiye.com/) to plan a realistic route. Privacy note: please do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -170,5 +178,6 @@
       "url": "https://www.caykur.gov.tr/Pages/lang/Design/WebForm2.aspx?Lan=1"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

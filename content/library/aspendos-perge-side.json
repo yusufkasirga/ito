@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "6 min read",
+  "readTime": "5 min read",
   "medical": false,
   "body": [
     {
@@ -136,6 +136,22 @@
       "text": "Plan Your Pamphylian Route Independently"
     },
     {
+      "type": "h2",
+      "text": "Choose a cutoff for the second archaeological stop"
+    },
+    {
+      "type": "p",
+      "text": "Decide which part of Perge you want enough time to see and put Aspendos’s last admission and your expected journey beside it. Agree when you would leave Perge if you want to do both. If a late pickup or a longer visit makes the remaining Aspendos time too short, keep Perge as the day’s main visit. [Perge visitor information](https://muze.gov.tr/muze-detay?distId=PRG&sectionId=PRG01) · [Aspendos visitor information](https://muze.gov.tr/muze-detay?DistId=ASP&SectionId=ASP01)"
+    },
+    {
+      "type": "h2",
+      "text": "Anchor a Side day trip around one entrance"
+    },
+    {
+      "type": "p",
+      "text": "If the Side Museum is the main reason for your day trip, use its Liman Caddesi address when comparing rides from Antalya. Ask the provider exactly where you get off and where you board for the return. If the ride goes only to Manavgat, price and time the onward leg to Side in both directions. Keep a waterfront walk optional if there is little time between the museum visit and the last usable ride. [Side Museum visitor information](https://muze.gov.tr/muze-detay?distId=SDO&sectionId=SDM01)"
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel advisory run by its two founders. Paid by our clients. Independent of provider commissions. We design private Antalya and Turquoise Coast itineraries with realistic pacing, vetted licensed guides, and zero shopping-stop detours. If you would like us to structure your Pamphylian archaeology route, reach out via our website—please do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -194,7 +210,20 @@
     {
       "title": "Side Archaeological Site",
       "url": "https://muze.gov.tr/muze-detay?SectionId=SDO01&DistId=SDO"
+    },
+    {
+      "title": "Perge visitor information",
+      "url": "https://muze.gov.tr/muze-detay?distId=PRG&sectionId=PRG01"
+    },
+    {
+      "title": "Aspendos visitor information",
+      "url": "https://muze.gov.tr/muze-detay?DistId=ASP&SectionId=ASP01"
+    },
+    {
+      "title": "Side Museum visitor information",
+      "url": "https://muze.gov.tr/muze-detay?distId=SDO&sectionId=SDM01"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

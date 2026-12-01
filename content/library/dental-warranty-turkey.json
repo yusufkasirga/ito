@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -124,6 +124,30 @@
       "text": "Itinerary of Türkiye reviews the written warranty document alongside your quote and travel calendar before you pay a deposit, flagging hidden travel exclusions, mandatory annual return-check clauses, nightguard requirements, and missing material documentation so you understand your real financial exposure upfront."
     },
     {
+      "type": "h2",
+      "text": "Ask how an outside appointment affects the warranty"
+    },
+    {
+      "type": "p",
+      "text": "Before relying on a warranty for work done elsewhere, ask separately about an examination, a temporary repair and a full replacement. Check which actions need written approval, who decides the claim and whether any reimbursement is described in the warranty."
+    },
+    {
+      "type": "p",
+      "text": "Ask for the relevant clause and the contact for the claim. A warranty document alone gives no answer about what another practice will offer or charge."
+    },
+    {
+      "type": "h2",
+      "text": "Confirm which restoration the appointment concerns"
+    },
+    {
+      "type": "p",
+      "text": "For an appointment about a crown fitted abroad, ask the original practice which tooth and restoration are listed in its records. If the practices use different numbering conventions, ask them to confirm that they are referring to the same tooth before comparing their written replies."
+    },
+    {
+      "type": "p",
+      "text": "Keep the date and name of each practice's reply with the booking details. A shared reference helps when offices use different names for the work described in an estimate."
+    },
+    {
       "type": "p",
       "text": "We do not evaluate clinical diagnoses or override your dentist—your licensed medical team makes clinical decisions. Instead, because we are paid solely by our clients on a flat fee and accept zero clinic commissions, we can read warranty clauses objectively without sales pressure. Pair warranty checks with our [dentist verification guide](https://itineraryofturkiye.com/blog/verify-dentist-turkey) and [Istanbul vs Antalya vs İzmir comparison](https://itineraryofturkiye.com/blog/istanbul-vs-antalya-dental) to keep your two-visit or single-visit plan grounded in facts."
     },
@@ -174,7 +198,24 @@
     {
       "title": "British Dental Association (BDA) survey of 1,000 UK dentists",
       "url": "https://www.bda.org/news-and-opinion/news/dental-tourism-patients-need-to-know-the-risks/"
+    },
+    {
+      "title": "FDA — Dental Implants",
+      "url": "https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know"
+    },
+    {
+      "title": "NHS — Going Abroad for Medical Treatment",
+      "url": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/going-abroad-for-medical-treatment/"
+    },
+    {
+      "title": "NHS — Dental Treatments",
+      "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

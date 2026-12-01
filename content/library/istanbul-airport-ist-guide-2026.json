@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -118,6 +118,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Paying for your first ride from IST"
+    },
+    {
+      "type": "p",
+      "text": "Decide whether you are taking rail or an airport coach before buying a fare product. For the metro, follow the station signs and read the machine’s instructions for the fare and the number of travellers it covers. Check the coach company’s instructions separately if you switch to Havaist. Carry a second payment method and allow time to ask station staff if a machine rejects your card. [Turkish Airlines airport transport guide](https://www.turkishairlines.com/en-ae/reaching-istanbul-airport/)"
+    },
+    {
       "type": "p",
       "text": "If you want your arrival meet-and-greet, lounge access, and onward Türkiye routing coordinated cleanly, our two founders at [Itinerary of Türkiye](https://itineraryofturkiye.com/) build practical, door-to-door plans. Learn more about our model on our [About page](https://itineraryofturkiye.com/about): Paid by our clients. Independent of provider commissions. When sending your first enquiry, please do not share passport or ID scans, medical or financial records, or payment details."
     }
@@ -188,7 +196,12 @@
     {
       "title": "THY Domestic Lounge",
       "url": "https://www.turkishairlines.com/en-tr/flights/fly-different/domestic-lounge/"
+    },
+    {
+      "title": "Turkish Airlines airport transport guide",
+      "url": "https://www.turkishairlines.com/en-ae/reaching-istanbul-airport/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

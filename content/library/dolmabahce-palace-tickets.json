@@ -118,6 +118,18 @@
       "text": "Duck into the pedestrianized Beşiktaş Çarşı around the fish market for grilled seasonal fish or esnaf lokantası home cooking. From Beşiktaş pier, public ferries cross to Üsküdar and Kadıköy every 15 minutes if you want an Asian-side afternoon. Otherwise, head 2.5 kilometers north to Ortaköy to photograph the Neo-Baroque Ortaköy Mosque beneath the 15 July Martyrs Bridge, then depart before 17:30 when Çırağan Caddesi gridlocks."
     },
     {
+      "type": "h2",
+      "text": "Check which building a restoration notice covers"
+    },
+    {
+      "type": "p",
+      "text": "Check the [Clock Museum listing](https://www.millisaraylar.gov.tr/Lokasyon/16/Dolmabahce-Saat-Muzesi) and the [main palace listing](https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi?culture=en) separately. The Clock Museum page can carry a restoration closure while the palace has its own admissions. If the collection is the reason you are going, confirm its status before committing to the journey or buying a combined ticket."
+    },
+    {
+      "type": "p",
+      "text": "If you already have a ticket, ask the seller what your purchase covers and whether it can be changed. If other buildings are open, decide whether they still make the visit worthwhile. When there is no confirmed reopening date, plan the rest of your day without relying on that collection."
+    },
+    {
       "type": "p",
       "text": "Planning a wider Istanbul route? See our [Galata, Karaköy & Beyoğlu walking itinerary](https://itineraryofturkiye.com/blog/galata-karakoy-istanbul) or explore custom planning with [Itinerary of Türkiye](https://itineraryofturkiye.com/). Paid by our clients. Independent of provider commissions. When writing to our two founders for a flat-fee itinerary, share only your dates, party size, and interests—do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -164,7 +176,12 @@
     {
       "title": "Topkapı Palace combined entry",
       "url": "https://topkapipalacemuseum.com/topkapi-palace-tickets-hours-location-info"
+    },
+    {
+      "title": "National Palaces: Clock Museum",
+      "url": "https://www.millisaraylar.gov.tr/Lokasyon/16/Dolmabahce-Saat-Muzesi"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

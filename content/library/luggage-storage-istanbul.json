@@ -18,7 +18,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -124,6 +124,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Set a bag collection deadline on a stopover"
+    },
+    {
+      "type": "p",
+      "text": "Choose a locker or counter you can reach with your actual transit status. If you plan to stay in the international transit area, ask where the facility is before assuming you can use an arrivals-hall counter. Work backwards from when you need to be at the departure terminal. Include the walk to storage, any collection queue and the route from the counter to check-in or security. Save the receipt and collection location before leaving for the city."
+    },
+    {
       "type": "p",
       "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders plan domestic flights, vehicle sizing, and hotel luggage holds as a single joined-up system. We work solely on a transparent flat fee—Paid by our clients. Independent of provider commissions. Please do not send passport or ID scans, medical records, or payment details in a first enquiry; tell us your route, group size, and travel dates to begin."
     }
@@ -192,5 +200,6 @@
       "url": "https://radicalstorage.com/luggage-storage/istanbul/sabiha-gokcen-international-airport"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

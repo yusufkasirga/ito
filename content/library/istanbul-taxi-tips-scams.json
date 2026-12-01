@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -114,6 +114,22 @@
       "text": "Under the July 2026 yellow tariff, a metered 45–50 km run from IST to Sultanahmet already costs roughly 2,230–2,470 TL (€40–€44) before tolls and heavy traffic delays, per [2026 Istanbul airport taxi estimates](https://istanbultour24.com/istanbul-airport-taxi-booking/). A licensed pre-booked Mercedes Vito van with flight tracking and curbside meet-and-greet sits in nearly the same price bracket while holding four to six passengers plus full-size suitcases. For short daytime hops across central neighborhoods, however, trams, ferries, and the metro beat both taxis and private cars on speed. If you plan to [tip drivers or hospitality staff](https://itineraryofturkiye.com/blog/tipping-in-turkey-guide), rounding up a fair metered cab fare to the nearest 50 TL is plenty."
     },
     {
+      "type": "h2",
+      "text": "Checking a driver who approaches you in airport arrivals"
+    },
+    {
+      "type": "p",
+      "text": "Use the booking channel you already trust to match the registration or pickup instructions. If someone says your reserved ride has been cancelled, confirm with the company directly. While you check, wait at a staffed point with your bags. Ask airport staff for the designated taxi queue or another official transport option if you cannot verify the driver."
+    },
+    {
+      "type": "h2",
+      "text": "What to record if a driver refuses the meter"
+    },
+    {
+      "type": "p",
+      "text": "If you are still at the pickup and the driver refuses the meter, you can leave the ride and ask your hotel or a staffed taxi rank to arrange another vehicle. For a completed ride, keep the receipt or booking reference and note the plate, pickup point and time when you can do so safely. Use the app’s support for an app booking or ask the municipal solution centre how to report a street pickup. [Istanbul Metropolitan Municipality solution centre](https://cozummerkezi.ibb.istanbul/)"
+    },
+    {
       "type": "p",
       "text": "Planning transfers across Istanbul, Cappadocia, and the coast without overpaying or losing hours to traffic? Talk to [Itinerary of Türkiye](https://itineraryofturkiye.com/). We are an independent, client-paid, flat-fee advisory run by its two founders—\"Paid by our clients. Independent of provider commissions.\" When you send your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -172,7 +188,16 @@
     {
       "title": "2026 Istanbul airport taxi estimates",
       "url": "https://istanbultour24.com/istanbul-airport-taxi-booking/"
+    },
+    {
+      "title": "Istanbul Airport — ground transport information",
+      "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en"
+    },
+    {
+      "title": "Istanbul Metropolitan Municipality solution centre",
+      "url": "https://cozummerkezi.ibb.istanbul/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

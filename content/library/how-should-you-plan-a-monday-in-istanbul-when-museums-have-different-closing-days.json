@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-400-177",
+  "no": 177,
+  "slug": "how-should-you-plan-a-monday-in-istanbul-when-museums-have-different-closing-days",
+  "plannedPath": "/blog/how-should-you-plan-a-monday-in-istanbul-when-museums-have-different-closing-days",
+  "status": "published",
+  "title": "How Should You Plan a Monday in Istanbul When Museums Have Different Closing Days?",
+  "seoTitle": "Istanbul on a Monday: Topkapı and the Basilica Cistern",
+  "metaDescription": "Build a Monday in Sultanahmet around Topkapı Palace and the Basilica Cistern. Check weekly closures, ticket hours and holiday exceptions.",
+  "quickAnswer": "Start in Sultanahmet with Topkapı Palace and keep the Basilica Cistern as your second stop. Topkapı lists Tuesday as its regular closing day. The cistern lists daily opening. Move Dolmabahçe, which normally closes on Mondays, to another day. Check the exact date with each venue before buying tickets.",
+  "category": "Istanbul",
+  "focusKeyword": "Monday museum itinerary in Istanbul",
+  "cover": "",
+  "textOnly": true,
+  "images": [],
+  "dateISO": "2026-12-01",
+  "readTime": "1 min read",
+  "medical": false,
+  "body": [
+    {
+      "type": "h2",
+      "text": "A Monday route through Sultanahmet"
+    },
+    {
+      "type": "p",
+      "text": "Start at [Topkapı Palace](https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi?culture=en) and choose the part of the complex you most want to see. Check the ticket office hours and whether your ticket covers the Harem or Hagia Irene before deciding how long to stay. After lunch in Sultanahmet, walk to the [Basilica Cistern](https://yerebatansarnici.gov.tr/en/). Check the cistern’s entry window before committing to a long morning at the palace."
+    },
+    {
+      "type": "h2",
+      "text": "If you have a late start"
+    },
+    {
+      "type": "p",
+      "text": "Pick one timed visit and keep your other stop flexible. If Topkapı’s ticket office or the section you came to see closes too early, start with the cistern if admission is still available. With an hour left, walk around the Hippodrome area or stop for a meal nearby. Check the specific building before paying for a last-minute ticket."
+    },
+    {
+      "type": "h2",
+      "text": "Where to put Dolmabahçe"
+    },
+    {
+      "type": "p",
+      "text": "[Dolmabahçe Palace](https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi?culture=en) normally closes on Mondays. If your trip includes Tuesday, consider swapping the order of the two palaces, since Topkapı normally closes on Tuesday. Check each palace’s calendar for your dates, particularly around a public or religious holiday."
+    },
+    {
+      "type": "h2",
+      "text": "Before leaving your hotel"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Open the official venue notice and confirm the date and section you want to enter.",
+        "Write down ticket office hours and last admission separately from closing time.",
+        "Save the seller and booking reference if you have already paid. Ask the original seller about changes if the venue limits access."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For more days in the city, use the [three-day Istanbul itinerary](/blog/3-days-in-istanbul-itinerary) to group stops by neighbourhood."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Topkapı Palace normally open on Monday?",
+      "a": "The National Palaces listing gives Tuesday as the regular closing day. Check the specific Monday and any holiday notice."
+    },
+    {
+      "q": "Is the Basilica Cistern open on Monday?",
+      "a": "The venue lists daily opening. Use its own visitor information to check the hours and last entry for your date."
+    },
+    {
+      "q": "Can I visit Dolmabahçe on a normal Monday?",
+      "a": "Monday is its regular closing day. Check the National Palaces calendar for any exception before going to Beşiktaş."
+    },
+    {
+      "q": "Do I need tickets for both Monday stops in advance?",
+      "a": "That depends on the tickets you want and how much schedule flexibility you have. If a booking is tied to an entry window, give yourself time to get there before paying for another timed visit."
+    },
+    {
+      "q": "What if Monday is a public holiday?",
+      "a": "Check the separate holiday notice for each venue. If it conflicts with a routine timetable, ask the venue which hours apply to your date."
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Palaces: Topkapı Palace",
+      "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi?culture=en"
+    },
+    {
+      "title": "National Palaces: Dolmabahçe Palace",
+      "url": "https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi?culture=en"
+    },
+    {
+      "title": "Basilica Cistern visitor information",
+      "url": "https://yerebatansarnici.gov.tr/en/"
+    }
+  ],
+  "provenance": "ITO 400 English editorial package, article 177"
+}

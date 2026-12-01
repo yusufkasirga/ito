@@ -153,6 +153,22 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Checking mosque dress and visiting hours before you leave"
+    },
+    {
+      "type": "p",
+      "text": "Check the visitor instructions for the mosque you plan to see, especially if you are wearing shorts. The Blue Mosque in Istanbul asks visitors to cover shoulders and knees and pauses tourist visits during prayers. Bring a lightweight layer that meets the venue's guidance so your timing does not depend on borrowing one. If the visitor entrance is closed when you arrive, use a nearby stop and return during the posted visitor hours."
+    },
+    {
+      "type": "h2",
+      "text": "Taking respectful photographs in a market"
+    },
+    {
+      "type": "p",
+      "text": "Ask before photographing someone you can identify, and consider who else would be in the frame. A vendor's consent covers their own portrait. If customers are in the background or the aisle is busy, change your angle, wait or photograph a detail of the stall. Leave space for people working or shopping."
+    },
+    {
       "type": "p",
       "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders pair cultural context with practical local planning so you feel at ease from your first neighbourhood bakery to private dinners. Paid by our clients. Independent of provider commissions. Read more on our [about page](https://itineraryofturkiye.com/about), and when reaching out with your trip dates, please do not send passport or ID scans, medical records or payment details in your first enquiry."
     }
@@ -199,7 +215,12 @@
     {
       "title": "UNESCO-recognised Turkish coffee culture",
       "url": "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645"
+    },
+    {
+      "title": "Blue Mosque — visiting hours, dress and etiquette",
+      "url": "https://bluemosque.tr/visit/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

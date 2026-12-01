@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -118,6 +118,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Confirm the package before choosing a hammam"
+    },
+    {
+      "type": "p",
+      "text": "Ask for the name and total price of the exact package. Confirm whether the scrub, wash, towel and changing locker are included, and whether you can request a gentler scrub or leave it out. For a shared visit, ask who can join the same session and what privacy is available. Allow time to arrive, change and get ready afterwards when booking your next appointment."
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. Learn more [about our independent advisory](https://itineraryofturkiye.com/about) or contact us to fold the right Istanbul hamam into your itinerary without commission-driven upsells. Please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     }
@@ -178,5 +186,6 @@
       "url": "https://mostlyamelie.com/getting-naked-in-istanbul-my-hammam-experience/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

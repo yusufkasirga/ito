@@ -2,6 +2,7 @@ export type LibrarySection = 'blog' | 'services' | 'destinations';
 export type LibraryBlock =
   | { type: 'h2' | 'h3' | 'p'; text: string }
   | { type: 'ul'; items: string[] }
+  | { type: 'ol'; items: string[] }
   | { type: 'table'; head: string[]; rows: string[][] }
   | { type: 'figure'; src: string; alt: string };
 export type LibraryImage = { src: string; alt: string; credit?: string; creditUrl?: string; sourceUrl?: string };
@@ -19,6 +20,7 @@ export type LibraryArticle = {
   category: string;
   focusKeyword: string;
   cover: string;
+  textOnly?: boolean;
   coverAlt?: string;
   coverCredit?: { name: string; url: string; sourceUrl: string };
   images: LibraryImage[];

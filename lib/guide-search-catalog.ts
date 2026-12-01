@@ -49,7 +49,7 @@ export function getGuideSearchCatalog(entries: readonly BlogEntry[]): GuideSearc
   const blog = guideIndexEntries(entries).map((entry) => ({ ...entry, searchText: bodyBySlug.get(entry.slug) ?? '' }));
   const references: GuideSearchEntry[] = library.filter((article) => !article.plannedPath.startsWith('/blog/')).map((article) => ({
     source: 'library', slug: article.slug, title: article.title, category: article.category,
-    excerpt: article.metaDescription, cover: article.cover, primaryImage: article.cover, accent: '#10243a',
+    excerpt: article.metaDescription, cover: article.cover, primaryImage: article.cover, textOnly: article.textOnly, accent: '#10243a',
     dateISO: article.dateISO, updatedISO: article.updatedISO, readTime: article.readTime,
     href: article.plannedPath, resourceType: 'Travel reference',
     searchText: `${article.quickAnswer} ${blockText(article.body)} ${article.faq.map((faq) => `${faq.q} ${faq.a}`).join(' ')}`,

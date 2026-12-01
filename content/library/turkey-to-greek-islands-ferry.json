@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -134,6 +134,14 @@
       "text": "Smart two-country pairings follow the coastline cleanly: finish an Ephesus and [Priene, Miletus, and Didyma](https://itineraryofturkiye.com/blog/priene-miletus-didyma) segment at Kuşadası before crossing to Samos, or link a slow stay on the [Datça Peninsula](https://itineraryofturkiye.com/blog/datca-knidos-guide) and Bodrum with Kos and onward Greek domestic ferries to Kalymnos or Rhodes. From Kos, Chios, Samos, and Rhodes, you can also fly directly to Athens rather than looping back to Türkiye."
     },
     {
+      "type": "h2",
+      "text": "Check a replacement crossing before changing your hotel"
+    },
+    {
+      "type": "p",
+      "text": "If your Bodrum crossing is cancelled, save the operator’s cancellation notice and ask the seller who issued the booking about replacement sailings and ticket options. Before accepting a later boat, check the departure port, arrival time and accommodation change terms. The rules that apply depend on the journey and the carrier. Check the official scope before relying on passenger rights for a Türkiye-to-Greece crossing. [European Commission ship passenger rights](https://europa.eu/youreurope/citizens/travel/passenger-rights/ship/index_en.htm)"
+    },
+    {
       "type": "p",
       "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders design multi-stop Aegean and Greek-island connection routes on a straightforward flat fee—Paid by our clients. Independent of provider commissions. When you message us via our [contact page](https://itineraryofturkiye.com/contact), tell us your travel window, passport-free logistics needs, and preferred pace—please never send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -196,7 +204,12 @@
     {
       "title": "Tilos Travel",
       "url": "https://www.tilostravel.com/en"
+    },
+    {
+      "title": "European Commission ship passenger rights",
+      "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/ship/index_en.htm"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

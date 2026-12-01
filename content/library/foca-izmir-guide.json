@@ -7,9 +7,9 @@
   "status": "published",
   "title": "Foça (Old Foça) Guide: Harbour Calm & Phocaean Ruins Near İzmir",
   "seoTitle": "Foça (Old Foça) Guide",
-  "metaDescription": "Eski Foça (Old Foça) is a slow-paced Aegean fishing town 75 km north of İzmir Adnan Menderes Airport, known for Phocaean ruins, stone houses, and…",
+  "metaDescription": "Plan a visit to Eski Foça near İzmir with train and bus directions, Phocaean ruins, harbour walks, fresh fish, and boat trips past the Siren Rocks.",
   "imageIdeas": [],
-  "quickAnswer": "Eski Foça (Old Foça) is a slow-paced Aegean fishing town 75 km north of İzmir Adnan Menderes Airport, known for Phocaean ruins, stone houses, and protected monk-seal waters around the Siren Rocks. Travellers choose this Cittaslow harbour over busier Çeşme for quiet coves, wooden boat excursions, and waterfront meze dinners.",
+  "quickAnswer": "Eski Foça is an Aegean fishing town north of İzmir, known for Phocaean ruins, stone houses, and boat trips past the Siren Rocks. For a car-free visit, take İZBAN to Hatundere and connect to ESHOT bus 744. Check the return before planning lunch by the harbour.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "foca izmir guide",
   "cover": "",
@@ -20,44 +20,47 @@
   "body": [
     {
       "type": "h2",
-      "text": "How far is Eski Foça from İzmir Airport?"
+      "text": "How do you get to Eski Foça from İzmir Airport?"
     },
     {
       "type": "p",
-      "text": "Eski Foça sits 75 km north of İzmir Adnan Menderes Airport (ADB), taking roughly 1 hour 10 minutes by rental car or private transfer via the İzmir ring road and Menemen. Without a car, combining the İZBAN suburban train with ESHOT bus line 744 takes about 2 hours 35 minutes door to door."
+      "text": "Eski Foça is about 75 km by road from İzmir Adnan Menderes Airport (ADB). Drive via the İzmir ring road and Menemen, or start at the airport İZBAN station and connect to the local bus at Hatundere."
     },
     {
       "type": "p",
-      "text": "According to [Rome2Rio transit routing](https://www.rome2rio.com/s/Izmir-Airport-ADB/Fo%C3%A7a), driving is the most practical option if you carry luggage or plan to visit inland olive-growing villages such as Kozbeyli. Public transit works smoothly for light packers: board the northbound İZBAN rail directly from the airport station to Hatundere, then transfer to ESHOT municipal bus 744, which runs roughly every 20 minutes into Eski Foça town centre."
+      "text": "For public transport, check the İZBAN timetable to see if your train continues to Hatundere or requires a change. Leave room for the bus connection. A car can also help if you have luggage or plan to continue inland to villages such as Kozbeyli."
     },
     {
       "type": "table",
       "head": [
-        "Transfer Option",
-        "Distance / Route",
-        "Typical Duration",
-        "Best Suited For"
+        "Option",
+        "Route",
+        "Best suited for"
       ],
       "rows": [
         [
           "Private transfer or rental car",
-          "75 km via O-30 and Menemen",
-          "1h 10m – 1h 20m",
-          "Couples, families, village detours"
+          "From ADB via the ring road and Menemen",
+          "Luggage and village detours"
         ],
         [
-          "İZBAN train + ESHOT bus 744",
-          "ADB to Hatundere, then bus 744",
-          "2h 30m – 2h 45m",
-          "Solo travellers with light bags"
-        ],
-        [
-          "İZDENİZ seasonal ferry (from Konak)",
-          "Sea route across İzmir Bay",
-          "~2h 25m",
-          "Scenic day trippers from central İzmir"
+          "İZBAN and ESHOT bus 744",
+          "From ADB to Hatundere, then bus to Eski Foça",
+          "A harbour visit or stay without a car"
         ]
       ]
+    },
+    {
+      "type": "h2",
+      "text": "İzmir to Eski Foça by public transport"
+    },
+    {
+      "type": "p",
+      "text": "For the harbour and old town described in this guide, choose Eski Foça. Plan the suburban rail leg to Hatundere and check [ESHOT bus 744 to Foça](https://www.eshot.gov.tr/en/TransportationTimetable/744/289) from the transfer centre. Yeni Foça is a different destination. [ESHOT bus 745](https://www.eshot.gov.tr/tr/UlasimSaatleri/745/288) connects it with Biçerova, so check the place name before choosing a station."
+    },
+    {
+      "type": "p",
+      "text": "Look up both directions for your travel date, including the bus back to the station and the onward train. For a harbour lunch and a walk, check that a later usable connection still leaves enough time if lunch runs long. Keep the day in Eski Foça if a second stop would leave you relying on the final connection."
     },
     {
       "type": "h2",
@@ -107,7 +110,7 @@
     },
     {
       "type": "p",
-      "text": "Planning a calm Aegean route that pairs Foça with [Akyaka and Gökova Bay](https://itineraryofturkiye.com/destinations/akyaka-turkey-guide) or inland Anatolia? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, client-paid, flat-fee travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. When you send your first enquiry through our [destinations and planning page](https://itineraryofturkiye.com/), share your rough dates, group size, and pace preferences, and please do not include passport or ID scans, medical records, or payment details in an initial message."
+      "text": "Planning an Aegean route that pairs Foça with [Akyaka and Gökova Bay](/destinations/akyaka-turkey-guide)? [Itinerary of Türkiye](/about) offers independent, client-paid planning for private trips. We agree the scope and service fee in writing before paid work begins. Share your approximate dates, group size, and interests in a first enquiry. Keep passport or ID scans, medical records, and payment details private."
     }
   ],
   "faq": [
@@ -129,7 +132,7 @@
     },
     {
       "q": "Is Eski Foça suitable without a rental car?",
-      "a": "Yes, if you plan to stay on the peninsula, walk to dinner, and join boat trips from Küçükdeniz. Renting a car helps mainly for inland villages and outer beaches."
+      "a": "Yes. Use the Hatundere connection and bus 744 for Eski Foça, then walk to dinner and join boat trips from Küçükdeniz. Check the bus and train home before choosing a departure."
     },
     {
       "q": "When is the best month to visit Foça?",
@@ -137,10 +140,6 @@
     }
   ],
   "sources": [
-    {
-      "title": "Rome2Rio transit routing",
-      "url": "https://www.rome2rio.com/s/Izmir-Airport-ADB/Fo%C3%A7a"
-    },
     {
       "title": "Old Foça conservation guidelines",
       "url": "https://traveltourshop.com/blog/old-foca-historic-stone-houses-siren-rocks-guide"
@@ -156,7 +155,16 @@
     {
       "title": "Foça Liman Restaurant",
       "url": "https://izmir.com/restaurants/foca-liman-restaurant"
+    },
+    {
+      "title": "ESHOT bus 744 timetable: Hatundere to Foça",
+      "url": "https://www.eshot.gov.tr/en/TransportationTimetable/744/289"
+    },
+    {
+      "title": "ESHOT bus 745 timetable: Biçerova to Yeni Foça",
+      "url": "https://www.eshot.gov.tr/tr/UlasimSaatleri/745/288"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

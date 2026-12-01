@@ -42,8 +42,13 @@ export default function HowWeWorkPage() {
 
     <section className={`${s.section} ${s.process}`} aria-labelledby="agreement-title"><div className={s.sectionHeading}><div><p className={s.eyebrow}>Keep the financial picture clear</p><h2 id="agreement-title">The ITO fee.<br /><span>The provider costs.</span></h2></div></div><div className={s.scopeGrid}>
       <div className={s.scopePanel}><h3>In your ITO proposal</h3><ul><li>The planning or coordination work you are commissioning, including its limits.</li><li>The service fee, what it covers and the applicable payment and change arrangements.</li><li>The agreed outputs, delivery dates and communication arrangements.</li><li>The responsibilities of ITO, you and the relevant providers.</li></ul></div>
-      <div className={s.scopePanel}><h3>In provider quotes and terms</h3><ul><li>Charges for accommodation, transport, guides or activities.</li><li>What the particular provider includes and what would cost extra.</li><li>Availability, payment arrangements and the provider&apos;s change or cancellation terms.</li><li>Questions that still need the provider&apos;s written confirmation before you commit.</li></ul></div>
-    </div></section>
+      <div className={s.scopePanel}><h3>In provider quotes and terms</h3><ul><li>Charges for accommodation, transport, guides or activities.</li><li>What the particular provider includes and what would cost extra.</li><li>Availability, payment arrangements and the provider&apos;s change or cancellation terms.</li><li>Questions that still need the provider&apos;s written confirmation before you commit.</li></ul>
+        <h4>Checking the currency of a provider quote</h4>
+        <p>Ask what currency the provider will charge for the deposit and balance. If either amount is converted, ask which rate applies and when. Check the amount, currency and fees on the written payment request.</p>
+      </div>
+    </div>
+      <div className={s.feeBand}><div><h3>Comparing two private journey proposals</h3><p>Use the same dates, group size and travel days. List planning fees, accommodation, vehicle and guide hours, admission and cancellation terms separately. Check who books each item and who receives each payment before comparing the route and pace.</p></div></div>
+    </section>
 
     <section className={`${s.section} ${s.example}`} aria-labelledby="brief-title"><div className={s.exampleIntro}><p className={s.eyebrow}>An example of a planning deliverable</p><h2 id="brief-title">A brief you can<br /><span>make decisions with.</span></h2><p>A written brief can bring the options, open questions and next steps together so you can see what has been agreed.</p><p className={s.exampleNote}>Illustrative format only. This is a sample of a planning brief, not a booked itinerary or fixed service package. Your deliverable is defined by your written scope.</p></div><div className={s.brief}><div className={s.briefTop}><h3>Your visit brief</h3><span className={s.exampleTag}>Illustrative example</span></div><dl>
       <div><dt>Your priorities</dt><dd>The purpose of the visit, possible dates, preferences and practical requirements.</dd></div>

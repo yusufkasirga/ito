@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -136,6 +136,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Asking about the dish you see at a lokanta"
+    },
+    {
+      "type": "p",
+      "text": "Point to the exact dish you want, then ask “Bu yemekte et suyu veya tavuk suyu var mı?” (Does this dish contain meat or chicken stock?). If you eat vegan, also ask about dairy, butter and eggs, including in sauces and side dishes. Check rice or soup separately if it comes with the plate. If the person serving is unsure, ask if they can check with the kitchen."
+    },
+    {
       "type": "p",
       "text": "Planning a multi-region Türkiye trip with dietary or allergy needs—even in quieter off-season months like our [Türkiye in winter travel guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)? Our two founders at [Itinerary of Türkiye](https://itineraryofturkiye.com/about) verify restaurants directly on your behalf for a flat planning fee. Privacy note: please do not send passport/ID scans, medical records, or payment details in your first enquiry."
     }
@@ -196,5 +204,6 @@
       "url": "https://www.celiactravel.com/cards/turkish/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

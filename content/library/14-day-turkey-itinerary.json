@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -120,8 +120,16 @@
       "text": "April brings green hills and lower hotel rates, though Mediterranean water is still brisk. November through March transforms the trip: coastal towns largely hibernate, making winter better suited to cities, snow-dusted Cappadocia, and thermal springs as outlined in our [Türkiye in winter travel guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)."
     },
     {
+      "type": "h2",
+      "text": "Grouping UNESCO visits without rushing the main sites"
+    },
+    {
       "type": "p",
-      "text": "Design your two-week route independently: [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, client-paid, flat-fee travel and medical travel advisory run by its two founders in Türkiye. Paid by our clients. Independent of provider commissions. When sending an initial enquiry, share your dates, group size, and travel style only — please do not send passport or ID scans, medical records, or payment details."
+      "text": "Build clusters around places you will already sleep. On the Selçuk leg, treat the ancient city of Ephesus and nearby Ayasuluk Hill as the main programme. Check the entrances and visit order separately. If the next archaeological site takes you in another direction, compare the travel cost with keeping this cluster unrushed. Give a second cluster its own arrival day if it sits across the itinerary."
+    },
+    {
+      "type": "p",
+      "text": "If you want help shaping a two-week private trip, see [how ITO works](/how-we-work). Share your approximate dates, group size and the places you want to prioritise."
     }
   ],
   "faq": [
@@ -188,5 +196,6 @@
       "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

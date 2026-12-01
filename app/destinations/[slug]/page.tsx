@@ -15,6 +15,8 @@ const planningGuides: Partial<Record<string, { label: string; href: string }[]>>
     { label: 'Build a three-day Istanbul route', href: '/blog/3-days-in-istanbul-itinerary' },
     { label: 'Compare the airports and transfers', href: '/blog/istanbul-airport-transfer' },
     { label: 'Choose where to stay', href: '/blog/where-to-stay-in-istanbul' },
+    { label: 'Plan a hotel departure before sunrise', href: '/services/how-should-you-plan-an-early-morning-departure-from-an-istanbul-hotel' },
+    { label: 'Find a backup for the last ferry', href: '/blog/how-do-you-avoid-missing-the-last-ferry-across-the-bosphorus' },
   ],
   cappadocia: [
     { label: 'Choose a base town', href: '/blog/cappadocia-where-to-stay-base-town' },
@@ -25,6 +27,16 @@ const planningGuides: Partial<Record<string, { label: string; href: string }[]>>
     { label: 'Plan your arrival at Antalya Airport', href: '/services/antalya-airport-ayt-guide' },
     { label: 'Explore a Turkish Riviera route', href: '/blog/turkish-riviera-antalya-bodrum-fethiye-guide' },
     { label: 'Plan an archaeology museum visit', href: '/services/antalya-archaeology-museum' },
+  ],
+  ankara: [
+    { label: 'Plan an Anıtkabir visit with limited mobility', href: '/destinations/how-can-you-visit-anitkabir-with-limited-mobility' },
+  ],
+  konya: [
+    { label: 'Visit Çatalhöyük without hiring a car', href: '/destinations/can-you-visit-catalhoyuk-without-renting-a-car' },
+    { label: 'Plan a day in Sille', href: '/destinations/how-do-you-plan-a-visit-to-sille-from-central-konya' },
+  ],
+  gaziantep: [
+    { label: 'Plan meals around dietary requirements', href: '/blog/how-should-you-plan-a-gaziantep-food-trip-with-dietary-restrictions' },
   ],
 };
 

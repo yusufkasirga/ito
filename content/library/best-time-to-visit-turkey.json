@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -141,6 +141,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Changing a sightseeing plan during a heat warning"
+    },
+    {
+      "type": "p",
+      "text": "Check Türkiye’s meteorological warnings for the city or district before committing to an outdoor day. Ask venues and providers about the time, queueing conditions and whether a ticket can move. Pick an indoor alternative you can actually reach and leave enough flexibility to follow local heat alerts."
+    },
+    {
       "type": "p",
       "text": "Want a season-matched route built around your exact dates without commission bias? Reach out to our two founders at [Itinerary of Türkiye](https://itineraryofturkiye.com/about) for a flat-fee written plan. Privacy note: please do not send passport/ID scans, medical records, or payment details in your first enquiry."
     }
@@ -207,7 +215,12 @@
     {
       "title": "Mardin climate averages",
       "url": "https://weather-and-climate.com/average-monthly-min-max-Temperature,mardin-south-eastern-anatolia-region-tr,Turkey"
+    },
+    {
+      "title": "Turkish State Meteorological Service — current warnings",
+      "url": "https://www.mgm.gov.tr/meteouyari/turkiye.aspx"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

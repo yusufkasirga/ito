@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -112,6 +112,22 @@
       "text": "As outlined in [Antalya Airport transfer guides](https://antalyaexperiences.com/antalya-airport-to-kemer-transfer/), private transfers and rental cars are far simpler than public transit because direct municipal buses do not run from the airport terminal to Kemer. Budget travellers take the AntRay tram or Havaş shuttle to Antalya Otogar, then board a frequent Kemer–Kumluca minibus. Anyone using a kemer phaselis guide to stay in Çıralı or Adrasan should budget 90 minutes from AYT and consider renting a car for full independence."
     },
     {
+      "type": "h2",
+      "text": "Plan one Kemer outing you can arrange from the hotel"
+    },
+    {
+      "type": "p",
+      "text": "Choose one hotel-side outing you can organise independently, then decide where a larger Phaselis or bay excursion would begin. Ask the provider for the pickup pin and whether they return to the same point. If it collects at another resort or a roadside stop, include the first and last legs before deciding how many excursions fit. Keep the short outing available for a day you want to finish early."
+    },
+    {
+      "type": "h2",
+      "text": "Check Tahtalı summit visibility and service separately"
+    },
+    {
+      "type": "p",
+      "text": "A clear view from the hotel tells you little about whether the upper station is visible. Look at the operator’s live camera and ask separately whether the cable car is running, when the last descent is due and what your ticket allows if you postpone. Keep the mountain slot flexible if you are going mainly for the view. [Olympos Teleferik live cameras](https://www.olymposteleferik.com/tr/live.html)"
+    },
+    {
       "type": "p",
       "text": "Want help routing the pine-fringed Antalya coast without landing in a package-resort corridor? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, client-paid, flat-fee travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. Start a conversation through [Itinerary of Türkiye](https://itineraryofturkiye.com/) with your dates and priorities, and please avoid sending passport or ID scans, medical records, or payment details in your initial enquiry."
     }
@@ -162,7 +178,12 @@
     {
       "title": "Antalya Airport transfer guides",
       "url": "https://antalyaexperiences.com/antalya-airport-to-kemer-transfer/"
+    },
+    {
+      "title": "Olympos Teleferik live cameras",
+      "url": "https://www.olymposteleferik.com/tr/live.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

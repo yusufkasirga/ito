@@ -113,6 +113,42 @@
       "text": "Spend four nights in Istanbul to clear jet lag, three nights in Cappadocia for morning valley drives and quiet afternoons, and two to three nights near Izmir for Ephesus, booking airport wheelchair assistance 48 hours ahead."
     },
     {
+      "type": "h2",
+      "text": "Check the last metres inside and outside a venue"
+    },
+    {
+      "type": "p",
+      "text": "Start at the drop-off point you will actually use. Ask the venue how to reach the entrance, the room you care about and a usable toilet. Ask which doors are staffed, where you can sit while companions queue, and whether the way out follows the same route. Put one suitable stop and a nearby seated break on the plan first, then add a second visit if the group wants it."
+    },
+    {
+      "type": "h2",
+      "text": "If you plan to rent a mobility scooter locally"
+    },
+    {
+      "type": "p",
+      "text": "Get the scooter’s dimensions and turning space from the rental provider. Send those measurements to your accommodation and ask about the room doorway, lift, charging location and route from the hire delivery point. Confirm whether the provider can deliver and collect at the times you actually arrive and leave."
+    },
+    {
+      "type": "p",
+      "text": "Check each intended route and venue using the device’s measurements. Ask whom to contact if the scooter is unavailable or fails on the day. If you will take it on a vehicle, confirm the operator’s loading and battery rules directly before paying for either booking."
+    },
+    {
+      "type": "h2",
+      "text": "Check the ground before taking a walking frame to ruins"
+    },
+    {
+      "type": "p",
+      "text": "Ask the site where loose gravel, uneven stone or a slope could catch the frame's feet or wheels. Check whether there is a firm place to stop and turn before a rough stretch, and how that surface changes when wet. Share the details with the person using the frame. A short section they can comfortably retrace may suit the visit better than a long route with an uncertain exit."
+    },
+    {
+      "type": "h2",
+      "text": "Confirm a short Kaleiçi route from the actual drop-off"
+    },
+    {
+      "type": "p",
+      "text": "Pick one Kaleiçi venue from the municipal list and ask it which entrance you would use with your chair. Give the driver that entrance and ask exactly where the vehicle can stop. Ask the venue about the intervening surface, steps, an accessible toilet and a practical return pickup before committing. If the first property’s approach does not work, arrange a different venue with a confirmed approach. [Antalya municipality Kaleiçi visitor guide](https://www.antalya.bel.tr/en/kaleici)"
+    },
+    {
       "type": "p",
       "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders design mobility-realistic routes, vet room layouts directly with properties and coordinate adapted vehicles on a flat-fee basis. Paid by our clients. Independent of provider commissions. Learn how we work on our [about page](https://itineraryofturkiye.com/about), and when you write to us with your dates and mobility preferences, please do not include passport or ID scans, medical records or payment details in your first enquiry."
     }
@@ -183,7 +219,12 @@
     {
       "title": "museum pass",
       "url": "https://muze.gen.tr/MuseumPasses"
+    },
+    {
+      "title": "Antalya municipality Kaleiçi visitor guide",
+      "url": "https://www.antalya.bel.tr/en/kaleici"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

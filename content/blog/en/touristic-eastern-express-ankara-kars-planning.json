@@ -79,6 +79,14 @@
     {
       "type": "p",
       "text": "If you are combining the train with the rest of Türkiye, our [winter travel guide](/blog/turkey-in-winter-premium-travel-guide) covers the off-season more broadly, and our [month-by-month guide](/blog/best-time-to-visit-turkiye-month-by-month) helps you fit the journey around other regions. To reach Ankara from Istanbul first, use our [Istanbul–Ankara high-speed train checklist](/blog/istanbul-ankara-yht-booking-checklist)."
+    },
+    {
+      "type": "h2",
+      "text": "Move the first Kars booking if the train runs late"
+    },
+    {
+      "type": "p",
+      "text": "Keep the train ticket and the operator’s confirmed update available. Contact your accommodation first if you may miss reception hours, then update the arrival pickup and any early activity. Give each provider a revised window and ask which changes it can confirm. If you booked through an agency, check who is responsible for moving each reservation before paying for a replacement. [TCDD Touristic Eastern Express](https://ebilet.tcddtasimacilik.gov.tr/turistik-trenler/dogu-ekspresi)"
     }
   ],
   "sources": [
@@ -112,5 +120,6 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Prepared 2026-10-24. 2026–27 dates, weekdays, 70 trips, 10 two-berth compartments per car and 26 Oct sale start checked against DHA (11 Oct 2026). Stopover lengths, 32 h, agency packages taken from the Ministry 2025–26 announcement and explicitly labelled as last season. Divriği UNESCO status is long-established public record. No fares stated. Cover shows Ankara, the departure city, not the train. Independent review recorded in the daily ledger."
-  }
+  },
+  "updatedISO": "2026-12-01"
 }

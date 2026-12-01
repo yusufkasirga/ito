@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "6 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -120,6 +120,18 @@
       "text": "Bandages, nasal tape, or post-bariatric dressings do not prevent you from boarding once your licensed medical team has cleared you to travel, though airline gate staff retain final authority if a passenger appears visibly unwell or lacks written clearance after recent surgery. For passengers carrying blood-thinning injections or liquid medications, keep original pharmacy labels intact in a clear zip bag and declare them at the X-ray belt."
     },
     {
+      "type": "h2",
+      "text": "Check assistance through to the next point in your journey"
+    },
+    {
+      "type": "p",
+      "text": "Ask the operator handling each flight where assistance starts and ends. For a connection, confirm who is responsible for the transfer between gates and whether you need a separate confirmation for the onward service."
+    },
+    {
+      "type": "p",
+      "text": "Record the assistance reference, meeting point and contact for each leg. Airport assistance and the transfer from the arrivals hall to your hotel are separate services, so confirm the second arrangement directly if you need it."
+    },
+    {
       "type": "p",
       "text": "Want calm, curb-to-gate coordination for your departure from Istanbul? Reach out to [Itinerary of Türkiye](https://itineraryofturkiye.com/) for flat-fee, independent planning covering private transfers, departure timing, and airport assistance setup. For your privacy and security, please do not send passport or ID scans, medical or financial records, or payment details in a first enquiry."
     }
@@ -180,5 +192,6 @@
       "url": "https://www.igapass.com/en?locale=en"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

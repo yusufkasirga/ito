@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -107,6 +107,22 @@
       "text": "Avoid booking near Ulus Square for business trips: while historic and close to the museums, traffic is congested and evening dining options are limited compared with Çankaya and Kavaklıdere."
     },
     {
+      "type": "h2",
+      "text": "Should you break your Istanbul–Cappadocia journey in Ankara?"
+    },
+    {
+      "type": "p",
+      "text": "Compare the whole journey on one page. On the overnight option, include getting from the arrival station to your room, any late check-in arrangements and the ride to your onward departure the next morning. For either option, confirm how the final service gets you to your specific Cappadocia town and lodging. An overnight makes the most sense when it gives you usable rest and a morning connection you can actually book."
+    },
+    {
+      "type": "h2",
+      "text": "A museum-and-castle afternoon with a fallback"
+    },
+    {
+      "type": "p",
+      "text": "Check when the Museum of Anatolian Civilizations stops admitting visitors, then choose the order that protects your museum visit and leaves time to get up to the castle. Use the actual uphill route or your driver's confirmed drop-off point. If the walk or remaining daylight would make the second stop rushed, enjoy the full museum visit and leave the castle for another day."
+    },
+    {
       "type": "p",
       "text": "Building Ankara into a wider rail, archaeology, or executive Türkiye itinerary? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders. Paid by our clients. Independent of provider commissions. We coordinate your YHT rail class, museum sequencing, and Çankaya hotel shortlist without supplier kickbacks. For your privacy, please do not send passport or ID scans, medical records, or payment details in your first enquiry."
     },
@@ -175,5 +191,6 @@
       "url": "https://www.marriott.com/en-us/hotels/esbjw-jw-marriott-hotel-ankara/overview/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

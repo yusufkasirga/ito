@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -129,6 +129,14 @@
       "text": "After a dusty afternoon on the trails, pair your walk with a slow evening in Ürgüp or Avanos using our [Cappadocia food and wine guide](https://itineraryofturkiye.com/blog/cappadocia-food-and-wine), or check our [Göreme Open Air Museum guide](https://itineraryofturkiye.com/blog/goreme-open-air-museum) for morning cultural stops."
     },
     {
+      "type": "h2",
+      "text": "Choose a turnaround before walking after rain"
+    },
+    {
+      "type": "p",
+      "text": "Ask locally about the route between your exact start and exit. If you cannot confirm the far end, plan a short out-and-back on firm ground and choose where to turn before the trail narrows, goes steeply downhill or crosses a channel. If you encounter slippery footing, turn while you can still retrace the same route. Use a village walk if you cannot find a suitable start."
+    },
+    {
       "type": "p",
       "text": "Want custom valley routes matched to your pace and hotel base? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—Paid by our clients. Independent of provider commissions. We pair vetted local hiking guides, offline trail plans, and point-to-point driver pickups so you never waste daylight backtracking. When sending your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -177,5 +185,6 @@
       "url": "https://www.felizturismo.com/en/blog/love-valley-cappadocia/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

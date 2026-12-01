@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": true,
   "body": [
     {
@@ -115,6 +115,18 @@
       "text": "Keeping one continuous hotel stay from pre-op sightseeing through your first clinic wash avoids moving luggage while bandaged and swollen. Build a calm buffer night before flying home, in line with [CDC Yellow Book medical tourism planning advice](https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html). Read [about our founders](https://itineraryofturkiye.com/about) to see how our flat-fee model keeps schedules calm and independent."
     },
     {
+      "type": "h2",
+      "text": "Keep optional sightseeing bookings separate"
+    },
+    {
+      "type": "p",
+      "text": "List any sightseeing bookings separately from the medical appointment and hotel. Note the seller, change or cancellation terms, and whether a companion can use the booking on their own if your availability changes."
+    },
+    {
+      "type": "p",
+      "text": "Confirm the appointment directly before committing to a timed activity. Keep a list of open-ended alternatives that do not require advance payment."
+    },
+    {
       "type": "p",
       "text": "For flat-fee help sequencing pre-op sightseeing, recovery hotels, and private transfers in Istanbul, contact [Itinerary of Türkiye](https://itineraryofturkiye.com/). Please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
     },
@@ -167,5 +179,6 @@
       "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

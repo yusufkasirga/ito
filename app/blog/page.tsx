@@ -89,7 +89,7 @@ const RESOURCE_ACTIONS: Record<GuideSearchEntry['resourceType'], string> = {
 
 function GuideCard({ entry, featured }: { entry: GuideSearchEntry; featured: boolean }) {
   const topic = getGuideTopic(entry);
-  const visual = articleIllustration({ ...entry, heroPrimary: entry.primaryImage, heroFallback: entry.cover });
+  const visual = entry.textOnly ? undefined : articleIllustration({ ...entry, heroPrimary: entry.primaryImage, heroFallback: entry.cover });
   const date = publishedDate(entry.dateISO);
   const photoSizes = featured
     ? '(max-width: 620px) calc(100vw - 36px), (max-width: 1000px) 50vw, (max-width: 1200px) 33vw, 64vw'
@@ -97,12 +97,12 @@ function GuideCard({ entry, featured }: { entry: GuideSearchEntry; featured: boo
   return (
     <article className={styles.card}>
       <Link href={entry.href} prefetch={false} className={styles.cardLink}>
-        <div className={styles.cardImage}>
+        {visual && <div className={styles.cardImage}>
           <EditorialPhoto className={photoStyles.cover} src={visual.src} alt="" position={visual.position} sizes={photoSizes} />
           <span className={styles.cardTopic}>{topic.label}</span>
-        </div>
+        </div>}
         <div className={styles.cardBody}>
-          {entry.resourceType !== 'Guide' && <p className={styles.resourceType}>{entry.resourceType}</p>}
+          {(entry.textOnly || entry.resourceType !== 'Guide') && <p className={styles.resourceType}>{entry.textOnly ? topic.label : entry.resourceType}</p>}
           <h3>{entry.title}</h3>
           <p className={styles.excerpt}>{entry.excerpt}</p>
           <div className={styles.cardMeta}>

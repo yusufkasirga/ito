@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": true,
   "body": [
     {
@@ -120,6 +120,18 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Check the facilitator and the facility separately"
+    },
+    {
+      "type": "p",
+      "text": "If a travel facilitator sends a quote, write down the legal name and branch of the business named on it. Check those details against the official intermediary listing. Look up the healthcare facility named in your appointment separately in the healthcare provider directory."
+    },
+    {
+      "type": "p",
+      "text": "Ask for clarification if the names on the listing, contract and payment request do not agree. A listing check establishes which entity you found in the directory and its published details."
+    },
+    {
       "type": "p",
       "text": "Through our [medical tourism coordination service](https://itineraryofturkiye.com/services/medical-tourism), our two-founder team helps clients organize independent verification steps, realistic recovery stays, and local logistics across Türkiye. Learn how we work at [About Itinerary of Türkiye](https://itineraryofturkiye.com/about). If you would like flat-fee, commission-free planning support for an upcoming visit, send us an enquiry—and please do not attach passport or ID scans, medical records, financial documents, or payment details in your first message."
     }
@@ -182,7 +194,16 @@
     {
       "title": "Ministry of Health authorized list",
       "url": "https://shgmturizmdb.saglik.gov.tr/TR-68016/uluslararasi-saglik-turizmi-yetki-belgesi-alan-saglik-tesisleri.html"
+    },
+    {
+      "title": "HealthTürkiye — Authorised Agencies",
+      "url": "https://healthturkiye.gov.tr/tr/agency"
+    },
+    {
+      "title": "HealthTürkiye — Healthcare Provider Listings",
+      "url": "https://www.healthturkiye.gov.tr/certificated-health-service-providers"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

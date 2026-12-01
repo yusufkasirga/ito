@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -116,6 +116,14 @@
       "text": "Ihlara's canyon stretches 14 km along the Melendiz River, but walking the full length takes 4–5 hours and leaves little time for driving back. Descending the [~360–400 stone steps](https://visitcappadocia.net/en/travel-guide/ihlara-valley-hiking-guide) into the shaded gorge, visiting frescoed churches like Ağaçaltı and Yılanlı, and letting your driver meet you in Belisırma turns a long driving day into a balanced highlight of a [3-day Cappadocia itinerary](https://itineraryofturkiye.com/blog/3-days-in-cappadocia). For other walks closer to Göreme, check our [Cappadocia hiking trails guide](https://itineraryofturkiye.com/blog/cappadocia-hiking-trails)."
     },
     {
+      "type": "h2",
+      "text": "Agree on the exit before entering the underground route"
+    },
+    {
+      "type": "p",
+      "text": "Before going below ground, ask which section has a narrow passage and where you can leave the visitor route if you want to stop. Follow staff instructions on one-way sections. If part of your group wants to stay above ground, agree on a meeting point at the entrance and a time before the rest go inside."
+    },
+    {
       "type": "p",
       "text": "Want a southern Cappadocia loop paced for your mobility and crowd tolerance? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—Paid by our clients. Independent of provider commissions. We match the right underground city, driver, and canyon entry point to your group—zero showroom detours. When sending your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -172,5 +180,6 @@
       "url": "https://visitcappadocia.net/en/travel-guide/derinkuyu-vs-kaymakli-comparison"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

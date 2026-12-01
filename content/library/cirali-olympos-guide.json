@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -114,6 +114,14 @@
       "text": "According to [Olympos Teleferik](https://www.olymposteleferik.com/en/index.html), the cable car lifts visitors from the coastal national park to the 2,365-meter summit of Tahtalı Mountain—carry a light fleece even in June or September, as summit air runs 15°C cooler than the coast. Afterward, drive 15 minutes to [Phaselis Archaeological Site](https://muze.gov.tr/muze-detay?SectionId=PHS01&DistId=PHS), founded in 690 BC by Rhodian colonists around three sheltered natural harbors and visited by Roman Emperor Hadrian in AD 129. Walk the colonnaded main street, swim in the calm South Harbor, and return to Çıralı in time for a dusk climb to Yanartaş."
     },
     {
+      "type": "h2",
+      "text": "Check the Olympos exit and Çıralı pickup separately"
+    },
+    {
+      "type": "p",
+      "text": "Pin the Olympos archaeological site, the beach approach you plan to use and your Çıralı accommodation separately. Ask site staff about the walking route and exit on your date. If you are moving hotels with luggage, ask where a vehicle can collect you before assuming a beach walk is practical. You can visit the two places as separate outings if the link between them is unclear. [Olympos archaeological site visitor information](https://muze.gov.tr/muze-detay?distId=OLY&sectionId=OLY01)"
+    },
+    {
       "type": "p",
       "text": "Planning a quiet coastal stay in Çıralı alongside Antalya, Kaş, or a Lycian Way walking route? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—paid by our clients and independent of provider commissions. Send us your dates, group makeup, and preferred pace to design a calm, commission-free coastal itinerary; for your privacy, please do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -172,7 +180,12 @@
     {
       "title": "Phaselis Archaeological Site",
       "url": "https://muze.gov.tr/muze-detay?SectionId=PHS01&DistId=PHS"
+    },
+    {
+      "title": "Olympos archaeological site visitor information",
+      "url": "https://muze.gov.tr/muze-detay?distId=OLY&sectionId=OLY01"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

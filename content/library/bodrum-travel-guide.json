@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -120,6 +120,14 @@
       "text": "From November through April, most seasonal beach clubs in Türkbükü and Yalıkavak close completely, though Bodrum Town remains a lived-in coastal city year-round with open restaurants, markets, and ferries to Kos."
     },
     {
+      "type": "h2",
+      "text": "Ask where the Bodrum room faces before booking"
+    },
+    {
+      "type": "p",
+      "text": "Compare the particular room rather than the name of the bay. Ask whether it faces a venue, a busy road, the pool or an interior courtyard, and what events are planned on your dates. Check the return after dinner from the property door. If quiet is central to the stay, request written confirmation of the room location and ask what happens if the room is reassigned."
+    },
+    {
       "type": "p",
       "text": "Deciding which Bodrum bay—and whether a private gulet day beats a €230 beach club—fits your trip? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders—paid by our clients, independent of provider commissions—so our hotel, bay, and charter recommendations come with zero kickbacks. When you send your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -180,5 +188,6 @@
       "url": "https://departly.co.uk/to/turkey/bodrum-castle/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

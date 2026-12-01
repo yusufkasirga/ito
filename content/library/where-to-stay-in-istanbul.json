@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -133,6 +133,22 @@
       "text": "The catch is airport distance from IST: expect 70 to 90 minutes via [Havaist](https://www.hava.ist/) bus or private car, whereas SAW reaches Kadıköy in 50 minutes on the [M4 metro](https://en.wikipedia.org/wiki/M4_(Istanbul_Metro))—see our [IST vs SAW airport transfer guide](https://itineraryofturkiye.com/blog/istanbul-airport-transfer). Asian-side hotels skew mid-range boutique, yet daily dining value beats Beyoğlu. Plan your days with our [Asian side of Istanbul guide](https://itineraryofturkiye.com/blog/asian-side-istanbul-guide)."
     },
     {
+      "type": "h2",
+      "text": "Test the station-to-hotel walk before booking"
+    },
+    {
+      "type": "p",
+      "text": "Send the hotel the pin for the station exit you expect to use and ask for directions to the actual hotel door. Ask where the route climbs, whether the last lane has steps or uneven paving, and where a vehicle can stop. For a useful comparison, check the walk with a suitcase in the uphill direction, then confirm the route from reception to your room separately."
+    },
+    {
+      "type": "h2",
+      "text": "Test a ferry day and an early start from Sirkeci"
+    },
+    {
+      "type": "p",
+      "text": "For a ferry-based stay, check the pier listed for the route you want and trace the walk from the actual hotel door. If your return uses a different pier, check that walk too. Treat the pre-dawn airport departure as a separate journey and confirm where a vehicle can reach the hotel before committing to the room. [Şehir Hatları ferry timetables](https://sehirhatlari.istanbul/en/seferler)"
+    },
+    {
       "type": "p",
       "text": "Need an unbiased hotel shortlist matched to your flights, mobility needs, and budget? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, flat-fee travel and medical travel advisory run by its two founders in Türkiye—paid by our clients, independent of provider commissions. In a first enquiry, please do not send passport/ID scans, medical records, or payment details."
     }
@@ -183,7 +199,12 @@
     {
       "title": "M4 metro",
       "url": "https://en.wikipedia.org/wiki/M4_(Istanbul_Metro"
+    },
+    {
+      "title": "Şehir Hatları ferry timetables",
+      "url": "https://sehirhatlari.istanbul/en/seferler"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

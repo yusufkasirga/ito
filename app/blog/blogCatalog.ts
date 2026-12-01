@@ -22,6 +22,7 @@ export type BlogEntry = {
   excerpt: string;
   cover: string;
   primaryImage: string;
+  textOnly?: boolean;
   accent: string;
   dateISO: string;
   updatedISO?: string;
@@ -67,6 +68,7 @@ const legacyEnglishEntries: BlogEntry[] = [
     excerpt: article.metaDescription,
     cover: article.cover,
     primaryImage: article.cover || `/images/dest/${article.slug}.jpg`,
+    textOnly: article.textOnly,
     accent: '#10243a',
     dateISO: article.dateISO,
     updatedISO: article.updatedISO,

@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -125,6 +125,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Reorder a waterfront day when heavy rain starts"
+    },
+    {
+      "type": "p",
+      "text": "If you planned both Karaköy and a cross-Bosphorus outing, keep the indoor Karaköy visit first while you check the ferry. Move the crossing later only if you still have a suitable return. If sailings are disrupted and you want to reach the Asian side, check the rail option from your actual location before choosing whether to cross. Save enough time to get back before an evening booking. [Şehir Hatları timetables](https://sehirhatlari.istanbul/en/seferler) · [Istanbul ferry disruption guide](/blog/istanbul-ferry-cancellations-bad-weather)"
+    },
+    {
       "type": "p",
       "text": "Need a custom Istanbul itinerary with built-in rainy-day alternatives? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye. Paid by our clients. Independent of provider commissions. Learn how we work on our [About page](https://itineraryofturkiye.com/about) and reach out with your travel dates and priorities. Privacy note: Please do not include passport or ID scans, medical or financial records, or payment details in your first enquiry."
     }
@@ -187,7 +195,12 @@
     {
       "title": "Rahmi M. Koç Museum",
       "url": "https://rmk-museum.org.tr/istanbul/en/visit-us/hours-and-prices"
+    },
+    {
+      "title": "Şehir Hatları timetables",
+      "url": "https://sehirhatlari.istanbul/en/seferler"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

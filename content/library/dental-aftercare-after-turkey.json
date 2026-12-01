@@ -110,6 +110,30 @@
       "text": "Plan Well-Documented Dental Travel with Independent Support"
     },
     {
+      "type": "h2",
+      "text": "Check that your dental files open"
+    },
+    {
+      "type": "p",
+      "text": "If the practice gives you a download link or digital dental records, check privately that the link opens and the exports are readable before you leave. Ask how long the link will work and whether the report includes the original images or a separate reference to them."
+    },
+    {
+      "type": "p",
+      "text": "If a file fails to open, note its name and contact the records office while you still have the correct contact details. Keep the original filenames or a simple index so you can distinguish reports from images later."
+    },
+    {
+      "type": "h2",
+      "text": "Confirm how a UK practice handles follow-up appointments"
+    },
+    {
+      "type": "p",
+      "text": "Before travel, ask the UK practice you intend to contact whether it can book a follow-up assessment and how it charges for that appointment. Describe the kind of appointment you are planning without assuming the practice can continue work started elsewhere."
+    },
+    {
+      "type": "p",
+      "text": "Ask which contact or appointment type to use after your return and what record formats the practice accepts. Keep that answer separate from the overseas clinic's warranty."
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, client-paid, flat-fee travel and medical travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. Through our [medical tourism coordination service](https://itineraryofturkiye.com/services/medical-tourism), we help you shortlist Ministry-licensed clinics that provide transparent English records and coordinate calm, unhurried stays. We coordinate your visit. Your licensed medical team makes clinical decisions. When sending your first enquiry, please do not share passport or ID scans, medical records, or payment details."
     }
@@ -160,7 +184,24 @@
     {
       "title": "European Federation of Periodontology (EFP) clinical guideline on preventing peri-implant diseases",
       "url": "https://www.efp.org/fileadmin/uploads/efp/Documents/Other_publications/Clinical_guidelines/peri-implantitis-guideline-01-prevention.pdf"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+    },
+    {
+      "title": "FDA — Dental Implants",
+      "url": "https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know"
+    },
+    {
+      "title": "NHS — Going Abroad for Treatment Checklist",
+      "url": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/treatment-abroad-checklist/"
+    },
+    {
+      "title": "NHS — Going Abroad for Medical Treatment",
+      "url": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/going-abroad-for-medical-treatment/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

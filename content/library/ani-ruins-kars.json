@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "4 min read",
+  "readTime": "3 min read",
   "medical": false,
   "body": [
     {
@@ -98,6 +98,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Confirm the return from Ani before leaving Kars"
+    },
+    {
+      "type": "p",
+      "text": "The provincial tourism office identifies Gazi Ahmet Muhtar Paşa Cultural House as a Kars departure point for Ani. Check whether that service operates on your travel date and confirm the pickup back from the visitor site. If you cannot confirm a usable return, arrange a vehicle to wait or agree a specific return pickup before setting out. [Kars provincial transport information](https://kars.ktb.gov.tr/TR-54893/nasil-gidilir.html) · [Ani archaeological site visitor information](https://muze.gov.tr/muze-detay?distId=MRK&sectionId=ANI01)"
+    },
+    {
       "type": "p",
       "text": "For an independent 3-day Kars, Ani, and Lake Çıldır route with vetted local drivers, guides, and boutique stone hotels, contact [Itinerary of Türkiye](https://itineraryofturkiye.com/). We are an independent, client-paid, flat-fee advisory run by its two founders—paid by our clients and independent of provider commissions. For your privacy, please do not send passport or ID scans, medical records, or payment details in your first enquiry."
     }
@@ -148,7 +156,16 @@
     {
       "title": "Kars Harakani Airport (KSY)",
       "url": "https://dhmi.gov.tr/sayfalar/havalimani/kars/GenelBilgiler.aspx"
+    },
+    {
+      "title": "Kars provincial transport information",
+      "url": "https://kars.ktb.gov.tr/TR-54893/nasil-gidilir.html"
+    },
+    {
+      "title": "Ani archaeological site visitor information",
+      "url": "https://muze.gov.tr/muze-detay?distId=MRK&sectionId=ANI01"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

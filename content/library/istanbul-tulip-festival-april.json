@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -120,6 +120,14 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Making the most of a fixed April weekend"
+    },
+    {
+      "type": "p",
+      "text": "Look for a dated park update before travelling across Istanbul for tulips. Compare somewhere close to your existing plans, such as Gülhane during an Old City day, with a separate outing to Emirgan. Pick a backup visit you would enjoy regardless of flowering and keep the wider trip flexible until you know which display is worth the ride."
+    },
+    {
       "type": "p",
       "text": "Planning a spring cultural trip to Istanbul? Learn how our two founders design independent, commission-free itineraries on our [About page](https://itineraryofturkiye.com/about) or reach out via [Itinerary of Türkiye](https://itineraryofturkiye.com/). Privacy reminder: Please do not share passport or ID scans, medical records, or payment details in your first enquiry."
     }
@@ -170,7 +178,12 @@
     {
       "title": "Turkish State Meteorological Service (MGM) official Istanbul climate statistics",
       "url": "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?k=&m=ISTANBUL"
+    },
+    {
+      "title": "Istanbul Metropolitan Municipality — spring flower routes",
+      "url": "https://istanbulseninhaber.ibb.istanbul/haber-detay/sehrin-cicek-acan-rotalarini-kesfet"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

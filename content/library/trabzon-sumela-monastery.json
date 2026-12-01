@@ -115,6 +115,34 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Turkish phrases for arranging transport to Sümela"
+    },
+    {
+      "type": "p",
+      "text": "Keep the spelling “Sümela Manastırı, Maçka” and the pin from the [official visitor listing](https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=SML01) on your phone. Ask “Sümela Manastırı’na gitmek için nerede inmeliyim?” (Where should I get off for Sümela Monastery?). Show the driver your intended entrance and check how you will cover any remaining leg before taking the first ride."
+    },
+    {
+      "type": "p",
+      "text": "Ask “Dönüş için beni nereden, saat kaçta alacaksınız?” (Where and at what time will you pick me up for the return?). If you are using scheduled transport, ask “Son araç saat kaçta?” (What time is the last service?). Save the agreed stop and time in writing. If you cannot confirm the return, ask your accommodation about a round-trip option before setting out."
+    },
+    {
+      "type": "h2",
+      "text": "Check what remains on foot after the Sümela shuttle"
+    },
+    {
+      "type": "p",
+      "text": "Ask the monastery where the visitor shuttle stops on your date and describe how far uphill you can walk. Check the steps and surfaces from that drop-off to the actual entrance and ask about an outdoor stopping point before the climb if you want a shorter visit. If companions continue, arrange where you will meet them and confirm how to return to the vehicle. [Sümela Monastery visitor information](https://muze.gov.tr/muze-detay?distId=MRK&sectionId=SML01)"
+    },
+    {
+      "type": "h2",
+      "text": "Choose one Trabzon city visit if the mountain view is obscured"
+    },
+    {
+      "type": "p",
+      "text": "Agree with your party when you will make the morning decision. If conditions rule out the highland part of the day, choose the Trabzon City Museum or Atatürk Pavilion and confirm current hours before leaving. Ask the driver to confirm any change to pickup or charges before you switch plans. Keep the mountain outing for another day only if conditions and transport can be checked again. [Trabzon municipality historic sites and museums](https://trabzon.bel.tr/Web/Icerik/tarihi-mekanlar)"
+    },
+    {
       "type": "p",
       "text": "[WeatherSpark climate data for Trabzon](https://weatherspark.com/y/101287/Average-Weather-in-Trabzon-Turkey-Year-Round) shows no month is fully dry, so pack a light rain shell even in July. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders build independent, client-paid, flat-fee plans—Paid by our clients. Independent of provider commissions.—linking Trabzon with [Rize's tea highlands](https://itineraryofturkiye.com/blog/rize-tea-plantations) or [Kaçkar plateaus](https://itineraryofturkiye.com/blog/kackar-mountains-yayla). Share dates via [our contact page](https://itineraryofturkiye.com/contact); please do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -169,7 +197,16 @@
     {
       "title": "WeatherSpark climate data for Trabzon",
       "url": "https://weatherspark.com/y/101287/Average-Weather-in-Trabzon-Turkey-Year-Round"
+    },
+    {
+      "title": "Sümela Monastery visitor information",
+      "url": "https://muze.gov.tr/muze-detay?distId=MRK&sectionId=SML01"
+    },
+    {
+      "title": "Trabzon municipality historic sites and museums",
+      "url": "https://trabzon.bel.tr/Web/Icerik/tarihi-mekanlar"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

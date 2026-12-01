@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -106,6 +106,22 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Choose an Ephesus gate for the part you want to see"
+    },
+    {
+      "type": "p",
+      "text": "Tell the site staff which feature matters most and ask how to reach it from the closest usable entrance. Ask about the surfaces, places to pause and the distance back if you stop early. Share the same pickup point with your driver so leaving from the original gate remains an option. [Ephesus archaeological site visitor information](https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS01&lang=en)"
+    },
+    {
+      "type": "h2",
+      "text": "Check whether your ticket names the Terrace Houses"
+    },
+    {
+      "type": "p",
+      "text": "The Terrace Houses have a separate entry inside Ephesus. Check the name of what you are buying. The ministry lists a dedicated Terrace Houses ticket and a combined ticket that names the houses explicitly. On a guided visit, ask the seller to confirm in writing whether your quote includes that entry. Check the terms of your particular museum pass before relying on it. [Terrace Houses ticket](https://muze.gov.tr/urun-detay?CatalogNo=WEB-EFS02-01-008) · [Ministry combined ticket](https://www.muze.gov.tr/urun-detay?CatalogNo=WEB-MUS20-13-008)"
+    },
+    {
       "type": "p",
       "text": "Need help timing Ephesus around ship schedules, private guiding, and the rest of your Aegean route? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders—paid by our clients, independent of provider commissions—so we never steer your Ephesus day into carpet or leather commission stops. When you send your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -160,7 +176,20 @@
     {
       "title": "Tours Around Turkey",
       "url": "https://toursaroundturkey.com/ephesus-entry-ticket-prices-update/"
+    },
+    {
+      "title": "Ephesus archaeological site visitor information",
+      "url": "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS01&lang=en"
+    },
+    {
+      "title": "Terrace Houses ticket",
+      "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-EFS02-01-008"
+    },
+    {
+      "title": "Ministry combined ticket",
+      "url": "https://www.muze.gov.tr/urun-detay?CatalogNo=WEB-MUS20-13-008"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

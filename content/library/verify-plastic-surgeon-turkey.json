@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "3 min read",
   "medical": true,
   "body": [
     {
@@ -111,6 +111,18 @@
       "text": "According to [NHS pre-operative assessment guidance](https://www.esht.nhs.uk/service/anaesthetics/pre-operative-assessment/) and [NHS general anaesthesia standards](https://www.nhs.uk/tests-and-treatments/general-anaesthesia/), pre-surgery screening identifies hidden anemia, clotting risks, medication interactions, or uncontrolled blood pressure before you enter theater. Never skip fasting rules or conceal nicotine, herbal supplements, or prescription medicines; honest disclosure allows your anesthesiologist to postpone or adjust care safely if abnormal lab values appear."
     },
     {
+      "type": "h2",
+      "text": "Match the surgeon across the appointment documents"
+    },
+    {
+      "type": "p",
+      "text": "Compare the surgeon's name on the appointment confirmation with the name on the written proposal and the treatment facility's booking. If the names differ, ask the facility which person is assigned to your appointment and request an updated confirmation."
+    },
+    {
+      "type": "p",
+      "text": "Ask whom to contact directly if the assigned person or address changes. Keep the most recent booking confirmation separate from any earlier enquiry."
+    },
+    {
       "type": "p",
       "text": "Planning a safe trip and want help structuring consultations alongside your verify plastic surgeon turkey checks? Contact [Itinerary of Türkiye](https://itineraryofturkiye.com/services/medical-tourism) for independent, flat-fee travel coordination run by our two founders in Türkiye. For your privacy, please do not share passport or ID scans, medical records, or payment details in your first enquiry."
     }
@@ -173,7 +185,16 @@
     {
       "title": "NHS general anaesthesia standards",
       "url": "https://www.nhs.uk/tests-and-treatments/general-anaesthesia/"
+    },
+    {
+      "title": "Türkiye Ministry of Health — Authorised Healthcare Providers",
+      "url": "https://shgmturizmdb.saglik.gov.tr/EN%2C69061/authorized-healthcare-providers-and-facilitators.html"
+    },
+    {
+      "title": "CDC Yellow Book — Medical Tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

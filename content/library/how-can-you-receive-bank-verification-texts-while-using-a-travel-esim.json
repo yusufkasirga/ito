@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-400-399",
+  "no": 399,
+  "slug": "how-can-you-receive-bank-verification-texts-while-using-a-travel-esim",
+  "plannedPath": "/blog/how-can-you-receive-bank-verification-texts-while-using-a-travel-esim",
+  "status": "published",
+  "title": "How can you receive bank verification texts while using a travel eSIM?",
+  "seoTitle": "Receiving Bank Texts With a Travel eSIM",
+  "metaDescription": "Confirm dual-SIM support and keep your home line available for messages if needed; check roaming settings and charges.",
+  "quickAnswer": "A bank sends verification texts to the phone number on the account. That number can be on the home SIM or home eSIM while the travel eSIM supplies mobile data, provided the device, carrier and plan support the arrangement. Confirm roaming and SMS costs, keep that number available for verification if needed and ask your bank about alternatives you can set up before departure. Keep verification codes private, even if a caller claims to represent your bank.",
+  "category": "Connectivity",
+  "focusKeyword": "bank verification texts while using a travel eSIM",
+  "cover": "",
+  "textOnly": true,
+  "images": [],
+  "dateISO": "2026-12-01",
+  "readTime": "5 min read",
+  "medical": false,
+  "body": [
+    {
+      "type": "h2",
+      "text": "Key takeaways"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Check the full phone number registered for your verification texts.",
+        "Confirm how the home carrier treats roaming and incoming verification texts.",
+        "Ask your bank which backup verification methods it supports before departing."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Compare your options"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Option",
+        "When it fits",
+        "Check before choosing"
+      ],
+      "rows": [
+        [
+          "Keep a verified home line for texts",
+          "It is registered with the bank and can receive messages",
+          "Roaming settings and cost"
+        ],
+        [
+          "Use a bank-approved alternative",
+          "The home line cannot receive verification abroad",
+          "Enrollment and device requirements"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-step guidance"
+    },
+    {
+      "type": "h3",
+      "text": "1. Bank number"
+    },
+    {
+      "type": "p",
+      "text": "Confirm the bank's registered number and what the home carrier requires for incoming verification messages abroad. A new data line may leave the bank's number unchanged. Check the relevant device settings and rates before turning either line off."
+    },
+    {
+      "type": "h3",
+      "text": "2. Line"
+    },
+    {
+      "type": "p",
+      "text": "Identify which active SIM receives messages sent to that number."
+    },
+    {
+      "type": "p",
+      "text": "Find out which active line the bank uses for verification and how the phone shows that line. Check with the carrier whether it can receive the service abroad and what terms apply. Keep the data choice separate from the phone number where you expect to receive the message that confirms a payment."
+    },
+    {
+      "type": "h3",
+      "text": "3. Costs"
+    },
+    {
+      "type": "p",
+      "text": "Test ordinary access before leaving, and ask the bank which verification choices it actually supports. If you need to use an alternative while abroad, find out how to set it up through an official channel. Check whether it depends on another device or on a particular internet connection."
+    },
+    {
+      "type": "h3",
+      "text": "4. Settings"
+    },
+    {
+      "type": "p",
+      "text": "Check how to keep the bank line available while the travel line handles cellular data."
+    },
+    {
+      "type": "p",
+      "text": "Check the phone's settings with both the relevant carrier and device instructions available. Verify which line provides data and which one receives texts for the registered number. Before leaving, see whether the bank's fallback will work with the device and connection you intend to use if the main line cannot receive a message."
+    },
+    {
+      "type": "h3",
+      "text": "5. Alternatives"
+    },
+    {
+      "type": "p",
+      "text": "Treat a verification message as private even if someone suggests sending it to fix the connection. Keep the bank's official contact available. If data works and messages do not, ask about the home line and the bank's authentication separately."
+    },
+    {
+      "type": "h3",
+      "text": "6. Privacy"
+    },
+    {
+      "type": "p",
+      "text": "Keep one-time codes private and contact the bank through its official channel if a message is suspicious."
+    },
+    {
+      "type": "p",
+      "text": "Keep passwords and one-time codes to yourself. If a message is unexpected, use a verified bank contact instead of replying or taking directions from a caller. Someone helping with a connection can check the carrier or device information without needing to see an authentication code the bank sent to you."
+    },
+    {
+      "type": "h2",
+      "text": "An example"
+    },
+    {
+      "type": "p",
+      "text": "Data works on the travel profile, but the bank texts the other number. The traveller checks that line's status before trying another verification code. The traveller checks that the home line is enabled for messages and asks the carrier about the relevant charges. They leave mobile data with the travel plan and test the bank's documented fallback. They keep the verification code to themselves even if another person offers to help diagnose the problem."
+    },
+    {
+      "type": "h2",
+      "text": "Before committing"
+    },
+    {
+      "type": "p",
+      "text": "Find out whether the card issuer or bank needs the number registered before travel to receive an authentication message. Check with the home carrier about access from the intended locations, and identify the settings the phone uses while the travel line supplies data. If a second line is unavailable, ask your bank which alternative methods it offers and how to enable one before you leave."
+    },
+    {
+      "type": "p",
+      "text": "Check the bank number and the phone line as separate details. Ask how the home carrier handles incoming text abroad and what settings the phone uses to keep that line available while the travel profile supplies data. Test the bank's supported alternative before leaving if it requires setup. Keep the bank's official contact where you can reach it without passing authentication information to another person."
+    },
+    {
+      "type": "p",
+      "text": "Keep the carrier's contact and the bank's contact separately so you can tell which part of the service has failed. A mobile data connection can still work while the verification line cannot receive messages. Use the bank's own approved way to recover access and keep any one-time code out of conversations with third parties. Confirm which device provides the alternative if you travel with more than one."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should I disable my home SIM when using the travel eSIM?",
+      "a": "Check whether the home line needs to remain active to receive bank texts and clarify its charging terms."
+    },
+    {
+      "q": "Can I read a code to someone offering to fix my account?",
+      "a": "Keep codes private and contact your bank separately through an official number or app."
+    },
+    {
+      "q": "What needs to be resolved about costs before proceeding?",
+      "a": "Check any plan charge triggered by keeping the home line active abroad and any settings relevant to using data only on the travel line. Consult the home carrier's terms for the actual trip."
+    },
+    {
+      "q": "What is useful to know about alternatives in this situation?",
+      "a": "Ask the bank which other verification methods it supports and how they are enabled. Set up an allowed fallback before you need to approve a payment away from home."
+    },
+    {
+      "q": "When should I ask a follow-up question about privacy?",
+      "a": "Keep one-time codes private and contact the bank through its official channel if a message is suspicious. Use the provider’s documented settings and status information if the timing or terms are still uncertain."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: using Dual SIM with an eSIM",
+      "url": "https://support.apple.com/en-gb/109317"
+    },
+    {
+      "title": "Apple Support: travel eSIM use across countries",
+      "url": "https://support.apple.com/en-us/118227"
+    },
+    {
+      "title": "US Federal Trade Commission: verification code safety",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2024/03/whats-verification-code-why-would-someone-ask-me-it"
+    }
+  ],
+  "provenance": "ITO 400 English editorial package, article 399"
+}

@@ -13,7 +13,7 @@ const SECTION_CRUMB = {
 } as const;
 
 const plain = (text: string) => text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
-const libraryPhoto = (article: Article) => articleIllustration({ ...article, heroPrimary: '', heroFallback: article.cover });
+const libraryPhoto = (article: Article) => article.textOnly ? undefined : articleIllustration({ ...article, heroPrimary: '', heroFallback: article.cover });
 
 export function libraryUrl(article: Article) {
   return `${SITE_URL}${article.plannedPath}`;
@@ -22,7 +22,7 @@ export function libraryUrl(article: Article) {
 export function libraryMetadata(article: Article): Metadata {
   const url = libraryUrl(article);
   const photo = libraryPhoto(article);
-  const image = { url: new URL(photo.src, SITE_URL).toString(), alt: photo.alt };
+  const images = photo ? [{ url: new URL(photo.src, SITE_URL).toString(), alt: photo.alt }] : [];
   return {
     title: { absolute: article.seoTitle },
     description: article.metaDescription,
@@ -31,9 +31,9 @@ export function libraryMetadata(article: Article): Metadata {
     alternates: { canonical: url },
     openGraph: {
       title: article.title, description: article.metaDescription, url, siteName: 'Itinerary of Türkiye', type: 'article', locale: 'en_US',
-      publishedTime: article.dateISO, modifiedTime: article.updatedISO ?? article.dateISO, images: [image],
+      publishedTime: article.dateISO, modifiedTime: article.updatedISO ?? article.dateISO, images,
     },
-    twitter: { card: 'summary_large_image', title: article.title, description: article.metaDescription, images: [image] },
+    twitter: { card: photo ? 'summary_large_image' : 'summary', title: article.title, description: article.metaDescription, images },
   };
 }
 
@@ -42,12 +42,12 @@ export default function LibraryArticle({ article }: { article: Article }) {
   const section = librarySection(article) ?? 'blog';
   const crumb = SECTION_CRUMB[section];
   const photo = libraryPhoto(article);
-  const image = new URL(photo.src, SITE_URL).toString();
+  const image = photo && new URL(photo.src, SITE_URL).toString();
   const organization = { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'Itinerary of Türkiye', url: SITE_URL };
   const jsonLd = [
     {
       '@context': 'https://schema.org', '@type': 'Article', headline: article.title, description: article.metaDescription,
-      image, datePublished: article.dateISO, dateModified: article.updatedISO ?? article.dateISO,
+      ...(image ? { image } : {}), datePublished: article.dateISO, dateModified: article.updatedISO ?? article.dateISO,
       inLanguage: 'en', articleSection: article.category, keywords: article.focusKeyword,
       abstract: plain(article.quickAnswer), author: organization, publisher: organization,
       citation: article.sources.map((s) => s.url), mainEntityOfPage: { '@type': 'WebPage', '@id': url },
@@ -83,7 +83,7 @@ export default function LibraryArticle({ article }: { article: Article }) {
   return (
     <ArticleLayout view={{
       locale: 'en', slug: article.slug, title: article.title, category: article.category, accent: '#10243a',
-      heroPrimary: '', heroFallback: photo.src, coverAlt: photo.alt,
+      heroPrimary: '', heroFallback: photo?.src ?? '', coverAlt: photo?.alt, textOnly: article.textOnly,
       dateISO: article.dateISO, updatedISO: article.updatedISO, readTime: article.readTime,
       author: { name: 'Itinerary of Türkiye', url: '/about' },
       excerpt: article.metaDescription, section: crumb,

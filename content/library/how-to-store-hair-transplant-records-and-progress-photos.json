@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-400-025",
+  "no": 25,
+  "slug": "how-to-store-hair-transplant-records-and-progress-photos",
+  "plannedPath": "/blog/how-to-store-hair-transplant-records-and-progress-photos",
+  "status": "published",
+  "title": "How Should You Store Hair Transplant Records and Progress Photos?",
+  "seoTitle": "How to Store Hair Transplant Records and Photos",
+  "metaDescription": "Keep an organized, secure copy of your procedure summary, consent, medication plan, aftercare contacts and dated progress photos for follow-up.",
+  "quickAnswer": "Before leaving the provider, request a complete copy of your hair-transplant records and store it in at least two secure places, such as an encrypted cloud folder and an offline copy. Include the procedure summary, consent forms, medication and allergy information, aftercare instructions, clinician and facility contacts, invoices and follow-up plan. Take dated progress photos from consistent angles and keep the original files. Ask how to transfer the records securely to a clinician at home; do not post identifiable medical images publicly without permission and a clear privacy decision.",
+  "category": "Hair transplant",
+  "focusKeyword": "storing hair transplant records and photos",
+  "cover": "",
+  "textOnly": true,
+  "images": [],
+  "dateISO": "2026-12-01",
+  "readTime": "5 min read",
+  "medical": true,
+  "body": [
+    {
+      "type": "h2",
+      "text": "Key takeaways"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Request records before discharge, while the clinic team is available to resolve missing items.",
+        "Keep a readable copy offline and a secure backup; protect access with strong authentication.",
+        "Store original photos with dates and avoid filters or edits that change appearance.",
+        "Share only the information needed with clinicians through secure channels.",
+        "Tell any clinician who treats you that you had surgery abroad and provide the relevant records."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to request"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Record",
+        "Why it helps"
+      ],
+      "rows": [
+        [
+          "Procedure or operative summary",
+          "Describes what was done and when."
+        ],
+        [
+          "Harvested and implanted graft details",
+          "Supports later questions about the procedure and plan."
+        ],
+        [
+          "Consent forms and agreed plan",
+          "Shows the information and scope discussed."
+        ],
+        [
+          "Medication, allergy and product list",
+          "Helps clinicians assess medicines and aftercare."
+        ],
+        [
+          "Discharge and wound-care instructions",
+          "Preserves the treating team’s specific directions."
+        ],
+        [
+          "Follow-up schedule and clinical contacts",
+          "Shows how to reach the provider and when reviews are due."
+        ],
+        [
+          "Facility and clinician details",
+          "Identifies who provided care."
+        ],
+        [
+          "Itemized invoice and package contract",
+          "Separates medical charges from travel services."
+        ],
+        [
+          "Test results or relevant imaging",
+          "Gives future clinicians additional context."
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Ask for records in a language that your clinician at home can use, or arrange a reliable translation. Confirm whether the summary includes the procedure date, technique and the name or role of the responsible clinician. If a requested document is not available, ask when and how it will be sent and save the written response."
+    },
+    {
+      "type": "h2",
+      "text": "Create a simple filing system"
+    },
+    {
+      "type": "p",
+      "text": "Create one folder for the trip and subfolders for consultation, consent, procedure, medication, aftercare, insurance and photos. Use clear filenames such as `2026-11-30-discharge-summary` rather than vague names like `scan1`. Keep the original unedited file and a separate annotated copy if you need to add notes. Do not place sensitive documents in a public link or an unprotected shared album."
+    },
+    {
+      "type": "p",
+      "text": "Store one copy on your phone for urgent access and one backup in a secure account. Protect the device with a passcode and enable multifactor authentication where available. If you use a paper copy, keep it separate from your passport and luggage so one loss does not remove every record. Share the clinic contact and one trusted person’s details with someone at home, but limit access to the medical file itself."
+    },
+    {
+      "type": "h2",
+      "text": "Take useful progress photos"
+    },
+    {
+      "type": "p",
+      "text": "Ask the clinician which views and timing are useful for follow-up. Use the same lighting, distance, camera angle and hair length where practical. Photograph the front, top, crown and donor area as requested. Save the date and whether your hair is wet, dry or styled. Avoid flash or dramatic lighting changes that make comparison misleading. Do not apply filters, fill in thin areas or use generative editing. Photos help document appearance but cannot diagnose a complication or confirm graft survival."
+    },
+    {
+      "type": "p",
+      "text": "Before sharing an image, ask whether the channel is secure and who can view it. Keep personal photos private unless you deliberately agree to publication. If the clinic wants to use photos for promotion, distinguish treatment documentation from marketing consent; ask what images will be used, where and whether you can say no without affecting care."
+    },
+    {
+      "type": "h2",
+      "text": "Share records during follow-up"
+    },
+    {
+      "type": "p",
+      "text": "When you contact a clinician at home, send only the relevant documents and include a concise timeline: procedure date, symptoms, medicines and the advice already received. If an urgent problem arises, do not delay care while organizing the full archive. Tell the clinician what records are missing and request them from the overseas provider afterward. CDC medical-tourism guidance recommends obtaining complete records to support continuity of care after returning home."
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes and privacy risks"
+    },
+    {
+      "type": "p",
+      "text": "Common mistakes include leaving the clinic with only a package brochure, saving all records on one phone, deleting original images after editing them, or sharing identifiable photos in public forums. Another is relying on messages that contain no clinician identity, date or clear instruction. Keep a dated copy of important advice and ask the provider to clarify unclear directions."
+    },
+    {
+      "type": "p",
+      "text": "Do not send passport, payment or medical information through an unverified account. Confirm the recipient and use a secure channel. If you lose access to your device, use the backup and contact the clinic through the verified number in your documents."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-step guidance"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Request dated original records and keep a separate, secure backup.",
+        "Label progress photographs by date, angle and conditions.",
+        "Use the clinician's approved secure route when sharing any of the files."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I ask for my operative report before I fly home?",
+      "a": "Yes. Request the procedure and discharge records before leaving and confirm how missing items will be delivered."
+    },
+    {
+      "q": "Are progress photos a substitute for follow-up?",
+      "a": "No. Photos can support remote discussion but do not replace an examination when one is needed."
+    },
+    {
+      "q": "Should I edit photos to make comparisons clearer?",
+      "a": "Preserve originals. If you crop or annotate a copy for discussion, label it as edited and do not alter color, density or skin appearance."
+    },
+    {
+      "q": "How should I send records to my GP or another doctor?",
+      "a": "Ask the clinic and receiving practice about secure transfer. Send relevant records and clearly identify the procedure date and medicines."
+    },
+    {
+      "q": "What if the clinic will not provide records?",
+      "a": "Request them in writing, keep the response and seek advice from the relevant provider or authority. Do not delay necessary medical care while waiting."
+    },
+    {
+      "q": "Can a clinic post my before-and-after photos?",
+      "a": "Ask for separate, clear permission terms and understand where images will appear. Keep medical follow-up consent distinct from promotional use."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CDC Yellow Book — Medical tourism and records",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
+    },
+    {
+      "title": "NHS — Treatment abroad checklist",
+      "url": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/treatment-abroad-checklist/"
+    },
+    {
+      "title": "ISHRS — Patient FAQ",
+      "url": "https://ishrs.org/faq/"
+    }
+  ],
+  "provenance": "ITO 400 English editorial package, article 025"
+}

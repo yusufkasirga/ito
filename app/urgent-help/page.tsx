@@ -29,7 +29,15 @@ export default function UrgentHelp() {
         <section className={styles.helpSection} aria-labelledby="passport-title">
           <h2 id="passport-title">Lost passport or consular help</h2>
           <p>Contact the embassy or consulate of the country that issued your passport. Ask which documents it needs before you travel.</p>
+          <h3>If your passport was stolen</h3>
+          <p>Ask local police how to report the theft and obtain a reference. Tell the consulate your departure date and any transit country. Check which documents your carrier accepts before changing your booking.</p>
+          <h3>If your passport expires during the visit</h3>
+          <p>Ask your country&apos;s consulate what document it can issue for your departure. Check with Türkiye&apos;s <a href="https://en.goc.gov.tr/frequently-asked-questions-about-foreigners">migration authority</a> about any local record you need to update. Confirm the replacement document with the operating airline and any transit authority before moving a flight.</p>
           <a className={styles.back} href="https://www.mfa.gov.tr/diplomatic-missions-in-turkey.en.mfa">Find your embassy or consulate</a>
+        </section>
+        <section className={styles.helpSection} aria-labelledby="wallet-title">
+          <h2 id="wallet-title">If your wallet is missing</h2>
+          <p>List the cards, documents and keys you were carrying. Use your card issuer&apos;s app or official phone number to secure your cards and check recent activity. If a room key was inside, tell your accommodation so it can secure the room. For a missing passport, follow the consular steps above.</p>
         </section>
         <section className={styles.helpSection} aria-labelledby="help-sources-title">
           <h2 id="help-sources-title">Official sources</h2>

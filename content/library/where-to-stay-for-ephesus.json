@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -125,6 +125,18 @@
       "text": "Using Selçuk as your overnight anchor lets you tour Ephesus at 08:00 AM, sleep quietly in town or up in Şirince, and depart east the next morning along the [200-kilometer Selçuk–Pamukkale route](https://www.ephesustravelguide.com/blog/pamukkale-tour-from-selcuk) without backtracking through coastal traffic. If you rely on rail rather than a private car, Selçuk also sits directly on the TCDD regional line running east toward Denizli."
     },
     {
+      "type": "h2",
+      "text": "Plan an early Ephesus visit with bags in mind"
+    },
+    {
+      "type": "p",
+      "text": "Choose the Ephesus entrance that suits your visit and check the opening time for your date. Compare the first workable ride from your Selçuk or İzmir accommodation and decide what to do with bags if you leave before normal checkout. If you are travelling onward, ask whether storage at the hotel would add a round trip. [Ephesus archaeological site visitor information](https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS01&lang=en)"
+    },
+    {
+      "type": "p",
+      "text": "If you are pairing Ephesus with the northern İzmir coast, the [two-base Aegean itinerary](/blog/how-do-you-plan-an-aegean-road-trip-without-changing-hotels-every-night) gives you an Ephesus morning after checking in at Selçuk."
+    },
+    {
       "type": "p",
       "text": "Deciding how to connect Ephesus, Şirince, and Pamukkale without backtracking? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders—paid by our clients, independent of provider commissions—so we match your base to your pace and onward flights rather than hotel kickbacks. When you send your first enquiry, please do not include passport or ID scans, medical records, or payment details."
     }
@@ -175,7 +187,12 @@
     {
       "title": "200-kilometer Selçuk–Pamukkale route",
       "url": "https://www.ephesustravelguide.com/blog/pamukkale-tour-from-selcuk"
+    },
+    {
+      "title": "Ephesus archaeological site visitor information",
+      "url": "https://muze.gov.tr/muze-detay?DistId=EFS&SectionId=EFS01&lang=en"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

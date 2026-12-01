@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "readTime": "5 min read",
+  "readTime": "4 min read",
   "medical": false,
   "body": [
     {
@@ -108,6 +108,14 @@
       "text": "Formed by an early 19th-century landslide and protected as a nature park since 2002, [Borçka Karagöl](https://tr.wikipedia.org/wiki/Karag%C3%B6l_(Bor%C3%A7ka)) mirrors dense beech and fir slopes featured along [GoTürkiye's Artvin routes](https://goturkiye.com/artvin/routes). Visit in late September or October for peak autumn reflections, and consider continuing another 90 minutes to Macahel Biosphere Reserve if you have an extra day."
     },
     {
+      "type": "h2",
+      "text": "Choose a visitor venue for an independent Rize tea stop"
+    },
+    {
+      "type": "p",
+      "text": "Decide whether you want a tasting, a view or to see work in progress. Visit a public-facing venue such as the Ziraat Tea Garden for a simple stop. For a working plantation, ask the owner or host whether visitors are accepted, when to arrive and where to stand clear of work. Confirm the ride back if you are relying on a driver. [GoTürkiye Rize visitor guide](https://goturkiye.com/rize/see)"
+    },
+    {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—Paid by our clients. Independent of provider commissions.—connecting you directly with tea growers and drivers without kickbacks. Write via [our contact page](https://itineraryofturkiye.com/contact); please do not send passport or ID scans, medical records, or payment details in a first enquiry."
     }
@@ -172,5 +180,6 @@
       "url": "https://goturkiye.com/artvin/routes"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }
