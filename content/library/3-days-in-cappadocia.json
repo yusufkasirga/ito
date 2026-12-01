@@ -28,7 +28,7 @@
     },
     {
       "type": "p",
-      "text": "Standard group tours lock you into fixed 10:30 AM arrivals at the busiest ticket gates and steer you into high-commission shopping stops. Building an independent loop saves two to three hours every day and lets you walk the valleys when light and temperatures are actually pleasant."
+      "text": "Commercial group tours typically run to fixed schedules and may include shop stops. An independent route gives you more choice over when to reach the busier sites and when to walk the valleys."
     },
     {
       "type": "table",
@@ -59,7 +59,7 @@
           "Pigeon Valley walk (Uçhisar to Göreme) & Uçhisar rock fortress",
           "Avanos riverside lunch & [Güray Museum](https://www.guraymuze.com/en/) pottery",
           "Ürgüp wine tasting ([Turasan](https://www.turasan.com.tr/en/)) & fine dining",
-          "Free–€15 (tastings extra)"
+          "Check museum admission and tasting prices with each venue."
         ]
       ]
     },
@@ -71,7 +71,7 @@
       "type": "ul",
       "items": [
         "Schedule your balloon flight on Morning 1: Weather cancellations happen frequently in spring and winter; booking Day 1 leaves Mornings 2 and 3 as backup slots.",
-        "Check live 2026 Ministry fees: Foreign-visitor rates on [muze.gov.tr](https://www.muze.gov.tr/urun-ekle?catalogNo=WEB-MRM01-01-009) are denominated in euros—€20 for Göreme Open Air Museum, €6 for the Dark Church, €12 for Zelve–Paşabağ, €13 for either underground city, and €15 for Ihlara Valley.",
+        "Check the [Ministry of Culture and Tourism tariff](https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf) and the [official ticket site](https://www.muze.gov.tr/urun-ekle?catalogNo=WEB-MRM01-01-009) before visiting. The published foreign-visitor rates list €20 for Göreme Open Air Museum, €6 for the Dark Church, €12 for the combined Zelve–Paşabağ ticket, €13 for either underground city and €15 for Ihlara Valley.",
         "Match your airport to your base: Review our [Kayseri (ASR) vs Nevşehir (NAV) Airport guide](https://itineraryofturkiye.com/blog/cappadocia-airport-transfer) before locking flights so arrival transfers do not eat half your first afternoon."
       ]
     },
@@ -85,7 +85,7 @@
     },
     {
       "type": "p",
-      "text": "Direction of light matters more in Cappadocia than almost anywhere else in Türkiye. The eastern-facing ridges above Göreme catch the first rays right as balloons lift off between 05:30 and 06:45, whereas the stratified walls of [Rose Valley](https://visitcappadocia.com/rose-valley-cappadocia/) (Güllüdere) and Red Valley (Kızılçukur) stay washed out at midday and ignite only during the final 90 minutes before dusk. For trail distances, footwear, and turn-by-turn pointers, read our [Cappadocia hiking trails guide](https://itineraryofturkiye.com/blog/cappadocia-hiking-trails)."
+      "text": "The ridges facing east above Göreme catch the first light around sunrise. Balloons may be visible then if weather and flight clearances allow. Timing varies by date and operator. The layered walls of [Rose Valley](https://visitcappadocia.com/rose-valley-cappadocia/) (Güllüdere) and Red Valley (Kızılçukur) are washed out at midday and show stronger colour in the last 90 minutes before dusk. For trail distances, footwear and directions, see our [Cappadocia hiking trails guide](https://itineraryofturkiye.com/blog/cappadocia-hiking-trails)."
     },
     {
       "type": "h2",
@@ -113,7 +113,7 @@
     },
     {
       "type": "p",
-      "text": "Plan your Cappadocia days with zero commission bias. [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders—Paid by our clients. Independent of provider commissions. We design realistic 3-day Cappadocia schedules, vet licensed guides and cave hotels, and keep you out of showroom traps. When sending your first enquiry, please do not include passport or ID scans, medical records, or payment details."
+      "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) offers independent planning for private trips, paid for by the client. We agree the scope and planning fee in writing before paid work begins. Guides and accommodation providers quote their own charges separately. In your first enquiry, share your dates, group size and priorities. Keep passport or ID scans, medical records and payment details private."
     }
   ],
   "faq": [
@@ -127,11 +127,11 @@
     },
     {
       "q": "Is the €65 MuseumPass Cappadocia worth buying for 3 days?",
-      "a": "In 2026, Göreme Open Air Museum (€20), Zelve–Paşabağ (€12), Derinkuyu or Kaymaklı (€13), and Ihlara Valley (€15) total €60—€5 less than the €65 [MuseumPass Cappadocia](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-19-009), which excludes the €6 Dark Church. Buy individual e-tickets unless you add a fifth state site."
+      "a": "Göreme Open Air Museum (€20), Zelve–Paşabağ (€12), Derinkuyu or Kaymaklı (€13) and Ihlara Valley (€15) add up to €60 at the published standard rates. The [MuseumPass Cappadocia](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-19-009) is listed at €65. The Dark Church has a separate €6 standard ticket. The ministry lists a discounted ticket for eligible pass holders. Compare the pass against the current individual prices for the places you plan to visit."
     },
     {
       "q": "What happens if my hot air balloon flight is cancelled for wind?",
-      "a": "Turkish Civil Aviation Authority wind checks decide daily launches. Licensed operators refund or reschedule cancelled flights, which is why booking your balloon for Morning 1 of a 3-day stay gives you two fallback mornings."
+      "a": "Balloon flights depend on weather and flight clearance. Before booking, confirm your operator’s written refund and rescheduling terms and check that it appears on the [Civil Aviation Authority’s balloon operator list](https://web.shgm.gov.tr/en/s/80-balloon-operators). Booking for the morning of Day 1 of a 3-day stay leaves two other mornings if you need to reschedule."
     },
     {
       "q": "Can you drive yourself around Cappadocia instead of hiring a driver?",
@@ -186,7 +186,16 @@
     {
       "title": "MuseumPass Cappadocia",
       "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-19-009"
+    },
+    {
+      "title": "Ministry of Culture and Tourism admission tariff",
+      "url": "https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf"
+    },
+    {
+      "title": "Civil Aviation Authority list of balloon operators",
+      "url": "https://web.shgm.gov.tr/en/s/80-balloon-operators"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }

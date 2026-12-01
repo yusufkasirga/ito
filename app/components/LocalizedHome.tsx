@@ -9,7 +9,7 @@ type Locale = 'de' | 'ru';
 type Resource = { label: string; description: string; href: string; english?: boolean };
 type Copy = {
   skip: string; eyebrow: string; title: string; intro: string; photoAlt: string; caption: string;
-  browse: string; browseHref: string; browseEnglish?: boolean; searchLabel: string; searchHelp: string; searchButton: string;
+  browse: string; browseHref: string; searchLabel: string; searchHelp: string; searchButton: string;
   essentialsTitle: string; essentials: Resource[]; planningTitle: string; planningIntro: string;
   tourismTitle: string; tourismCopy: string; tourismAction: string; healthTitle: string; healthCopy: string; healthAction: string;
   healthGuide: Resource; placesTitle: string; places: Resource[]; processTitle: string; steps: { title: string; copy: string }[];
@@ -56,8 +56,8 @@ const copy: Record<Locale, Copy> = {
     title: 'Откройте Турцию. Подготовьтесь к поездке.',
     intro: 'Сравните направления, прочитайте практические путеводители или спланируйте частную поездку с ITO.',
     photoAlt: 'Минареты и городской пейзаж Стамбула на фоне оранжевого закатного неба', caption: 'Вечерний Стамбул',
-    browse: 'Открыть путеводители', browseHref: '/blog', browseEnglish: true, searchLabel: 'Поиск по англоязычным путеводителям',
-    searchHelp: 'Материалы и результаты поиска доступны на английском. Введите английский запрос, например «airport transfer» или «recovery». Русскоязычной коллекции путеводителей пока нет.', searchButton: 'Найти',
+    browse: 'Читать путеводители на русском', browseHref: '/ru/blog', searchLabel: 'Поиск по русскоязычным путеводителям',
+    searchHelp: 'Введите город или тему. Больше справочных материалов доступно на английском.', searchButton: 'Найти',
     essentialsTitle: 'Что проверить перед поездкой', essentials: [
       { label: 'Виза и въезд', description: 'Документы и подготовка к въезду', href: '/blog/turkey-visa-travel-requirements-2026', english: true },
       { label: 'Транспорт в Стамбуле', description: 'Метро, трамваи и паромы', href: '/blog/istanbul-public-transport-tourist-guide', english: true },
@@ -97,14 +97,14 @@ export default function LocalizedHome({ locale }: { locale: Locale }) {
       <div className={styles.wrap}>
         <section className={styles.hero} aria-labelledby="localized-title">
           <div className={styles.heroCopy}><p className={styles.eyebrow}>{t.eyebrow}</p><h1 id="localized-title">{t.title}</h1><p>{t.intro}</p>
-            <Link className={styles.browse} href={t.browseHref}>{t.browse}{t.browseEnglish && <span className={styles.language} lang="en">English</span>}<span aria-hidden="true">↗</span></Link>
+            <Link className={styles.browse} href={t.browseHref}>{t.browse}<span aria-hidden="true">↗</span></Link>
           </div>
           <figure className={styles.heroPhoto}><Image src="/images/dest/istanbul.jpg" alt={t.photoAlt} fill preload sizes="(max-width: 760px) 100vw, 48vw" /><figcaption>{t.caption}</figcaption></figure>
         </section>
         <section className={styles.searchSection} aria-label={t.searchLabel}>
-          <form action={locale === 'de' ? '/de/blog' : '/blog'} method="get" className={styles.search} role="search"><label htmlFor="localized-guide-query">{t.searchLabel}</label><div><input id="localized-guide-query" name="q" type="search" maxLength={160} placeholder={locale === 'de' ? 'Stadt oder Thema' : 'Istanbul, airport transfer, recovery'} aria-describedby="localized-search-help" /><button type="submit">{t.searchButton}</button></div></form>
+          <form action={t.browseHref} method="get" className={styles.search} role="search"><label htmlFor="localized-guide-query">{t.searchLabel}</label><div><input id="localized-guide-query" name="q" type="search" maxLength={160} placeholder={locale === 'de' ? 'Stadt oder Thema' : 'Например, Стамбул'} aria-describedby="localized-search-help" /><button type="submit">{t.searchButton}</button></div></form>
           <p id="localized-search-help">{t.searchHelp}</p>
-          {locale === 'de' && <Link className={styles.moreGuides} href="/blog">Englische Reiseführer lesen<span className={styles.language} lang="en">English</span></Link>}
+          <Link className={styles.moreGuides} href="/blog">{locale === 'de' ? 'Englische Reiseführer lesen' : 'Путеводители на английском'}<span className={styles.language} lang="en">English</span></Link>
         </section>
         <section className={styles.section} aria-labelledby="localized-planning-title">
           <div className={styles.sectionHeading}><h2 id="localized-planning-title">{t.planningTitle}</h2><p>{t.planningIntro}</p></div>

@@ -15,6 +15,11 @@ const cache = new Map();
 function loadTs(relative) {
   const filename = path.resolve(root, relative);
   if (cache.has(filename)) return cache.get(filename);
+  if (filename.endsWith('.json')) {
+    const data = JSON.parse(readFileSync(filename, 'utf8'));
+    cache.set(filename, data);
+    return data;
+  }
   const exports = {};
   cache.set(filename, exports);
   const require = (specifier) => {
@@ -26,7 +31,9 @@ function loadTs(relative) {
     if (!resolved) throw new Error(`Unexpected catalog dependency: ${specifier}`);
     return loadTs(resolved);
   };
-  const code = ts.transpileModule(readFileSync(filename, 'utf8'), { fileName: filename, compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
+  const code = ts.transpileModule(readFileSync(filename, 'utf8'), {
+    fileName: filename, compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true },
+  }).outputText;
   new vm.Script(code, { filename }).runInNewContext({ exports, require, URL, process: { env: {} } }, { timeout: 1500 });
   return exports;
 }
@@ -58,7 +65,7 @@ test('every original and JSON record has exactly one public entry or an explicit
   for (const locale of catalog.blogLocales) {
     const original = inventory.filter((entry) => entry.locale === locale);
     // Owner library articles (content/library) are counted separately below.
-    const publicEntries = catalog.getBlogEntries(locale).filter((entry) => entry.source !== 'library');
+    const publicEntries = catalog.getBlogEntries(locale).filter((entry) => entry.source !== 'library' && entry.source !== 'translation');
     const libraryEntries = catalog.getBlogEntries(locale).filter((entry) => entry.source === 'library');
     assert.equal(libraryEntries.length, locale === 'en' ? library.getLibraryArticles('blog').length : 0);
     const hiddenAliases = aliases.BLOG_SLUG_ALIASES.filter((alias) => alias.locale === locale);
@@ -111,6 +118,33 @@ test('sitemap and alternate metadata contain canonical URLs and only real transl
   const translated = 'hair-transplant-turkey-cost-guide-2026';
   assert.equal(catalog.getBlogLanguages(translated).de, `https://itineraryofturkiye.com/de/blog/${translated}`);
   assert.equal(catalog.getBlogAlternates(translated, 'de').canonical, `https://itineraryofturkiye.com/de/blog/${translated}`);
+});
+
+test('approved article translations appear in the catalog and sitemap with reciprocal language links', () => {
+  const published = loadTs('app/blog/publishedTranslations.ts');
+  const sitemap = new Map(loadTs('app/sitemap.ts').default().map((page) => [page.url, page]));
+  const english = 'https://itineraryofturkiye.com';
+  for (const locale of catalog.blogLocales.filter((value) => value !== 'en')) {
+    const articles = published.getPublishedTranslations(locale);
+    const localized = catalog.getBlogEntries(locale).filter(({ source }) => source === 'translation');
+    assert.equal(localized.length, articles.length, locale);
+    for (const { slug, dateISO, updatedISO } of articles) {
+      const sourceUrl = `${english}/blog/${slug}`;
+      const localizedUrl = english + catalog.blogPath(locale, slug);
+      const source = sitemap.get(sourceUrl);
+      const translation = sitemap.get(localizedUrl);
+      assert.ok(source && translation, localizedUrl);
+      assert.equal(translation.lastModified, updatedISO ?? dateISO, localizedUrl);
+      assert.equal(source.alternates.languages[locale], localizedUrl);
+      assert.equal(translation.alternates.languages.en, sourceUrl);
+      assert.equal(translation.alternates.languages['x-default'], sourceUrl);
+      assert.equal(translation.alternates.languages[locale], localizedUrl);
+      assert.equal(catalog.getBlogAlternates(slug, locale).canonical, localizedUrl);
+      assert.equal(catalog.getBlogEntry(slug, locale).source, 'translation');
+    }
+  }
+  assert.ok(catalog.getBlogEntries('ru').length);
+  assert.ok(sitemap.has(`${english}/ru/blog`));
 });
 
 test('distinct procedure, cost, recovery, property and dated news intents remain separate', () => {

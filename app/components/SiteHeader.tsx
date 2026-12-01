@@ -116,7 +116,7 @@ const translatedPages: Record<string, Locale[]> = {
   '/about': ['en', 'de', 'ru'],
   '/services': ['en', 'de', 'ru'],
   '/future-services': ['en', 'de', 'ru'],
-  '/blog': ['en', 'de'],
+  '/blog': ['en', 'de', 'ru'],
   '/testimonials': ['en', 'de'],
   '/privacy': ['en', 'de'],
   '/terms': ['en', 'de'],
@@ -174,7 +174,7 @@ function navigationGroups(locale: Locale): NavigationGroup[] {
       ],
     },
     {
-      id: 'guides', label: text('Ratgeber', 'Гид'), href: translated('/blog'),
+      id: 'guides', label: text('Ratgeber', 'Путеводители'), href: translated('/blog'),
       description: text('Praktische Antworten auf die Fragen vor Ihrer Reise.', 'Полезные ответы для решений, которые вы принимаете до поездки.'),
       overview: text('Alle Ratgeber durchsuchen', 'Найти нужный материал'),
       links: [
@@ -229,7 +229,7 @@ export default function SiteHeader({
   const home = locale === 'en' ? '/' : `/${locale}`;
   const whatsapp = whatsAppUrl();
   const groups = navigationGroups(locale);
-  const guideSearch = locale === 'de' ? '/de/blog#guide-search' : '/blog#guide-search';
+  const guideSearch = `${locale === 'en' ? '' : `/${locale}`}/blog#guide-search`;
   const isEnglishLink = (href: string) => locale !== 'en' && !/^\/(de|ru)(\/|$)/.test(href);
 
   useEffect(() => {

@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const content = getBlogContentArticle('en', slug);
   if (content) return contentMetadata(content);
   const library = getLibraryArticle('blog', slug);
-  if (library) return libraryMetadata(library);
+  if (library) return { ...libraryMetadata(library), alternates: getBlogAlternates(slug) };
   const authorName = entry.author?.name ?? 'Itinerary of Türkiye';
   const image = new URL(entry.cover, SITE_URL).toString();
   return {

@@ -14,6 +14,11 @@ const cache = new Map();
 function loadTs(relative) {
   const filename = path.resolve(root, relative);
   if (cache.has(filename)) return cache.get(filename);
+  if (filename.endsWith('.json')) {
+    const data = JSON.parse(readFileSync(filename, 'utf8'));
+    cache.set(filename, data);
+    return data;
+  }
   const exports = {};
   cache.set(filename, exports);
   const require = (specifier) => {
@@ -25,7 +30,9 @@ function loadTs(relative) {
     if (!resolved) throw new Error(`Unexpected search dependency: ${specifier}`);
     return loadTs(resolved);
   };
-  const code = ts.transpileModule(readFileSync(filename, 'utf8'), { fileName: filename, compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
+  const code = ts.transpileModule(readFileSync(filename, 'utf8'), {
+    fileName: filename, compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true },
+  }).outputText;
   new vm.Script(code, { filename }).runInNewContext({ exports, require, URL, URLSearchParams, process: { env: {} } }, { timeout: 1500 });
   return exports;
 }

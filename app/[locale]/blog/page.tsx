@@ -2,24 +2,33 @@ import { notFound } from 'next/navigation';
 import { getBlogEntries, localeFromPath } from '../../blog/blogCatalog';
 import LocalizedBlogIndex from '../../blog/LocalizedBlogIndex';
 import { contentIndexMetadata } from '../../blog/contentPresentation';
+import { getLocalizedGuideListing } from '../../blog/localizedGuideSearch';
 
-type Props = { params: Promise<{ locale: string }> };
+type Props = {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<{ q?: string | string[] }>;
+};
 const paths = ['zh-cn', 'ko', 'es'];
 
 export function generateStaticParams() {
   return paths.filter((path) => getBlogEntries(localeFromPath(path)!).length).map((locale) => ({ locale }));
 }
 
-export async function generateMetadata({ params }: Props) {
+export async function generateMetadata({ params, searchParams }: Props) {
   const { locale: path } = await params;
   const locale = localeFromPath(path);
   if (!locale || !paths.includes(path) || !getBlogEntries(locale).length) notFound();
-  return contentIndexMetadata(locale);
+  const indexMetadata = contentIndexMetadata(locale);
+  const { query } = getLocalizedGuideListing(locale, (await searchParams).q);
+  return query ? {
+    ...indexMetadata, robots: { index: false, follow: true },
+    alternates: { canonical: indexMetadata.alternates?.canonical },
+  } : indexMetadata;
 }
 
-export default async function BlogPage({ params }: Props) {
+export default async function BlogPage({ params, searchParams }: Props) {
   const { locale: path } = await params;
   const locale = localeFromPath(path);
   if (!locale || !paths.includes(path) || !getBlogEntries(locale).length) notFound();
-  return <LocalizedBlogIndex locale={locale} />;
+  return <LocalizedBlogIndex locale={locale} {...getLocalizedGuideListing(locale, (await searchParams).q)} />;
 }

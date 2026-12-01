@@ -5,6 +5,8 @@ import { getBlogAlternates, getBlogEntries, getBlogContentArticle } from '../../
 import ContentBlogArticle from '../../../blog/ContentBlogArticle';
 import { contentMetadata } from '../../../blog/contentPresentation';
 import { GuideArticle } from '../../../blog/LegacyBlogArticle';
+import { getPublishedTranslation } from '../../../blog/publishedTranslations';
+import TranslatedBlogArticle, { translationMetadata } from '../../../blog/TranslatedBlogArticle';
 
 const SITE_URL = 'https://itineraryofturkiye.com';
 
@@ -18,6 +20,8 @@ export async function generateMetadata(
   { params }: { params: Promise<{ slug: string }> }
 ): Promise<Metadata> {
   const { slug } = await params;
+  const translation = getPublishedTranslation('de', slug);
+  if (translation) return translationMetadata(translation);
   const content = getBlogContentArticle('de', slug);
   if (content) return contentMetadata(content);
   const post = getPostBySlug(slug);
@@ -48,6 +52,8 @@ export default async function BlogPostPage(
   { params }: { params: Promise<{ slug: string }> }
 ) {
   const { slug } = await params;
+  const translation = getPublishedTranslation('de', slug);
+  if (translation) return <TranslatedBlogArticle article={translation} />;
   const content = getBlogContentArticle('de', slug);
   if (content) return <ContentBlogArticle article={content} />;
   const post = getPostBySlug(slug);
