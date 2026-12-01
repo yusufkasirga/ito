@@ -3,7 +3,7 @@ export { normalizeGuideSearch } from './guide-search';
 
 /** Reader-facing topics, independent of production batch names and source folders. */
 export const GUIDE_TOPICS = [
-  { id: 'health', label: 'Health journeys', description: 'Choosing providers, understanding costs and planning your time in Türkiye.' },
+  { id: 'health', label: 'Health tourism guides', description: 'Checking providers, understanding written quotes and planning follow-up with your care team.' },
   { id: 'destinations', label: 'Destinations & itineraries', description: 'Find your base, connect the places and build a route that fits.' },
   { id: 'experiences', label: 'Stays & experiences', description: 'Places to stay, food to travel for and things to make time for.' },
   { id: 'planning', label: 'Before you travel', description: 'Entry requirements, transport, connectivity and practical decisions.' },

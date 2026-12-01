@@ -169,9 +169,22 @@ export default function Home() {
           </section>
 
           <nav className={styles.guideShortcuts} aria-label="Travel and health resources">
-            <HomeSectionLink targetId="travel-answers">Find travel guides<span aria-hidden="true"><HomeArrow /></span></HomeSectionLink>
-            <HomeSectionLink targetId="health">Health travel information<span aria-hidden="true"><HomeArrow /></span></HomeSectionLink>
+            <Link href="/services/medical-tourism" prefetch={false}>Health tourism guides<span aria-hidden="true"><HomeArrow /></span></Link>
+            <Link href="/blog" prefetch={false}>Blog &amp; guides<span aria-hidden="true"><HomeArrow /></span></Link>
           </nav>
+
+          <section className={styles.health} id="health" aria-labelledby="health-title" tabIndex={-1}>
+            <div className={styles.healthCopy}>
+              <p className={styles.eyebrow}>General information</p>
+              <h2 id="health-title">Health tourism guides</h2>
+              <p>Preparing for medical care in Türkiye? Find out how to check a provider, read a written quote and plan follow-up with your care team.</p>
+              <Link className={styles.button} href="/services/medical-tourism" prefetch={false}>Browse health tourism guides<span aria-hidden="true"><HomeArrow /></span></Link>
+              <ul aria-label="Health tourism resources">
+                {healthLinks.map((link) => <li key={link.href}><Link className={styles.textLink} href={link.href} prefetch={false}>{link.label}<span aria-hidden="true"><HomeArrow /></span></Link></li>)}
+              </ul>
+            </div>
+            <div className={styles.healthVisual} aria-hidden="true"><HealthGuideVisual /></div>
+          </section>
 
           <section className={styles.section} id="experiences" aria-labelledby="experiences-title" tabIndex={-1}>
             <header className={styles.sectionHead} id="tourism" tabIndex={-1}>
@@ -279,10 +292,10 @@ export default function Home() {
             <div className={styles.section}>
               <header className={styles.sectionHead} id="first-visit" tabIndex={-1}>
                 <div>
-                  <p className={styles.eyebrow}>The ITO guides</p>
+                  <p className={styles.eyebrow}>ITO blog &amp; guides</p>
                   <h2 id="travel-answers-title">Research before <em>you decide.</em></h2>
                 </div>
-                <Link className={styles.textLink} href="/blog" prefetch={false}>Browse all guides<span aria-hidden="true"><HomeArrow /></span></Link>
+                <Link className={styles.textLink} href="/blog" prefetch={false}>Visit the blog<span aria-hidden="true"><HomeArrow /></span></Link>
               </header>
               <form className={styles.search} method="get" action="/blog" role="search" aria-label="Find a Türkiye guide">
                 <label htmlFor="home-guide-search">Search travel and health guides</label>
@@ -310,6 +323,7 @@ export default function Home() {
               <div className={styles.guideDirectory} id="journal">
                 <h3 id="guide-categories-title">Browse by topic</h3>
                 <nav className={styles.categoryList} aria-labelledby="guide-categories-title">
+                  <Link href="/blog" prefetch={false}>All blog articles<span aria-hidden="true"><HomeArrow /></span></Link>
                   {GUIDE_TOPICS.map((topic) => <Link href={guideListingHref({ topic: topic.id })} key={topic.id} prefetch={false}>{topic.label}<span aria-hidden="true"><HomeArrow /></span></Link>)}
                 </nav>
                 <div className={styles.inlineLinks}>
@@ -317,18 +331,6 @@ export default function Home() {
                   <Link className={styles.textLink} href="/editorial-policy" prefetch={false}>How we review guides<span aria-hidden="true"><HomeArrow /></span></Link>
                 </div>
               </div>
-              <aside className={styles.health} id="health" aria-labelledby="health-title" tabIndex={-1}>
-                <div className={styles.healthVisual} aria-hidden="true"><HealthGuideVisual /></div>
-                <div className={styles.healthCopy}>
-                  <p className={styles.eyebrow}>General information</p>
-                  <h3 id="health-title">Health travel guides</h3>
-                  <p>Use these guides to prepare questions for your licensed provider, check official registers and understand written quotes before deciding.</p>
-                  <ul aria-label="Health travel resources">
-                    {healthLinks.map((link) => <li key={link.href}><Link className={styles.textLink} href={link.href} prefetch={false}>{link.label}<span aria-hidden="true"><HomeArrow /></span></Link></li>)}
-                  </ul>
-                  <Link className={styles.button} href="/services/medical-tourism" prefetch={false}>Explore health travel information<span aria-hidden="true"><HomeArrow /></span></Link>
-                </div>
-              </aside>
             </div>
           </section>
 

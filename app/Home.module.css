@@ -34,7 +34,7 @@
   line-height: 1.5;
   letter-spacing: .035em;
 }
-.hero h1, .home main h2, .health h3 {
+.hero h1, .home main h2 {
   font-family: var(--home-display);
   font-weight: 500;
   font-size: clamp(36px, 4.45vw, 70px);
@@ -153,7 +153,6 @@
 }
 .guideShortcuts a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--ito-link); font-size: .82rem; font-weight: 650; text-underline-offset: 3px; }
 .guideShortcuts a:hover { text-decoration-thickness: 2px; }
-.guideShortcuts + .section { padding-block-start: clamp(34px, 5.5vw, 74px); }
 
 .experienceGrid { display: grid; grid-template-columns: 1.18fr 1fr .93fr; gap: clamp(17px, 2.1vw, 32px); }
 .experience { min-width: 0; }
@@ -247,12 +246,25 @@
 .categoryList { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(13px, 2.1vw, 31px); }
 .guideDirectory .inlineLinks { margin: 4px 0 8px; }
 
-.health { display: grid; grid-template-columns: .82fr 1.18fr; gap: clamp(18px, 3.5vw, 53px); margin-top: clamp(25px, 5vw, 76px); align-items: center; border: 1px solid #c4d4d3; border-radius: 7px; background: #f7fbf8; overflow: clip; }
-.healthVisual { position: relative; align-self: stretch; min-height: 240px; }
-.healthCopy { padding: clamp(15px, 3vw, 34px) clamp(15px, 3vw, 34px) clamp(17px, 3vw, 34px) 0; }
-.health h3 { margin-top: 5px !important; font-size: clamp(29px, 3.1vw, 49px); }
+.health {
+  display: grid;
+  grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
+  grid-template-areas: "visual copy";
+  align-items: center;
+  width: var(--home-width);
+  margin: clamp(13px, 2vw, 26px) auto 0;
+  border: 1px solid #c4d4d3;
+  border-radius: 8px;
+  background: #f7fbf8;
+  overflow: clip;
+}
+.health + .section { padding-block-start: clamp(42px, 6vw, 84px); }
+.healthVisual { grid-area: visual; position: relative; align-self: stretch; min-height: 210px; }
+.healthCopy { grid-area: copy; padding: clamp(18px, 3vw, 36px); }
+.home main .health h2 { margin-top: 5px; font-size: clamp(29px, 3.1vw, 49px); }
 .healthCopy > p:not(.eyebrow) { max-width: 60ch; margin-top: 8px; color: var(--ito-muted); }
-.healthCopy ul { display: flex; flex-wrap: wrap; gap: 0 17px; padding: 0; margin: 6px 0 10px; list-style: none; }
+.healthCopy > .button { margin-top: 13px; }
+.healthCopy ul { display: flex; flex-wrap: wrap; gap: 0 17px; padding: 0; margin: 6px 0 0; list-style: none; }
 
 .contact { position: relative; isolation: isolate; padding-block: var(--home-space); color: var(--ito-paper); background: #10243a; }
 .contactImage { position: absolute; inset: 0; z-index: -1; }
@@ -364,9 +376,9 @@
   .experience:nth-child(n) .experiencePhoto { min-height: clamp(183px, 51vw, 340px); }
   .experienceCopy { padding-top: 10px; }
   .experienceCopy .textLink { margin-top: 0; }
-  .health { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .healthVisual { min-height: 162px; }
-  .healthCopy { padding: 15px 16px 21px; }
+  .health { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "visual"; }
+  .healthVisual { min-height: 126px; }
+  .healthCopy { padding: 19px 16px 21px; }
   .filmGrid { grid-template-columns: 1.1fr .9fr 1fr; gap: 11px; }
   .filmFrame:nth-child(n) { margin-top: 0; }
   .frameCopy { padding-inline: 9px; }
