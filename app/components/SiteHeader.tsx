@@ -20,9 +20,9 @@ type NavigationGroup = NavigationLink & {
 };
 
 const copy = {
-  en: { contact: 'Plan your visit', language: 'Language', navigation: 'Main navigation', open: 'Open menu', close: 'Close menu', menu: 'Explore ITO', search: 'Search guides', help: 'Urgent help' },
-  de: { contact: 'Aufenthalt planen', language: 'Sprache', navigation: 'Hauptnavigation', open: 'Menü öffnen', close: 'Menü schließen', menu: 'Ihr Weg in die Türkei', search: 'Ratgeber suchen', help: 'Hilfe im Notfall' },
-  ru: { contact: 'Спланировать визит', language: 'Язык', navigation: 'Основная навигация', open: 'Открыть меню', close: 'Закрыть меню', menu: 'Ваш путь в Турцию', search: 'Поиск путеводителей', help: 'Экстренная помощь' },
+  en: { contact: 'Plan your visit', language: 'Language', navigation: 'Main navigation', open: 'Open menu', close: 'Close menu', menu: 'Explore ITO', search: 'Search guides', guideTopics: 'Blog and guide topics', help: 'Urgent help' },
+  de: { contact: 'Aufenthalt planen', language: 'Sprache', navigation: 'Hauptnavigation', open: 'Menü öffnen', close: 'Menü schließen', menu: 'Ihr Weg in die Türkei', search: 'Ratgeber suchen', guideTopics: 'Themen in Blog und Ratgebern', help: 'Hilfe im Notfall' },
+  ru: { contact: 'Спланировать визит', language: 'Язык', navigation: 'Основная навигация', open: 'Открыть меню', close: 'Закрыть меню', menu: 'Ваш путь в Турцию', search: 'Поиск путеводителей', guideTopics: 'Темы блога и путеводителей', help: 'Экстренная помощь' },
 };
 
 const languages: { locale: Locale; label: string; short: string }[] = [
@@ -57,9 +57,9 @@ const englishGroups: NavigationGroup[] = [
     feature: { label: 'See a sample itinerary brief', description: 'Get a feel for what you receive.', href: '/services/tourism#example-plan', image: '/images/dest/kas.jpg' },
   },
   {
-    id: 'health', label: 'Health guides', href: '/services/medical-tourism',
+    id: 'health', label: 'Health tourism', href: '/services/medical-tourism',
     description: 'Use independent guides to prepare questions, find official registers and read a quote.',
-    overview: 'Browse health travel guides',
+    overview: 'Browse health tourism guides',
     links: [
       { label: 'Check a clinic', description: 'Know which provider details to verify.', href: '/blog/verify-clinic-in-turkey' },
       { label: 'Read a written quote', description: 'Review the costs and what they include.', href: '/services/reading-medical-quote-turkey' },
@@ -82,11 +82,12 @@ const englishGroups: NavigationGroup[] = [
     feature: { label: 'Compare destinations', description: 'Weigh two places side by side.', href: '/destinations/compare', image: '/images/dest/cappadocia.jpg' },
   },
   {
-    id: 'guides', label: 'Guides', href: '/blog#guide-search',
+    id: 'guides', label: 'Blog & guides', href: '/blog',
     description: 'Find a practical answer or browse the complete collection by topic.',
-    overview: 'Search all guides',
+    overview: 'Browse all articles',
     links: [
-      { label: 'Health journeys', href: '/blog?topic=health' },
+      { label: copy.en.search, href: '/blog#guide-search' },
+      { label: 'Health tourism guides', href: '/blog?topic=health' },
       { label: 'Destinations & itineraries', href: '/blog?topic=destinations' },
       { label: 'Stays & experiences', href: '/blog?topic=experiences' },
       { label: 'Before you travel', href: '/blog?topic=planning' },
@@ -137,6 +138,7 @@ function navigationGroups(locale: Locale): NavigationGroup[] {
 
   const text = (de: string, ru: string) => locale === 'de' ? de : ru;
   const translated = (path: string) => translatedPages[path]?.includes(locale) ? `/${locale}${path}` : path;
+  const blogHref = translated('/blog');
   return [
     {
       id: 'private', label: text('Private Reisen', 'Частные поездки'), href: '/services/tourism',
@@ -150,7 +152,7 @@ function navigationGroups(locale: Locale): NavigationGroup[] {
       ],
     },
     {
-      id: 'health', label: text('Ratgeber für Gesundheitsreisen', 'Гиды по поездкам на лечение'), href: '/services/medical-tourism',
+      id: 'health', label: text('Gesundheitsreisen', 'Медицинский туризм'), href: '/services/medical-tourism',
       description: text('Optionen verstehen, Fragen vorbereiten und die Reise rund um Ihre Behandlung planen.', 'Разберитесь в вариантах, подготовьте вопросы и спланируйте поездку на лечение.'),
       overview: text('Ratgeber lesen', 'Открыть путеводители'),
       links: [
@@ -174,10 +176,11 @@ function navigationGroups(locale: Locale): NavigationGroup[] {
       ],
     },
     {
-      id: 'guides', label: text('Ratgeber', 'Путеводители'), href: translated('/blog'),
+      id: 'guides', label: text('Blog & Ratgeber', 'Блог'), href: blogHref,
       description: text('Praktische Antworten auf die Fragen vor Ihrer Reise.', 'Полезные ответы для решений, которые вы принимаете до поездки.'),
-      overview: text('Alle Ratgeber durchsuchen', 'Найти нужный материал'),
+      overview: text('Alle Artikel ansehen', 'Все статьи блога'),
       links: [
+        { label: copy[locale].search, href: `${blogHref}#guide-search` },
         { label: text('Gesundheitsreisen', 'Поездки на лечение'), href: '/blog?topic=health' },
         { label: text('Reiseziele & Routen', 'Направления и маршруты'), href: '/blog?topic=destinations' },
         { label: text('Unterkünfte & Erlebnisse', 'Проживание и впечатления'), href: '/blog?topic=experiences' },
@@ -326,16 +329,19 @@ export default function SiteHeader({
         </Link>
         <nav className={styles.desktopNav} aria-label={t.navigation}>
           {groups.map((group) => (
-            <div key={group.id}>
+            <div key={group.id} className={group.id === 'guides' ? styles.blogGroup : undefined}>
+              {group.id === 'guides' && navigationLink({ label: group.label, href: group.href }, `${styles.navButton} ${styles.blogLink}`)}
               <button
                 type="button"
                 ref={(node) => { desktopButtons.current[group.id] = node; }}
-                className={styles.navButton} aria-expanded={openGroup === group.id} aria-controls={`${id}-desktop-${group.id}`}
+                className={group.id === 'guides' ? `${styles.navButton} ${styles.blogDisclosure}` : styles.navButton}
+                aria-label={group.id === 'guides' ? t.guideTopics : undefined}
+                aria-expanded={openGroup === group.id} aria-controls={`${id}-desktop-${group.id}`}
                 onClick={() => {
                   setOpenGroup(openGroup === group.id ? null : group.id);
                   if (languageRef.current) languageRef.current.open = false;
                 }}
-              >{group.label}<span className={styles.expander} aria-hidden="true" /></button>
+              >{group.id !== 'guides' && group.label}<span className={styles.expander} aria-hidden="true" /></button>
               <section id={`${id}-desktop-${group.id}`} className={styles.panel} hidden={openGroup !== group.id} aria-label={group.label}>
                 <div className={`${styles.panelInner} ${group.feature ? styles.panelWithFeature : ''}`}>
                   <div className={styles.panelIntro}>
@@ -402,9 +408,12 @@ export default function SiteHeader({
         </div>
         <nav aria-label={t.navigation}>
           {groups.map((group) => (
-            <div className={styles.mobileGroup} key={group.id}>
-              <button type="button" className={styles.mobileGroupButton} aria-expanded={mobileGroup === group.id} aria-controls={`${id}-mobile-${group.id}`} onClick={() => setMobileGroup(mobileGroup === group.id ? null : group.id)}>
-                {group.label}<span className={styles.expander} aria-hidden="true" />
+            <div className={group.id === 'guides' ? `${styles.mobileGroup} ${styles.mobileBlogGroup}` : styles.mobileGroup} key={group.id}>
+              {group.id === 'guides' && navigationLink({ label: group.label, href: group.href }, `${styles.mobileGroupButton} ${styles.mobileBlogLink}`)}
+              <button type="button" className={group.id === 'guides' ? `${styles.mobileGroupButton} ${styles.mobileBlogDisclosure}` : styles.mobileGroupButton}
+                aria-label={group.id === 'guides' ? t.guideTopics : undefined} aria-expanded={mobileGroup === group.id}
+                aria-controls={`${id}-mobile-${group.id}`} onClick={() => setMobileGroup(mobileGroup === group.id ? null : group.id)}>
+                {group.id !== 'guides' && group.label}<span className={styles.expander} aria-hidden="true" />
               </button>
               <div id={`${id}-mobile-${group.id}`} className={styles.mobileGroupLinks} hidden={mobileGroup !== group.id}>
                 <p>{group.description}</p>

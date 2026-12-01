@@ -29,6 +29,11 @@
 .desktopNav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
 .navButton { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 11px; border: 0; border-radius: 999px; color: inherit; background: transparent; font: inherit; font-size: 14px; font-weight: 560; white-space: nowrap; cursor: pointer; transition: color 180ms ease, background 180ms ease; }
 .navButton:hover, .navButton[aria-expanded="true"] { color: var(--nav-hover); background: var(--nav-hover-bg); }
+.blogGroup { display: flex; align-items: center; }
+.blogLink { padding-inline-end: 7px; border-radius: 999px 0 0 999px; text-decoration: none; }
+.blogLink[aria-current="page"] { color: var(--nav-hover); background: var(--nav-hover-bg); }
+.blogDisclosure { position: relative; width: 28px; padding-inline: 0; border-radius: 0 999px 999px 0; }
+.blogDisclosure::before { position: absolute; inset: 14px auto 14px 0; width: 1px; background: var(--edge); content: ''; }
 .expander { width: 7px; height: 7px; flex-shrink: 0; margin-block-start: -3px; border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(45deg); transition: transform 180ms ease; }
 [aria-expanded="true"] > .expander { transform: rotate(225deg); }
 .actions { display: flex; align-items: center; gap: 15px; flex-shrink: 0; }
@@ -100,6 +105,11 @@
 .mobileGroup:last-child { border-bottom: 1px solid rgb(204 213 220 / 24%); }
 .mobileGroupButton { display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 100%; min-height: 59px; padding: 13px 4px 13px 0; border: 0; color: var(--ivory); background: transparent; font-family: var(--font-playfair), Georgia, serif; font-size: clamp(21px, 5.4vw, 29px); font-weight: 500; letter-spacing: -.02em; line-height: 1.2; text-align: left; cursor: pointer; }
 .mobileGroupButton[aria-expanded="true"] { color: var(--mint); }
+.mobileBlogGroup { display: grid; grid-template-columns: minmax(0, 1fr) 44px; align-items: stretch; }
+.mobileBlogGroup .mobileGroupLinks { grid-column: 1 / -1; }
+.mobileBlogLink { text-decoration: none; }
+.mobileBlogLink:hover, .mobileBlogLink[aria-current="page"] { color: var(--mint); }
+.mobileBlogDisclosure { justify-content: center; padding-inline: 0; }
 .mobileGroupLinks { padding: 0 0 18px; }
 .mobileGroupLinks > p { max-width: 42ch; margin: 0 0 7px; color: var(--stone); font-size: 14px; line-height: 1.6; }
 .mobileGroupLinks ul { margin: 2px 0 0; padding: 0; list-style: none; }
@@ -119,6 +129,7 @@
 @media (min-width: 1280px) and (max-width: 1399px) {
   .bar { gap: 14px; padding-inline: 24px; }
   .navButton { gap: 6px; padding-inline: 7px; }
+  .blogDisclosure { padding-inline: 0; }
   .actions { gap: 10px; }
   .contact { padding-inline: 15px; }
   .brand { gap: 14px; }
