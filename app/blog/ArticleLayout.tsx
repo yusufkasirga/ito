@@ -1,11 +1,10 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import type { ContentLocale } from '@/lib/blog-content.mjs';
 import { healthGuideBlocks, healthGuideDescription, healthGuideFaq, removePaidHealthOffers } from '@/lib/health-guide-copy.mjs';
 import { getGuideTopic } from '@/lib/guide-topics';
 import SiteHeader from '../components/SiteHeader';
 import EditorialPhoto from '../components/EditorialPhoto';
-import { blogPath, getBlogLanguages, type BlogEntry } from './blogCatalog';
+import { blogPath, getBlogLanguages, type BlogEntry, type BlogLocale } from './blogCatalog';
 import BlogLanguageLinks from './BlogLanguageLinks';
 import { articleCopy } from './articleCopy';
 import { articleUI, articleOpening, articleOutline, articleSources, articleIllustration, articlePhotoDescription, type ArticleSource, type ArticleBlock } from './articlePresentation';
@@ -16,13 +15,15 @@ export type { ArticleBlock } from './articlePresentation';
 const articlePhotoSizes = '(max-width: 640px) calc(100vw - 38px), (max-width: 960px) calc(100vw - 64px), (max-width: 1100px) calc(100vw - 329px), 850px';
 
 export type ArticleView = {
-  locale: ContentLocale;
+  locale: BlogLocale;
   slug: string;
   title: string;
   category: string;
   accent: string;
   heroPrimary: string;
   heroFallback: string;
+  heroAlt?: string;
+  heroCaption?: string;
   dateISO: string;
   updatedISO?: string;
   readTime: string;
@@ -108,10 +109,11 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
   const guideIndex = blogPath(locale);
   const section = view.section ?? { name: ui.guides, path: guideIndex };
   const isBlog = section.path === guideIndex;
-  const home = locale === 'en' ? '/' : locale === 'de' ? '/de' : null;
+  const siteLocale = locale === 'de' || locale === 'ru' ? locale : 'en';
+  const home = locale === 'en' ? '/' : locale === 'de' || locale === 'ru' ? `/${locale}` : null;
   const visual = articleIllustration(view);
   const coverCredit = view.coverCredit && { label: view.coverCredit.name, href: view.coverCredit.sourceUrl || view.coverCredit.url };
-  const coverCaption = visual.place ? `${ui.illustration} · ${visual.place}` : ui.illustration;
+  const coverCaption = view.heroCaption ?? (visual.place ? `${ui.illustration} · ${visual.place}` : ui.illustration);
   const languageCount = Object.keys(getBlogLanguages(view.slug)).filter((key) => key !== 'x-default').length;
   const correctionHref = `mailto:info@itineraryofturkiye.com?subject=${encodeURIComponent(`Guide correction: ${view.title}`)}`;
   const toc = [...outline, ...(faq.length ? [{ id: 'article-faq', text: copy.faq, level: 2 }] : []), ...(sources.length ? [{ id: 'article-sources', text: ui.references, level: 2 }] : [])];
@@ -148,7 +150,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
 
   return <div className={styles.page}>
     {jsonLd.map((data, index) => <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} />)}
-    <SiteHeader locale={locale === 'de' ? 'de' : 'en'} />
+    <SiteHeader locale={siteLocale} />
     <main id="article-main" className={styles.wrap} lang={locale}>
       <nav className={styles.breadcrumbs} aria-label={ui.readingGuide}><ol>
         {home && <li><Link href={home}>{ui.home}</Link></li>}
@@ -175,7 +177,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
           </section>}
           {isHealth && <p className={styles.healthScope}>{ui.healthScope}</p>}
           {toc.length > 0 && <details className={styles.mobileToc}><summary>{ui.onThisPage}</summary><nav aria-label={ui.onThisPage}>{tocLinks}</nav></details>}
-          <EditorialPhoto src={visual.src} alt={visual.alt} position={visual.position} sizes={articlePhotoSizes} caption={coverCaption} credit={coverCredit} priority className={styles.heroPhoto} />
+          <EditorialPhoto src={visual.src} alt={view.heroAlt ?? visual.alt} position={visual.position} sizes={articlePhotoSizes} caption={coverCaption} credit={coverCredit} priority className={styles.heroPhoto} />
           <div className={styles.prose}>{body}</div>
           {guides.length > 0 && <nav className={styles.placeLinks} aria-label={copy.guides}><h2>{copy.guides}</h2><div>{guides.map((guide) => <Link key={guide.slug} href={`/destinations/${guide.slug}`}>{guide.name}</Link>)}</div></nav>}
           {faq.length > 0 && <section className={styles.faq} aria-labelledby="article-faq"><h2 id="article-faq">{copy.faq}</h2>{faq.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{inline(item.a)}</p></details>)}</section>}

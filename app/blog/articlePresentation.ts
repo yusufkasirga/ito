@@ -1,4 +1,4 @@
-import type { ContentLocale } from '@/lib/blog-content.mjs';
+import type { BlogLocale } from './blogCatalog';
 import { cityPhotoSlugs, destinationPhotoPaths } from '@/lib/destinationPhotos';
 import { getGuideTopic } from '@/lib/guide-topics';
 import { destFocus } from '@/lib/imageFocus';
@@ -15,7 +15,7 @@ export type ArticleBlock =
 
 export type ArticleSource = { title: string; url: string; publisher?: string; accessedISO?: string };
 
-export const articleUI: Record<ContentLocale, {
+export const articleUI: Record<BlogLocale, {
   home: string; guides: string; quickAnswer: string; inBrief: string; onThisPage: string;
   readingGuide: string; references: string; sourceIntro: string; accessed: string;
   illustration: string; related: string; readGuide: string; editorial: string;
@@ -56,6 +56,13 @@ export const articleUI: Record<ContentLocale, {
     illustration: 'Fotografía ilustrativa', related: 'Una próxima lectura útil.', readGuide: 'Leer guía', editorial: 'Cómo se elabora esta guía',
     correction: '¿Ha cambiado algo?', correctionText: 'Indica qué dato necesita atención e incluye una fuente pertinente, si la tienes.', report: 'Sugerir una corrección', exploreTopic: 'Explorar este tema',
     healthScope: 'Esta guía ayuda a planificar el viaje. Tu equipo médico autorizado debe asesorarte sobre idoneidad, tratamiento y recuperación.', contact: 'Contactar con ITO',
+  },
+  ru: {
+    home: 'Главная', guides: 'Путеводители', quickAnswer: 'Краткий ответ', inBrief: 'Коротко', onThisPage: 'На этой странице',
+    readingGuide: 'Содержание путеводителя', references: 'Источники и полезные ссылки', sourceIntro: 'По этим ссылкам можно проверить сведения, важные для вашей поездки.', accessed: 'Проверено',
+    illustration: 'Иллюстративное фото', related: 'Читайте также', readGuide: 'Читать путеводитель', editorial: 'Как подготовлен этот путеводитель',
+    correction: 'Что-то изменилось?', correctionText: 'Сообщите, какие сведения нужно уточнить, и по возможности приложите ссылку на источник.', report: 'Предложить исправление', exploreTopic: 'Другие материалы по теме',
+    healthScope: 'Этот путеводитель помогает спланировать поездку. Подходит ли вам лечение, как оно будет проходить и как восстанавливаться, подскажет лицензированная медицинская команда.', contact: 'Связаться с ITO',
   },
 };
 

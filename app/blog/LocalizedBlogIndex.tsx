@@ -1,15 +1,35 @@
 import Link from 'next/link';
-import type { ContentLocale } from '@/lib/blog-content.mjs';
 import EditorialPhoto from '../components/EditorialPhoto';
 import photoStyles from '../components/EditorialPhoto.module.css';
+import SiteHeader from '../components/SiteHeader';
 import { articleIllustration } from './articlePresentation';
-import { blogPath, getBlogEntries } from './blogCatalog';
+import { blogPath, getBlogEntries, type BlogEntry, type BlogLocale } from './blogCatalog';
 import BlogLanguageLinks from './BlogLanguageLinks';
 import { blogCopy } from './contentPresentation';
 
-export default function LocalizedBlogIndex({ locale }: { locale: ContentLocale }) {
+const searchCopy: Record<BlogLocale, { label: string; button: string; empty: string; reset: string }> = {
+  en: { label: 'Search guides', button: 'Search', empty: 'No guides match this search.', reset: 'See all guides' },
+  de: { label: 'Reiseratgeber durchsuchen', button: 'Suchen', empty: 'Zu dieser Suche wurden keine Ratgeber gefunden.', reset: 'Alle Ratgeber ansehen' },
+  'zh-CN': { label: '搜索旅行指南', button: '搜索', empty: '没有找到符合搜索条件的指南。', reset: '查看全部指南' },
+  ko: { label: '여행 가이드 검색', button: '검색', empty: '검색 조건에 맞는 가이드가 없습니다.', reset: '가이드 모두 보기' },
+  es: { label: 'Buscar guías', button: 'Buscar', empty: 'No se encontraron guías para esta búsqueda.', reset: 'Ver todas las guías' },
+  ru: { label: 'Поиск по путеводителям', button: 'Найти', empty: 'По вашему запросу ничего не найдено.', reset: 'Показать все путеводители' },
+};
+
+export default function LocalizedBlogIndex({
+  locale,
+  entries = getBlogEntries(locale),
+  query = '',
+}: {
+  locale: BlogLocale;
+  entries?: BlogEntry[];
+  query?: string;
+}) {
   const copy = blogCopy[locale];
-  return (
+  const search = searchCopy[locale];
+  const indexPath = blogPath(locale);
+  return <>
+    {locale === 'ru' && <SiteHeader locale="ru" />}
     <main className="localized-blog" lang={locale}>
       <style>{`
         .localized-blog { background: #071726; min-height: 100vh; color: #fffaf1; font-family: var(--font-inter), system-ui, sans-serif; padding: 46px 24px 80px; }
@@ -25,10 +45,19 @@ export default function LocalizedBlogIndex({ locale }: { locale: ContentLocale }
         .localized-blog-card-body span { color: #e6c78b; font-size: 13px; }
         .localized-blog h2 { font-family: var(--font-playfair), serif; font-size: 23px; line-height: 1.35; }
         .localized-blog-card-body p { color: #cad1d5; line-height: 1.8; }
+        .localized-blog-search { max-width: 620px; margin-top: 28px; scroll-margin-top: 100px; }
+        .localized-blog-search label { display: block; margin-bottom: 8px; font-weight: 600; }
+        .localized-blog-search-fields { display: flex; gap: 8px; }
+        .localized-blog-search :is(input, button) { font: inherit; min-height: 46px; border-radius: 7px; }
+        .localized-blog-search input { flex: 1; min-width: 0; padding: 8px 12px; border: 1px solid #91a0a9; background: #10243a; color: inherit; }
+        .localized-blog-search button { padding: 8px 18px; border: 0; background: #8fe3d4; color: #10243a; font-weight: 650; cursor: pointer; }
+        .localized-blog :is(a, button, input):focus-visible { outline: 2px solid #8fe3d4; outline-offset: 3px; }
+        .localized-blog-empty { margin-top: 32px; line-height: 1.75; }
+        .localized-blog-empty a { color: #8fe3d4; }
         @media (max-width: 760px) { .localized-blog-intro { grid-template-columns: 1fr; } }
       `}</style>
       <div className="localized-blog-wrap">
-        <Link href={blogPath(locale)} style={{ color: '#e6c78b', textDecoration: 'none', fontWeight: 800 }}>Itinerary of Türkiye</Link>
+        {locale !== 'ru' && <Link href={indexPath} style={{ color: '#e6c78b', textDecoration: 'none', fontWeight: 800 }}>Itinerary of Türkiye</Link>}
         <div className="localized-blog-intro">
           <div>
             <h1>{copy.journal}</h1>
@@ -38,8 +67,15 @@ export default function LocalizedBlogIndex({ locale }: { locale: ContentLocale }
           <EditorialPhoto src="/images/home/uchisar-guide.webp" alt="" caption="Uçhisar"
             sizes="(max-width: 760px) calc(100vw - 48px), 44vw" priority />
         </div>
-        <div className="localized-blog-grid">
-          {getBlogEntries(locale).map((entry) => {
+        <form action={`${indexPath}#guide-search`} method="get" role="search" className="localized-blog-search" id="guide-search">
+          <label htmlFor="localized-guide-query">{search.label}</label>
+          <div className="localized-blog-search-fields">
+            <input id="localized-guide-query" name="q" type="search" maxLength={160} defaultValue={query} />
+            <button type="submit">{search.button}</button>
+          </div>
+        </form>
+        {entries.length > 0 ? <div className="localized-blog-grid">
+          {entries.map((entry) => {
             const visual = articleIllustration({ ...entry, heroPrimary: entry.primaryImage, heroFallback: entry.cover });
             return (
               <Link className="localized-blog-card" key={entry.slug} href={blogPath(locale, entry.slug)}>
@@ -51,8 +87,11 @@ export default function LocalizedBlogIndex({ locale }: { locale: ContentLocale }
               </Link>
             );
           })}
-        </div>
+        </div> : <div className="localized-blog-empty">
+          <p>{search.empty}</p>
+          <Link href={`${indexPath}#guide-search`}>{search.reset}</Link>
+        </div>}
       </div>
     </main>
-  );
+  </>;
 }

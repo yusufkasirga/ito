@@ -2,6 +2,8 @@ import { notFound } from 'next/navigation';
 import { getBlogEntries, getBlogContentArticle, localeFromPath } from '../../../blog/blogCatalog';
 import ContentBlogArticle from '../../../blog/ContentBlogArticle';
 import { contentMetadata } from '../../../blog/contentPresentation';
+import { getPublishedTranslation } from '../../../blog/publishedTranslations';
+import TranslatedBlogArticle, { translationMetadata } from '../../../blog/TranslatedBlogArticle';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 const paths = ['zh-cn', 'ko', 'es'];
@@ -14,6 +16,8 @@ export async function generateMetadata({ params }: Props) {
   const { locale: path, slug } = await params;
   const locale = localeFromPath(path);
   if (!locale || !paths.includes(path)) notFound();
+  const translation = getPublishedTranslation(locale, slug);
+  if (translation) return translationMetadata(translation);
   const article = getBlogContentArticle(locale, slug);
   if (!article) notFound();
   return contentMetadata(article);
@@ -23,6 +27,8 @@ export default async function BlogPage({ params }: Props) {
   const { locale: path, slug } = await params;
   const locale = localeFromPath(path);
   if (!locale || !paths.includes(path)) notFound();
+  const translation = getPublishedTranslation(locale, slug);
+  if (translation) return <TranslatedBlogArticle article={translation} />;
   const article = getBlogContentArticle(locale, slug);
   if (!article) notFound();
   return <ContentBlogArticle article={article} />;

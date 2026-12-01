@@ -26,6 +26,7 @@ function normalize(value: string) {
     .normalize('NFD')
     .replace(/\p{Mark}/gu, '')
     .replaceAll('ß', 'ss')
+    .replace(/\bmietwagen\b/g, 'auto')
     .replace(/\b(?:gesundheitsreisen?|medizinreisen?|medizintourismus)\b/g, 'medizinreise');
 }
 

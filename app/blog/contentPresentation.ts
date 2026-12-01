@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import type { ContentArticle, ContentLocale } from '@/lib/blog-content.mjs';
+import type { ContentArticle } from '@/lib/blog-content.mjs';
 import { SITE_URL } from '@/lib/config';
-import { blogPath, getBlogAlternates, getBlogIndexAlternates } from './blogCatalog';
+import { blogPath, getBlogAlternates, getBlogIndexAlternates, type BlogLocale } from './blogCatalog';
 
 export const blogCopy = {
   en: { journal: 'The Journal', intro: 'Practical guides for a thoughtful journey through Türkiye.', read: 'Read article', sources: 'Sources and further reading', related: 'More from the Journal', updated: 'Updated', home: 'Home', language: 'Available languages', dateLocale: 'en-GB', ogLocale: 'en_US' },
@@ -9,9 +9,10 @@ export const blogCopy = {
   'zh-CN': { journal: '土耳其旅行指南', intro: '实用旅行指南，助您从容规划土耳其之旅。', read: '阅读文章', sources: '资料来源与延伸阅读', related: '更多旅行指南', updated: '更新日期', home: '首页', language: '可用语言', dateLocale: 'zh-CN', ogLocale: 'zh_CN' },
   ko: { journal: '튀르키예 여행 가이드', intro: '차분하게 튀르키예 여행을 준비하는 데 도움이 되는 실용적인 안내입니다.', read: '글 읽기', sources: '출처 및 참고 자료', related: '다른 여행 가이드', updated: '업데이트', home: '홈', language: '이용 가능한 언어', dateLocale: 'ko-KR', ogLocale: 'ko_KR' },
   es: { journal: 'Guías de viaje', intro: 'Guías prácticas para preparar tu viaje por Turquía con tranquilidad.', read: 'Leer artículo', sources: 'Fuentes y lecturas adicionales', related: 'Más guías de viaje', updated: 'Actualizado', home: 'Inicio', language: 'Idiomas disponibles', dateLocale: 'es-ES', ogLocale: 'es_ES' },
+  ru: { journal: 'Путеводители по Турции', intro: 'Маршруты, транспорт и практические советы для поездки в Турцию.', read: 'Читать путеводитель', sources: 'Источники и дополнительные материалы', related: 'Другие путеводители', updated: 'Обновлено', home: 'Главная', language: 'Доступные языки', dateLocale: 'ru-RU', ogLocale: 'ru_RU' },
 } as const;
 
-export const languageNames: Record<ContentLocale, string> = { en: 'English', de: 'Deutsch', 'zh-CN': '简体中文', ko: '한국어', es: 'Español' };
+export const languageNames: Record<BlogLocale, string> = { en: 'English', de: 'Deutsch', 'zh-CN': '简体中文', ko: '한국어', es: 'Español', ru: 'Русский' };
 
 export function contentMetadata(article: ContentArticle): Metadata {
   const copy = blogCopy[article.locale];
@@ -31,7 +32,7 @@ export function contentMetadata(article: ContentArticle): Metadata {
   };
 }
 
-export function contentIndexMetadata(locale: ContentLocale): Metadata {
+export function contentIndexMetadata(locale: BlogLocale): Metadata {
   const copy = blogCopy[locale];
   return {
     title: `${copy.journal} — Itinerary of Türkiye`, description: copy.intro,

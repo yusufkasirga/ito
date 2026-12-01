@@ -1,7 +1,7 @@
-import type { ContentLocale } from '@/lib/blog-content.mjs';
+import type { BlogLocale } from './blogCatalog';
 
 /** UI strings for the shared Journal article layout and the closing infographic panel. */
-export const articleCopy: Record<ContentLocale, {
+export const articleCopy: Record<BlogLocale, {
   back: string; by: string; published: string; updated: string; guides: string; faq: string;
   sources: string; sourcesNote: string; policy: string;
   asideKicker: string; asideTitle: string; asideText: string; message: string; whatsApp: (title: string) => string;
@@ -108,6 +108,25 @@ export const articleCopy: Record<ContentLocale, {
         { icon: '🏛️', label: 'Profundidad histórica', value: 'Una ciudad de más de 2.600 años', text: 'Las zonas históricas de Estambul son Patrimonio Mundial de la UNESCO desde 1985.' },
       ],
       statsTitle: 'Esta guía en cifras', statPublished: 'Publicado', statUpdated: 'Última actualización', statRead: 'Lectura', statSources: 'Fuentes citadas', statLanguages: 'Idiomas',
+    },
+  },
+  ru: {
+    back: '← Путеводители', by: 'Автор', published: 'Опубликовано', updated: 'Обновлено', guides: 'Путеводители по направлениям', faq: 'Частые вопросы',
+    sources: 'Источники и дополнительные материалы', sourcesNote: 'Условия посещения, расписание и цены могут меняться. Перед поездкой проверьте сведения по ссылке на официальный источник.', policy: 'Редакционная политика и правила проверки (на английском)',
+    asideKicker: 'Планирование с ITO', asideTitle: 'Поможем подготовить поездку', asideText: 'Составим маршрут с учётом ваших интересов и поможем сравнить варианты проживания и транспорта. За планирование платит клиент.', message: 'Написать нам',
+    whatsApp: (title) => `Здравствуйте! Я прочитал(а) материал «${title}» и хочу задать вопрос.`,
+    topic: 'Тема', readTime: 'Время чтения', approach: 'Наш подход', howWeWork: 'Как мы работаем →',
+    moreKicker: 'Продолжить чтение', moreTitle: 'Другие путеводители', readArticle: 'Читать путеводитель →',
+    ctaKicker: 'Готовите поездку?', ctaTitle: 'Расскажите нам о ваших планах', ctaText: 'Сообщите даты, состав группы и ваши интересы. Мы обсудим, чем можем помочь с маршрутом.', ctaButton: 'Начать планирование →',
+    dateLocale: 'ru-RU',
+    info: {
+      kicker: 'Коротко о Турции', title: 'Где встречаются континенты и культуры',
+      cards: [
+        { icon: '🌉', label: 'География', value: 'Европа и Азия', text: 'Стамбул расположен на двух континентах по обе стороны Босфора.' },
+        { icon: '🎯', label: 'Языки', value: 'Материалы на русском', text: 'Если у путеводителя есть переводы, их можно открыть в списке языков.' },
+        { icon: '🏛️', label: 'История', value: 'Исторические районы Стамбула', text: 'Исторические районы Стамбула входят в Список всемирного наследия ЮНЕСКО с 1985 года.' },
+      ],
+      statsTitle: 'Путеводитель в цифрах', statPublished: 'Опубликовано', statUpdated: 'Последнее обновление', statRead: 'Время чтения', statSources: 'Источники', statLanguages: 'Языки',
     },
   },
 };

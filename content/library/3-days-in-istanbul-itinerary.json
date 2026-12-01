@@ -28,7 +28,7 @@
     },
     {
       "type": "p",
-      "text": "Respect Istanbul's closure calendar before locking your order of days: [Topkapı Palace](https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi) closes on Tuesdays, [Dolmabahçe Palace](https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi) (TRY 2,000 foreign entry) closes on Mondays, and the Grand Bazaar closes on Sundays. Foreign ticket fees also require realistic budgeting in 2026 — [Hagia Sophia](https://muze.gen.tr/muze-detay/ayasofya) charges €25 for the upper gallery (not covered by MuseumPass), and Topkapı's combined ticket runs around TRY 2,750."
+      "text": "Before setting the order of your visits, note that [Topkapı Palace](https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi) closes on Tuesdays and [Dolmabahçe Palace](https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi) closes on Mondays. Check the Grand Bazaar’s opening hours before planning a Sunday visit. The [Hagia Sophia visitor gallery](https://muze.gen.tr/muze-detay/ayasofya) has a separate €25 ticket for foreign visitors. Use the National Palaces links for current Topkapı and Dolmabahçe prices and check which sections your ticket covers."
     },
     {
       "type": "p",
@@ -63,7 +63,7 @@
       "head": [
         "Bosphorus Option",
         "Duration",
-        "2026 Cost & Operator",
+        "Cost and operator",
         "Best Use on a 3-Day Trip"
       ],
       "rows": [
@@ -76,20 +76,20 @@
         [
           "Short Bosphorus Tour",
           "~2 hours",
-          "Official [Şehir Hatları timetable](https://sehirhatlari.istanbul/en/timetables/bosphorus-tours/short-bosphorus-tour-181) (14:40 daily from Eminönü)",
+          "The [Şehir Hatları timetable](https://sehirhatlari.istanbul/en/timetables/bosphorus-tours/short-bosphorus-tour-181) lists a 14:40 departure from Eminönü. Check the schedule for your date.",
           "Cleanest public option between the two bridges"
         ],
         [
           "Long Bosphorus Tour",
           "~6 hours (incl. stop)",
-          "₺640 foreign round-trip ([Şehir Hatları tariff](https://sehirhatlari.istanbul/en/price-list/bosphorus-tours-78))",
+          "The [Şehir Hatları tariff](https://sehirhatlari.istanbul/en/price-list/bosphorus-tours-78) lists ₺640 return for foreign passengers. Check the current fare before travelling.",
           "Better for 4+ day trips or repeat visitors"
         ],
         [
           "Private 2-Hour Yacht Charter",
           "2 hours",
-          "~€220–€380 per boat",
-          "Best for sunset, groups of 3–6, and zero queues"
+          "Request a current price per boat from the operator.",
+          "A private sunset outing for groups of 3–6."
         ]
       ]
     },
@@ -103,7 +103,7 @@
     },
     {
       "type": "p",
-      "text": "Karaköy is our top all-around base for three-day visitors: you sit directly on the T1 tram line to Sultanahmet (10 minutes), beside the Kadıköy ferry pier, and below Galata's restaurants. Sultanahmet suits travellers who want quiet mornings beside Hagia Sophia, though evenings there are tourist-heavy. Coming from Istanbul Airport (IST), allow 45 to 70 minutes by private car or use the [M11 Airport Metro](https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en) to Gayrettepe to dodge rush-hour traffic. Travelling between November and March? Our [Türkiye in winter travel guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide) explains why cold-weather Istanbul is easier to navigate."
+      "text": "Karaköy is a practical base for three days. It sits on the T1 tram line to Sultanahmet, near the Kadıköy ferry pier and below Galata’s restaurants. Sultanahmet suits travellers who want quiet mornings beside Hagia Sophia and a busier, more tourist-oriented evening. From Istanbul Airport (IST), allow extra time for a road transfer during busy periods. The [M11 Airport Metro](https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en) goes to Gayrettepe. For November to March, see our [Türkiye in winter travel guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)."
     },
     {
       "type": "p",
@@ -117,11 +117,11 @@
     },
     {
       "q": "Is the Istanbul Museum Pass worth it for 3 days?",
-      "a": "Usually not on a three-day trip. Hagia Sophia (€25), Basilica Cistern, and Dolmabahçe Palace (TRY 2,000) sit outside the standard Ministry pass, so paying individually for Topkapı Palace and one or two smaller museums is often cheaper."
+      "a": "Compare the [MuseumPass İstanbul](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-05-009) with separate tickets for your chosen venues. Hagia Sophia’s visitor gallery is separately ticketed, and Dolmabahçe has its own ticket options. Ask the [Basilica Cistern](https://yerebatansarnici.gov.tr/en/buy-ticket/) whether your exact pass is accepted at the time of your visit."
     },
     {
       "q": "How do I get from Istanbul Airport (IST) to central Istanbul fastest?",
-      "a": "Outside peak traffic (07:30–10:00 and 16:30–20:00), a pre-booked private transfer takes 40 to 50 minutes to Karaköy or Sultanahmet. During rush hour, the [M11 Metro](https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en) to Gayrettepe plus M2 metro is more predictable."
+      "a": "Road transfer times vary with traffic, especially at peak times. From Istanbul Airport, take the [M11 Metro](https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en) to Gayrettepe and change to the M2 for an option less affected by road traffic. Check the onward connection to your hotel."
     },
     {
       "q": "Are taxis reliable in central Istanbul in 2026?",
@@ -132,8 +132,8 @@
       "a": "Both Hagia Sophia and the Blue Mosque are active places of worship. Shoulders and knees must be covered for all visitors, women need a headscarf inside, and shoes are removed or carried in a bag before entering carpeted prayer areas."
     },
     {
-      "q": "How much does a private 3-day Istanbul trip cost in 2026?",
-      "a": "For two adults in 2026, budget €1,400 to €2,600 total (€700–€1,300 per person) excluding international flights, covering a boutique hotel in Karaköy or Sultanahmet, airport transfers, one private guided Sultanahmet day, museum tickets, and good dinners."
+      "q": "What should I budget for a private 3-day Istanbul trip?",
+      "a": "For two adults, compare current prices for accommodation, airport transfers, a private guided day, museum tickets and meals. Keep international flights separate. The total depends on your dates and choices, and the ITO planning fee is agreed separately in writing."
     }
   ],
   "sources": [
@@ -168,7 +168,16 @@
     {
       "title": "Şehir Hatları tariff",
       "url": "https://sehirhatlari.istanbul/en/price-list/bosphorus-tours-78"
+    },
+    {
+      "title": "MuseumPass İstanbul E-Card",
+      "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-05-009"
+    },
+    {
+      "title": "Basilica Cistern official tickets and visitor information",
+      "url": "https://yerebatansarnici.gov.tr/en/buy-ticket/"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-01"
 }
