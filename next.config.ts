@@ -16,6 +16,9 @@ const nextConfig: NextConfig = {
       ...getBlogAliasRedirects(),
       { source: "/blogs/:path*", destination: "/blog/:path*", permanent: true },
       { source: "/de/blogs/:path*", destination: "/de/blog/:path*", permanent: true },
+      // Rusça hukuk sayfası yok; Google'ın bildiği eski adresler İngilizce sürüme gider.
+      { source: "/ru/privacy", destination: "/privacy", permanent: true },
+      { source: "/ru/terms", destination: "/terms", permanent: true },
     ];
   },
   images: {
