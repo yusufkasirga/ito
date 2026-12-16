@@ -12,7 +12,13 @@
   "quickAnswer": "Ani Ruins sit 42 kilometres east of Kars city centre—about 45 to 55 minutes by car—overlooking the Arpaçay border gorge with Armenia. Plan three days in Kars: Day 1 for Baltic-era Kars and its castle, Day 2 for Ani's medieval churches and mosque, and Day 3 for frozen Lake Çıldır between mid-December and March.",
   "category": "Eastern, Southeastern Anatolia & Black Sea",
   "focusKeyword": "ani ruins kars",
-  "cover": "",
+  "cover": "/images/library/ani-ruins-kars.jpg",
+  "coverAlt": "Aerial view of a medieval stone church among the green ruins of Ani near Kars",
+  "coverCredit": {
+    "name": "Yunus Kara",
+    "url": "https://www.pexels.com/@ynskara/",
+    "sourceUrl": "https://www.pexels.com/photo/ani-ruins-in-turkey-17114817/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "3 min read",
