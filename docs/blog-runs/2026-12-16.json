@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "dailyLimit": {
+    "limit": 3,
+    "basis": "maxTopicsPerDay (no dailyLimitOverrides entry covers 2026-12-16); owner asked on 2026-12-16 for one article per day"
+  },
+  "sourceScan": {
+    "collectedAt": "2026-12-16T09:40:00+03:00",
+    "itemsInspected": 53,
+    "freshItems": 6,
+    "shortfall": 94,
+    "screeningDepth": "53 search results from four WebSearch queries (Istanbul New Year transport, Türkiye tourism news December 2026, official İBB/Metro/İETT notices) screened by title; 9 pages opened. Only six results carried a publication date within the last 45 days; older New Year notices were used as pattern evidence, not as fresh items.",
+    "collector": "npm run blog:collect not run: this cloud environment's network policy blocks the registry hosts (metro.istanbul, iett.istanbul returned proxy 403). Official İETT page read through the user's browser; other pages via WebFetch.",
+    "digest": "Not committed; queries and opened URLs are listed in decisions[].sourceUrls and reviewNotes."
+  },
+  "decisions": [
+    {
+      "slug": "istanbul-new-years-eve-2027-transport",
+      "topicKey": "istanbul-new-years-eve-getting-home",
+      "decision": "publish",
+      "intent": "How a visitor gets back to their hotel after midnight on New Year's Eve 2026–27 in Istanbul, and whether 1 January free transport applies to them.",
+      "reason": "Seasonal, high-intent question two weeks before the night, with no New Year coverage on the site. Three consecutive years of official and reported İBB arrangements give a stable pattern; the article states that the 2026–27 notice is not yet out and gives no invented 2026–27 figures. The personalised-card condition from İETT's own notice is a concrete correction to common 'free transport' headlines.",
+      "semanticReview": {
+        "reviewedSlugs": [
+          "5-reasons-foreign-investors-buying-property-turkiye",
+          "7-day-turkey-itinerary-istanbul-cappadocia",
+          "akdamar-island-lake-van-visit-planning",
+          "antalya-november-2026-culture-route-festival-cop31",
+          "attend-a-turkish-wedding",
+          "belek-antalya-golf-trip-season-planning",
+          "best-real-estate-deal-turkiye",
+          "best-things-to-do-istanbul-first-time",
+          "best-time-to-visit-turkiye-month-by-month",
+          "business-travellers-guide-istanbul",
+          "buying-property-turkey-foreigner-guide",
+          "cappadocia-hot-air-balloon-guide",
+          "cappadocia-where-to-stay-base-town",
+          "combining-multiple-procedures-one-trip",
+          "cosmetic-surgery-consultation-questions",
+          "cost-of-living-turkey-foreigners-2026",
+          "dental-veneers-implants-turkey-cost-guide-2026",
+          "first-time-business-traveller-guide-istanbul",
+          "foreign-investors-property-turkiye",
+          "fue-vs-dhi-hair-transplant-comparison",
+          "gaziantep-food-weekend-planning",
+          "gobeklitepe-sanliurfa-visit-planning",
+          "hagia-sophia-mosque-visitor-guide",
+          "hair-transplant-aftercare-first-30-days",
+          "hair-transplant-recovery-timeline",
+          "hair-transplant-turkey-cost-guide-2026",
+          "hidden-gems-turkiye",
+          "hidden-gems-turkiye-most-tourists-never-find",
+          "hollywood-smile-turkey-process-cost-2026",
+          "hollywood-smile-turkiye",
+          "hollywood-smile-turkiye-complete-guide",
+          "how-to-choose-hair-transplant-clinic-istanbul",
+          "how-to-get-the-best-real-estate-deal-turkiye",
+          "implants-veneers-crowns-which-do-you-need",
+          "is-medical-tourism-turkey-safe",
+          "is-turkey-safe-2026",
+          "is-turkiye-safe-to-visit-2026",
+          "istanbul-airport-or-sabiha-gokcen",
+          "istanbul-ankara-yht-booking-checklist",
+          "istanbul-art-exhibitions-november-december-2026",
+          "istanbul-edirne-train-cerkezkoy-transfer",
+          "istanbul-ferry-cancellations-bad-weather",
+          "istanbul-itinerary-3-5-7-days",
+          "istanbul-museum-access-planning-checklist",
+          "istanbul-museum-pass-or-single-tickets",
+          "istanbul-public-transport-tourist-guide",
+          "istanbul-trade-fair-venues-business-trip",
+          "istanbul-vs-antalya-property-foreign-buyers",
+          "izmir-food-two-day-planning",
+          "konya-seb-i-arus-ceremonies-december-2026",
+          "medical-tourism-insurance-complications-coverage",
+          "medical-travel-turkey-planning-checklist",
+          "private-turkiye-itinerary-cappadocia-guide",
+          "ramadan-2027-turkiye-trip-planning",
+          "rhinoplasty-turkey-cost-process-recovery-2026",
+          "rhinoplasty-turkiye",
+          "rhinoplasty-turkiye-choosing-the-right-surgeon",
+          "side-ancient-city-visit-planning",
+          "topkapi-darphane-museums-archaeology-museums-visit",
+          "touristic-eastern-express-ankara-kars-planning",
+          "troy-assos-canakkale-visit-planning",
+          "turkey-in-winter-premium-travel-guide",
+          "turkey-tourist-scams-how-to-avoid",
+          "turkey-visa-travel-requirements-2026",
+          "turkish-riviera-antalya-bodrum-fethiye-guide",
+          "turkiye-business-destination",
+          "turkiye-customs-allowances-arrival-checklist",
+          "turkiye-geographical-indication-foods-guide",
+          "turkiye-mobile-data-sim-esim-visitors",
+          "turkiye-museum-site-fees-2027",
+          "turkiye-museum-site-winter-hours-2026-27",
+          "turkiye-resort-flights-summer-2027-booking",
+          "turkiye-ski-resort-choice-winter-2026-27",
+          "turkiye-thermal-towns-winter-break",
+          "turkiye-tourism-2026",
+          "turkiye-tourism-2026-2027-government-initiatives",
+          "what-to-pack-medical-trip-turkey",
+          "why-turkiye-attractive-business-destination",
+          "why-turkiye-hair-transplant-capital-of-the-world",
+          "why-turkiye-hair-transplants",
+          "zirconium-emax-porcelain-veneers-compared"
+        ],
+        "closestSlugs": [
+          "istanbul-public-transport-tourist-guide",
+          "istanbul-ferry-cancellations-bad-weather",
+          "istanbul-airport-or-sabiha-gokcen"
+        ],
+        "whyDifferent": "The public transport guide explains cards, fares and lines in general; the ferry article covers weather cancellations; the airport article compares airports. None covers New Year's Eve service hours, the 02:00 tram cut-off, the personalised-card limit on 1 January free travel, or choosing a celebration spot by the route home. The new article links to all three instead of repeating them."
+      },
+      "sourceUrls": [
+        "https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim",
+        "https://www.cumhuriyet.com.tr/turkiye/ibbden-yilbasi-gecesi-tedbirleri-metro-hatlari-24-saat-hizmet-2283767",
+        "https://www.haberturk.com/31-aralik-2025-1-ocak-2026-yilbasi-toplu-tasima-saatleri-yilbasinda-metro-metrobus-otobus-vapur-saatleri-uzatildi-mi-3849256",
+        "https://www.karar.com/guncel-haberler/metro-istanbulda-yilbasi-duzenlemesi-2018333",
+        "https://www.ntv.com.tr/ntvpara/1-ocakta-istanbulda-ulasim-ucretsiz-1704978"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "Ramadan 2027 / museum fees 2027 / ski season 2026-27",
+      "reason": "Already covered by ramadan-2027-turkiye-trip-planning, turkiye-museum-site-fees-2027 and turkiye-ski-resort-choice-winter-2026-27."
+    },
+    {
+      "topic": "New small-accommodation regulation (Official Gazette, Aug 2026)",
+      "reason": "Operator compliance rules with little practical visitor action; no effective date found."
+    }
+  ],
+  "publishedSlugs": [
+    "istanbul-new-years-eve-2027-transport"
+  ],
+  "state": "prepared"
+}
