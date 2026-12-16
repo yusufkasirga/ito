@@ -6,28 +6,22 @@
   "plannedPath": "/blog/istanbul-public-transport-guide",
   "status": "published",
   "title": "Istanbul Traffic & Public Transit: Ferries, Metro, Marmaray & Trams",
-  "seoTitle": "Istanbul Public Transport Guide 2026: Fares & Transit",
-  "metaDescription": "Beat Istanbul traffic with ferries, metro, Marmaray, and trams. Verified 2026 Istanbulkart prices, M11/M4 airport rail routes, and peak-hour tips.",
+  "seoTitle": "Istanbul Public Transport Guide 2027: Fares & Transit",
+  "metaDescription": "Beat Istanbul traffic with ferries, metro, Marmaray, and trams. Verified Istanbulkart prices, M11/M4 airport rail routes, and peak-hour tips.",
   "imageIdeas": [],
-  "quickAnswer": "Avoid Istanbul road traffic between 07:00–10:00 and 16:30–20:30 by relying on rail and ferries. Buy an anonymous Istanbulkart for ~165 TL at station Biletmatik kiosks; standard 2026 metro, tram, and bus rides cost 46.20 TL, while Bosphorus Şehir Hatları ferries cost 65.21 TL and cross in 20 minutes without gridlock.",
+  "quickAnswer": "Avoid Istanbul road traffic between 07:00–10:00 and 16:30–20:30 by relying on rail and ferries. Buy an anonymous Istanbulkart for ~165 TL at station Biletmatik kiosks; standard metro, tram, and bus rides cost 46.20 TL, while Bosphorus Şehir Hatları ferries cost 65.21 TL and cross in 20 minutes without gridlock.",
   "category": "Istanbul Deep-Dive & Neighborhood Guides",
   "focusKeyword": "istanbul public transport guide",
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
     {
-      "type": "ul",
-      "items": [
-        "istanbul-sehir-hatlari-ferry-bosphorus.webp — Alt Text: \"White Şehir Hatları commuter ferry crossing the Bosphorus between Karaköy and Kadıköy at sunset\"",
-        "istanbul-t1-tram-sultanahmet-tracks.webp — Alt Text: \"Modern T1 tram gliding past historic stone buildings along Divanyolu in Sultanahmet, Istanbul\""
-      ]
-    },
-    {
       "type": "p",
-      "text": "Relying on taxis during rush hour loses hours in Istanbul. This istanbul public transport guide shows how locals cross two continents: rail for long corridors, the T1 tram for the Old City, and ferries across the Bosphorus."
+      "text": "Relying on taxis during rush hour loses hours in Istanbul. This guide to Istanbul public transport shows how locals cross two continents: rail for long corridors, the T1 tram for the Old City, and ferries across the Bosphorus."
     },
     {
       "type": "h2",
@@ -43,7 +37,7 @@
     },
     {
       "type": "h2",
-      "text": "How do you buy and top up an Istanbulkart in 2026?"
+      "text": "How do you buy and top up an Istanbulkart in 2027?"
     },
     {
       "type": "p",
@@ -78,7 +72,7 @@
       "head": [
         "Transit Mode",
         "Key Tourist Corridor",
-        "2026 Full Fare (Istanbulkart)",
+        "Full Fare (Istanbulkart)",
         "Typical Travel Time"
       ],
       "rows": [
@@ -147,8 +141,8 @@
       "a": "Both apps summon licensed yellow or turquoise Istanbul taxis rather than private rideshare drivers. They help track routes and fares, but during rush hour or rain, cars still get stuck in the same traffic and drivers may cancel short rides."
     },
     {
-      "q": "How much is the ferry from Eminönü to Kadıköy in 2026?",
-      "a": "A full-fare crossing on the official Şehir Hatları ferry between Eminönü or Karaköy and Kadıköy costs 65.21 TL with an Istanbulkart in 2026."
+      "q": "How much is the ferry from Eminönü to Kadıköy?",
+      "a": "A full-fare crossing on the official Şehir Hatları ferry between Eminönü or Karaköy and Kadıköy costs 65.21 TL with an Istanbulkart."
     }
   ],
   "sources": [

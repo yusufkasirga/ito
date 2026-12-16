@@ -19,21 +19,6 @@
   "medical": false,
   "body": [
     {
-      "type": "p",
-      "text": "Article Metadata"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Meta Description: Compare superyacht marinas in Turkey—Yalıkavak, D-Marin Göcek, Setur Göcek Village Port, and Kaş—plus transit-log rules and booking windows.",
-        "Target URL: [https://itineraryofturkiye.com/blog/superyacht-marinas-turkey](https://itineraryofturkiye.com/blog/superyacht-marinas-turkey)",
-        "Focus Keyword: superyacht marinas turkey",
-        "Body Word Count: 1050",
-        "WebP Image 1: yalikavak-marina-superyacht-berths-bodrum.webp | Alt Text: Superyachts moored stern-to along the main quay at Yalıkavak Marina on the Bodrum Peninsula",
-        "WebP Image 2: gocek-pine-bay-yacht-anchorage.webp | Alt Text: Calm pine-fringed bays and yacht berths in the Gulf of Fethiye near D-Marin Göcek"
-      ]
-    },
-    {
       "type": "h2",
       "text": "Which Turkish marinas (Yalıkavak, D-Marin Göcek, Port Göcek, Setur Kaş) serve superyachts?"
     },
@@ -133,10 +118,6 @@
     {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent advisory run by its two founders in Türkiye: Paid by our clients. Independent of provider commissions. We coordinate onshore hospitality, private transfers, provisioning introductions, and coastal routes under one flat fee explained in [How We Work](https://itineraryofturkiye.com/how-we-work) and our [private coastal travel services](https://itineraryofturkiye.com/services/tourism). In your first enquiry, share your dates, approximate vessel size, and preferred cruising coast—please do not send passport or ID scans, medical records, or payment details."
-    },
-    {
-      "type": "h2",
-      "text": "JSON-LD Structured Data"
     }
   ],
   "faq": [

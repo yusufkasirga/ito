@@ -7,9 +7,9 @@
   "status": "published",
   "title": "Derinkuyu vs Kaymaklı Underground City: Which Should You Visit?",
   "seoTitle": "Derinkuyu vs Kaymaklı Underground City: Which to Visit?",
-  "metaDescription": "Compare Derinkuyu vs Kaymaklı Underground City: depth, claustrophobia, knee strain, 2026 €13 tickets, visit times, and how to pair with Ihlara Valley.",
+  "metaDescription": "Compare Derinkuyu vs Kaymaklı Underground City: depth, claustrophobia, knee strain, €13 tickets, visit times, and how to pair with Ihlara Valley.",
   "imageIdeas": [],
-  "quickAnswer": "Choose [Derinkuyu Underground City](https://muze.gov.tr/muze-detay?sectionId=DKY01&distId=DKY) for maximum vertical drama—eight open levels descending 85 meters—or [Kaymaklı Underground City](https://visitcappadocia.net/en/travel-guide/derinkuyu-vs-kaymakli-comparison) for wider horizontal chambers, four open levels, and a shorter 25 km drive from Göreme. Both cost €13 in 2026, take 45–75 minutes, and pair smoothly with Ihlara Valley.",
+  "quickAnswer": "Choose [Derinkuyu Underground City](https://muze.gov.tr/muze-detay?sectionId=DKY01&distId=DKY) for maximum vertical drama—eight open levels descending 85 meters—or [Kaymaklı Underground City](https://visitcappadocia.net/en/travel-guide/derinkuyu-vs-kaymakli-comparison) for wider horizontal chambers, four open levels, and a shorter 25 km drive from Göreme. Both cost €13, take 45–75 minutes, and pair smoothly with Ihlara Valley.",
   "category": "Cappadocia, Central Anatolia & Winter/Ski",
   "focusKeyword": "derinkuyu vs kaymakli",
   "cover": "",
@@ -28,6 +28,10 @@
     },
     {
       "type": "p",
+      "text": "2027 price note: Türkiye's state museums and archaeological sites move to a new foreign-visitor tariff on 1 April 2027. Reported new prices include Ephesus €45, Hierapolis–Pamukkale €35, Galata Tower €35, the Göreme Open-Air Museum €22, Kaymaklı and Derinkuyu underground cities €15 each, and MuseumPass Türkiye €185. The museum prices quoted in this guide apply until 31 March 2027. For the full list, see our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027), and confirm the price for your visit date on [muze.gov.tr](https://muze.gov.tr/) before you buy."
+    },
+    {
+      "type": "p",
       "text": "Originally linked by an [8–9 km subterranean tunnel](https://en.wikipedia.org/wiki/Kaymakli_underground_city), both cities sheltered thousands of residents, livestock, wine presses, and churches during regional raids. The real difference is geometry: Derinkuyu pushes you steadily downward via steep rock staircases into a vast cruciform church on the seventh floor, whereas Kaymaklı winds laterally through stables, kitchens, and copper-smelting rooms."
     },
     {
@@ -39,7 +43,7 @@
       ],
       "rows": [
         [
-          "2026 Foreign Entry Fee",
+          "Foreign Entry Fee",
           "€13 ([muze.gov.tr](https://www.muze.gov.tr/urun-ekle?catalogNo=WEB-MRM01-01-009))",
           "€13 ([muze.gov.tr](https://www.muze.gov.tr/urun-ekle?catalogNo=WEB-MRM01-01-009))"
         ],
@@ -181,5 +185,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

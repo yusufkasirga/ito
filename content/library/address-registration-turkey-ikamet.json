@@ -6,21 +6,26 @@
   "plannedPath": "/blog/address-registration-turkey-ikamet",
   "status": "published",
   "title": "Nüfus Address Registration (Adres Kayıt Sistemi) After Getting Ikamet",
-  "seoTitle": "Nüfus Address Registration After Ikamet in Türkiye (2026)",
-  "metaDescription": "Register your Turkish residence address within 20 working days after Ikamet. Exact documents, 2026 fines, and moving rules for expats.",
+  "seoTitle": "Nüfus Address Registration After Ikamet in Türkiye (2027)",
+  "metaDescription": "Register your Turkish residence address within 20 working days after Ikamet. Exact documents, current fines, and moving rules for expats.",
   "imageIdeas": [],
-  "quickAnswer": "Foreign residents in Türkiye must register their residential address in the Adres Kayıt Sistemi (AKS) within 20 working days of receiving an Ikamet card or entering on a consular permit. Missing this deadline triggers a 2026 administrative fine of 814 TL and can block future permit renewals, bank updates, and local utility contracts.",
+  "quickAnswer": "Foreign residents in Türkiye must register their residential address in the Adres Kayıt Sistemi (AKS) within 20 working days of receiving an Ikamet card or entering on a consular permit. Missing this deadline triggers a administrative fine of 814 TL and can block future permit renewals, bank updates, and local utility contracts.",
   "category": "Inner Pages — 20 Deep Relocation, Tax, Banking & Expat Friction Guides",
   "focusKeyword": "address registration turkey ikamet",
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "6 min read",
   "medical": false,
   "body": [
     {
       "type": "p",
       "text": "Receiving your Turkish residence permit card feels like the finish line, yet one critical administrative step remains: recording where you actually live in the national [Adres Kayıt Sistemi (AKS)](https://www.nvi.gov.tr/adres-kayit-sistemi). Without an active address record, your Ikamet sits incomplete in government databases, creating friction when you renew your permit, enroll children in school, or verify residency with banks."
+    },
+    {
+      "type": "p",
+      "text": "2027 fee note: Turkish administrative fines, card fees and similar state charges quoted in lira are revalued every January. The revaluation rate for 2027 is 27.83% ([Dünya](https://www.dunya.com/foto-galeri/ekonomi/2027de-vergi-harc-ve-cezalara-yuzde-2783-zam-pasaport-ehliyet-mtv-ve-imei-kayit-ucretleri-ne-kadar-olacak-galeri-848784)), so expect the lira amounts in this guide to rise by roughly that much from 1 January 2027. Check the official payment page for the exact figure before you pay."
     },
     {
       "type": "p",
@@ -44,7 +49,7 @@
         "Situation",
         "Registration Window",
         "Primary Office / Portal",
-        "2026 Fine for Non-Compliance"
+        "Fine for Non-Compliance"
       ],
       "rows": [
         [
@@ -112,7 +117,7 @@
     },
     {
       "type": "p",
-      "text": "Missing the 20-working-day deadline incurs a 2026 administrative fine of 814 TL under Article 68 of Law No. 5490, while declaring a false address triggers a 17,051 TL penalty according to [2026 Turkish consular updates](https://salzburg-bk.mfa.gov.tr/Mission/ShowInfoNote/412331). Beyond fines, an unregistered address can stall Ikamet renewals and trigger police verification visits."
+      "text": "Missing the 20-working-day deadline incurs a administrative fine of 814 TL under Article 68 of Law No. 5490, while declaring a false address triggers a 17,051 TL penalty according to [2026 Turkish consular updates](https://salzburg-bk.mfa.gov.tr/Mission/ShowInfoNote/412331). Beyond fines, an unregistered address can stall Ikamet renewals and trigger police verification visits."
     },
     {
       "type": "p",
@@ -158,7 +163,7 @@
     },
     {
       "q": "Can I register at a friend's apartment if I am staying there temporarily?",
-      "a": "Only if you genuinely live there and the host provides a notarized undertaking (Taahhütname) or appears with you at the office with their ID and utility bill. Declaring an address where you do not reside carries a 17,051 TL fine in 2026 and jeopardizes your permit."
+      "a": "Only if you genuinely live there and the host provides a notarized undertaking (Taahhütname) or appears with you at the office with their ID and utility bill. Declaring an address where you do not reside carries a 17,051 TL fine and jeopardizes your permit."
     }
   ],
   "sources": [

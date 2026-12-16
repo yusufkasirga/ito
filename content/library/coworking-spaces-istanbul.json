@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -118,10 +119,6 @@
     {
       "type": "p",
       "text": "Need help structuring an executive workation across Istanbul, Bodrum, or Antalya with vetted workspaces and reliable transfers? Reach out via our [contact page](https://itineraryofturkiye.com/contact). Privacy reminder: Please do not share passport or ID scans, financial statements, or payment details in a first enquiry."
-    },
-    {
-      "type": "h2",
-      "text": "Schema Markup (JSON-LD)"
     }
   ],
   "faq": [
@@ -138,7 +135,7 @@
       "a": "Top five-star resorts generally maintain solid fibre links in lobbies and business centers, but bandwidth inside coastal villas or older stone rooms can fluctuate—always carry a 4.5G/5G mobile hotspot backup."
     },
     {
-      "q": "Does Türkiye change its clocks for Daylight Saving Time in 2026?",
+      "q": "Does Türkiye change its clocks for Daylight Saving Time in 2027?",
       "a": "No. Türkiye abolished Daylight Saving Time in 2016 and remains permanently on UTC+3 (TRT) all year, meaning your time difference with London, Europe, and New York shifts by one hour in spring and autumn."
     },
     {

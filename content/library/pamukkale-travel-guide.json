@@ -6,8 +6,8 @@
   "plannedPath": "/blog/pamukkale-travel-guide",
   "status": "published",
   "title": "Pamukkale & Hierapolis Guide: Travertines, Cleopatra Pool & Timing",
-  "seoTitle": "Pamukkale & Hierapolis Guide 2026: Pools, Tickets & Timing",
-  "metaDescription": "2026 Pamukkale travel guide: travertine water reality, €30 ticket, reopened Cleopatra Antique Pool, Ephesus/Antalya routes, and overnight tips.",
+  "seoTitle": "Pamukkale & Hierapolis Guide 2027: Pools, Tickets & Timing",
+  "metaDescription": "Pamukkale travel guide: travertine water reality, €30 ticket, reopened Cleopatra Antique Pool, Ephesus/Antalya routes, and overnight tips.",
   "imageIdeas": [],
   "quickAnswer": "Pamukkale is worth visiting when you arrive with realistic expectations: only rotated, water-fed travertine channels hold active pools to protect the fragile calcite cliff, while Hierapolis's Roman theatre and necropolis are outstanding. In 2026, entry costs €30, Cleopatra's Antique Pool reopened in May 2026 for a separate fee, and staying one night beats rushing on a day trip.",
   "category": "Aegean Coast — Ephesus, İzmir, Alaçatı, Bodrum & Pamukkale",
@@ -20,7 +20,11 @@
   "body": [
     {
       "type": "p",
-      "text": "This pamukkale travel guide sets straight what you actually see on the hillside of [Hierapolis–Pamukkale UNESCO World Heritage Site](https://whc.unesco.org/en/list/485/) rather than what heavily saturated postcards imply. When you pair the travertines with the sprawling Hellenistic and Roman spa city of Hierapolis above them—and time your entry outside midday bus waves—the site earns its place on an Aegean–Mediterranean itinerary."
+      "text": "This Pamukkale travel guide sets straight what you actually see on the hillside of [Hierapolis–Pamukkale UNESCO World Heritage Site](https://whc.unesco.org/en/list/485/) rather than what heavily saturated postcards imply. When you pair the travertines with the sprawling Hellenistic and Roman spa city of Hierapolis above them—and time your entry outside midday bus waves—the site earns its place on an Aegean–Mediterranean itinerary."
+    },
+    {
+      "type": "p",
+      "text": "2027 price note: Türkiye's state museums and archaeological sites move to a new foreign-visitor tariff on 1 April 2027. Reported new prices include Ephesus €45, Hierapolis–Pamukkale €35, Galata Tower €35, the Göreme Open-Air Museum €22, Kaymaklı and Derinkuyu underground cities €15 each, and MuseumPass Türkiye €185. The museum prices quoted in this guide apply until 31 March 2027. For the full list, see our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027), and confirm the price for your visit date on [muze.gov.tr](https://muze.gov.tr/) before you buy."
     },
     {
       "type": "h2",
@@ -77,7 +81,7 @@
     },
     {
       "type": "p",
-      "text": "In 2026, the single foreign-visitor entrance ticket costs €30 via the [official Turkish Museums portal](https://muze.gov.tr/urun-ekle?catalogNo=WEB-PMK01-87-009) (covering the travertines, Hierapolis ruins, and the Hierapolis Archaeology Museum; see [official site details](https://www.muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01))."
+      "text": "The single foreign-visitor entrance ticket costs €30 via the [official Turkish Museums portal](https://muze.gov.tr/urun-ekle?catalogNo=WEB-PMK01-87-009) (covering the travertines, Hierapolis ruins, and the Hierapolis Archaeology Museum; see [official site details](https://www.muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01))."
     },
     {
       "type": "h2",
@@ -89,7 +93,7 @@
     },
     {
       "type": "p",
-      "text": "Following its conservation and landscaping overhaul ([Gezenthi](https://www.gezenthi.com/pamukkales-cleopatra-antique-pool-reopens-swim-through-history-once-again); [Pamukkale 2026 Update](https://pamukkale.io/en/pamukkale-2026-season-update/)), the Antique Pool charges a separate swimming fee—reported around €14–15 in 2026—outside the €30 main ticket ([CleverTourists](https://clevertourists.com/resources/pamukkale-day-trip-travertines-hierapolis-tickets-guide)). You can walk around the shaded pergola and photograph the fallen marble columns without paying to swim."
+      "text": "Following its conservation and landscaping overhaul ([Gezenthi](https://www.gezenthi.com/pamukkales-cleopatra-antique-pool-reopens-swim-through-history-once-again); [Pamukkale 2026 Update](https://pamukkale.io/en/pamukkale-2026-season-update/)), the Antique Pool charges a separate swimming fee—reported around €14–15—outside the €30 main ticket ([CleverTourists](https://clevertourists.com/resources/pamukkale-day-trip-travertines-hierapolis-tickets-guide)). You can walk around the shaded pergola and photograph the fallen marble columns without paying to swim."
     },
     {
       "type": "h2",
@@ -127,8 +131,8 @@
   ],
   "faq": [
     {
-      "q": "How much is the Pamukkale entrance ticket in 2026?",
-      "a": "Foreign adult admission is €30 in 2026, collected in Turkish lira at the daily exchange rate. It covers the travertine terraces, Hierapolis ancient city, and the Hierapolis Archaeology Museum."
+      "q": "How much is the Pamukkale entrance ticket?",
+      "a": "Foreign adult admission is €30, collected in Turkish lira at the daily exchange rate. It covers the travertine terraces, Hierapolis ancient city, and the Hierapolis Archaeology Museum."
     },
     {
       "q": "Can you wear water shoes or socks on the Pamukkale travertines?",
@@ -198,5 +202,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

@@ -7,7 +7,7 @@
   "status": "published",
   "title": "Cappadocia Red vs Green vs Blue Tour Routes: Why a Private Route Wins",
   "seoTitle": "Cappadocia Red vs Green vs Blue Tour Routes",
-  "metaDescription": "Compare Cappadocia Red, Green, and Blue tours in 2026: exact sites, why group buses stop at commission shops, private 2-day pacing, and real costs.",
+  "metaDescription": "Compare Cappadocia Red, Green, and Blue tours: exact sites, why group buses stop at commission shops, private 2-day pacing, and real costs.",
   "imageIdeas": [],
   "quickAnswer": "Cappadocia's Red Tour covers northern icons (Göreme Open-Air Museum, Paşabağ, Avanos); the Green Tour heads south (Derinkuyu or Kaymaklı Underground City, Ihlara Valley, Selime Monastery); the Blue Tour loops quieter southern valleys (Soğanlı, Mustafapaşa). A private 2-day route skips 90-minute commission-shop stops and costs roughly €220–€320 per day for 2–4 people before museum tickets.",
   "category": "Inner Pages — 20 Deep Cappadocia, Aegean & Coast Micro-Activity Guides",
@@ -27,13 +27,17 @@
       "text": "The Red Tour stays within 15–20 minutes of Göreme, linking Uçhisar Castle viewpoint, Göreme Open-Air Museum, Paşabağ (Monks Valley), Devrent Valley, and Avanos. The Green Tour covers 220+ km round-trip to Kaymaklı or Derinkuyu Underground City, Ihlara Valley, and Selime Monastery. The Blue Tour focuses on Red/Rose Valley walks, Kaymaklı, Mustafapaşa, and Soğanlı Valley."
     },
     {
+      "type": "p",
+      "text": "2027 price note: Türkiye's state museums and archaeological sites move to a new foreign-visitor tariff on 1 April 2027. Reported new prices include Ephesus €45, Hierapolis–Pamukkale €35, Galata Tower €35, the Göreme Open-Air Museum €22, Kaymaklı and Derinkuyu underground cities €15 each, and MuseumPass Türkiye €185. The museum prices quoted in this guide apply until 31 March 2027. For the full list, see our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027), and confirm the price for your visit date on [muze.gov.tr](https://muze.gov.tr/) before you buy."
+    },
+    {
       "type": "table",
       "head": [
         "Route",
         "Core Geographic Loop",
         "Main Highlights",
         "Driving Distance",
-        "2026 Foreign Ticket Total (If Separate)"
+        "Foreign Ticket Total (If Separate)"
       ],
       "rows": [
         [
@@ -61,7 +65,7 @@
     },
     {
       "type": "p",
-      "text": "If you visit three or more state-run sites across two days, the 3-day [MuseumPass Cappadocia](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-19-009) (€65 in 2026, covering 10+ sites in Nevşehir and Aksaray) pays for itself—just remember it excludes the €6 Dark Church surcharge inside Göreme Open-Air Museum and municipal stops like Uçhisar Castle ([BootsnAll](https://www.bootsnall.com/turkey/cappadocia))."
+      "text": "If you visit three or more state-run sites across two days, the 3-day [MuseumPass Cappadocia](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-19-009) (€65, covering 10+ sites in Nevşehir and Aksaray) pays for itself—just remember it excludes the €6 Dark Church surcharge inside Göreme Open-Air Museum and municipal stops like Uçhisar Castle ([BootsnAll](https://www.bootsnall.com/turkey/cappadocia))."
     },
     {
       "type": "h2",
@@ -103,7 +107,7 @@
     },
     {
       "type": "p",
-      "text": "In 2026, hiring a private Mercedes Vito with driver plus an independent licensed English-speaking guide in Cappadocia realistically costs €220 to €320 per day total for a party of 2 to 4—split four ways, that is €55 to €80 per person per day before museum tickets and lunch."
+      "text": "Hiring a private Mercedes Vito with driver plus an independent licensed English-speaking guide in Cappadocia realistically costs €220 to €320 per day total for a party of 2 to 4—split four ways, that is €55 to €80 per person per day before museum tickets and lunch."
     },
     {
       "type": "p",
@@ -129,7 +133,7 @@
     },
     {
       "q": "Does the MuseumPass Cappadocia cover both Red and Green Tour sites?",
-      "a": "Yes. In 2026 the 3-day MuseumPass Cappadocia (€65) covers Göreme Open-Air Museum, Zelve–Paşabağ, Kaymaklı, Derinkuyu, and Ihlara Valley/Selime, though the €6 Dark Church ticket inside Göreme is paid separately."
+      "a": "Yes. In the 3-day MuseumPass Cappadocia (€65) covers Göreme Open-Air Museum, Zelve–Paşabağ, Kaymaklı, Derinkuyu, and Ihlara Valley/Selime, though the €6 Dark Church ticket inside Göreme is paid separately."
     },
     {
       "q": "How can I verify that my Cappadocia private guide is officially licensed?",
@@ -167,5 +171,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

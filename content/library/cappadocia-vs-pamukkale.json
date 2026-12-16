@@ -7,7 +7,7 @@
   "status": "published",
   "title": "Cappadocia vs Pamukkale: Which Should You Pick If You Only Have 2 Days?",
   "seoTitle": "Cappadocia vs Pamukkale: Best 2-Day Add-On From Istanbul",
-  "metaDescription": "Deciding between Cappadocia vs Pamukkale for 2 days? Compare Istanbul flight times, transfers, 2026 ticket fees, 7-day loops, and winter weather.",
+  "metaDescription": "Deciding between Cappadocia vs Pamukkale for 2 days? Compare Istanbul flight times, transfers, current ticket fees, 7-day loops, and winter weather.",
   "imageIdeas": [],
   "quickAnswer": "If you only have 2 days to add onto Istanbul, pick Cappadocia. It delivers far richer variety—cave hotels, sunrise hot-air balloons, Byzantine rock-cut churches, underground cities, and newly Michelin-recognized dining—whereas Pamukkale is essentially a half-day travertine and Hierapolis stop that works best paired with Ephesus or the Aegean coast.",
   "category": "Comparison Guides & Decision Frameworks (High-Intent GEO)",
@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -28,11 +29,15 @@
     },
     {
       "type": "p",
-      "text": "At [Hierapolis and Pamukkale](https://www.muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01), visitors walk barefoot up the white calcium travertines, view the Roman theater and necropolis, and optionally swim in the Ancient Pool—an experience most travelers finish in 4 to 5 hours (€30 foreign visitor ticket in 2026 per [Pamukkale visitor fee guides](https://www.pamukkaleturistrehberi.com/tr/blog/giris-ucreti-2026/)). Surrounding thermal hotels are utilitarian compared with Cappadocia's architectural cave stays."
+      "text": "2027 price note: Türkiye's state museums and archaeological sites move to a new foreign-visitor tariff on 1 April 2027. Reported new prices include Ephesus €45, Hierapolis–Pamukkale €35, Galata Tower €35, the Göreme Open-Air Museum €22, Kaymaklı and Derinkuyu underground cities €15 each, and MuseumPass Türkiye €185. The museum prices quoted in this guide apply until 31 March 2027. For the full list, see our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027), and confirm the price for your visit date on [muze.gov.tr](https://muze.gov.tr/) before you buy."
     },
     {
       "type": "p",
-      "text": "By contrast, Cappadocia—joining Istanbul, İzmir, and Muğla in the [2026 MICHELIN Guide Türkiye](https://guide.michelin.com/tr/en)—packs distinct experiences into every half-day: [Göreme Open Air Museum](https://muze.gov.tr/muze-detay?SectionId=GRM01&DistId=GRM) (€20 general entry plus €6 for the Dark Church in 2026 per [Cappadocia entrance fee tables](https://www.kismetgoremetravel.com/en/blog/cappadocia-museum-entrance-fees)), underground tunnels, pottery workshops in Avanos, and volcanic cellar tastings covered in our [Türkiye wine tours guide](https://itineraryofturkiye.com/blog/turkey-wine-tours)."
+      "text": "At [Hierapolis and Pamukkale](https://www.muze.gov.tr/muze-detay?DistId=PMK&SectionId=PMK01), visitors walk barefoot up the white calcium travertines, view the Roman theater and necropolis, and optionally swim in the Ancient Pool—an experience most travelers finish in 4 to 5 hours (€30 foreign visitor ticket per [Pamukkale visitor fee guides](https://www.pamukkaleturistrehberi.com/tr/blog/giris-ucreti-2026/)). Surrounding thermal hotels are utilitarian compared with Cappadocia's architectural cave stays."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, Cappadocia—joining Istanbul, İzmir, and Muğla in the [2026 MICHELIN Guide Türkiye](https://guide.michelin.com/tr/en)—packs distinct experiences into every half-day: [Göreme Open Air Museum](https://muze.gov.tr/muze-detay?SectionId=GRM01&DistId=GRM) (€20 general entry plus €6 for the Dark Church per [Cappadocia entrance fee tables](https://www.kismetgoremetravel.com/en/blog/cappadocia-museum-entrance-fees)), underground tunnels, pottery workshops in Avanos, and volcanic cellar tastings covered in our [Türkiye wine tours guide](https://itineraryofturkiye.com/blog/turkey-wine-tours)."
     },
     {
       "type": "table",
@@ -48,7 +53,7 @@
           "Half-day main site (+ optional Laodicea/Aphrodisias)"
         ],
         [
-          "2026 Primary Site Entry",
+          "Primary Site Entry",
           "€20 Göreme Open Air (+ €6 Dark Church)",
           "€30 Hierapolis & Travertines combined"
         ],
@@ -133,7 +138,7 @@
       "a": "No operator can guarantee flights because Turkish Civil Aviation Authority wind rules decide daily launches, but staying 2 to 3 mornings raises your odds substantially, especially in April–November."
     },
     {
-      "q": "Can you still walk on the white travertines at Pamukkale in 2026?",
+      "q": "Can you still walk on the white travertines at Pamukkale in 2027?",
       "a": "Yes. Visitors walk barefoot along designated wet travertine channels to protect the mineral deposits, while natural fragile pools outside the marked path remain strictly off-limits."
     },
     {

@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -28,7 +29,7 @@
     },
     {
       "type": "p",
-      "text": "In 2026, a licensed 2-hour private Bosphorus cruise costs €300–€450 for a well-kept 15–17 meter motor yacht (up to 6–8 guests) and €500–€900 for a 20–24 meter luxury flybridge yacht. Sunset departures carry a slight premium in peak summer, while 3–4 hour routes toward the Black Sea scale proportionally by hourly rate."
+      "text": "A licensed 2-hour private Bosphorus cruise costs €300–€450 for a well-kept 15–17 meter motor yacht (up to 6–8 guests) and €500–€900 for a 20–24 meter luxury flybridge yacht. Sunset departures carry a slight premium in peak summer, while 3–4 hour routes toward the Black Sea scale proportionally by hourly rate."
     },
     {
       "type": "p",
@@ -39,7 +40,7 @@
       "head": [
         "Vessel Tier",
         "Typical Length & Capacity",
-        "2-Hour Private Rate (2026)",
+        "2-Hour Private Rate",
         "Best Fit"
       ],
       "rows": [
@@ -139,7 +140,7 @@
     },
     {
       "q": "Can we combine a yacht cruise with a waterfront dinner?",
-      "a": "Yes. Captains can drop you at piers in Yeniköy, Bebek, or Kuruçeşme steps from top restaurants—see our [2026 Michelin dining guide](https://itineraryofturkiye.com/blog/michelin-restaurants-turkey-2026)."
+      "a": "Yes. Captains can drop you at piers in Yeniköy, Bebek, or Kuruçeşme steps from top restaurants—see our [2027 Michelin dining guide](https://itineraryofturkiye.com/blog/michelin-restaurants-turkey-2026)."
     },
     {
       "q": "How far in advance should we reserve a sunset yacht in summer?",

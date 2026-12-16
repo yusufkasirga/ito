@@ -19,21 +19,6 @@
   "medical": false,
   "body": [
     {
-      "type": "p",
-      "text": "Article Metadata"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Meta Description: Commission bespoke tailoring in Istanbul, leather goods, and hallmarked Grand Bazaar jewellery with zero-commission local guidance.",
-        "Target URL: [https://itineraryofturkiye.com/blog/bespoke-tailoring-istanbul](https://itineraryofturkiye.com/blog/bespoke-tailoring-istanbul)",
-        "Focus Keyword: bespoke tailoring istanbul",
-        "Body Word Count: 1082",
-        "WebP Image 1: nisantasi-bespoke-tailor-fabric-bolts.webp | Alt Text: Master tailor measuring Italian wool cloth on a wooden cutting table in a Nişantaşı bespoke atelier",
-        "WebP Image 2: grand-bazaar-han-goldsmith-workbench.webp | Alt Text: Independent goldsmith setting a gemstone at a wooden bench inside a historic Grand Bazaar han in Istanbul"
-      ]
-    },
-    {
       "type": "h2",
       "text": "Where do discerning travellers find independent bespoke tailors and leather ateliers?"
     },
@@ -136,10 +121,6 @@
     {
       "type": "p",
       "text": "Explore our [private Türkiye travel services](https://itineraryofturkiye.com/services/tourism) to integrate atelier visits into a wider cultural itinerary. When you send your first enquiry, share your dates, approximate interests, and preferred neighbourhoods—please do not send passport or ID scans, medical records, or payment details in an initial message."
-    },
-    {
-      "type": "h2",
-      "text": "JSON-LD Structured Data"
     }
   ],
   "faq": [

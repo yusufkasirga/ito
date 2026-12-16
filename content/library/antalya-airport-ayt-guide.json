@@ -6,7 +6,7 @@
   "plannedPath": "/services/antalya-airport-ayt-guide",
   "status": "published",
   "title": "Antalya Airport (AYT) Guide: Terminals 1, 2 & Domestic Transfers",
-  "seoTitle": "Antalya Airport (AYT) Guide: Terminals & Transfers (2026)",
+  "seoTitle": "Antalya Airport (AYT) Guide: Terminals & Transfers (2027)",
   "metaDescription": "Antalya Airport (AYT) guide covering Terminal 1, Terminal 2, Domestic, AntRay tram to Kaleiçi, driver pickups, and coastal transfer times.",
   "imageIdeas": [],
   "quickAnswer": "Antalya Airport (AYT) operates three main passenger buildings—International Terminal 1, International Terminal 2, and the Domestic Terminal—plus a dedicated CIP Terminal. Terminal 1 and Domestic sit side by side near the AntRay T1A tram station, while Terminal 2 lies 2.5 kilometers away by road. Confirm your terminal before booking ground transfers so your driver waits at the correct exit.",
@@ -19,15 +19,8 @@
   "medical": false,
   "body": [
     {
-      "type": "ul",
-      "items": [
-        "antalya-airport-ayt-terminal-pickup-zone.webp — Alt Text: Arriving passengers walking out of Antalya Airport Terminal 2 toward the shaded private transfer meeting columns.",
-        "antalya-airport-antray-t1a-tram-platform.webp — Alt Text: AntRay T1A tram waiting at the elevated Antalya Airport station outside Terminal 1 and the Domestic Terminal."
-      ]
-    },
-    {
       "type": "p",
-      "text": "Planning an arrival on Türkiye's Mediterranean coast starts with knowing which terminal your airline uses and how traffic behaves along the D400 coastal highway. This antalya airport ayt guide breaks down terminal checks, realistic resort drive times, curbside pickup rules, and rail access into the Old Town."
+      "text": "Planning an arrival on Türkiye's Mediterranean coast starts with knowing which terminal your airline uses and how traffic behaves along the D400 coastal highway. This guide to Antalya Airport (AYT) breaks down terminal checks, realistic resort drive times, curbside pickup rules, and rail access into the Old Town."
     },
     {
       "type": "h2",
@@ -205,5 +198,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

@@ -5,9 +5,9 @@
   "slug": "esim-vs-tourist-sim-turkey",
   "plannedPath": "/blog/esim-vs-tourist-sim-turkey",
   "status": "published",
-  "title": "eSIM vs Tourist Physical SIM vs Roaming in Türkiye 2026 Comparison",
-  "seoTitle": "eSIM vs Tourist SIM vs Roaming in Türkiye (2026 Guide)",
-  "metaDescription": "Compare eSIMs, Turkcell/Vodafone/Türk Telekom tourist SIMs, and roaming in Türkiye in 2026: BTK blocks, local numbers, and the 120-day IMEI rule.",
+  "title": "eSIM vs Tourist Physical SIM vs Roaming in Türkiye 2027 Comparison",
+  "seoTitle": "eSIM vs Tourist SIM vs Roaming in Türkiye (2027 Guide)",
+  "metaDescription": "Compare eSIMs, Turkcell/Vodafone/Türk Telekom tourist SIMs, and roaming in Türkiye in 2027: BTK blocks, local numbers, and the 120-day IMEI rule.",
   "imageIdeas": [],
   "quickAnswer": "For stays under 14 days, a travel eSIM installed before flying into Türkiye is fastest and cheapest—just download it before landing, as BTK blocks many foreign eSIM apps inside the country. For 30- to 90-day stays or anyone needing a +90 number, buy a city-centre Turkcell, Vodafone, or Türk Telekom tourist SIM. Home roaming suits short business trips only.",
   "category": "Comparison Guides & Decision Frameworks (High-Intent GEO)",
@@ -15,12 +15,17 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "4 min read",
   "medical": false,
   "body": [
     {
       "type": "p",
-      "text": "Choosing between esim vs tourist sim turkey options became noticeably trickier after mid-2025 regulatory shifts. In 2026, travellers must weigh three separate factors: pre-arrival eSIM app restrictions, airport-versus-city pricing for local SIMs, and Türkiye's strict 120-day IMEI clock for foreign phones."
+      "text": "Choosing between an eSIM and a Turkish tourist SIM became noticeably trickier after mid-2025 regulatory shifts. Travellers must weigh three separate factors: pre-arrival eSIM app restrictions, airport-versus-city pricing for local SIMs, and Türkiye's strict 120-day IMEI clock for foreign phones."
+    },
+    {
+      "type": "p",
+      "text": "2027 fee note: Turkish administrative fines, card fees and similar state charges quoted in lira are revalued every January. The revaluation rate for 2027 is 27.83% ([Dünya](https://www.dunya.com/foto-galeri/ekonomi/2027de-vergi-harc-ve-cezalara-yuzde-2783-zam-pasaport-ehliyet-mtv-ve-imei-kayit-ucretleri-ne-kadar-olacak-galeri-848784)), so expect the lira amounts in this guide to rise by roughly that much from 1 January 2027. Check the official payment page for the exact figure before you pay."
     },
     {
       "type": "h2",
@@ -119,7 +124,7 @@
   ],
   "faq": [
     {
-      "q": "Are travel eSIMs illegal in Türkiye in 2026?",
+      "q": "Are travel eSIMs illegal in Türkiye in 2027?",
       "a": "No. Using an eSIM in Türkiye is legal; BTK's July 2025 restriction blocks local access to certain foreign eSIM storefronts and apps, so you simply must purchase and install your eSIM before entering the country."
     },
     {

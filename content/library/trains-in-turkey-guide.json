@@ -6,8 +6,8 @@
   "plannedPath": "/blog/trains-in-turkey-guide",
   "status": "published",
   "title": "Trains in Türkiye: YHT High-Speed Rail & Scenic Routes",
-  "seoTitle": "Trains in Türkiye 2026: YHT High-Speed & Scenic Routes",
-  "metaDescription": "2026 TCDD YHT high-speed train routes, online foreign-card booking on e-Bilet, Istanbul–Ankara train vs flight math, and updated luggage limits.",
+  "seoTitle": "Trains in Türkiye 2027: YHT High-Speed & Scenic Routes",
+  "metaDescription": "2027 TCDD YHT high-speed train routes, online foreign-card booking on e-Bilet, Istanbul–Ankara train vs flight math, and updated luggage limits.",
   "imageIdeas": [],
   "quickAnswer": "Türkiye's state-run YHT high-speed rail network connects Istanbul, Eskişehir, Ankara, Konya, Karaman, and Sivas at speeds up to 250 km/h. Book official tickets 15 to 30 days ahead on ebilet.tcddtasimacilik.gov.tr to avoid reseller markups. On Istanbul–Ankara and Istanbul–Konya, YHT matches flying door-to-door for far less money, with strict dimension-based luggage limits enforced since March 2026.",
   "category": "Practical Travel Logistics, Money, Visas & Transport",
@@ -20,11 +20,11 @@
   "body": [
     {
       "type": "h2",
-      "text": "Which cities are connected by YHT high-speed trains in 2026?"
+      "text": "Which cities are connected by YHT high-speed trains in 2027?"
     },
     {
       "type": "p",
-      "text": "In 2026, [TCDD Taşımacılık's official YHT network](https://www.tcddtasimacilik.gov.tr/en/high_speed_train) runs direct high-speed services linking Istanbul (Halkalı, Bakırköy, Söğütlüçeşme, Bostancı, and Pendik), İzmit, Eskişehir, Ankara, Konya, Karaman, and Sivas. There is still no direct train to Cappadocia, Antalya, or Bodrum—travelers heading to Cappadocia by rail stop in Konya or Ankara and transfer onward by road."
+      "text": "[TCDD Taşımacılık's official YHT network](https://www.tcddtasimacilik.gov.tr/en/high_speed_train) runs direct high-speed services linking Istanbul (Halkalı, Bakırköy, Söğütlüçeşme, Bostancı, and Pendik), İzmit, Eskişehir, Ankara, Konya, Karaman, and Sivas. There is still no direct train to Cappadocia, Antalya, or Bodrum—travelers heading to Cappadocia by rail stop in Konya or Ankara and transfer onward by road."
     },
     {
       "type": "p",
@@ -88,7 +88,7 @@
           "~4.5 – 5.5 hours"
         ],
         [
-          "Typical Economy Cost (2026)",
+          "Typical Economy Cost",
           "~$21 one-way on [e-Bilet](https://ebilet.tcddtasimacilik.gov.tr/)",
           "~$45–$110+ depending on season & bags"
         ]
@@ -125,7 +125,7 @@
   ],
   "faq": [
     {
-      "q": "Can I take a direct train from Istanbul to Cappadocia in 2026?",
+      "q": "Can I take a direct train from Istanbul to Cappadocia in 2027?",
       "a": "No. Cappadocia has no direct passenger rail station. To travel overland, take the YHT from Istanbul to Konya (about 5 hours) or Ankara (about 4.25 hours), then continue to Göreme by private transfer or intercity coach (3 to 3.5 hours)."
     },
     {
@@ -176,5 +176,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

@@ -20,21 +20,6 @@
   "body": [
     {
       "type": "h2",
-      "text": "SEO & GEO Metadata"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Meta Description: Compare 1-day executive health check-up packages at Istanbul JCI hospitals against London, Zurich, and Dubai, plus English result timelines.",
-        "Target URL: [https://itineraryofturkiye.com/blog/executive-health-checkup-istanbul](https://itineraryofturkiye.com/blog/executive-health-checkup-istanbul)",
-        "Focus Keyword: executive health checkup istanbul",
-        "Body Word Count: 962",
-        "WebP Image 1: executive-health-checkup-istanbul-hospital-lounge.webp — Alt Text: Private executive check-up lounge inside a JCI-accredited hospital in Istanbul with fasting coffee service ready after morning blood draws.",
-        "WebP Image 2: istanbul-bosphorus-4-day-business-checkup-itinerary.webp — Alt Text: Calm morning Bosphorus view from a Beşiktaş hotel terrace following a completed one-day executive health check-up in Istanbul."
-      ]
-    },
-    {
-      "type": "h2",
       "text": "What tests (MRI, cardiac echo, blood panels, endoscopy, cancer markers) are included in a 1-day check-up?"
     },
     {
@@ -55,7 +40,7 @@
     },
     {
       "type": "p",
-      "text": "Published 2026 benchmarks from [CureMeAbroad's executive health check-up analysis](https://curemeabroad.com/treatments/executive-healthcheck/costs) note that comprehensive Western packages costing USD 5,000 to USD 12,000 frequently run USD 1,000 to USD 3,000 abroad, while [MyPremiumEurope's Swiss screening cost guide](https://www.mypremiumeurope.com/health/health-screening/costs.htm) cites CHF 2,200 to CHF 4,500 for check-ups in Switzerland alongside programs at [University Hospital Zurich (USZ)](https://www.usz.ch/en/medical-check-up-preventive-medical-examination-at-the-usz/) and [King's College Hospital London in Dubai](https://kingscollegehospitaldubai.com/service/health-checkups-dubai/)."
+      "text": "Published benchmarks from [CureMeAbroad's executive health check-up analysis](https://curemeabroad.com/treatments/executive-healthcheck/costs) note that comprehensive Western packages costing USD 5,000 to USD 12,000 frequently run USD 1,000 to USD 3,000 abroad, while [MyPremiumEurope's Swiss screening cost guide](https://www.mypremiumeurope.com/health/health-screening/costs.htm) cites CHF 2,200 to CHF 4,500 for check-ups in Switzerland alongside programs at [University Hospital Zurich (USZ)](https://www.usz.ch/en/medical-check-up-preventive-medical-examination-at-the-usz/) and [King's College Hospital London in Dubai](https://kingscollegehospitaldubai.com/service/health-checkups-dubai/)."
     },
     {
       "type": "table",
@@ -203,5 +188,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

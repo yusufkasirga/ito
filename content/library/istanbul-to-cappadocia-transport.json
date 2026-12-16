@@ -6,8 +6,8 @@
   "plannedPath": "/destinations/istanbul-to-cappadocia-transport",
   "status": "published",
   "title": "Istanbul to Cappadocia: Flight vs High-Speed Train vs Private Car",
-  "seoTitle": "Istanbul to Cappadocia 2026: Flight, YHT Train or Car",
-  "metaDescription": "Door-to-door times and 2026 costs comparing Istanbul–Cappadocia flights (IST/SAW to ASR/NAV), overnight buses, YHT train via Konya, and private cars.",
+  "seoTitle": "Istanbul to Cappadocia 2027: Flight, YHT Train or Car",
+  "metaDescription": "Door-to-door times and costs for Istanbul–Cappadocia flights (IST/SAW to ASR/NAV), overnight buses, the YHT train via Konya, and private cars.",
   "imageIdeas": [],
   "quickAnswer": "Flying from Istanbul (IST or SAW) to Nevşehir (NAV) or Kayseri (ASR) is the fastest option at 4.5 to 5.5 hours door-to-door. There is no direct train to Cappadocia, but pairing TCDD's 5-hour Istanbul–Konya high-speed train (YHT) with a 3-hour private car transfer turns transit into a rewarding Anatolian overland day.",
   "category": "Inner Pages — 20 Point-to-Point Transport, Stopover & Route Logistics Guides",
@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -56,18 +57,18 @@
     },
     {
       "type": "h2",
-      "text": "What is the realistic 2026 cost comparison?"
+      "text": "What is the realistic current cost comparison?"
     },
     {
       "type": "p",
-      "text": "In 2026, flying costs roughly €90–€170 per person door-to-door once Istanbul airport transfers, domestic airfare with checked luggage, and Cappadocia shuttle or private pickup are included. A direct Istanbul-to-Cappadocia private car with driver runs €550–€800+ per vehicle one-way due to the 730 km highway distance and driver return costs."
+      "text": "Flying costs roughly €90–€170 per person door-to-door once Istanbul airport transfers, domestic airfare with checked luggage, and Cappadocia shuttle or private pickup are included. A direct Istanbul-to-Cappadocia private car with driver runs €550–€800+ per vehicle one-way due to the 730 km highway distance and driver return costs."
     },
     {
       "type": "table",
       "head": [
-        "Transport Option (2026)",
+        "Transport Option",
         "Door-to-Door Time",
-        "Realistic Cost Estimate (2026)",
+        "Realistic Cost Estimate",
         "Best Fit"
       ],
       "rows": [
@@ -126,7 +127,7 @@
       "a": "No. Cappadocia does not have a high-speed rail station. The closest YHT hub is Konya, roughly 3 hours west of Göreme by road."
     },
     {
-      "q": "How much does a TCDD YHT ticket from Istanbul to Konya cost in 2026?",
+      "q": "How much does a TCDD YHT ticket from Istanbul to Konya cost?",
       "a": "Standard Economy fares generally run around TRY 900–1,500 (roughly €25–€40 depending on exchange rates and class), with Business Class priced higher."
     },
     {

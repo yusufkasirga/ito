@@ -7,7 +7,7 @@
   "status": "published",
   "title": "Where to Stay in Istanbul: Sultanahmet, Karaköy, Nişantaşı or Kadıköy?",
   "seoTitle": "Where to Stay in Istanbul: 4 Neighbourhoods Compared",
-  "metaDescription": "Compare Sultanahmet, Karaköy, Nişantaşı, Beşiktaş and Kadıköy for 2026 Istanbul trips with transit times, price bands, and local advisor trade-offs.",
+  "metaDescription": "Compare Sultanahmet, Karaköy, Nişantaşı, Beşiktaş and Kadıköy Istanbul trips with transit times, price bands, and local advisor trade-offs.",
   "imageIdeas": [],
   "quickAnswer": "Choose Sultanahmet if you want five-minute walks to Hagia Sophia and Topkapı Palace, Karaköy for balanced sightseeing and dining, Nişantaşı or Beşiktaş for five-star hotels and clinic proximity, or Kadıköy for local food and ferry commutes. Your airport, trip length, and evening habits matter more than star ratings when deciding where to stay in Istanbul.",
   "category": "Istanbul Deep-Dive & Neighborhood Guides",
@@ -19,13 +19,6 @@
   "medical": false,
   "body": [
     {
-      "type": "ul",
-      "items": [
-        "istanbul-neighbourhoods-bosphorus-view.webp — Alt Text: \"Aerial view of Istanbul showing Karaköy, the Golden Horn, and the Sultanahmet skyline at dusk\"",
-        "nisantasi-kadikoy-street-comparison.webp — Alt Text: \"Split editorial view of tree-lined Nişantaşı boutiques and Kadıköy ferry pier on Istanbul's Asian side\""
-      ]
-    },
-    {
       "type": "h2",
       "text": "Which Istanbul neighbourhood fits first-time visitors?"
     },
@@ -35,7 +28,7 @@
     },
     {
       "type": "p",
-      "text": "Sultanahmet wins strictly on morning convenience. If you plan to beat cruise-ship queues at Topkapı Palace by 08:45—as outlined in our [2026 Istanbul museum ticket strategy](https://itineraryofturkiye.com/blog/istanbul-museum-tickets-2026)—sleeping on the Historic Peninsula saves twenty minutes of tram crowding daily. The trade-off: townhouse rooms are often compact, street touts cluster around Divanyolu, and evening dining leans toward tourist menus."
+      "text": "Sultanahmet wins strictly on morning convenience. If you plan to beat cruise-ship queues at Topkapı Palace by 08:45—as outlined in our [2027 Istanbul museum ticket strategy](https://itineraryofturkiye.com/blog/istanbul-museum-tickets-2026)—sleeping on the Historic Peninsula saves twenty minutes of tram crowding daily. The trade-off: townhouse rooms are often compact, street touts cluster around Divanyolu, and evening dining leans toward tourist menus."
     },
     {
       "type": "table",
@@ -44,7 +37,7 @@
         "Best For",
         "Transit",
         "To Hagia Sophia",
-        "2026 Nightly Band"
+        "Nightly Band"
       ],
       "rows": [
         [
@@ -206,5 +199,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

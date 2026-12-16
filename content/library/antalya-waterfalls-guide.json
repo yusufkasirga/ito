@@ -6,7 +6,7 @@
   "plannedPath": "/services/antalya-waterfalls-guide",
   "status": "published",
   "title": "Düden, Kurşunlu & Manavgat Waterfalls: Choosing the Right One Near Antalya",
-  "seoTitle": "Düden, Kurşunlu & Manavgat Waterfalls: 2026 Antalya Guide",
+  "seoTitle": "Düden, Kurşunlu & Manavgat Waterfalls: 2027 Antalya Guide",
   "metaDescription": "Compare Upper Düden, Lower Düden, Kurşunlu, and Manavgat waterfalls near Antalya. Boat views, Perge-Aspendos pairings, and stroller access.",
   "imageIdeas": [],
   "quickAnswer": "Pick Lower Düden for a dramatic 40-metre cliff-to-sea drop viewed from Lara’s park or a Kaleiçi boat, Upper Düden for a shaded cave walk behind the curtain of water, Kurşunlu for pine-forest calm paired with Perge, and Manavgat only if you are already driving east toward Side or Alanya.",
@@ -25,6 +25,10 @@
     {
       "type": "p",
       "text": "Upper Düden (Kepez) is a compact park where you walk through a damp rock cave behind the falls; Lower Düden (Karpuzkaldıran, Lara) plunges 40 metres straight off coastal cliffs into the Mediterranean; and Kurşunlu (Aksu) drops 18 metres through a shaded two-kilometre pine canyon linking seven emerald ponds."
+    },
+    {
+      "type": "p",
+      "text": "2027 price note: Türkiye's state museums and archaeological sites move to a new foreign-visitor tariff on 1 April 2027. Reported new prices include Ephesus €45, Hierapolis–Pamukkale €35, Galata Tower €35, the Göreme Open-Air Museum €22, Kaymaklı and Derinkuyu underground cities €15 each, and MuseumPass Türkiye €185. The museum prices quoted in this guide apply until 31 March 2027. For the full list, see our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027), and confirm the price for your visit date on [muze.gov.tr](https://muze.gov.tr/) before you buy."
     },
     {
       "type": "table",
@@ -88,7 +92,7 @@
     },
     {
       "type": "p",
-      "text": "Both ancient sites sit along the same eastern corridor described by [Turkish Museums](https://turkishmuseums.com/blog/detail/5-must-see-ancient-cities-in-antalya/10055/4). Official 2026 Ministry of Culture and Tourism e-ticket rates via [muze.gov.tr](https://muze.gov.tr/ETicket) are €11 for Perge and €15 for Aspendos. Adding Manavgat Waterfall only makes logistical sense if you are staying in Side or continuing east toward Alanya, as its wide four-metre river drop does not justify a separate 150-kilometre round trip from central Antalya."
+      "text": "Both ancient sites sit along the same eastern corridor described by [Turkish Museums](https://turkishmuseums.com/blog/detail/5-must-see-ancient-cities-in-antalya/10055/4). Official Ministry of Culture and Tourism e-ticket rates via [muze.gov.tr](https://muze.gov.tr/ETicket) are €11 for Perge and €15 for Aspendos. Adding Manavgat Waterfall only makes logistical sense if you are staying in Side or continuing east toward Alanya, as its wide four-metre river drop does not justify a separate 150-kilometre round trip from central Antalya."
     },
     {
       "type": "h2",
@@ -186,5 +190,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

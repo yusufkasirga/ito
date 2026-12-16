@@ -6,7 +6,7 @@
   "plannedPath": "/blog/domestic-flights-in-turkey",
   "status": "published",
   "title": "Domestic Flights in Türkiye: Turkish Airlines, Pegasus & AJet Compared",
-  "seoTitle": "Domestic Flights in Türkiye: THY, Pegasus & AJet (2026)",
+  "seoTitle": "Domestic Flights in Türkiye: THY, Pegasus & AJet (2027)",
   "metaDescription": "Compare Turkish Airlines, Pegasus, and AJet domestic baggage rules, IST vs SAW hubs, peak-season booking windows, and tight connection strategies.",
   "imageIdeas": [],
   "quickAnswer": "Turkish Airlines operates its domestic network from Istanbul Airport (IST) on the European side, while low-cost carriers Pegasus and AJet run their primary Istanbul hubs out of Sabiha Gökçen (SAW) on the Asian side. All three include 15 kg of checked baggage on standard domestic entry tiers, though cabin rules and fare flexibility differ sharply.",
@@ -28,7 +28,7 @@
     },
     {
       "type": "p",
-      "text": "Check each carrier's official 2026 rules before you book:"
+      "text": "Check each carrier's official rules before you book:"
     },
     {
       "type": "table",
@@ -237,5 +237,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

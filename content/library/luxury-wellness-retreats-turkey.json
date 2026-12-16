@@ -19,21 +19,6 @@
   "medical": false,
   "body": [
     {
-      "type": "p",
-      "text": "Article Metadata"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Meta Description: Compare luxury wellness retreats in Bodrum and Marmaris—detox, sleep, and longevity programs—plus Istanbul hospital check-up coordination.",
-        "Target URL: [https://itineraryofturkiye.com/blog/luxury-wellness-retreats-turkey](https://itineraryofturkiye.com/blog/luxury-wellness-retreats-turkey)",
-        "Focus Keyword: luxury wellness retreats turkey",
-        "Body Word Count: 1005",
-        "WebP Image 1: bodrum-aegean-coastal-wellness-terrace.webp | Alt Text: Quiet coastal hydrotherapy pool and pine-framed Aegean bay at a luxury wellness retreat near Bodrum",
-        "WebP Image 2: marmaris-datca-peninsula-hammam-spa.webp | Alt Text: Natural stone Turkish hammam and tranquil coastal spa pavilion on the Datça Peninsula near Marmaris"
-      ]
-    },
-    {
       "type": "h2",
       "text": "How do Bodrum and Marmaris wellness retreats compare to Swiss or Thai medical spas?"
     },
@@ -137,10 +122,6 @@
     {
       "type": "p",
       "text": "Explore our [private Türkiye travel services](https://itineraryofturkiye.com/services/tourism) for coastal and recovery itineraries. When sending your first enquiry, share your approximate dates, wellness goals, and preferred travel pace—please do not include passport or ID scans, medical records, or payment details in an initial message."
-    },
-    {
-      "type": "h2",
-      "text": "JSON-LD Structured Data"
     }
   ],
   "faq": [

@@ -5,13 +5,13 @@
   "slug": "museum-pass-turkey-2026-worth-it",
   "plannedPath": "/blog/museum-pass-turkey-2026-worth-it",
   "status": "published",
-  "title": "MuseumPass Türkiye vs Single Tickets 2026: Exact Math Breakdown",
-  "seoTitle": "MuseumPass Türkiye vs Single Tickets 2026: Exact Math",
-  "metaDescription": "Compare MuseumPass Türkiye (€165) against 2026 single tickets. See excluded Istanbul sights, break-even math, and official muze.gov.tr buying tips.",
+  "title": "MuseumPass Türkiye vs Single Tickets 2027: Exact Math Breakdown",
+  "seoTitle": "MuseumPass Türkiye vs Single Tickets 2027: Exact Math",
+  "metaDescription": "Compare MuseumPass Türkiye (€165) against single tickets. See excluded Istanbul sights, break-even math, and official muze.gov.tr buying tips.",
   "imageIdeas": [],
-  "quickAnswer": "MuseumPass Türkiye costs €165 for 15 consecutive days in 2026 and covers over 350 state-run museums and ruins. It saves money on multi-region trips combining Istanbul, Cappadocia, Ephesus, and Pamukkale, but fails to break even for Istanbul-only travelers because Hagia Sophia, Basilica Cistern, and Dolmabahçe Palace are excluded.",
+  "quickAnswer": "MuseumPass Türkiye costs €165 for 15 consecutive days and covers over 350 state-run museums and ruins. It saves money on multi-region trips combining Istanbul, Cappadocia, Ephesus, and Pamukkale, but fails to break even for Istanbul-only travelers because Hagia Sophia, Basilica Cistern, and Dolmabahçe Palace are excluded.",
   "category": "Practical Travel Logistics, Money, Visas & Transport",
-  "focusKeyword": "museum pass turkey 2026 worth it",
+  "focusKeyword": "museum pass turkey 2027 worth it",
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
@@ -20,11 +20,15 @@
   "body": [
     {
       "type": "h2",
-      "text": "How much does MuseumPass Türkiye cost in 2026?"
+      "text": "How much does MuseumPass Türkiye cost?"
     },
     {
       "type": "p",
-      "text": "In 2026, the official [MuseumPass Türkiye E-Kart](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-27-009) costs €165 for foreign visitors and stays valid for 15 consecutive days starting from your first turnstile scan. Regional alternatives also exist on the Ministry of Culture and Tourism portal: MuseumPass İstanbul (€105 for 5 days), MuseumPass The Aegean (€95 for 7 days), and MuseumPass Cappadocia (€65 for 3 days)."
+      "text": "The official [MuseumPass Türkiye E-Kart](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-27-009) costs €165 for foreign visitors and stays valid for 15 consecutive days starting from your first turnstile scan. Regional alternatives also exist on the Ministry of Culture and Tourism portal: MuseumPass İstanbul (€105 for 5 days), MuseumPass The Aegean (€95 for 7 days), and MuseumPass Cappadocia (€65 for 3 days)."
+    },
+    {
+      "type": "p",
+      "text": "2027 price note: Türkiye's state museums and archaeological sites move to a new foreign-visitor tariff on 1 April 2027. Reported new prices include Ephesus €45, Hierapolis–Pamukkale €35, Galata Tower €35, the Göreme Open-Air Museum €22, Kaymaklı and Derinkuyu underground cities €15 each, and MuseumPass Türkiye €185. The museum prices quoted in this guide apply until 31 March 2027. For the full list, see our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027), and confirm the price for your visit date on [muze.gov.tr](https://muze.gov.tr/) before you buy."
     },
     {
       "type": "p",
@@ -34,7 +38,7 @@
       "type": "table",
       "head": [
         "Pass Type",
-        "2026 Official Price",
+        "Official Price",
         "Validity Window",
         "Covered Scope",
         "Official Portal"
@@ -80,7 +84,7 @@
     },
     {
       "type": "p",
-      "text": "Expect to budget separately for these major exclusions in 2026:"
+      "text": "Expect to budget separately for these major exclusions:"
     },
     {
       "type": "ul",
@@ -150,7 +154,7 @@
       "a": "No. Each pass is strictly valid for one individual and allows only one entry per museum. Attempting to scan the same QR code or card twice at a turnstile will be blocked."
     },
     {
-      "q": "Is Topkapı Palace Harem included in MuseumPass Türkiye in 2026?",
+      "q": "Is Topkapı Palace Harem included in MuseumPass Türkiye in 2027?",
       "a": "Coverage of Topkapı Palace's Harem and Hagia Irene has shifted in past seasons. Check the current museum list on [muze.gov.tr](https://muze.gov.tr/MuseumPass) right before purchasing so you know whether a courtyard add-on ticket is required."
     },
     {
@@ -209,5 +213,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

@@ -7,7 +7,7 @@
   "status": "published",
   "title": "Uludağ Ski & Bursa Thermal Weekend From Istanbul",
   "seoTitle": "Uludağ Ski & Bursa Thermal Weekend From Istanbul",
-  "metaDescription": "Plan an Uludağ ski and Bursa Çekirge thermal weekend from Istanbul with 2026 Teleferik fares, snow months, and Zone 1 vs Zone 2 advice.",
+  "metaDescription": "Plan an Uludağ ski and Bursa Çekirge thermal weekend from Istanbul with Teleferik fares, snow months, and Zone 1 vs Zone 2 advice.",
   "imageIdeas": [],
   "quickAnswer": "A weekend pairing Uludağ skiing with Bursa's Çekirge thermal baths takes roughly two to three hours from Istanbul via ferry or the Osmangazi Bridge. Ride the Bursa Teleferik up to the Hotels Zone for snow between January and March, then soak in historic Ottoman mineral pools down in Çekirge.",
   "category": "Cappadocia, Central Anatolia & Winter/Ski",
@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -111,10 +112,6 @@
     {
       "type": "p",
       "text": "Ready to map out a smooth winter weekend without weekend bottlenecks? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders. Paid by our clients. Independent of provider commissions. We align your Istanbul ferry or bridge transfers, Teleferik wind contingencies, and Çekirge thermal bookings around real local conditions. For your privacy, please do not send passport or ID scans, medical records, or payment details in your first enquiry."
-    },
-    {
-      "type": "h2",
-      "text": "Structured Data"
     }
   ],
   "faq": [

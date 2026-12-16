@@ -7,9 +7,9 @@
   "status": "published",
   "title": "Princes' Islands (Büyükada & Heybeliada) Day Trip From Istanbul",
   "seoTitle": "Princes' Islands Istanbul Day Trip: Büyükada & Heybeliada",
-  "metaDescription": "Plan a 2026 Princes' Islands day trip from Istanbul. Verified ferry fares from Kabataş and Bostancı, quieter island picks, electric buses, and timing.",
+  "metaDescription": "Plan a 2027 Princes' Islands day trip from Istanbul. Verified ferry fares from Kabataş and Bostancı, quieter island picks, electric buses, and timing.",
   "imageIdeas": [],
-  "quickAnswer": "Reach Büyükada via Şehir Hatları ferries from Kabataş (~105 min) or Bostancı (~35–45 min) for 151.23 TL with an Istanbulkart in 2026. Cars and horse carriages are banned—explore on foot, by bicycle, or on İETT electric minibuses. Visit midweek in April–May or September–October to avoid weekend crowds.",
+  "quickAnswer": "Reach Büyükada via Şehir Hatları ferries from Kabataş (~105 min) or Bostancı (~35–45 min) for 151.23 TL with an Istanbulkart. Cars and horse carriages are banned—explore on foot, by bicycle, or on İETT electric minibuses. Visit midweek in April–May or September–October to avoid weekend crowds.",
   "category": "Istanbul Deep-Dive & Neighborhood Guides",
   "focusKeyword": "princes islands istanbul",
   "cover": "",
@@ -19,15 +19,8 @@
   "medical": false,
   "body": [
     {
-      "type": "ul",
-      "items": [
-        "buyukada-wooden-ottoman-mansion-pine-road.webp — Alt Text: \"Historic white timber Ottoman mansion framed by pine trees along a car-free lane on Büyükada\"",
-        "burgazada-harbor-fishing-boats-marmara.webp — Alt Text: \"Quiet waterfront promenade and wooden fishing boats at Burgazada harbor in the Sea of Marmara\""
-      ]
-    },
-    {
       "type": "p",
-      "text": "A day on the princes islands istanbul archipelago feels worlds away from mainland traffic, yet sits inside Istanbul's municipal ferry network. Once summer retreats for Ottoman elites and Greek, Armenian, and Jewish Istanbulites, the four main inhabited islands—Kınalıada, Burgazada, Heybeliada, and Büyükada—reward travelers who choose the right island and avoid Sunday ferry bottlenecks."
+      "text": "A day on Istanbul's Princes' Islands feels worlds away from mainland traffic, yet sits inside Istanbul's municipal ferry network. Once summer retreats for Ottoman elites and Greek, Armenian, and Jewish Istanbulites, the four main inhabited islands—Kınalıada, Burgazada, Heybeliada, and Büyükada—reward travelers who choose the right island and avoid Sunday ferry bottlenecks."
     },
     {
       "type": "h2",
@@ -35,7 +28,7 @@
     },
     {
       "type": "p",
-      "text": "Board official Şehir Hatları municipal ferries from Kabataş (European side) or Bostancı (Asian side) using an Istanbulkart. In 2026, a full-fare Islands crossing costs 151.23 TL. Kabataş boats stop at Kadıköy and the smaller islands, taking about 1 hour 45 minutes to Büyükada; Bostancı boats reach Büyükada in 35 to 45 minutes."
+      "text": "Board official Şehir Hatları municipal ferries from Kabataş (European side) or Bostancı (Asian side) using an Istanbulkart. A full-fare Islands crossing costs 151.23 TL. Kabataş boats stop at Kadıköy and the smaller islands, taking about 1 hour 45 minutes to Büyükada; Bostancı boats reach Büyükada in 35 to 45 minutes."
     },
     {
       "type": "p",
@@ -129,8 +122,8 @@
   ],
   "faq": [
     {
-      "q": "How much is the ferry to Büyükada in 2026?",
-      "a": "A full-fare one-way ticket on Şehir Hatları municipal ferries from Kabataş, Kadıköy, or Bostancı to the Princes' Islands costs 151.23 TL with an Istanbulkart in 2026 ([Şehir Hatları](https://sehirhatlari.istanbul/en/price-list))."
+      "q": "How much is the ferry to Büyükada?",
+      "a": "A full-fare one-way ticket on Şehir Hatları municipal ferries from Kabataş, Kadıköy, or Bostancı to the Princes' Islands costs 151.23 TL with an Istanbulkart ([Şehir Hatları](https://sehirhatlari.istanbul/en/price-list))."
     },
     {
       "q": "Can I visit both Heybeliada and Büyükada in one day?",
@@ -196,5 +189,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

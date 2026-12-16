@@ -6,25 +6,19 @@
   "plannedPath": "/destinations/demre-myra-st-nicholas",
   "status": "published",
   "title": "Demre, Myra Rock Tombs & St. Nicholas Church Day Guide",
-  "seoTitle": "Demre, Myra Rock Tombs & St. Nicholas Church 2026 Guide",
-  "metaDescription": "Combine Myra's Lycian rock tombs, Roman theatre, and St. Nicholas Church in Demre. Check 2026 ticket fees, MuseumPass rules, and Üçağız lunch stops.",
+  "seoTitle": "Demre, Myra Rock Tombs & St. Nicholas Church 2027 Guide",
+  "metaDescription": "Combine Myra's Lycian rock tombs, Roman theatre and St. Nicholas Church in Demre: ticket fees, MuseumPass rules and Üçağız lunch stops.",
   "imageIdeas": [],
-  "quickAnswer": "Demre pairs two major Lycian and Byzantine landmarks just two kilometers apart: Myra's cliffside rock tombs and Roman theatre (€13 in 2026) and the St. Nicholas Memorial Museum (€17 in 2026). Reach Demre in under an hour from Kaş, tour both sites before noon, and drive 25 minutes to Üçağız for a waterfront seafood lunch.",
+  "quickAnswer": "Demre pairs two major Lycian and Byzantine landmarks just two kilometers apart: Myra's cliffside rock tombs and Roman theatre (€13) and the St. Nicholas Memorial Museum (€17). Reach Demre in under an hour from Kaş, tour both sites before noon, and drive 25 minutes to Üçağız for a waterfront seafood lunch.",
   "category": "Inner Pages — 20 More Boutique Destinations (ITO 52-Destination Hub)",
   "focusKeyword": "demre myra st nicholas",
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
-    {
-      "type": "ul",
-      "items": [
-        "myra-lycian-rock-tombs-roman-theatre.webp — Alt text: \"Carved Lycian cliffside rock tombs rising directly behind the stone seating of Myra's Roman theatre in Demre\"",
-        "st-nicholas-church-demre-frescoes.webp — Alt text: \"Vaulted Byzantine brick arches and weathered wall frescoes inside the St. Nicholas Memorial Museum in Demre\""
-      ]
-    },
     {
       "type": "h2",
       "text": "How do you combine Myra's Lycian rock tombs, Roman theatre and St. Nicholas Church?"
@@ -32,6 +26,10 @@
     {
       "type": "p",
       "text": "Start at Myra Ruins when gates open at 08:30 AM to photograph the cliffside Lycian rock tombs and Roman theatre in soft morning light before tour buses arrive from Antalya. Then drive five minutes into central Demre for the shaded interior of St. Nicholas Church, finishing both sites comfortably in three hours."
+    },
+    {
+      "type": "p",
+      "text": "2027 price note: Türkiye's state museums and archaeological sites move to a new foreign-visitor tariff on 1 April 2027. Reported new prices include Ephesus €45, Hierapolis–Pamukkale €35, Galata Tower €35, the Göreme Open-Air Museum €22, Kaymaklı and Derinkuyu underground cities €15 each, and MuseumPass Türkiye €185. The museum prices quoted in this guide apply until 31 March 2027. For the full list, see our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027), and confirm the price for your visit date on [muze.gov.tr](https://muze.gov.tr/) before you buy."
     },
     {
       "type": "p",
@@ -55,11 +53,11 @@
     },
     {
       "type": "h2",
-      "text": "What are the 2026 ticket fees and MuseumPass rules?"
+      "text": "What are the current ticket fees and MuseumPass rules?"
     },
     {
       "type": "p",
-      "text": "In 2026, official foreign-visitor tickets cost €13 for Myra Ruins and €17 for the St. Nicholas Memorial Museum—€30 combined. Both sites are operated by the Ministry of Culture and Tourism and accept the 15-day MuseumPass Türkiye (€165) and the 7-day MuseumPass The Mediterranean (€90), each allowing one entry per site."
+      "text": "Official foreign-visitor tickets cost €13 for Myra Ruins and €17 for the St. Nicholas Memorial Museum—€30 combined. Both sites are operated by the Ministry of Culture and Tourism and accept the 15-day MuseumPass Türkiye (€165) and the 7-day MuseumPass The Mediterranean (€90), each allowing one entry per site."
     },
     {
       "type": "p",
@@ -69,7 +67,7 @@
       "type": "table",
       "head": [
         "Ticket or Pass Option",
-        "2026 Official Price",
+        "Official Price",
         "Validity & Coverage",
         "Best Choice For"
       ],

@@ -15,24 +15,10 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": true,
   "body": [
-    {
-      "type": "h2",
-      "text": "Metadata"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Meta Description: Planning dental work in Türkiye alone? Practical 2026 guide to solo safety, post-sedation transfers, soft meals, and independent ITO coordination.",
-        "Target URL: [https://itineraryofturkiye.com/services/going-to-turkey-alone-dental](https://itineraryofturkiye.com/services/going-to-turkey-alone-dental)",
-        "Focus Keyword: going to turkey alone dental",
-        "Body Word Count: 1065",
-        "WebP Image Idea 1: solo-dental-patient-hotel-room-istanbul.webp — Alt Text: Quiet hotel room in Istanbul with bottled water, soup bowl, and printed local emergency card prepared for a solo dental patient.",
-        "WebP Image Idea 2: private-transfer-van-antalya-clinic.webp — Alt Text: Private air-conditioned transfer vehicle parked outside an authorized dental clinic in Antalya for post-appointment pickup."
-      ]
-    },
     {
       "type": "h2",
       "text": "Is it safe and practical to travel solo to Istanbul or Antalya for veneers or implants?"
@@ -129,10 +115,6 @@
     {
       "type": "p",
       "text": "If you are planning a solo dental visit and want independent, flat-fee logistical support in Istanbul or Antalya, reach out to [Itinerary of Türkiye](https://itineraryofturkiye.com/) with your approximate dates and city preference. For your privacy and security, please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
-    },
-    {
-      "type": "h2",
-      "text": "JSON-LD Structured Data"
     }
   ],
   "faq": [

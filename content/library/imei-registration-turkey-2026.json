@@ -5,16 +5,17 @@
   "slug": "imei-registration-turkey-2026",
   "plannedPath": "/blog/imei-registration-turkey-2026",
   "status": "published",
-  "title": "2026 Foreign Phone IMEI Registration Fee & 120-Day Rule Deep-Dive",
-  "seoTitle": "2026 Turkey IMEI Registration Fee (54,258 TL) & 120-Day Rule",
-  "metaDescription": "Turkey's 2026 IMEI tax is 54,258 TL. Learn how the 120+120 dual-SIM rule, SIM-ID lock, and e-Devlet registration work for foreign phones.",
+  "title": "2027 Foreign Phone IMEI Registration Fee & 120-Day Rule Deep-Dive",
+  "seoTitle": "2027 Turkey IMEI Registration Fee & 120-Day Rule",
+  "metaDescription": "Turkey's IMEI fee is 54,258 TL in 2026, expected about 69,358 TL in 2027. How the 120+120 day rule, SIM-ID lock and e-Devlet registration work.",
   "imageIdeas": [],
-  "quickAnswer": "Türkiye's 2026 foreign phone IMEI registration tax is 54,258 TL, effective January 1, 2026. Unregistered devices work on Turkish SIMs for 120 days per IMEI slot each calendar year—up to 240 days on dual-SIM phones. After e-Devlet registration, the phone works only with SIMs under the passport holder's ID for three calendar years.",
+  "quickAnswer": "Türkiye's foreign phone IMEI registration tax is 54,258 TL until 31 December 2026 and is expected to rise to about 69,358 TL from January 2027, in line with the 27.83% revaluation rate. Unregistered devices work on Turkish SIMs for 120 days per IMEI slot each calendar year—up to 240 days on dual-SIM phones. After e-Devlet registration, the phone works only with SIMs under the passport holder's ID for three calendar years.",
   "category": "Inner Pages — 20 Deep Relocation, Tax, Banking & Expat Friction Guides",
-  "focusKeyword": "imei registration turkey 2026",
+  "focusKeyword": "imei registration turkey 2027",
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -28,11 +29,11 @@
     },
     {
       "type": "h2",
-      "text": "How much is the 2026 IMEI registration tax and when is buying a local Turkish phone cheaper?"
+      "text": "How much is the IMEI registration tax and when is buying a local Turkish phone cheaper?"
     },
     {
       "type": "p",
-      "text": "Türkiye's 2026 passenger-carried IMEI registration tax is 54,258 TL, up 18.95% from 2025's 45,614 TL per [Vodafone Türkiye](https://www.vodafone.com.tr/teknoloji/blog/yurtdisi-telefon-imei-kayit-ucreti-ne-kadar) and [July 2026 BTK reporting](https://www.fokusplus.com/gundem/btkdan-imei-karari-yurt-disi-telefon-kayit-yonetmeligi-degisti). Buying a local Turkish handset is generally cheaper for any mid-range model or phone retailing locally under 65,000–70,000 TL."
+      "text": "Türkiye's 2026 passenger-carried IMEI registration tax is 54,258 TL, up 18.95% from 2025's 45,614 TL per [Vodafone Türkiye](https://www.vodafone.com.tr/teknoloji/blog/yurtdisi-telefon-imei-kayit-ucreti-ne-kadar) and [July 2026 BTK reporting](https://www.fokusplus.com/gundem/btkdan-imei-karari-yurt-disi-telefon-kayit-yonetmeligi-degisti). For 2027, the fee is expected to rise to about 69,358 TL, because device fees follow the annual revaluation rate, set at 27.83% for 2027 ([Dünya](https://www.dunya.com/foto-galeri/ekonomi/2027de-vergi-harc-ve-cezalara-yuzde-2783-zam-pasaport-ehliyet-mtv-ve-imei-kayit-ucretleri-ne-kadar-olacak-galeri-848784)). The final figure appears on the Revenue Administration's payment page once the January tariff is published. Buying a local Turkish handset is generally cheaper for any mid-range model or phone retailing locally under 65,000–70,000 TL."
     },
     {
       "type": "p",
@@ -65,6 +66,11 @@
           "2026",
           "54,258 TL",
           "Compare local retail + warranty vs. foreign cost + 54,258 TL"
+        ],
+        [
+          "2027",
+          "About 69,358 TL (expected, 27.83% revaluation)",
+          "Confirm the final amount on Dijital Vergi Dairesi before paying in January"
         ]
       ]
     },
@@ -98,7 +104,7 @@
     },
     {
       "type": "p",
-      "text": "Under BTK's July 2, 2026 Official Gazette regulation update, [e-Devlet Kapısı](https://www.turkiye.gov.tr/btk-imei-kaydet) is now the sole application channel for IMEI registration and defective-device IMEI transfers—in-person operator registration centers are no longer used. First pay the 54,258 TL tax via the Revenue Administration's [Dijital Vergi Dairesi](https://dijital.gib.gov.tr/hizliOdemeler/cepTelefonuHarciOdeme), then complete the pairing on e-Devlet."
+      "text": "Under BTK's July 2, 2026 Official Gazette regulation update, [e-Devlet Kapısı](https://www.turkiye.gov.tr/btk-imei-kaydet) is now the sole application channel for IMEI registration and defective-device IMEI transfers—in-person operator registration centers are no longer used. First pay the IMEI tax (54,258 TL in 2026) via the Revenue Administration's [Dijital Vergi Dairesi](https://dijital.gib.gov.tr/hizliOdemeler/cepTelefonuHarciOdeme), then complete the pairing on e-Devlet."
     },
     {
       "type": "p",
@@ -106,14 +112,14 @@
     },
     {
       "type": "p",
-      "text": "2026 IMEI Registration Checklist:"
+      "text": "IMEI Registration Checklist:"
     },
     {
       "type": "ul",
       "items": [
         "Dial *#06# to record both 15-digit IMEI numbers (if dual-SIM) and verify status on [BTK IMEI Sorgulama](https://www.turkiye.gov.tr/imei-sorgulama)",
         "Confirm you entered Türkiye within the last 365 days and have not registered another phone in the past three calendar years",
-        "Pay 54,258 TL through [Dijital Vergi Dairesi](https://dijital.gib.gov.tr/hizliOdemeler/cepTelefonuHarciOdeme) using your exact 99-series ID (or T.C. ID) and primary IMEI",
+        "Pay the current fee (54,258 TL in 2026; about 69,358 TL expected from January 2027) through [Dijital Vergi Dairesi](https://dijital.gib.gov.tr/hizliOdemeler/cepTelefonuHarciOdeme) using your exact 99-series ID (or T.C. ID) and primary IMEI",
         "Log into [e-Devlet IMEI Kaydet](https://www.turkiye.gov.tr/btk-imei-kaydet), enter your passport entry date and both IMEI numbers of the same handset, and submit",
         "Verify your active line pairing via [e-Devlet IMEI-SIM Eşleştirme](https://www.turkiye.gov.tr/btk-imei-cep-eslestirme)"
       ]
@@ -173,6 +179,10 @@
     {
       "title": "e-Devlet IMEI-SIM Eşleştirme",
       "url": "https://www.turkiye.gov.tr/btk-imei-cep-eslestirme"
+    },
+    {
+      "title": "Dünya: 2027 tax, fee and fine increases at 27.83%",
+      "url": "https://www.dunya.com/foto-galeri/ekonomi/2027de-vergi-harc-ve-cezalara-yuzde-2783-zam-pasaport-ehliyet-mtv-ve-imei-kayit-ucretleri-ne-kadar-olacak-galeri-848784"
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
