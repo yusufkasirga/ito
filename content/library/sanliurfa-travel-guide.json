@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -34,7 +35,7 @@
       "type": "table",
       "head": [
         "Site / Stop",
-        "Official 2026 Ticket",
+        "Official Ticket",
         "Recommended Duration",
         "Best Time to Visit"
       ],

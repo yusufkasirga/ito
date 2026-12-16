@@ -7,7 +7,7 @@
   "status": "published",
   "title": "Managing Rental Income, Contracts & Taxes in Türkiye From Abroad",
   "seoTitle": "Rental Income Tax, Contracts & Bank Rules in Türkiye",
-  "metaDescription": "Understand 2026 Turkish rental income tax brackets, TÜFE rent caps, mandatory bank payment rules, and property management fees for foreign landlords.",
+  "metaDescription": "Understand Turkish rental income tax brackets, TÜFE rent caps, mandatory bank payment rules, and property management fees for foreign landlords.",
   "imageIdeas": [],
   "quickAnswer": "Foreign landlords renting out Turkish residential property must route all rent through a Turkish bank or PTT account under [GİB Communiqué No. 328](https://gib.gov.tr/mevzuat/kanun/433/teblig/6661), cap annual rent increases at TÜİK's 12-month TÜFE average, and file annual income tax returns in March under [GİB's 2026 progressive brackets](https://www.gib.gov.tr/vergi-konulari/1_bireysel/9_kira_geliri/9) (15%–40% above the 58,000 TL exemption).",
   "category": "Inner Pages — 20 Business, Trade Fair, Real Estate & Legal Guides",
@@ -15,16 +15,10 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
-    {
-      "type": "ul",
-      "items": [
-        "turkey-rental-tax-filing-consultation.webp — Alt text: Foreign property owner reviewing annual Turkish rental income tax brackets and bank transfer statements with a licensed SMMM accountant.",
-        "istanbul-notarized-lease-agreement.webp — Alt text: Signed Turkish residential lease agreement and bank IBAN payment schedule prepared for a remote landlord in Istanbul."
-      ]
-    },
     {
       "type": "p",
       "text": "Owning a rental apartment in Istanbul, Izmir, or Antalya from overseas requires structured legal and accounting compliance rather than informal arrangements. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders coordinate property-visit logistics and independent local introductions on a transparent, client-paid flat fee (\"Paid by our clients. Independent of provider commissions.\"). We do not act as tax advisors, attorneys, or real estate agencies; all lease drafting, tax filings, and compliance decisions belong strictly to licensed Turkish attorneys, SMMM certified public accountants, and the [Revenue Administration (GİB)](https://www.gib.gov.tr/vergi-konulari/1_bireysel/9_kira_geliri/9)."
@@ -56,7 +50,7 @@
     {
       "type": "table",
       "head": [
-        "2026 Taxable Non-Wage Income Bracket (TL)",
+        "Taxable Non-Wage Income Bracket (TL)",
         "Marginal Tax Rate",
         "Filing & Payment Schedule"
       ],
@@ -133,7 +127,7 @@
   ],
   "faq": [
     {
-      "q": "Do foreign non-resident landlords have to file a Turkish tax return if rent is below 58,000 TL in 2026?",
+      "q": "Do foreign non-resident landlords have to file a Turkish tax return if rent is below 58,000 TL?",
       "a": "If your sole Turkish-source taxable income is residential rent and total annual collections do not exceed the 2026 statutory exemption of 58,000 TL, GİB rules generally do not require an annual return—confirm your exact status with an SMMM accountant if you hold other Turkish income."
     },
     {

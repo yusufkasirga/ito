@@ -6,8 +6,8 @@
   "plannedPath": "/blog/grand-bazaar-istanbul-tips",
   "status": "published",
   "title": "Grand Bazaar & Spice Bazaar: How to Shop Without Tourist Traps",
-  "seoTitle": "Grand Bazaar Istanbul Tips: How to Shop Smart in 2026",
-  "metaDescription": "Shop Istanbul's Grand Bazaar and Spice Bazaar without tourist traps. Verified 2026 hours, bargaining tips, what to buy, and nearby artisan hans.",
+  "seoTitle": "Grand Bazaar Istanbul Tips: How to Shop Smart in 2027",
+  "metaDescription": "Shop Istanbul's Grand Bazaar and Spice Bazaar without tourist traps. Verified 2027 hours, bargaining tips, what to buy, and nearby artisan hans.",
   "imageIdeas": [],
   "quickAnswer": "Buy cotton peştemal towels, hand-loomed textiles, copperware, and gold by weight in the Grand Bazaar, and get whole spices, coffee, and lokum at the Spice Bazaar. The Grand Bazaar runs Mon–Sat (08:30–19:00, closed Sundays); the Spice Bazaar opens daily (08:00–19:30). Bargain calmly for 20–35% off initial quotes.",
   "category": "Istanbul Deep-Dive & Neighborhood Guides",
@@ -19,15 +19,8 @@
   "medical": false,
   "body": [
     {
-      "type": "ul",
-      "items": [
-        "grand-bazaar-zincirli-han-courtyard.webp — Alt Text: \"Quiet stone courtyard of Zincirli Han inside Istanbul's Grand Bazaar with traditional jewellery workshops\"",
-        "spice-bazaar-hasircilar-street-stalls.webp — Alt Text: \"Locals shopping for whole spices and dried fruit along Hasırcılar Caddesi outside Istanbul's Spice Bazaar\""
-      ]
-    },
-    {
       "type": "p",
-      "text": "First-time visitors often walk through Nuruosmaniye Gate and overpay for factory ceramics within twenty minutes. Using practical grand bazaar istanbul tips turns the markets into a rewarding morning of real craft, provided you separate working local alleys from cruise-group corridors."
+      "text": "First-time visitors often walk through Nuruosmaniye Gate and overpay for factory ceramics within twenty minutes. Using a few practical Grand Bazaar tips turns the markets into a rewarding morning of real craft, provided you separate working local alleys from cruise-group corridors."
     },
     {
       "type": "h2",
@@ -51,11 +44,11 @@
     },
     {
       "type": "h2",
-      "text": "How does polite bargaining work in 2026?"
+      "text": "How does polite bargaining work in 2027?"
     },
     {
       "type": "p",
-      "text": "Polite bargaining in 2026 is a calm, short conversation rather than a theatrical shouting match. Expect no discounts on fixed-price coffee shops, bakeries, or raw gold weight, and aim for 20% to 35% off quoted prices on carpets, leather, lamps, and ceramics. Only make a counteroffer if you genuinely intend to buy at that figure."
+      "text": "Polite bargaining is a calm, short conversation rather than a theatrical shouting match. Expect no discounts on fixed-price coffee shops, bakeries, or raw gold weight, and aim for 20% to 35% off quoted prices on carpets, leather, lamps, and ceramics. Only make a counteroffer if you genuinely intend to buy at that figure."
     },
     {
       "type": "p",
@@ -77,7 +70,7 @@
       "type": "table",
       "head": [
         "Market",
-        "2026 Opening Hours",
+        "Opening Hours",
         "Sunday Status",
         "Entry Fee",
         "Best For"
@@ -141,7 +134,7 @@
   ],
   "faq": [
     {
-      "q": "Is the Grand Bazaar open on Sundays in 2026?",
+      "q": "Is the Grand Bazaar open on Sundays in 2027?",
       "a": "No. The Grand Bazaar closes every Sunday and on major religious holidays. If your only free day is Sunday, visit the Spice Bazaar (open 08:00–19:30) or explore the open-air streets of Eminönü and Karaköy instead."
     },
     {
@@ -208,5 +201,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

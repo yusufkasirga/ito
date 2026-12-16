@@ -42,7 +42,7 @@
       "head": [
         "Storage Option",
         "Location",
-        "24-Hour Cost (2026)",
+        "24-Hour Cost",
         "Best For"
       ],
       "rows": [
@@ -201,5 +201,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

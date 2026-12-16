@@ -19,21 +19,6 @@
   "medical": false,
   "body": [
     {
-      "type": "p",
-      "text": "Article Metadata"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Meta Description: Plan a private proposal or anniversary in Cappadocia, Istanbul, or Bodrum without clichés. Permits, venues, and transparent flat-fee coordination.",
-        "Target URL: [https://itineraryofturkiye.com/blog/proposal-planning-cappadocia-istanbul](https://itineraryofturkiye.com/blog/proposal-planning-cappadocia-istanbul)",
-        "Focus Keyword: proposal planning cappadocia istanbul",
-        "Body Word Count: 1008",
-        "WebP Image 1: cappadocia-private-stone-terrace-sunrise.webp | Alt Text: Quiet private stone terrace overlooking Cappadocia valleys at dawn with understated table setting",
-        "WebP Image 2: bosphorus-private-motor-yacht-dusk.webp | Alt Text: Classic wooden motor yacht cruising along the Bosphorus shoreline in Istanbul at dusk"
-      ]
-    },
-    {
       "type": "h2",
       "text": "What are the most private proposal settings in Cappadocia, Istanbul and Bodrum?"
     },
@@ -126,10 +111,6 @@
     {
       "type": "p",
       "text": "When sending your first enquiry to Itinerary of Türkiye, share your target dates, preferred regions, and approximate budget range—please do not include passport or ID scans, medical records, or payment details in an initial message."
-    },
-    {
-      "type": "h2",
-      "text": "JSON-LD Structured Data"
     }
   ],
   "faq": [

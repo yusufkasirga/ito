@@ -6,8 +6,8 @@
   "plannedPath": "/blog/istanbul-food-guide",
   "status": "published",
   "title": "Istanbul Food Guide: Meyhanes, Lokantas & Street Food Safely",
-  "seoTitle": "Istanbul Food Guide 2026: Meyhanes, Lokantas & Street Food",
-  "metaDescription": "Eat safely in Istanbul in 2026: meyhane vs ocakbaşı vs esnaf lokantası, safe street food, Bosphorus dinners, and Türkiye's 2026 cover-charge ban.",
+  "seoTitle": "Istanbul Food Guide 2027: Meyhanes, Lokantas & Street Food",
+  "metaDescription": "Eat safely in Istanbul: meyhane vs ocakbaşı vs esnaf lokantası, safe street food, Bosphorus dinners, and Türkiye's cover-charge ban.",
   "imageIdeas": [],
   "quickAnswer": "Eat lunch at daytime esnaf lokantas for home-style Turkish stews, book a meyhane for slow evening meze and seafood, or sit at an ocakbaşı for oak-fired kebabs. Choose high-turnover, hot street food like simit and fresh grilled fish. Since January 30, 2026, Türkiye bans mandatory restaurant cover charges (kuver) and compulsory service fees—tipping is voluntary.",
   "category": "Istanbul Deep-Dive & Neighborhood Guides",
@@ -15,19 +15,13 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
     {
-      "type": "ul",
-      "items": [
-        "istanbul-meyhane-cold-meze-table.webp — Alt Text: \"Ceramic plates of seasonal cold meze and grilled fish on a white-cloth meyhane table in Istanbul\"",
-        "esnaf-lokantasi-stew-counter-istanbul.webp — Alt Text: \"Traditional Turkish esnaf lokantası steam counter displaying home-style vegetable stews and pilav\""
-      ]
-    },
-    {
       "type": "p",
-      "text": "Skipping street-side touts waving laminated photo menus is rule one of any honest istanbul food guide. Istanbul's best meals happen in three distinct traditional dining rooms—each with its own time of day, etiquette, and price band—alongside busy street counters where locals eat every afternoon."
+      "text": "Skipping street-side touts waving laminated photo menus is rule one of any honest Istanbul food guide. Istanbul's best meals happen in three distinct traditional dining rooms—each with its own time of day, etiquette, and price band—alongside busy street counters where locals eat every afternoon."
     },
     {
       "type": "h2",
@@ -124,7 +118,7 @@
   ],
   "faq": [
     {
-      "q": "Are restaurant cover charges (kuver) still legal in Istanbul in 2026?",
+      "q": "Are restaurant cover charges (kuver) still legal in Istanbul?",
       "a": "No. Türkiye's Ministry of Trade banned mandatory cover charges, table fees, and compulsory service charges on January 30, 2026. You only pay menu-listed prices for items you order."
     },
     {

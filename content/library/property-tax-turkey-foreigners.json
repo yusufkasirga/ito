@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "4 min read",
   "medical": false,
   "body": [
@@ -32,7 +33,7 @@
     },
     {
       "type": "p",
-      "text": "Per [GİB's Other Gains guide](https://www.gib.gov.tr/vergi-konulari/1_bireysel/7_diger_kazanc_ve_iratlar/7), the five-year clock runs to the exact day from Tapu registration (or kat irtifakı registration). Inherited or gifted properties are excluded even if sold earlier. On resales within five years, purchase cost is indexed by Yİ-ÜFE whenever cumulative inflation reaches 10%, and the first 150,000 TL of 2026 net gain is exempt."
+      "text": "Per [GİB's Other Gains guide](https://www.gib.gov.tr/vergi-konulari/1_bireysel/7_diger_kazanc_ve_iratlar/7), the five-year clock runs to the exact day from Tapu registration (or kat irtifakı registration). Inherited or gifted properties are excluded even if sold earlier. On resales within five years, purchase cost is indexed by Yİ-ÜFE whenever cumulative inflation reaches 10%, and the first 150,000 TL of net gain is exempt."
     },
     {
       "type": "h2",
@@ -46,7 +47,7 @@
       "type": "table",
       "head": [
         "Tax Category",
-        "2026 Statutory Basis / Rate",
+        "Statutory Basis / Rate",
         "Payment Timing",
         "Key Rule for Foreign Owners"
       ],
@@ -79,7 +80,7 @@
     },
     {
       "type": "p",
-      "text": "Homes assessed above 17,711,000 TL in 2026 also face Luxury Housing Tax (Değerli Konut Vergisi) per [BestHome's 2026 overview](https://besthome.com.tr/en/blog-vlog/blog/taxes/taxes-in-turkiye-for-foreign-nationals-in-2026/), unless exempt as a single residence. Taxes are paid via local municipalities or the [GİB Digital Tax Office](https://dijital.gib.gov.tr/)."
+      "text": "Homes assessed above 17,711,000 TL also face Luxury Housing Tax (Değerli Konut Vergisi) per [BestHome's 2026 overview](https://besthome.com.tr/en/blog-vlog/blog/taxes/taxes-in-turkiye-for-foreign-nationals-in-2026/), unless exempt as a single residence. Taxes are paid via local municipalities or the [GİB Digital Tax Office](https://dijital.gib.gov.tr/)."
     },
     {
       "type": "h2",
@@ -139,7 +140,7 @@
     },
     {
       "q": "What is the 2026 capital gains exemption on sales under five years?",
-      "a": "For 2026 sales, [GİB](https://www.gib.gov.tr/vergi-konulari/1_bireysel/7_diger_kazanc_ve_iratlar/7) sets the annual exemption (istisna) at 150,000 TL on inflation-adjusted net gain."
+      "a": "For sales, [GİB](https://www.gib.gov.tr/vergi-konulari/1_bireysel/7_diger_kazanc_ve_iratlar/7) sets the annual exemption (istisna) at 150,000 TL on inflation-adjusted net gain."
     },
     {
       "q": "Can Itinerary of Türkiye provide tax or legal advice?",

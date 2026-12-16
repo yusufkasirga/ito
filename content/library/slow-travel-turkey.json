@@ -6,8 +6,8 @@
   "plannedPath": "/blog/slow-travel-turkey",
   "status": "published",
   "title": "Slow Travel Türkiye: 1 Month Living Like a Local",
-  "seoTitle": "Slow Travel Türkiye: 1 Month Living Like a Local (2026)",
-  "metaDescription": "Plan a 1-month slow travel stay in Türkiye (2026): best bases, 90/180-day visa & 120-day phone rules, monthly costs, and Law 7464 rental permits.",
+  "seoTitle": "Slow Travel Türkiye: 1 Month Living Like a Local (2027)",
+  "metaDescription": "Plan a 1-month slow travel stay in Türkiye: best bases, 90/180-day visa & 120-day phone rules, monthly costs, and Law 7464 rental permits.",
   "imageIdeas": [],
   "quickAnswer": "A 1-month slow travel stay in Türkiye works best split across one urban base (Istanbul or Izmir) and one coastal town (Kaş, Fethiye, or Urla). Most Western passports get 90 days within 180 days, foreign phones work 120 days before registration, and stays under 100 days legally require a Law 7464 tourism rental permit.",
   "category": "Türkiye Trip Planning & Multi-Day Itineraries",
@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "4 min read",
   "medical": false,
   "body": [
@@ -36,7 +37,7 @@
     },
     {
       "type": "p",
-      "text": "Under [Republic of Türkiye Ministry of Foreign Affairs rules](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa), tourist visas and visa-free entries allow a maximum of 90 days within any rolling 180-day period—plenty for a 1-month stay. Separately, foreign mobile phones work on Turkish networks for 120 days before BTK blocks them unless you pay the 2026 IMEI registration tax of 54,258 TL."
+      "text": "Under [Republic of Türkiye Ministry of Foreign Affairs rules](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa), tourist visas and visa-free entries allow a maximum of 90 days within any rolling 180-day period—plenty for a 1-month stay. Separately, foreign mobile phones work on Turkish networks for 120 days before BTK blocks them unless you pay the IMEI registration tax of 54,258 TL."
     },
     {
       "type": "p",
@@ -52,18 +53,18 @@
     },
     {
       "type": "h2",
-      "text": "How much does a slow month cost in 2026?"
+      "text": "How much does a slow month cost?"
     },
     {
       "type": "p",
-      "text": "A comfortable 1-month slow travel stay in Türkiye in 2026 costs roughly €2,600 to €4,200 for a solo traveller or €3,800 to €6,200 for a couple, excluding international flights. Inflation has raised Istanbul dining and licensed short-term apartment rates noticeably since 2023, so budgeting realistic European shoulder-season figures prevents surprises."
+      "text": "A comfortable 1-month slow travel stay in Türkiye costs roughly €2,600 to €4,200 for a solo traveller or €3,800 to €6,200 for a couple, excluding international flights. Inflation has raised Istanbul dining and licensed short-term apartment rates noticeably since 2023, so budgeting realistic European shoulder-season figures prevents surprises."
     },
     {
       "type": "table",
       "head": [
         "Monthly Expense Category",
-        "Comfortable Solo (2026)",
-        "Mid-Range / Upscale Couple (2026)",
+        "Comfortable Solo",
+        "Mid-Range / Upscale Couple",
         "Practical Local Notes"
       ],
       "rows": [
@@ -101,7 +102,7 @@
     },
     {
       "type": "p",
-      "text": "For shorter private-trip benchmarks, compare our [2026 Türkiye trip cost breakdown](https://itineraryofturkiye.com/blog/turkey-trip-cost-2026) and [solo travel guide](https://itineraryofturkiye.com/blog/solo-travel-turkey)."
+      "text": "For shorter private-trip benchmarks, compare our [2027 Türkiye trip cost breakdown](https://itineraryofturkiye.com/blog/turkey-trip-cost-2026) and [solo travel guide](https://itineraryofturkiye.com/blog/solo-travel-turkey)."
     },
     {
       "type": "h2",
@@ -119,11 +120,11 @@
   "faq": [
     {
       "q": "Can I extend a 1-month stay in Türkiye to 90 days?",
-      "a": "Most visa-exempt travellers can stay up to 90 days within any 180-day window without applying for a residence permit, provided their passport meets entry validity rules. Staying beyond 90 days requires a formal residence permit application, which has stricter district quotas in 2026."
+      "a": "Most visa-exempt travellers can stay up to 90 days within any 180-day window without applying for a residence permit, provided their passport meets entry validity rules. Staying beyond 90 days requires a formal residence permit application, which has stricter district quotas."
     },
     {
       "q": "What happens if my foreign phone hits 120 days in Türkiye?",
-      "a": "Once a foreign phone reaches 120 days of connection on Turkish mobile networks, BTK blocks its IMEI from local SIMs. Reconnecting it requires paying the 54,258 TL 2026 registration tax via e-Devlet with a recent passport entry stamp, which rarely makes sense for short-term visitors."
+      "a": "Once a foreign phone reaches 120 days of connection on Turkish mobile networks, BTK blocks its IMEI from local SIMs. Reconnecting it requires paying the 54,258 TL registration tax via e-Devlet with a recent passport entry stamp, which rarely makes sense for short-term visitors."
     },
     {
       "q": "Does Law 7464 apply to a 30-day Airbnb or furnished apartment?",

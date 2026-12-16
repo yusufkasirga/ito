@@ -6,7 +6,7 @@
   "plannedPath": "/blog/plugs-internet-vpn-turkey",
   "status": "published",
   "title": "Power Plugs, Voltage, Wi-Fi & VPNs in Türkiye for Visitors",
-  "seoTitle": "Power Plugs, Wi-Fi, VPNs & IMEI Rules in Türkiye (2026)",
+  "seoTitle": "Power Plugs, Wi-Fi, VPNs & IMEI Rules in Türkiye (2027)",
   "metaDescription": "Türkiye uses Type C/F 230V plugs. Learn when you need a VPN, how reliable hotel Wi-Fi is for video calls, and how the 120-day BTK IMEI rule works.",
   "imageIdeas": [
     "European Type F Schuko power outlet and compact USB-C travel adapter on a boutique hotel desk in Istanbul (turkey-type-f-plug-adapter.webp) | Alt Text: Type F wall socket and universal travel adapter charging a laptop on an Istanbul hotel desk",
@@ -18,6 +18,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -110,17 +111,17 @@
     },
     {
       "type": "p",
-      "text": "Under BTK regulations, a foreign-bought smartphone running a local Turkish SIM card works for up to 120 days per calendar year before its IMEI is blocked locally. Permanent registration in 2026 costs 54,258 TRY (around $1,100–$1,200 USD) and requires a Turkish ID or residence permit ([Bayraktar Attorneys](https://bayraktarattys.com/comprehensive-guide-to-registering-imported-phones-in-turkey))."
+      "text": "Under BTK regulations, a foreign-bought smartphone running a local Turkish SIM card works for up to 120 days per calendar year before its IMEI is blocked locally. Permanent registration costs 54,258 TRY (around $1,100–$1,200 USD) and requires a Turkish ID or residence permit ([Bayraktar Attorneys](https://bayraktarattys.com/comprehensive-guide-to-registering-imported-phones-in-turkey))."
     },
     {
       "type": "p",
-      "text": "Two updates matter for visitors and repeat travellers in 2026:"
+      "text": "Two updates matter for visitors and repeat travellers:"
     },
     {
       "type": "ul",
       "items": [
         "Travel eSIMs and home roaming do not trigger the lock: Using your home carrier's international roaming or an international travel eSIM profile keeps you outside the local-SIM 120-day countdown ([Roami Guide](https://www.roamiapp.com/blog/turkey-esim-ultimate-guide/)).",
-        "Do not rely on a second SIM slot for 240 days: BTK tightened enforcement on dual-SIM handsets in 2026, so treat 120 days as your total annual window on Turkish SIMs rather than assuming a second slot doubles your stay ([eSIM.net](https://www.esim.net/helpdesk/knowledge-base/turkey-imei-registration-120-day-rule-guide))."
+        "Do not rely on a second SIM slot for 240 days: BTK tightened enforcement on dual-SIM handsets, so treat 120 days as your total annual window on Turkish SIMs rather than assuming a second slot doubles your stay ([eSIM.net](https://www.esim.net/helpdesk/knowledge-base/turkey-imei-registration-120-day-rule-guide))."
       ]
     },
     {

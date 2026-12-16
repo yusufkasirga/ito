@@ -5,29 +5,23 @@
   "slug": "corporate-bank-account-turkey",
   "plannedPath": "/blog/corporate-bank-account-turkey",
   "status": "published",
-  "title": "Opening a Corporate Bank Account in Türkiye: Compliance & KYC 2026",
-  "seoTitle": "Corporate Bank Account in Türkiye: KYC & Compliance 2026",
-  "metaDescription": "Open a corporate bank account in Türkiye in 2026. Learn KYC and UBO document rules, shareholder interviews, multi-currency accounts, and timelines.",
+  "title": "Opening a Corporate Bank Account in Türkiye: Compliance & KYC 2027",
+  "seoTitle": "Corporate Bank Account in Türkiye: KYC & Compliance 2027",
+  "metaDescription": "Open a corporate bank account in Türkiye. Learn KYC and UBO document rules, shareholder interviews, multi-currency accounts, and timelines.",
   "imageIdeas": [],
-  "quickAnswer": "Opening a corporate bank account in Türkiye in 2026 requires a registered Turkish entity, Trade Registry Gazette filings, a notarized signature circular (İmza Sirküleri), a tax plate (Vergi Levhası), and full Ultimate Beneficial Owner (UBO) disclosures under [BDDK](https://www.bddk.org.tr/Mevzuat/DokumanGetir/961) and MASAK anti-money-laundering rules. Foreign signatories generally attend an in-person branch interview, with KYC review taking 3 to 15 business days.",
+  "quickAnswer": "Opening a corporate bank account in Türkiye requires a registered Turkish entity, Trade Registry Gazette filings, a notarized signature circular (İmza Sirküleri), a tax plate (Vergi Levhası), and full Ultimate Beneficial Owner (UBO) disclosures under [BDDK](https://www.bddk.org.tr/Mevzuat/DokumanGetir/961) and MASAK anti-money-laundering rules. Foreign signatories generally attend an in-person branch interview, with KYC review taking 3 to 15 business days.",
   "category": "Inner Pages — 20 Business, Trade Fair, Real Estate & Legal Guides",
   "focusKeyword": "corporate bank account turkey",
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
     {
-      "type": "ul",
-      "items": [
-        "corporate-bank-account-turkey-kyc-meeting.webp — Alt text: Foreign company director meeting a corporate relationship manager inside a bank branch in Istanbul's Levent financial district.",
-        "turkey-multi-currency-corporate-banking.webp — Alt text: Corporate compliance file showing Turkish Trade Registry Gazette, signature circular, and tax plate prepared for bank onboarding."
-      ]
-    },
-    {
       "type": "p",
-      "text": "Incorporating a Turkish Limited Liability Company (Limited Şirket) or Joint Stock Company (Anonim Şirket) is often faster than activating its corporate bank account. Under tightened 2026 compliance standards supervised by the [Banking Regulation and Supervision Agency (BDDK)](https://www.bddk.org.tr/Kurulus/Liste/90) and Türkiye's Financial Crimes Investigation Board (MASAK), commercial banks treat foreign-owned entities with thorough Know Your Customer (KYC) scrutiny. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders coordinate Istanbul business visits, scheduling, and independent introductions on a client-paid, flat-fee basis (\"Paid by our clients. Independent of provider commissions.\"). Legal, corporate, banking compliance, and tax filings remain strictly the domain of licensed Turkish attorneys, certified public accountants (SMMM), and official authorities."
+      "text": "Incorporating a Turkish Limited Liability Company (Limited Şirket) or Joint Stock Company (Anonim Şirket) is often faster than activating its corporate bank account. Under tightened compliance standards supervised by the [Banking Regulation and Supervision Agency (BDDK)](https://www.bddk.org.tr/Kurulus/Liste/90) and Türkiye's Financial Crimes Investigation Board (MASAK), commercial banks treat foreign-owned entities with thorough Know Your Customer (KYC) scrutiny. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders coordinate Istanbul business visits, scheduling, and independent introductions on a client-paid, flat-fee basis (\"Paid by our clients. Independent of provider commissions.\"). Legal, corporate, banking compliance, and tax filings remain strictly the domain of licensed Turkish attorneys, certified public accountants (SMMM), and official authorities."
     },
     {
       "type": "h2",
@@ -78,7 +72,7 @@
       "type": "table",
       "head": [
         "Account Feature",
-        "How It Works in Türkiye (2026)",
+        "How It Works in Türkiye",
         "Practical Note for Foreign Founders"
       ],
       "rows": [
@@ -100,7 +94,7 @@
         [
           "Export Proceeds Rules",
           "Subject to Central Bank (CBRT) export-repatriation and conversion communiqués",
-          "Confirm current 2026 conversion rules with your bank and Turkish SMMM"
+          "Confirm current conversion rules with your bank and Turkish SMMM"
         ]
       ]
     },

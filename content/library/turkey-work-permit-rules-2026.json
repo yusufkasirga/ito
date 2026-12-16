@@ -6,25 +6,19 @@
   "plannedPath": "/blog/turkey-work-permit-rules-2026",
   "status": "published",
   "title": "Hiring Staff & Work Permits in Türkiye: 5-Turkish-Employee Rule",
-  "seoTitle": "Türkiye Work Permit Rules 2026: 5-Turkish-Employee Rule",
-  "metaDescription": "Learn Türkiye's 2026 work permit rules: 5-Turkish-staff ratio, exemptions, ÇSGB timelines, SGK employer costs, and tourist Ikamet work bans.",
+  "seoTitle": "Türkiye Work Permit Rules 2027: 5-Turkish-Employee Rule",
+  "metaDescription": "Learn Türkiye's work permit rules: 5-Turkish-staff ratio, exemptions, ÇSGB timelines, SGK employer costs, and tourist Ikamet work bans.",
   "imageIdeas": [],
-  "quickAnswer": "Under Türkiye's 2026 [Ministry of Labour and Social Security (ÇSGB)](https://www.csgb.gov.tr/uigm/en/calisma-izni/calisma-izni-turleri/) evaluation criteria, a Turkish company sponsoring a foreign employee must generally employ at least five full-time Turkish citizens per foreigner and meet paid-in capital (500,000 TRY) or turnover thresholds. Exemptions exist for qualifying tech, R&D, and high-turnover firms, and working on a tourist İkamet is strictly illegal.",
+  "quickAnswer": "Under Türkiye's [Ministry of Labour and Social Security (ÇSGB)](https://www.csgb.gov.tr/uigm/en/calisma-izni/calisma-izni-turleri/) evaluation criteria, a Turkish company sponsoring a foreign employee must generally employ at least five full-time Turkish citizens per foreigner and meet paid-in capital (500,000 TRY) or turnover thresholds. Exemptions exist for qualifying tech, R&D, and high-turnover firms, and working on a tourist İkamet is strictly illegal.",
   "category": "Inner Pages — 20 Business, Trade Fair, Real Estate & Legal Guides",
-  "focusKeyword": "turkey work permit rules 2026",
+  "focusKeyword": "turkey work permit rules 2027",
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "6 min read",
   "medical": false,
   "body": [
-    {
-      "type": "ul",
-      "items": [
-        "turkey-work-permit-rules-2026-hr-planning.webp — Alt text: International founder reviewing Turkish Ministry of Labour work permit criteria and SGK payroll projections in an Istanbul office.",
-        "istanbul-team-hiring-workplace-compliance.webp — Alt text: Diverse Turkish and international specialists collaborating around a conference table in an Istanbul technology hub."
-      ]
-    },
     {
       "type": "p",
       "text": "Expanding a team in Türkiye means planning local hiring and foreign work permits together from day one. Many foreign founders assume they can incorporate a Turkish company and immediately relocate senior international managers on short-term residence permits—only to discover strict labor-quota rules after signing an office lease. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders coordinate business-scouting trips, executive visits, and independent introductions on a transparent, client-paid flat fee (\"Paid by our clients. Independent of provider commissions.\"). Formal immigration filings, employment contracts, payroll registration, and tax advice belong strictly to licensed Turkish attorneys, certified public accountants (SMMM), and official authorities."
@@ -39,7 +33,7 @@
     },
     {
       "type": "p",
-      "text": "For a foreign shareholder-director who owns at least 20% of the company (meeting the minimum capital-share threshold), the five-Turkish-employee requirement is typically waived during the first six months of the initial one-year permit, though it must be satisfied during the second six months to qualify for renewal. Beyond shareholder grace periods, the [Ministry of Labour (UİGM) Exemptions Framework](https://www.csgb.gov.tr/uigm/en/exemptions/muafiyet-turleri/) and 2026 sectoral updates provide targeted exemptions or relaxed quotas for:"
+      "text": "For a foreign shareholder-director who owns at least 20% of the company (meeting the minimum capital-share threshold), the five-Turkish-employee requirement is typically waived during the first six months of the initial one-year permit, though it must be satisfied during the second six months to qualify for renewal. Beyond shareholder grace periods, the [Ministry of Labour (UİGM) Exemptions Framework](https://www.csgb.gov.tr/uigm/en/exemptions/muafiyet-turleri/) and sectoral updates provide targeted exemptions or relaxed quotas for:"
     },
     {
       "type": "ul",
@@ -68,7 +62,7 @@
     },
     {
       "type": "p",
-      "text": "In 2026, Türkiye's statutory gross minimum wage is 33,030 TRY per month (28,075 TRY net), and employers pay standard Social Security Institution (SGK) and unemployment insurance contributions of 23.75% on top of gross salary (reduced to 18.75% for qualifying manufacturing employers under the 5-point incentive), according to [2026 Turkish employer payroll benchmarks](https://www.teamed.global/country-hiring-guides/turkey/cost-breakdown)."
+      "text": "Türkiye's statutory gross minimum wage is 33,030 TRY per month (28,075 TRY net), and employers pay standard Social Security Institution (SGK) and unemployment insurance contributions of 23.75% on top of gross salary (reduced to 18.75% for qualifying manufacturing employers under the 5-point incentive), according to [2026 Turkish employer payroll benchmarks](https://www.teamed.global/country-hiring-guides/turkey/cost-breakdown)."
     },
     {
       "type": "p",
@@ -77,13 +71,13 @@
     {
       "type": "table",
       "head": [
-        "2026 Payroll Component",
+        "Payroll Component",
         "Statutory Benchmark",
         "Who Pays"
       ],
       "rows": [
         [
-          "Gross Minimum Wage (2026)",
+          "Gross Minimum Wage",
           "33,030 TRY / month ([Teamed.Global 2026](https://www.teamed.global/country-hiring-guides/turkey/cost-breakdown))",
           "Base salary paid by employer"
         ],

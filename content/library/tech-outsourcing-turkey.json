@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -71,7 +72,7 @@
     },
     {
       "type": "p",
-      "text": "In 2026, senior Turkish software engineers typically bill €35–€60 per hour compared with €50–€80 in Poland, Romania, and Ukraine, cutting six-month team costs by roughly 25–35%. Türkiye operates permanently on UTC+3, giving full-day overlap with London, Frankfurt, and Dubai, while graduates from English-medium universities like ODTÜ, İTÜ, Boğaziçi, and Bilkent maintain strong technical English."
+      "text": "Senior Turkish software engineers typically bill €35–€60 per hour compared with €50–€80 in Poland, Romania, and Ukraine, cutting six-month team costs by roughly 25–35%. Türkiye operates permanently on UTC+3, giving full-day overlap with London, Frankfurt, and Dubai, while graduates from English-medium universities like ODTÜ, İTÜ, Boğaziçi, and Bilkent maintain strong technical English."
     },
     {
       "type": "p",
@@ -117,10 +118,6 @@
     {
       "type": "p",
       "text": "To plan a structured Teknopark and vendor evaluation route without vendor-paid bias, learn about our two founders on the [Itinerary of Türkiye About page](https://itineraryofturkiye.com/about) and send your target dates and stack requirements. Please do not share passport or ID scans, corporate financial records, or payment details in a first enquiry."
-    },
-    {
-      "type": "h2",
-      "text": "Structured Data (JSON-LD)"
     }
   ],
   "faq": [

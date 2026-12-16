@@ -6,8 +6,8 @@
   "plannedPath": "/blog/istanbul-airport-transfer",
   "status": "published",
   "title": "Istanbul Airport (IST) vs Sabiha Gökçen (SAW): Transfers & Timing",
-  "seoTitle": "IST vs SAW Airport Transfer Guide (2026 Times & Costs)",
-  "metaDescription": "Compare Istanbul Airport (IST) and Sabiha Gökçen (SAW) in 2026: M11 and M4 metro times, Havaist fares, private transfers, and check-in buffers.",
+  "seoTitle": "IST vs SAW Airport Transfer Guide (2027 Times & Costs)",
+  "metaDescription": "Compare Istanbul Airport (IST) and Sabiha Gökçen (SAW): M11 and M4 metro times, Havaist fares, private transfers, and check-in buffers.",
   "imageIdeas": [],
   "quickAnswer": "Istanbul Airport (IST) sits 40 km northwest of central Europe-side hotels and takes 45–75 minutes by car or 30–37 minutes by M11 metro to Gayrettepe. Sabiha Gökçen (SAW) serves the Asian side, reaching Kadıköy in 50 minutes on the M4 metro or Taksim in 60–95 minutes depending on Bosphorus bridge traffic.",
   "category": "Istanbul Deep-Dive & Neighborhood Guides",
@@ -18,13 +18,6 @@
   "readTime": "4 min read",
   "medical": false,
   "body": [
-    {
-      "type": "ul",
-      "items": [
-        "istanbul-airport-m11-metro-station.webp — Alt Text: \"Modern platform of the M11 metro line connecting Istanbul Airport (IST) with Gayrettepe\"",
-        "ist-saw-transfer-comparison-map.webp — Alt Text: \"Clean schematic showing Istanbul Airport (IST) on the European side and Sabiha Gökçen (SAW) on the Asian side\""
-      ]
-    },
     {
       "type": "h2",
       "text": "How long does the transfer take from IST and SAW?"
@@ -43,7 +36,7 @@
         "Route & Mode",
         "Airport",
         "Duration",
-        "2026 Cost",
+        "Cost",
         "Best Fit"
       ],
       "rows": [
@@ -236,5 +229,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-16"
 }

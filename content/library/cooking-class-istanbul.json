@@ -19,21 +19,6 @@
   "medical": false,
   "body": [
     {
-      "type": "p",
-      "text": "Article Metadata"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Meta Description: Book a private cooking class in Istanbul (Kadıköy or Galata), plus culinary workshops in Gaziantep, Urla, and Cappadocia. Flat-fee advice.",
-        "Target URL: [https://itineraryofturkiye.com/blog/cooking-class-istanbul](https://itineraryofturkiye.com/blog/cooking-class-istanbul)",
-        "Focus Keyword: cooking class istanbul",
-        "Body Word Count: 1052",
-        "WebP Image 1: kadikoy-market-fresh-herbs-olives.webp | Alt Text: Seasonal herbs, pickled vegetables, and Aegean olives displayed at a family stall in Kadıköy Çarşı market",
-        "WebP Image 2: handmade-turkish-manti-kitchen-table.webp | Alt Text: Hands pinching small Turkish mantı dumplings on a floured wooden board during a private cooking session in Istanbul"
-      ]
-    },
-    {
       "type": "h2",
       "text": "How do private market-to-table cooking sessions in Kadıköy or Galata work?"
     },
@@ -132,10 +117,6 @@
     {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/about) is run by its two founders in Türkiye on a client-paid, flat-fee model: Paid by our clients. Independent of provider commissions. We vet independent chefs and regional home cooks directly, as outlined in [How We Work](https://itineraryofturkiye.com/how-we-work) and our [private culinary travel services](https://itineraryofturkiye.com/services/tourism). In your first enquiry, share your travel dates, group size, and dietary preferences—please do not send passport or ID scans, medical records, or payment details."
-    },
-    {
-      "type": "h2",
-      "text": "JSON-LD Structured Data"
     }
   ],
   "faq": [

@@ -19,21 +19,6 @@
   "medical": false,
   "body": [
     {
-      "type": "p",
-      "text": "Article Metadata"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Meta Description: Plan a private museum tour in Istanbul with licensed historians, early entry at Topkapı and Chora, and Pera walks. Flat-fee advice.",
-        "Target URL: [https://itineraryofturkiye.com/blog/private-museum-tour-istanbul](https://itineraryofturkiye.com/blog/private-museum-tour-istanbul)",
-        "Focus Keyword: private museum tour istanbul",
-        "Body Word Count: 1092",
-        "WebP Image 1: topkapi-palace-courtyard-morning-light.webp | Alt Text: Quiet second courtyard of Topkapı Palace in Istanbul at opening hour before group arrivals",
-        "WebP Image 2: casa-botter-art-nouveau-facade-pera.webp | Alt Text: Restored Art Nouveau stone and wrought-iron facade of Casa Botter on İstiklal Avenue in Beyoğlu"
-      ]
-    },
-    {
       "type": "h2",
       "text": "Which Istanbul landmarks offer vetted private-guide early entry or specialist historian access?"
     },
@@ -132,10 +117,6 @@
     {
       "type": "p",
       "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent travel advisory run by its two founders in Türkiye: Paid by our clients. Independent of provider commissions. We match you with vetted licensed historians under one flat planning fee explained in [How We Work](https://itineraryofturkiye.com/how-we-work), across all [private cultural itineraries](https://itineraryofturkiye.com/services/tourism). When sending your first enquiry, share your preferred dates, historical interests, and party size—please do not include passport or ID scans, medical records, or payment details in an initial message."
-    },
-    {
-      "type": "h2",
-      "text": "JSON-LD Structured Data"
     }
   ],
   "faq": [

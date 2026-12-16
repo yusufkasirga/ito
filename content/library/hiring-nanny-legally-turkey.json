@@ -7,20 +7,25 @@
   "status": "published",
   "title": "Hiring Household Help, Nannies & Drivers Legally in Türkiye",
   "seoTitle": "Hiring Household Help, Nannies & Drivers Legally in Türkiye",
-  "metaDescription": "2026 rules for hiring nannies and domestic staff legally in Türkiye: ÇSGB permits, SGK Ek-9, 102,503 TL fines, and Istanbul/Bodrum pay.",
+  "metaDescription": "rules for hiring nannies and domestic staff legally in Türkiye: ÇSGB permits, SGK Ek-9, 102,503 TL fines, and Istanbul/Bodrum pay.",
   "imageIdeas": [],
-  "quickAnswer": "Hiring domestic staff legally in Türkiye requires registering every Turkish or foreign worker with the Social Security Institution (SGK) under Article Ek-9, and securing a Ministry of Labor (ÇSGB) work permit before employing any foreign national. In 2026, employing an undocumented foreign worker carries a 102,503 TL fine per worker plus deportation costs.",
+  "quickAnswer": "Hiring domestic staff legally in Türkiye requires registering every Turkish or foreign worker with the Social Security Institution (SGK) under Article Ek-9, and securing a Ministry of Labor (ÇSGB) work permit before employing any foreign national. Employing an undocumented foreign worker carries a 102,503 TL fine per worker plus deportation costs.",
   "category": "Inner Pages — 20 Deep Relocation, Tax, Banking & Expat Friction Guides",
   "focusKeyword": "hiring nanny legally turkey",
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
     {
       "type": "p",
       "text": "Informal cash arrangements for nannies, housekeepers, and private drivers are common in expat circles, yet they expose foreign households to steep administrative fines, labor lawsuits, and residence permit complications. Understanding the exact boundary between Turkish-citizen hires and foreign-national permits keeps your household compliant from day one."
+    },
+    {
+      "type": "p",
+      "text": "2027 fee note: Turkish administrative fines, card fees and similar state charges quoted in lira are revalued every January. The revaluation rate for 2027 is 27.83% ([Dünya](https://www.dunya.com/foto-galeri/ekonomi/2027de-vergi-harc-ve-cezalara-yuzde-2783-zam-pasaport-ehliyet-mtv-ve-imei-kayit-ucretleri-ne-kadar-olacak-galeri-848784)), so expect the lira amounts in this guide to rise by roughly that much from 1 January 2027. Check the official payment page for the exact figure before you pay."
     },
     {
       "type": "p",
@@ -44,7 +49,7 @@
         "Staffing Category",
         "Work Permit Required?",
         "SGK Registration Route",
-        "2026 Minimum Wage Floor (Net / Gross)"
+        "Minimum Wage Floor (Net / Gross)"
       ],
       "rows": [
         [
@@ -113,7 +118,7 @@
     },
     {
       "type": "p",
-      "text": "According to the [ÇSGB 2026 Wage Statistics Bulletin](https://csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/ekim-2026/ucret-ve-sendikal-istatistikler.html), Türkiye's 2026 statutory minimum wage is 28,075.50 TL net (33,030.00 TL gross, with an undiscounted employer cost of 40,874.63 TL). In practice, experienced bilingual or English-speaking nannies and full-time household drivers in Istanbul and Bodrum command well above the statutory floor."
+      "text": "According to the [ÇSGB 2026 Wage Statistics Bulletin](https://csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/ekim-2026/ucret-ve-sendikal-istatistikler.html), Türkiye's statutory minimum wage is 28,075.50 TL net (33,030.00 TL gross, with an undiscounted employer cost of 40,874.63 TL). In practice, experienced bilingual or English-speaking nannies and full-time household drivers in Istanbul and Bodrum command well above the statutory floor."
     },
     {
       "type": "p",
@@ -131,7 +136,7 @@
     },
     {
       "q": "Can I hire a foreign nanny who only holds a tourist residence permit (Ikamet)?",
-      "a": "Not until her work permit is officially approved. Holding a tourist or short-term Ikamet does not grant work authorization; employing her before ÇSGB approval still triggers the 102,503 TL undocumented-worker fine in 2026."
+      "a": "Not until her work permit is officially approved. Holding a tourist or short-term Ikamet does not grant work authorization; employing her before ÇSGB approval still triggers the 102,503 TL undocumented-worker fine."
     },
     {
       "q": "What is the difference between SGK Ek-9 under 10 days and 10+ days?",
@@ -146,7 +151,7 @@
       "a": "Yes. Under Turkish labor practice, full-time domestic workers employed continuously for one year or more can accrue statutory leave and termination/severance entitlements—consult a Turkish labor lawyer or SMMM before drafting or ending a contract."
     },
     {
-      "q": "How long does a foreign domestic work permit take to approve in 2026?",
+      "q": "How long does a foreign domestic work permit take to approve in 2027?",
       "a": "Standard ÇSGB e-İzin processing typically takes 30 to 60 days once all employer income documents, care-eligibility proofs, and employee filings are submitted cleanly, though incomplete files add weeks of delay."
     }
   ],

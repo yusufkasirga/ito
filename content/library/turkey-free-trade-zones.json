@@ -7,7 +7,7 @@
   "status": "published",
   "title": "Turkish Free Trade Zones (Serbest Bölgeler): Logistics & Tax Overview",
   "seoTitle": "Turkey Free Trade Zones: Logistics, Tax & Site Visits",
-  "metaDescription": "2026 guide to Turkish Free Trade Zones (Serbest Bölgeler): ESBAŞ, İSBİ, Antalya, and Mersin logistics, Law 3218 tax rules, and site visits.",
+  "metaDescription": "guide to Turkish Free Trade Zones (Serbest Bölgeler): ESBAŞ, İSBİ, Antalya, and Mersin logistics, Law 3218 tax rules, and site visits.",
   "imageIdeas": [],
   "quickAnswer": "Türkiye operates 19 Free Trade Zones (Serbest Bölgeler) positioned outside its normal customs territory to support export manufacturing, transit logistics, and specialized tech hubs. Flagship zones include Istanbul Atatürk Airport (İSBİ), Aegean (ESBAŞ), Antalya (ASBAŞ), and Mersin (MESBAŞ), offering customs and VAT relief plus corporate and payroll tax exemptions for qualifying export manufacturers.",
   "category": "Inner Pages — 20 Deep Business, Sourcing & Industry Sector Guides",
@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -111,16 +112,12 @@
         "Define your licence model: Clarify early whether you need a production licence or a general trading/warehousing licence.",
         "Request space & utility sheets: Ask zone management for current lease rates, power capacity, and build-to-suit land availability before flying.",
         "Compare two zones side by side: Pair an Istanbul or İzmir visit with Mersin or Antalya to benchmark freight transit times to your target markets.",
-        "Pair with independent advisors: Schedule a debrief with a Turkish SMMM (CPA) and customs broker immediately after zone tours to verify actual 2026 tax eligibility."
+        "Pair with independent advisors: Schedule a debrief with a Turkish SMMM (CPA) and customs broker immediately after zone tours to verify actual tax eligibility."
       ]
     },
     {
       "type": "p",
       "text": "If you are planning an exploratory site-selection trip across ESBAŞ, İSBİ, Antalya, or Mersin, see how our two founders work on the [Itinerary of Türkiye About page](https://itineraryofturkiye.com/about) and share your target dates, industry, and space requirements. Please do not share passport or ID scans, corporate financial statements, or payment details in a first enquiry."
-    },
-    {
-      "type": "h2",
-      "text": "Structured Data (JSON-LD)"
     }
   ],
   "faq": [
@@ -133,7 +130,7 @@
       "a": "No. Under Law No. 3218, the corporate income tax exemption applies to manufacturing users on qualifying export and free-zone sales; general trading licences issued after February 6, 2004 do not receive this exemption."
     },
     {
-      "q": "What changed in 2026 for Turkish Free Zone manufacturing tax rules?",
+      "q": "What changed for Turkish Free Zone manufacturing tax rules?",
       "a": "Under Law No. 7577 (published April 17, 2026 and effective from January 1, 2026), manufacturers' profits from sales inside the same free zone and to other Turkish free zones regained corporate tax exemption alongside foreign exports."
     },
     {

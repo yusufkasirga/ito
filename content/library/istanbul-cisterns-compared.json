@@ -7,7 +7,7 @@
   "status": "published",
   "title": "Basilica Cistern vs Binbirdirek vs Theodosius Cistern Compared",
   "seoTitle": "Istanbul Cisterns Compared: Basilica, Binbirdirek & Şerefiye",
-  "metaDescription": "Compare Basilica, Binbirdirek, and Theodosius (Şerefiye) cisterns in 2026: scale, crowds, evening shows, ticket prices, and queues.",
+  "metaDescription": "Compare Basilica, Binbirdirek, and Theodosius (Şerefiye) cisterns: scale, crowds, evening shows, ticket prices, and queues.",
   "imageIdeas": [],
   "quickAnswer": "Istanbul's three major Sultanahmet cisterns offer completely different experiences within a five-minute walk of each other. Basilica Cistern (Yerebatan) delivers monumental scale with 336 columns and heavy crowds; Şerefiye (Theodosius) Cistern is compact, uncrowded, and famous for its 360-degree projection mapping; and Binbirdirek (Philoxenos) offers towering stacked columns in a quiet, dry subterranean hall.",
   "category": "Inner Pages — 20 Deep Istanbul Practical & Hidden-Gem Guides",
@@ -15,6 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
+  "updatedISO": "2026-12-16",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -40,7 +41,7 @@
         "Cistern",
         "Built",
         "Scale & Signature Feature",
-        "2026 Foreign Ticket",
+        "Foreign Ticket",
         "Typical Crowds"
       ],
       "rows": [
@@ -81,15 +82,15 @@
     },
     {
       "type": "h2",
-      "text": "How do 2026 ticket prices compare?"
+      "text": "How do current ticket prices compare?"
     },
     {
       "type": "p",
-      "text": "In 2026, foreign visitors pay 1,950 TL for daytime Basilica Cistern entry (3,000 TL for the Night Shift), compared with 900 TL for Şerefiye (Theodosius) Cistern — and MuseumPass Istanbul is not accepted at any of the three cisterns. Because all three are municipally or separately managed, budget them outside your Ministry of Culture museum pass."
+      "text": "Foreign visitors pay 1,950 TL for daytime Basilica Cistern entry (3,000 TL for the Night Shift), compared with 900 TL for Şerefiye (Theodosius) Cistern — and MuseumPass Istanbul is not accepted at any of the three cisterns. Because all three are municipally or separately managed, budget them outside your Ministry of Culture museum pass."
     },
     {
       "type": "p",
-      "text": "Current 2026 comparisons ([Istanbul Authority](https://istanbulauthority.com/en/articles/citerne-basilique-ou-theodose-laquelle-visiter)) show Şerefiye costing less than half of Basilica Cistern's daytime admission while including its projection show. For [Binbirdirek Cistern](https://www.passo.com.tr/en/event-group/binbirdirek-sarnici-passo/526613), verify same-week foreign-visitor pricing and any private-event closures directly on Passo before walking over, as the hall occasionally closes for cultural events."
+      "text": "Current comparisons ([Istanbul Authority](https://istanbulauthority.com/en/articles/citerne-basilique-ou-theodose-laquelle-visiter)) show Şerefiye costing less than half of Basilica Cistern's daytime admission while including its projection show. For [Binbirdirek Cistern](https://www.passo.com.tr/en/event-group/binbirdirek-sarnici-passo/526613), verify same-week foreign-visitor pricing and any private-event closures directly on Passo before walking over, as the hall occasionally closes for cultural events."
     },
     {
       "type": "h2",

@@ -20,21 +20,6 @@
   "body": [
     {
       "type": "h2",
-      "text": "Metadata"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "Meta Description: A 4-day solo playbook for a hair transplant in Istanbul: transfers, room service, Day-2 wash logistics, luggage limits, and local ITO check-ins.",
-        "Target URL: [https://itineraryofturkiye.com/services/going-to-turkey-alone-hair-transplant](https://itineraryofturkiye.com/services/going-to-turkey-alone-hair-transplant)",
-        "Focus Keyword: going to turkey alone hair transplant",
-        "Body Word Count: 1023",
-        "WebP Image Idea 1: solo-hair-transplant-hotel-pillow-setup.webp — Alt Text: Hotel bed in Istanbul arranged with a travel neck pillow and disposable pillow covers for upright post-op sleep after a hair transplant.",
-        "WebP Image Idea 2: istanbul-airport-lightweight-spinner-luggage.webp — Alt Text: Lightweight four-wheel cabin suitcase with front-zipped hoodie laid out for a solo medical traveller departing Istanbul Airport."
-      ]
-    },
-    {
-      "type": "h2",
       "text": "Can you comfortably handle a hair transplant trip to Istanbul on your own?"
     },
     {
@@ -136,10 +121,6 @@
     {
       "type": "p",
       "text": "If you are planning a solo hair transplant visit to Istanbul and want independent, flat-fee logistical support, contact [Itinerary of Türkiye](https://itineraryofturkiye.com/) with your planned dates. For your privacy and safety, please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
-    },
-    {
-      "type": "h2",
-      "text": "JSON-LD Structured Data"
     }
   ],
   "faq": [
