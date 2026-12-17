@@ -169,6 +169,12 @@ const stockDescriptions: Readonly<Record<string, PhotoDescription>> = {
   '/images/home/turkish-breakfast.jpg': { alt: 'A table with a traditional Turkish breakfast spread' },
   '/images/home/galata-route.webp': { alt: 'Galata Tower above the rooftops of Istanbul', place: 'Galata, Istanbul' },
   '/images/home/galata-tower.jpg': { alt: 'Galata Tower above Istanbul under a cloudy sky', place: 'Galata, Istanbul' },
+  '/images/istanbul/bosphorus-ferry.jpg': { alt: 'A passenger ferry crossing the Bosphorus in front of the Istanbul shoreline', place: 'The Bosphorus, Istanbul' },
+  '/images/istanbul/balat-houses.jpg': { alt: 'A row of brightly painted wooden houses on a cobbled street', place: 'Balat, Istanbul' },
+  '/images/istanbul/ortakoy-mosque.jpg': { alt: 'Ortaköy Mosque on the waterfront with the Bosphorus Bridge behind it', place: 'Ortaköy, Istanbul' },
+  '/images/istanbul/maidens-tower.jpg': { alt: 'The Maiden’s Tower on its islet with the Istanbul skyline behind', place: 'Üsküdar, Istanbul' },
+  '/images/istanbul/moda-pier.jpg': { alt: 'The historic Moda pier building standing over the sea', place: 'Moda, Istanbul' },
+  '/images/istanbul/golden-horn-rooftops.jpg': { alt: 'Rooftops running down to the Golden Horn and Galata Bridge', place: 'Istanbul' },
   '/images/home/uchisar-guide.webp': { alt: 'Uçhisar Castle and the surrounding rock formations', place: 'Uçhisar, Cappadocia' },
   '/images/hero-galata-1000x1250.jpg': { alt: 'Galata Tower beyond buildings on the Istanbul waterfront', place: 'Galata, Istanbul' },
   '/images/hero-tram-1000x1250.jpg': { alt: 'A red tram on a pedestrian street in Istanbul', place: 'Istanbul', position: '50% 57%' },
@@ -226,13 +232,53 @@ export function articlePhotoDescription(src: string): PhotoDescription {
   return stockDescriptions[src] ?? { alt: '' };
 }
 
+// Istanbul is the subject of far more guides than any other place, so one
+// stock cover would repeat on dozens of pages. Match the photo to the subject
+// where the slug names one, and otherwise spread guides across the set.
+const istanbulSubjects: readonly [RegExp, string][] = [
+  [/(?:^|-)(?:tram|trams|metro|metrobus|marmaray|istanbulkart|transport|taxi|taxis|funicular)(?:-|$)/, '/images/hero-tram-1000x1250.jpg'],
+  [/(?:^|-)(?:ferry|ferries|vapur|boat|cruise|islands?|adalar)(?:-|$)/, '/images/istanbul/bosphorus-ferry.jpg'],
+  [/(?:^|-)(?:kadikoy|moda|asian-side)(?:-|$)/, '/images/istanbul/moda-pier.jpg'],
+  [/(?:^|-)(?:balat|fener|neighbou?rhoods?|walks?|walking)(?:-|$)/, '/images/istanbul/balat-houses.jpg'],
+  [/(?:^|-)(?:uskudar|maidens?-tower)(?:-|$)/, '/images/istanbul/maidens-tower.jpg'],
+  [/(?:^|-)(?:bosphorus|ortakoy|bridge|besiktas)(?:-|$)/, '/images/istanbul/ortakoy-mosque.jpg'],
+  [/(?:^|-)(?:night|nightlife|evening|sunset|new-years?|nye)(?:-|$)/, '/images/pexels-1549326-800x1200.jpg'],
+  [/(?:^|-)(?:galata|karakoy|beyoglu|pera|taksim|istiklal|cihangir|stay|hotels?)(?:-|$)/, '/images/home/galata-route.webp'],
+  [/(?:^|-)(?:museums?|topkapi|hagia|sultanahmet|cistern|palace|palaces|archaeology|history|heritage|old-city)(?:-|$)/, '/images/hero-poster-1920x1080.jpg'],
+  [/(?:^|-)(?:mosques?|ramadan|eid|bayram|prayer|etiquette)(?:-|$)/, '/images/about-bluemosque-1200x1040.jpg'],
+  [/(?:^|-)(?:bazaars?|shopping|markets?|souvenirs?|crafts?|carpets?)(?:-|$)/, '/images/home/grand-bazaar-lamps.jpg'],
+  [/(?:^|-)(?:food|breakfast|cuisine|eat|eating|meze|desserts?|kebabs?|restaurants?|coffee|tea)(?:-|$)/, '/images/home/turkish-breakfast.jpg'],
+];
+const istanbulSet = [
+  '/images/dest/istanbul.jpg',
+  '/images/home/galata-tower.jpg',
+  '/images/hero-poster-1920x1080.jpg',
+  '/images/home/galata-route.webp',
+  '/images/hero-galata-1000x1250.jpg',
+  '/images/about-bluemosque-1200x1040.jpg',
+  '/images/istanbul/golden-horn-rooftops.jpg',
+  '/images/istanbul/bosphorus-ferry.jpg',
+  '/images/istanbul/maidens-tower.jpg',
+  '/images/istanbul/ortakoy-mosque.jpg',
+  '/images/istanbul/balat-houses.jpg',
+  '/images/istanbul/moda-pier.jpg',
+] as const;
+
+export function istanbulPhoto(slug: string): string {
+  const subject = istanbulSubjects.find(([pattern]) => pattern.test(slug))?.[1];
+  if (subject) return subject;
+  let hash = 0;
+  for (const character of slug) hash = (hash * 31 + character.charCodeAt(0)) >>> 0;
+  return istanbulSet[hash % istanbulSet.length];
+}
+
 /** Explicit editorial covers take precedence over topic and destination stock. */
 export function articleIllustration(view: {
   slug: string; title: string; category?: string; heroPrimary: string; heroFallback: string; coverAlt?: string; coverPosition?: string;
 }) {
   const primary = view.heroPrimary;
   const supplied = view.heroFallback || (destinationPhotoPaths.has(primary) || !/^\/images\/(blog|dest)\//.test(primary) ? primary : '');
-  if (supplied) return { src: supplied, ...articlePhotoDescription(supplied), ...(view.coverAlt ? { alt: view.coverAlt } : {}), ...(view.coverPosition ? { position: view.coverPosition } : {}) };
+  if (supplied && supplied !== '/images/dest/istanbul.jpg') return { src: supplied, ...articlePhotoDescription(supplied), ...(view.coverAlt ? { alt: view.coverAlt } : {}), ...(view.coverPosition ? { position: view.coverPosition } : {}) };
 
   const topic = getGuideTopic({ ...view, category: view.category ?? '' }).id;
   const parts = view.slug.split('-');
@@ -262,5 +308,6 @@ export function articleIllustration(view: {
   } else if (topic === 'seasons' || topic === 'destinations') {
     src = '/images/home/uchisar-guide.webp';
   }
-  return { src, ...articlePhotoDescription(src) };
+  if (supplied === '/images/dest/istanbul.jpg' || src === '/images/dest/istanbul.jpg') src = istanbulPhoto(view.slug);
+  return { src, ...articlePhotoDescription(src), ...(src === supplied && view.coverAlt ? { alt: view.coverAlt } : {}) };
 }

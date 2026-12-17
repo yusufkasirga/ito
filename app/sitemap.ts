@@ -9,11 +9,11 @@ const BASE = SITE_URL;
 
 const staticPaths = [
   '/', '/about', '/services', '/services/tourism', '/services/medical-tourism',
-  '/contact', '/all-turkiye-destinations', '/destinations/compare', '/urgent-help', '/testimonials',
+  '/contact', '/all-turkiye-destinations', '/destinations/compare', '/urgent-help',
   '/future-services', '/privacy', '/terms', '/legal-notice', '/standard',
   '/how-we-work', '/editorial-policy', '/de', '/de/impressum', '/de/about',
   '/de/services', '/de/privacy', '/de/terms', '/de/future-services',
-  '/de/testimonials', '/ru', '/ru/about', '/ru/services',
+  '/ru', '/ru/about', '/ru/services',
   '/ru/future-services',
 ];
 

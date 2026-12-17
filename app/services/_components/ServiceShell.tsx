@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { ReactNode } from 'react';
 import EditorialPhoto from '@/app/components/EditorialPhoto';
 import Icon from '../../components/Icon';
+import SiteFooter from '../../components/SiteFooter';
 import SiteHeader from '../../components/SiteHeader';
 import LeadForm from '../../components/LeadForm';
 import s from './ServicePages.module.css';
@@ -11,11 +12,7 @@ export function ServiceShell({ children }: { children: ReactNode }) {
     <a href="#service-content" className={s.skip}>Skip to content</a>
     <SiteHeader />
     <main id="service-content" className={s.main} tabIndex={-1}>{children}</main>
-    <footer className={s.footer}>
-      <Link href="/" className={s.footerBrand} aria-label="Itinerary of Türkiye home">ito.</Link>
-      <p>A local perspective.<br />A more personal journey.</p>
-      <nav aria-label="About our service"><Link href="/how-we-work">How ITO works</Link><Link href="/about">About ITO</Link><Link href="/legal-notice">Company details</Link><Link href="/privacy">Privacy</Link></nav>
-    </footer>
+    <SiteFooter />
   </div>;
 }
 

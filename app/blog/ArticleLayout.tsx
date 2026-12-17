@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { healthGuideBlocks, healthGuideDescription, healthGuideFaq, removePaidHealthOffers } from '@/lib/health-guide-copy.mjs';
 import { getGuideTopic } from '@/lib/guide-topics';
+import SiteFooter from '../components/SiteFooter';
 import SiteHeader from '../components/SiteHeader';
 import EditorialPhoto from '../components/EditorialPhoto';
 import { blogPath, getBlogLanguages, type BlogEntry, type BlogLocale } from './blogCatalog';
@@ -201,15 +202,16 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
         const image = view.textOnly || entry.textOnly ? undefined : articleIllustration({ slug: entry.slug, title: entry.title, category: entry.category, heroPrimary: entry.primaryImage, heroFallback: entry.cover });
         return <Link key={entry.slug} href={blogPath(locale, entry.slug)} className={styles.relatedCard} prefetch={false}>{image && <EditorialPhoto src={image.src} alt="" position={image.position} sizes="(max-width: 640px) calc(100vw - 38px), 31vw" className={styles.relatedPhoto} />}<p className={styles.category}>{locale === 'en' ? getGuideTopic(entry).label : entry.category}</p><h3>{entry.title}</h3><span>{ui.readGuide}</span></Link>;
       })}</div></section>}
-      <footer className={styles.footer}>
+      {locale !== 'en' && <footer className={styles.footer}>
         <Link href={home ?? guideIndex}><span lang="en">Itinerary of Türkiye</span>{!home && <> · {ui.guides}</>}</Link>
         <nav aria-label={ui.readingGuide}>
           {home && <Link href={guideIndex}>{ui.guides}</Link>}
           <Link href="/editorial-policy" hrefLang="en">{copy.policy}</Link>
           {isHealth ? <Link href="/services/medical-tourism" hrefLang="en" lang="en">Health travel guides</Link> : <Link href="/contact" hrefLang="en">{ui.contact}</Link>}
         </nav>
-      </footer>
+      </footer>}
     </main>
+    {locale === 'en' && <SiteFooter />}
   </div>;
 }
 
