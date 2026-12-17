@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import SiteAnalytics from "./components/SiteAnalytics";
 import WhatsAppTracker from "./components/WhatsAppTracker";
+import PageEnquiry from "./components/PageEnquiry";
 import { SITE_URL } from "@/lib/config";
 import { isSearchPreview } from "@/lib/site-seo";
 import "./globals.css";
@@ -94,7 +95,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
       </head>
-      <body style={{margin:0, padding:0}}>{children}<SiteAnalytics /><WhatsAppTracker /></body>
+      <body style={{margin:0, padding:0}}>{children}<PageEnquiry /><SiteAnalytics /><WhatsAppTracker /></body>
     </html>
   );
 }
