@@ -89,7 +89,6 @@ export default function FutureServicesPage() {
           <nav className="nav-links" aria-label="Primary">
             <Link href="/ru/about">О нас</Link>
             <Link href="/ru/services">Услуги</Link>
-            <Link href="/testimonials">Отзывы</Link>
             <Link href="/ru#contact">Контакты</Link>
                       <Link href="/future-services" style={{fontWeight:800, opacity:.85}} aria-label="English version">EN</Link>
                       <Link href="/de/future-services" style={{fontWeight:800, opacity:.85}} aria-label="Deutsche Version">DE</Link>

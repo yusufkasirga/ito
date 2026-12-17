@@ -40,7 +40,7 @@ const localized = {
     groups: [
       { title: 'Türkei entdecken', links: [{ label: 'Deutschsprachige Ratgeber', href: '/de/blog' }, { label: 'Weitere Reisethemen', href: '/de/future-services' }] },
       { title: 'Mit ITO planen', links: [{ label: 'Leistungen', href: '/de/services' }, { label: 'Kontakt', href: '/de#contact' }] },
-      { title: 'Über ITO', links: [{ label: 'Über uns', href: '/de/about' }, { label: 'Referenzen', href: '/de/testimonials' }] },
+      { title: 'Über ITO', links: [{ label: 'Über uns', href: '/de/about' }] },
     ],
     legal: [{ label: 'Datenschutz', href: '/de/privacy' }, { label: 'AGB', href: '/de/terms' }, { label: 'Impressum', href: '/de/impressum' }],
   },
