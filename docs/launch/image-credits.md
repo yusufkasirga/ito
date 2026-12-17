@@ -92,3 +92,13 @@ Medikal kartlarda stok doktor/hasta yüzü kullanılmaz; ürün ve mekân fotoğ
 - `public/images/home/uchisar-guide.webp` — [Uçhisar ve kalesi](https://www.pexels.com/photo/panoramic-view-of-uchisar-with-the-uchisar-castle-in-the-center-17574358/) (Ahmet Çığşar, Pexels). WebP için yeniden boyutlandırıldı.
 - `public/images/home/kadikoy-ferry-pier.webp` — [Kadıköy Eski Vapur İskelesi](https://commons.wikimedia.org/wiki/File:Kad%C4%B1k%C3%B6yOldFerryPier.jpg) (CeeGee). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) kapsamında WebP için yeniden boyutlandırıldı ve sitede ekrana göre kadrajlanıyor.
 - `public/images/home/antalya-konyaalti.webp` — [Konyaaltı Plajı](https://commons.wikimedia.org/wiki/File:Konyaalt%C4%B1_Beach.jpg) (MrEfeS). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) kapsamında WebP için yeniden boyutlandırıldı ve sitede ekrana göre kadrajlanıyor.
+
+## İstanbul fotoğraf seti (17 Ara 2026, Pexels)
+Pexels License. İstanbul konulu rehberlerin çoğunda aynı gün batımı karesi tekrar ettiği için eklendi;
+`app/blog/articlePresentation.ts` içindeki `istanbulPhoto` konuya göre seçer. Tanınabilir yüz içeren kareler elendi.
+- `public/images/istanbul/bosphorus-ferry.jpg`: https://www.pexels.com/photo/33091382/ (betül aymergen)
+- `public/images/istanbul/balat-houses.jpg`: https://www.pexels.com/photo/38456402/ (Esma Nur)
+- `public/images/istanbul/ortakoy-mosque.jpg`: https://www.pexels.com/photo/19632405/ (Furkan Uman)
+- `public/images/istanbul/maidens-tower.jpg`: https://www.pexels.com/photo/8236866/ (ibookrt)
+- `public/images/istanbul/moda-pier.jpg`: https://www.pexels.com/photo/39308529/ (Little Prince Photography)
+- `public/images/istanbul/golden-horn-rooftops.jpg`: https://www.pexels.com/photo/16549145/ (Mehmet Turgut Kirkgoz)
