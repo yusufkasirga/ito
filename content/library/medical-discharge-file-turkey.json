@@ -20,7 +20,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Once your plane leaves Istanbul, chasing missing hospital records across time zones becomes slow and stressful. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), we are an independent, client-paid, flat-fee travel, business, and medical travel advisory run by our two founders in Türkiye—paid by our clients and independent of provider commissions. We coordinate your visit. Your licensed medical team makes clinical decisions. Itinerary of Türkiye does not provide clinical advice or emergency medical care, and we help you build practical document-collection checkpoints into your itinerary before departure."
+      "text": "Once your plane leaves Istanbul, chasing missing hospital records across time zones becomes slow and stressful. We coordinate your visit. Your licensed medical team makes clinical decisions. Itinerary of Türkiye does not provide clinical advice or emergency medical care, and we help you build practical document-collection checkpoints into your itinerary before departure."
     },
     {
       "type": "h2",
@@ -32,7 +32,7 @@
     },
     {
       "type": "p",
-      "text": "Under [European Commission MDCG 2019-8 Implant Card Guidance (EU MDR 2017/745)](https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2019_8_implant_guidance_card_en_0.pdf), implantable device cards must specify the device name, manufacturer, serial or lot number, Unique Device Identifier (UDI), and implanting institution—details that matter for dental implants, breast implants, orthopedic hardware, and bariatric bands alike."
+      "text": "Under [European Commission MDCG 2019-8 Implant Card Guidance (EU MDR 2017/745)](https://health.ec.europa.eu/system/files/2020-09/md_mdcg_2019_8_implant_guidance_card_en_0.pdf), implantable device cards must specify the device name, manufacturer, serial or lot number, Unique Device Identifier (UDI), and implanting institution: details that matter for dental implants, breast implants, orthopedic hardware, and bariatric bands alike."
     },
     {
       "type": "table",
@@ -111,7 +111,7 @@
     },
     {
       "type": "p",
-      "text": "Schedule a dedicated 20-minute document review at your final post-op clinic visit—at least 24 hours before your flight—so administrative staff can fix spelling errors, add missing physician stamps, or export digital DICOM files while you are still physically in Istanbul."
+      "text": "Schedule a dedicated 20-minute document review at your final post-op clinic visit, at least 24 hours before your flight, so administrative staff can fix spelling errors, add missing physician stamps, or export digital DICOM files while you are still physically in Istanbul."
     },
     {
       "type": "p",
@@ -124,7 +124,7 @@
         "Verify Official Stamps & Signatures: Ensure the operative report, prescriptions, and Fit-to-Fly letter carry the doctor's signature and hospital stamp.",
         "Open Digital Scans on the Spot: If CBCT or X-ray files are provided on a USB drive or download link, open them before leaving to confirm they are not corrupt or password-locked.",
         "Match Implant Stickers to Physical Cards: Check that dental or surgical implant batch stickers match the exact number of implants placed.",
-        "Keep Originals in Carry-On: Place the physical folder in your cabin bag alongside your medications—never inside checked luggage."
+        "Keep Originals in Carry-On: Place the physical folder in your cabin bag alongside your medications, never inside checked luggage."
       ]
     },
     {
@@ -137,7 +137,7 @@
     },
     {
       "type": "p",
-      "text": "Using clear filenames—such as 2026-Operative-Report-Istanbul.pdf and 2026-Implant-Serial-Cards.pdf—makes retrieval fast in a stressful ER waiting room. Keep offline copies accessible even without mobile data during your flight. To see how we build document-review checkpoints into your trip schedule, visit our [medical travel coordination](https://itineraryofturkiye.com/services/medical-tourism) page or read [about Itinerary of Türkiye](https://itineraryofturkiye.com/about)."
+      "text": "Using clear filenames, such as 2026-Operative-Report-Istanbul.pdf and 2026-Implant-Serial-Cards.pdf, makes retrieval fast in a stressful ER waiting room. Keep offline copies accessible even without mobile data during your flight. To see how we build document-review checkpoints into your trip schedule, visit our [medical travel coordination](https://itineraryofturkiye.com/services/medical-tourism) page or read [about Itinerary of Türkiye](https://itineraryofturkiye.com/about)."
     },
     {
       "type": "h2",
@@ -189,7 +189,7 @@
     },
     {
       "type": "p",
-      "text": "Want calm, commission-free visit logistics for your upcoming trip to Türkiye? Reach out to [Itinerary of Türkiye](https://itineraryofturkiye.com/). Please do not share passport or ID scans, medical records, financial documents, or payment details in your first enquiry. We coordinate your visit. Your licensed medical team makes clinical decisions."
+      "text": "Want calm, commission-free visit logistics for your upcoming trip to Türkiye? Reach out to [Itinerary of Türkiye](https://itineraryofturkiye.com/). We coordinate your visit. Your licensed medical team makes clinical decisions."
     }
   ],
   "faq": [
@@ -211,7 +211,7 @@
     },
     {
       "q": "Should I email my discharge file to Itinerary of Türkiye for safekeeping?",
-      "a": "No. You should keep your private medical records solely with yourself, your healthcare providers, and your trusted personal backup—Itinerary of Türkiye coordinates travel logistics and does not store clinical files."
+      "a": "No. You should keep your private medical records solely with yourself, your healthcare providers, and your trusted personal backup: Itinerary of Türkiye coordinates travel logistics and does not store clinical files."
     },
     {
       "q": "When should my Fit-to-Fly letter be dated?",

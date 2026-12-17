@@ -36,7 +36,7 @@
     },
     {
       "type": "p",
-      "text": "Cardiologists and orthopedic surgeons cannot give a reliable second opinion from printed screenshots or low-resolution PDFs alone. You need original uncompressed [DICOM (Digital Imaging and Communications in Medicine)](https://implementer.digitalhealth.gov.au/standards/organisation/digital-imaging-and-communications-in-medicine-dicom) files—the universal clinical standard documented in [NIH PMC medical imaging literature](https://pmc.ncbi.nlm.nih.gov/articles/PMC10610864/)—allowing Turkish radiologists and surgeons to scroll through every slice of your MRI, CT angiogram, or echocardiogram."
+      "text": "Cardiologists and orthopedic surgeons cannot give a reliable second opinion from printed screenshots or low-resolution PDFs alone. You need original uncompressed [DICOM (Digital Imaging and Communications in Medicine)](https://implementer.digitalhealth.gov.au/standards/organisation/digital-imaging-and-communications-in-medicine-dicom) files, the universal clinical standard documented in [NIH PMC medical imaging literature](https://pmc.ncbi.nlm.nih.gov/articles/PMC10610864/), allowing Turkish radiologists and surgeons to scroll through every slice of your MRI, CT angiogram, or echocardiogram."
     },
     {
       "type": "p",
@@ -57,7 +57,7 @@
     },
     {
       "type": "p",
-      "text": "When a complex cardiology or orthopedic case requires opinions across two separate hospital groups—or coordination between an interventional cardiologist, orthopedic surgeon, and physiotherapist—scheduling overlaps quickly become stressful. [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is run by its two founders in Türkiye on a transparent flat client fee: paid by our clients, independent of provider commissions."
+      "text": "When a complex cardiology or orthopedic case requires opinions across two separate hospital groups, or coordination between an interventional cardiologist, orthopedic surgeon, and physiotherapist, scheduling overlaps quickly become stressful. [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is run by its two founders in Türkiye on a transparent flat client fee."
     },
     {
       "type": "p",
