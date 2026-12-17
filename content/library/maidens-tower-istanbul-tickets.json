@@ -12,7 +12,13 @@
   "quickAnswer": "Reopened as a restored monument-museum on its Bosphorus islet, Maiden's Tower (Kız Kulesi) charges foreign visitors €35 (€27 + €8 audio guide/museum ticket), plus a separate 110 TL boat fare. Official shuttles depart from Karaköy (Ziraat Bank pier) and Salacak, though watching the tower at sunset from the Salacak promenade is free and iconic.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "maidens tower istanbul tickets",
-  "cover": "",
+  "cover": "/images/library/maidens-tower-istanbul-tickets.jpg",
+  "coverAlt": "Maiden's Tower on its islet in the Bosphorus on a sunny day",
+  "coverCredit": {
+    "name": "İsmail Çakır",
+    "url": "https://www.pexels.com/@ismailcakirphotography",
+    "sourceUrl": "https://www.pexels.com/photo/kiz-kulesi-in-istanbul-18677878/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

@@ -12,7 +12,13 @@
   "quickAnswer": "Reached by a 35-minute GESTAŞ ferry from Geyikli Pier, Bozcaada pairs centuries-old Aegean vineyards with clear southern coves like Ayazma and Akvaryum Koyu, sunset views at Polente Lighthouse, and stone boutique hotels in its Greek Quarter. Book vehicle ferries and stone inns two to three months ahead for summer stays.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "bozcaada travel guide",
-  "cover": "",
+  "cover": "/images/library/bozcaada-travel-guide.jpg",
+  "coverAlt": "Aerial view of Bozcaada castle, the harbour and the island town",
+  "coverCredit": {
+    "name": "mr. gezginus",
+    "url": "https://www.pexels.com/@mr-gezginus-1637516199",
+    "sourceUrl": "https://www.pexels.com/photo/aerial-view-of-bozcaada-castle-and-harbor-34249315/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",

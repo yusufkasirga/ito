@@ -12,7 +12,14 @@
   "quickAnswer": "Nişantaşı is Istanbul's walkable European-side residential and fashion district, prized by luxury and medical travellers for its tree-lined Art Nouveau streets, flat pavements around Teşvikiye, and proximity to major private hospitals. Base yourself on quiet side streets off Valikonağı or Mim Kemal Öke, and plan 45 to 65 minutes for transfers to Istanbul Airport (IST).",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "nisantasi istanbul guide",
-  "cover": "",
+  "cover": "/images/library/nisantasi-istanbul-guide.jpg",
+  "coverAlt": "Teşvikiye Mosque in Nişantaşı, Istanbul, lit at dusk",
+  "coverPosition": "50% 0%",
+  "coverCredit": {
+    "name": "Yasir Gürbüz",
+    "url": "https://www.pexels.com/@yasirgurbuz",
+    "sourceUrl": "https://www.pexels.com/photo/tesvikiye-mosque-sisli-istanbul-turkey-12226783/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",

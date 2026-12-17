@@ -83,7 +83,7 @@ export default function LibraryArticle({ article }: { article: Article }) {
   return (
     <ArticleLayout view={{
       locale: 'en', slug: article.slug, title: article.title, category: article.category, accent: '#10243a',
-      heroPrimary: '', heroFallback: photo?.src ?? '', coverAlt: photo?.alt, textOnly: article.textOnly,
+      heroPrimary: '', heroFallback: photo?.src ?? '', coverAlt: photo?.alt, coverPosition: article.coverPosition, textOnly: article.textOnly,
       dateISO: article.dateISO, updatedISO: article.updatedISO, readTime: article.readTime,
       author: { name: 'Itinerary of Türkiye', url: '/about' },
       excerpt: article.metaDescription, section: crumb,

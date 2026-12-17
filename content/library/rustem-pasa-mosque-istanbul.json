@@ -12,7 +12,14 @@
   "quickAnswer": "Tucked above street-level shops on Hasırcılar Caddesi just steps from Eminönü's Spice Bazaar, Rüstem Paşa Mosque holds Istanbul's richest concentration of 16th-century İznik tiles—with free daily entry outside prayer times. Pair it with smart spice, tea, and lokum shopping in Eminönü, then cross Galata Bridge on foot into Karaköy.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "rustem pasa mosque istanbul",
-  "cover": "",
+  "cover": "/images/library/rustem-pasa-mosque-istanbul.jpg",
+  "coverAlt": "The dome and minaret of Rüstem Pasha Mosque above the Tahtakale shops",
+  "coverPosition": "50% 0%",
+  "coverCredit": {
+    "name": "Burak Başgöze",
+    "url": "https://www.pexels.com/@burakbasgoze",
+    "sourceUrl": "https://www.pexels.com/photo/rustem-pasha-mosque-towering-over-building-in-istanbul-17229526/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

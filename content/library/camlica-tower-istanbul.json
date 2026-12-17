@@ -12,7 +12,13 @@
   "quickAnswer": "Rising 369 meters above Küçük Çamlıca Hill in Üsküdar, Çamlıca Tower delivers Istanbul's widest 360-degree view across both continents, the Bosphorus bridges, and the Princes' Islands. Pair a morning visit to Beylerbeyi Palace and Grand Çamlıca Mosque with a late-afternoon observation deck slot, allowing 20 to 35 minutes from Kadıköy by taxi or metro-plus-transfer.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "camlica tower istanbul",
-  "cover": "",
+  "cover": "/images/library/camlica-tower-istanbul.jpg",
+  "coverAlt": "Çamlıca Tower rising above Istanbul's Asian side across the Bosphorus",
+  "coverCredit": {
+    "name": "fotovegraf",
+    "url": "https://www.pexels.com/@fotovegraf-312591823",
+    "sourceUrl": "https://www.pexels.com/photo/camlica-tower-over-bosporus-coast-in-istanbul-19892777/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

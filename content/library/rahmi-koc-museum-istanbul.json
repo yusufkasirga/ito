@@ -12,7 +12,13 @@
   "quickAnswer": "The Rahmi M. Koç Museum on Istanbul's Golden Horn in Hasköy is Türkiye's premier industrial, transport, and engineering museum—featuring a WWII submarine, vintage cars, and hands-on cockpits. Open Tuesday–Sunday (1,000 TL adult / 500 TL student; closed Mondays), it connects directly via Şehir Hatları Golden Horn ferries to Hasköy Pier and pairs easily with Balat across the water.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "rahmi koc museum istanbul",
-  "cover": "",
+  "cover": "/images/library/rahmi-koc-museum-istanbul.jpg",
+  "coverAlt": "A vintage Nostalgie rail carriage at the Rahmi M. Koç Museum, Istanbul",
+  "coverCredit": {
+    "name": "Cihan Çimen",
+    "url": "https://www.pexels.com/@cihancimen",
+    "sourceUrl": "https://www.pexels.com/photo/vintage-train-with-nostalgie-sign-in-istanbul-33412973/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

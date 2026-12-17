@@ -12,7 +12,13 @@
   "quickAnswer": "Start your Asian-side walk at Kadıköy Ferry Pier around 10:30, tasting regional Anatolian dishes and market staples inside Kadıköy Çarşı before looping north into Yeldeğirmeni's mural-covered streets. Finish south along Moda Sahili for sunset over the Marmara Sea, then walk 15 minutes back to Kadıköy Pier for frequent Şehir Hatları ferries to Karaköy or Beşiktaş.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "kadikoy moda istanbul",
-  "cover": "",
+  "cover": "/images/library/kadikoy-moda-istanbul.jpg",
+  "coverAlt": "Ferries docked at the Kadıköy pier in Istanbul",
+  "coverCredit": {
+    "name": "Samet Çolakoğlu",
+    "url": "https://www.pexels.com/@sametcolakoglu",
+    "sourceUrl": "https://www.pexels.com/photo/ferries-near-kadikoy-pier-11171473/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",

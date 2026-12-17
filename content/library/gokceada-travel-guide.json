@@ -12,7 +12,13 @@
   "quickAnswer": "Türkiye's largest island and the world's first Cittaslow island, Gökçeada (Imbros) is reached via a 75-to-90-minute GESTAŞ ferry from Kabatepe on the Gallipoli Peninsula. Rent a car to explore hilltop Greek stone villages like Zeytinliköy and Tepeköy, taste organic Ladolia olive oil, and ride steady Meltemi winds at Aydıncık Beach.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "gokceada travel guide",
-  "cover": "",
+  "cover": "/images/library/gokceada-travel-guide.jpg",
+  "coverAlt": "Aerial view of a red-roofed hill village on Gökçeada",
+  "coverCredit": {
+    "name": "Cansu Hangül",
+    "url": "https://www.pexels.com/@cansu-hangul-464804780",
+    "sourceUrl": "https://www.pexels.com/photo/scenic-aerial-view-of-gokceada-village-in-turkiye-38016957/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",

@@ -37,6 +37,7 @@ export type ArticleView = {
   faq?: { q: string; a: string }[];
   quickAnswer?: string;
   coverAlt?: string;
+  coverPosition?: string;
   coverCredit?: { name: string; url: string; sourceUrl: string };
   sources?: ArticleSource[];
   guides?: { slug: string; name: string }[];

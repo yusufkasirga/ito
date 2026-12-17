@@ -12,7 +12,13 @@
   "quickAnswer": "Combine 15th-century Rumeli Fortress (Rumeli Hisarı) with leafy Emirgan Park for a relaxed half-day on Istanbul's upper European Bosphorus. The fortress charges €6 for foreign visitors and closes on Mondays, while Emirgan Park is free daily, peaks with tulips in mid-April, and connects directly to downtown via Şehir Hatları commuter ferries.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "rumeli fortress emirgan",
-  "cover": "",
+  "cover": "/images/library/rumeli-fortress-emirgan.jpg",
+  "coverAlt": "Rumeli Fortress towers on the European shore of the Bosphorus",
+  "coverCredit": {
+    "name": "İrem Yılmaztürk",
+    "url": "https://www.pexels.com/@i-rem-yilmazturk-1831111582",
+    "sourceUrl": "https://www.pexels.com/photo/rumeli-fortress-by-the-bosphorus-in-istanbul-32760119/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

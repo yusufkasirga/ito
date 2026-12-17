@@ -12,7 +12,13 @@
   "quickAnswer": "Beyond its resort strip, Alanya preserves one of the Mediterranean's best-intact 13th-century Seljuk coastal citadels, anchored by Kızılkule (Red Tower), a vaulted medieval shipyard, and hilltop Alanya Castle. Paired with inland Dim Cave, easy Gazipaşa Airport access, and 24–26°C October seas, it rewards cultural travellers in shoulder season.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "alanya travel guide",
-  "cover": "",
+  "cover": "/images/library/alanya-travel-guide.jpg",
+  "coverAlt": "The Red Tower and Alanya harbour seen from the castle walls",
+  "coverCredit": {
+    "name": "Atlantic Ambience",
+    "url": "https://www.pexels.com/@freestockpro",
+    "sourceUrl": "https://www.pexels.com/photo/the-red-tower-near-body-of-water-in-alanya-antalya-turkey-12940603/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "4 min read",

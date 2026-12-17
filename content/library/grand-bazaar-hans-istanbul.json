@@ -12,7 +12,13 @@
   "quickAnswer": "Behind the Grand Bazaar's main souvenir avenues sit historic stone merchant courtyards (hans) where working artisans still cast silver, repair antiques, weave textiles, and roast coffee. Zincirli Han, Cebeci Han, and Kalcılar Han remain active commercial workshops—best visited Monday through Saturday mornings with quiet, workshop-first etiquette or an independent local guide.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "grand bazaar hans istanbul",
-  "cover": "",
+  "cover": "/images/library/grand-bazaar-hans-istanbul.jpg",
+  "coverAlt": "A painted arched street inside Istanbul's Grand Bazaar",
+  "coverCredit": {
+    "name": "Muhammed Zahid Bulut",
+    "url": "https://www.pexels.com/@zahid",
+    "sourceUrl": "https://www.pexels.com/photo/bazaar-in-istanbul-15872345/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "4 min read",

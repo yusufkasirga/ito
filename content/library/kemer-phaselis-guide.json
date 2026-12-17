@@ -12,7 +12,13 @@
   "quickAnswer": "South of Antalya, the Kemer coastline pairs pine-covered Beydağları peaks with ancient Phaselis's three swimmable harbours and the Olympos Teleferik cable car up 2,365-metre Mount Tahtalı. Situated roughly 58 km from Antalya Airport, the area rewards travellers who trade central resort strips for quieter southern coves like Çıralı and Maden Koyu.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "kemer phaselis guide",
-  "cover": "",
+  "cover": "/images/library/kemer-phaselis-guide.jpg",
+  "coverAlt": "Ancient ruins beside a turquoise cove at Phaselis near Kemer",
+  "coverCredit": {
+    "name": "Adem Albayrak",
+    "url": "https://www.pexels.com/@adem-albayrak-383796555",
+    "sourceUrl": "https://www.pexels.com/photo/scenic-view-of-ancient-ruins-at-phaselis-bay-41667857/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "4 min read",
