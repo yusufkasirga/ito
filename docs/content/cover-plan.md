@@ -8,56 +8,56 @@ Sıra: destinasyon sayfaları → bölge ve İstanbul rehberleri → mevsim, yem
 
 ## Hafta 1 (2026-12-21 haftası, 50 yazı)
 
-- [ ] ahlat-nemrut-crater-lake
-- [ ] akyaka-turkey-guide
-- [ ] alanya-travel-guide
-- [ ] artvin-borcka-karagol
-- [ ] bozcaada-travel-guide
-- [ ] diyarbakir-travel-guide
-- [ ] edirne-travel-guide
-- [ ] erzurum-palandoken-guide
-- [ ] eskisehir-travel-guide
-- [ ] foca-izmir-guide
-- [ ] gokceada-travel-guide
-- [ ] isparta-rose-harvest-egirdir
-- [ ] iznik-travel-guide
-- [ ] kekova-simena-boat-tour
-- [ ] kemer-phaselis-guide
-- [ ] sanliurfa-travel-guide
-- [ ] sapanca-lake-istanbul
-- [ ] sinop-amasra-turkey
-- [ ] sirince-village-ephesus
-- [ ] yedigoller-abant-guide
-- [ ] basilica-cistern-tickets-2026
-- [ ] bebek-arnavutkoy-istanbul
-- [ ] beylerbeyi-palace-kuzguncuk
-- [ ] camlica-tower-istanbul
-- [ ] chora-mosque-kariye-tickets
-- [ ] grand-bazaar-hans-istanbul
-- [ ] istanbul-archaeological-museums
-- [ ] istanbul-modern-galataport
-- [ ] kadikoy-moda-istanbul
-- [ ] maidens-tower-istanbul-tickets
-- [ ] nisantasi-istanbul-guide
-- [ ] ortakoy-yildiz-park-istanbul
-- [ ] pera-museum-cukurcuma
-- [ ] rahmi-koc-museum-istanbul
-- [ ] rumeli-fortress-emirgan
-- [ ] rustem-pasa-mosque-istanbul
-- [ ] sakip-sabanci-museum
-- [ ] sile-agva-polonezkoy
-- [ ] suleymaniye-mosque-istanbul
-- [ ] topkapi-palace-harem-guide
-- [ ] adrasan-suluada-guide
-- [ ] afyon-thermal-phrygian-valley
-- [ ] arslantepe-malatya-guide
-- [ ] beypazari-ankara-guide
-- [ ] cumalikizik-bursa-guide
-- [ ] demre-myra-st-nicholas
-- [ ] divrigi-great-mosque-sivas
-- [ ] esrefoglu-mosque-beysehir
-- [ ] gordion-midas-ankara
-- [ ] hasankeyf-turkey-2026
+- [x] ahlat-nemrut-crater-lake
+- [x] akyaka-turkey-guide
+- [x] alanya-travel-guide
+- [x] artvin-borcka-karagol
+- [x] bozcaada-travel-guide
+- [x] diyarbakir-travel-guide
+- [x] edirne-travel-guide
+- [x] erzurum-palandoken-guide
+- [x] eskisehir-travel-guide
+- [x] foca-izmir-guide
+- [x] gokceada-travel-guide
+- [x] isparta-rose-harvest-egirdir
+- [x] iznik-travel-guide
+- [x] kekova-simena-boat-tour
+- [x] kemer-phaselis-guide
+- [x] sanliurfa-travel-guide
+- [x] sapanca-lake-istanbul
+- [x] sinop-amasra-turkey
+- [x] sirince-village-ephesus
+- [x] yedigoller-abant-guide
+- [x] basilica-cistern-tickets-2026
+- [x] bebek-arnavutkoy-istanbul
+- [x] beylerbeyi-palace-kuzguncuk
+- [x] camlica-tower-istanbul
+- [x] chora-mosque-kariye-tickets
+- [x] grand-bazaar-hans-istanbul
+- [x] istanbul-archaeological-museums
+- [x] istanbul-modern-galataport
+- [x] kadikoy-moda-istanbul
+- [x] maidens-tower-istanbul-tickets
+- [x] nisantasi-istanbul-guide
+- [x] ortakoy-yildiz-park-istanbul
+- [x] pera-museum-cukurcuma
+- [x] rahmi-koc-museum-istanbul
+- [x] rumeli-fortress-emirgan
+- [x] rustem-pasa-mosque-istanbul
+- [x] sakip-sabanci-museum
+- [x] sile-agva-polonezkoy
+- [x] suleymaniye-mosque-istanbul
+- [x] topkapi-palace-harem-guide
+- [x] adrasan-suluada-guide
+- [x] afyon-thermal-phrygian-valley
+- [x] arslantepe-malatya-guide
+- [x] beypazari-ankara-guide
+- [x] cumalikizik-bursa-guide
+- [x] demre-myra-st-nicholas
+- [x] divrigi-great-mosque-sivas
+- [x] esrefoglu-mosque-beysehir
+- [ ] gordion-midas-ankara (Hafta 1: Pexels’te Gordion fotoğrafı yok, sonraki haftaya kaldı)
+- [x] hasankeyf-turkey-2026
 
 ## Hafta 2 (2026-12-28 haftası, 50 yazı)
 

@@ -20,7 +20,7 @@
   "body": [
     {
       "type": "p",
-      "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders provide client-paid, flat-fee travel, business, and relocation scouting orientation across Türkiye. Paid by our clients and independent of provider commissions, we help you plan practical arrival logistics and arrange independent local introductions, while residence permit filings, legal advice, and civil-registry procedures belong strictly to licensed Turkish attorneys and official authorities (Göç İdaresi and Nüfus)."
+      "text": "Paid by our clients and independent of provider commissions, we help you plan practical arrival logistics and arrange independent local introductions, while residence permit filings, legal advice, and civil-registry procedures belong strictly to licensed Turkish attorneys and official authorities (Göç İdaresi and Nüfus)."
     },
     {
       "type": "h2",
@@ -99,7 +99,7 @@
     },
     {
       "type": "p",
-      "text": "You can also pull your official border-crossing history through the [Entry/Exit Record Inquiry](https://www.turkiye.gov.tr/emniyet-yurda-giriscikis-belge-sorgulama)—essential when tracking absence limits for long-term residency or citizenship."
+      "text": "You can also pull your official border-crossing history through the [Entry/Exit Record Inquiry](https://www.turkiye.gov.tr/emniyet-yurda-giriscikis-belge-sorgulama): essential when tracking absence limits for long-term residency or citizenship."
     },
     {
       "type": "h2",
@@ -111,11 +111,11 @@
     },
     {
       "type": "p",
-      "text": "After logging in, open Güvenlik ve Ayarlar (Security and Settings), verify your Turkish SIM number, and select İki Aşamalı Girişi Aç. Always save your generated backup codes (Yedek Kodlar) offline—if you travel abroad without Turkish roaming or switch phone numbers, those backup codes prevent account lockout."
+      "text": "After logging in, open Güvenlik ve Ayarlar (Security and Settings), verify your Turkish SIM number, and select İki Aşamalı Girişi Aç. Always save your generated backup codes (Yedek Kodlar) offline, if you travel abroad without Turkish roaming or switch phone numbers, those backup codes prevent account lockout."
     },
     {
       "type": "p",
-      "text": "If you are planning an arrival or scouting trip to Türkiye and want independent, commission-free orientation, learn more [about Itinerary of Türkiye](https://itineraryofturkiye.com/about) and reach out. Please never include passport or ID scans, medical or financial records, or payment details in your first enquiry."
+      "text": "If you are planning an arrival or scouting trip to Türkiye and want independent, commission-free orientation, learn more [about Itinerary of Türkiye](https://itineraryofturkiye.com/about) and reach out."
     }
   ],
   "faq": [

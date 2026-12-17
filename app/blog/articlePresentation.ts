@@ -228,11 +228,11 @@ export function articlePhotoDescription(src: string): PhotoDescription {
 
 /** Explicit editorial covers take precedence over topic and destination stock. */
 export function articleIllustration(view: {
-  slug: string; title: string; category?: string; heroPrimary: string; heroFallback: string; coverAlt?: string;
+  slug: string; title: string; category?: string; heroPrimary: string; heroFallback: string; coverAlt?: string; coverPosition?: string;
 }) {
   const primary = view.heroPrimary;
   const supplied = view.heroFallback || (destinationPhotoPaths.has(primary) || !/^\/images\/(blog|dest)\//.test(primary) ? primary : '');
-  if (supplied) return { src: supplied, ...articlePhotoDescription(supplied), ...(view.coverAlt ? { alt: view.coverAlt } : {}) };
+  if (supplied) return { src: supplied, ...articlePhotoDescription(supplied), ...(view.coverAlt ? { alt: view.coverAlt } : {}), ...(view.coverPosition ? { position: view.coverPosition } : {}) };
 
   const topic = getGuideTopic({ ...view, category: view.category ?? '' }).id;
   const parts = view.slug.split('-');

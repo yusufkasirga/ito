@@ -12,7 +12,13 @@
   "quickAnswer": "Afyonkarahisar pairs Türkiye's largest concentration of licensed five-star mineral thermal resorts with a UNESCO-designated culinary tradition and the 3,000-year-old rock-cut monuments of the Phrygian Valley. Sitting directly on the main highland highway crossroads, it works cleanly as a 2-night overland stop between Istanbul, Pamukkale, and Antalya, especially during cooler months.",
   "category": "Inner Pages — 20 More Boutique Destinations (ITO 52-Destination Hub)",
   "focusKeyword": "afyon thermal phrygian valley",
-  "cover": "",
+  "cover": "/images/library/afyon-thermal-phrygian-valley.jpg",
+  "coverAlt": "Aerial view of Afyonkarahisar castle rock rising above the city",
+  "coverCredit": {
+    "name": "Tolga Aslantürk",
+    "url": "https://www.pexels.com/@tolgaaslanturk",
+    "sourceUrl": "https://www.pexels.com/photo/aerial-view-of-a-mountain-in-the-middle-of-the-city-10513985/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",
@@ -118,7 +124,7 @@
     },
     {
       "type": "p",
-      "text": "If you want an independent route plan that balances driving hours, verified thermal hotels, and Phrygian Valley timing, [Itinerary of Türkiye](https://itineraryofturkiye.com/) is a client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye—learn more [about our independent approach](https://itineraryofturkiye.com/about). Paid by our clients. Independent of provider commissions. When sending a first enquiry, please share only your rough dates, route goals, and group size—do not include passport or ID scans, medical or financial records, or payment details."
+      "text": "If you want an independent route plan that balances driving hours, verified thermal hotels, and Phrygian Valley timing, [Itinerary of Türkiye](https://itineraryofturkiye.com/) is a client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye, learn more [about our independent approach](https://itineraryofturkiye.com/about)."
     }
   ],
   "faq": [
@@ -136,7 +142,7 @@
     },
     {
       "q": "Are Afyonkarahisar thermal pools mixed-gender or separated?",
-      "a": "Most major five-star thermal resorts—including NG Afyon, Akrones, and İkbal—offer both mixed-gender thermal pools and dedicated women-only and men-only thermal areas, plus bookable private family bath suites."
+      "a": "Most major five-star thermal resorts, including NG Afyon, Akrones, and İkbal, offer both mixed-gender thermal pools and dedicated women-only and men-only thermal areas, plus bookable private family bath suites."
     },
     {
       "q": "When is the best time of year to visit Afyonkarahisar?",

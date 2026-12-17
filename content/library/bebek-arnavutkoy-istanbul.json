@@ -12,7 +12,13 @@
   "quickAnswer": "Walking the European Bosphorus shoreline from Ortaköy through Kuruçeşme and Arnavutköy to Bebek covers roughly 5.2 km of flat waterfront promenade in 75 to 90 minutes at an unhurried pace. Stop in Arnavutköy for Ottoman timber mansions and seasonal fish, take coffee in Bebek Park, and ride a Şehir Hatları ferry back instead of sitting in coastal traffic.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "bebek arnavutkoy istanbul",
-  "cover": "",
+  "cover": "/images/library/bebek-arnavutkoy-istanbul.jpg",
+  "coverAlt": "Waterfront mansions on the Bosphorus shore between Bebek and Arnavutköy",
+  "coverCredit": {
+    "name": "betül aymergen",
+    "url": "https://www.pexels.com/@betul-aymergen-149060776",
+    "sourceUrl": "https://www.pexels.com/photo/charming-waterfront-houses-along-bosphorus-coastline-35909390/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",
@@ -76,7 +82,7 @@
     },
     {
       "type": "p",
-      "text": "When ordering seafood along the Arnavutköy–Bebek stretch, always ask the daily price per kilogram for line-caught fish before the kitchen grills it, as market rates fluctuate weekly by season. Autumn (October to December) is prime Bosphorus bluefish season, while spring brings crisp fried red mullet (barbunya) and cold olive-oil mezes like stuffed mussels and sea beans (deniz börülcesi). In Bebek, finish your walk with traditional almond paste (badem ezmesi) from century-old confectioners near the mosque. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders advise clients on a flat-fee, client-paid basis—paid by our clients and independent of provider commissions—so dining suggestions stay focused on honest kitchens rather than commission-paying tourist venues."
+      "text": "When ordering seafood along the Arnavutköy–Bebek stretch, always ask the daily price per kilogram for line-caught fish before the kitchen grills it, as market rates fluctuate weekly by season. Autumn (October to December) is prime Bosphorus bluefish season, while spring brings crisp fried red mullet (barbunya) and cold olive-oil mezes like stuffed mussels and sea beans (deniz börülcesi). In Bebek, finish your walk with traditional almond paste (badem ezmesi) from century-old confectioners near the mosque."
     },
     {
       "type": "h2",
@@ -88,7 +94,7 @@
     },
     {
       "type": "p",
-      "text": "The [Egyptian Consulate in Bebek](https://www.turkiyetoday.com/culture/egyptian-consulate-in-istanbul-a-rare-architectural-masterpiece-on-bosphorus-3201363)—originally built in 1902 as the summer palace for the mother of Egypt's last Khedive—stands out immediately with its white stucco facade and wrought-iron waterfront railings. Just past Bebek towards Aşiyan, [Yılanlı Yalı](https://www.spaceistanbul.com/en/blog/yilanli_yali:_the_legendary_bosphorus_mansion_of_bebek/127) (reconstructed after a 1964 fire in classical 18th-century Ottoman timber style) showcases traditional cantilevered wooden eaves right above the waterline. Notice how Arnavutköy's backstreets also preserve Greek Orthodox churches like Taksiarhis alongside Ottoman timber row houses."
+      "text": "The [Egyptian Consulate in Bebek](https://www.turkiyetoday.com/culture/egyptian-consulate-in-istanbul-a-rare-architectural-masterpiece-on-bosphorus-3201363), originally built in 1902 as the summer palace for the mother of Egypt's last Khedive, stands out immediately with its white stucco facade and wrought-iron waterfront railings. Just past Bebek towards Aşiyan, [Yılanlı Yalı](https://www.spaceistanbul.com/en/blog/yilanli_yali:_the_legendary_bosphorus_mansion_of_bebek/127) (reconstructed after a 1964 fire in classical 18th-century Ottoman timber style) showcases traditional cantilevered wooden eaves right above the waterline. Notice how Arnavutköy's backstreets also preserve Greek Orthodox churches like Taksiarhis alongside Ottoman timber row houses."
     },
     {
       "type": "h2",
@@ -110,18 +116,18 @@
       "type": "ul",
       "items": [
         "Load an İstanbulkart or carry a contactless card before starting so you can board the return ferry smoothly.",
-        "Check the afternoon Bebek Pier departure time before sitting down for coffee—Bosphorus Line ferries run on fixed intervals rather than every 10 minutes.",
+        "Check the afternoon Bebek Pier departure time before sitting down for coffee: Bosphorus Line ferries run on fixed intervals rather than every 10 minutes.",
         "Wear comfortable walking shoes for the 5.2 km paved promenade and carry a light layer for the breezy ferry deck.",
         "Reserve Arnavutköy waterfront seafood tables 24–48 hours ahead for Friday and Saturday evenings."
       ]
     },
     {
       "type": "p",
-      "text": "If you are pairing Bosphorus neighbourhood days with business meetings or [medical travel logistics in Istanbul](https://itineraryofturkiye.com/services/medical-tourism), learn how our two founders plan balanced, traffic-smart days on the [Itinerary of Türkiye About page](https://itineraryofturkiye.com/about)."
+      "text": "If you are pairing Bosphorus neighbourhood days with business meetings or [medical travel logistics in Istanbul](https://itineraryofturkiye.com/services/medical-tourism), learn how we plan balanced, traffic-smart days on the [Itinerary of Türkiye About page](https://itineraryofturkiye.com/about)."
     },
     {
       "type": "p",
-      "text": "Planning a traffic-smart Istanbul itinerary along the Bosphorus? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. When sending a first enquiry, please protect your privacy and do not share passport or ID scans, medical or financial records, or payment details."
+      "text": "Planning a traffic-smart Istanbul itinerary along the Bosphorus?"
     }
   ],
   "faq": [

@@ -12,7 +12,14 @@
   "quickAnswer": "Nişantaşı is Istanbul's walkable European-side residential and fashion district, prized by luxury and medical travellers for its tree-lined Art Nouveau streets, flat pavements around Teşvikiye, and proximity to major private hospitals. Base yourself on quiet side streets off Valikonağı or Mim Kemal Öke, and plan 45 to 65 minutes for transfers to Istanbul Airport (IST).",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "nisantasi istanbul guide",
-  "cover": "",
+  "cover": "/images/library/nisantasi-istanbul-guide.jpg",
+  "coverAlt": "Teşvikiye Mosque in Nişantaşı, Istanbul, lit at dusk",
+  "coverPosition": "50% 0%",
+  "coverCredit": {
+    "name": "Yasir Gürbüz",
+    "url": "https://www.pexels.com/@yasirgurbuz",
+    "sourceUrl": "https://www.pexels.com/photo/tesvikiye-mosque-sisli-istanbul-turkey-12226783/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",
@@ -28,7 +35,7 @@
     },
     {
       "type": "p",
-      "text": "International visitors arranging dental, dermatological, ophthalmic, or elective consultations appreciate how discreet the neighbourhood feels. Apartment-style suites, quiet hotel lobbies, and 24-hour pharmacies make post-appointment rest straightforward. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders support clients through our flat-fee, client-paid [medical travel coordination service](https://itineraryofturkiye.com/services/medical-tourism)—paid by our clients and independent of provider commissions. We never accept hospital or clinic referral fees, and we maintain a strict non-clinical boundary: We coordinate your visit. Your licensed medical team makes clinical decisions."
+      "text": "International visitors arranging dental, dermatological, ophthalmic, or elective consultations appreciate how discreet the neighbourhood feels. Apartment-style suites, quiet hotel lobbies, and 24-hour pharmacies make post-appointment rest straightforward. We never accept hospital or clinic referral fees, and we maintain a strict non-clinical boundary: We coordinate your visit. Your licensed medical team makes clinical decisions."
     },
     {
       "type": "h2",
@@ -40,7 +47,7 @@
     },
     {
       "type": "p",
-      "text": "Walk south along Abdi İpekçi toward Maçka to browse established Turkish womenswear and jewellery ateliers alongside flagship European labels. Parallel streets in Teşvikiye—especially Hüsrev Gerede Caddesi and Ahmet Fetgari Sokak—offer quieter neighbourhood bakeries, bookshops, and small galleries showing contemporary Anatolian painting and ceramics. For a midday breather, drop down into Maçka Demokrasi Parkı, where shaded walking loops connect Nişantaşı to the Bosphorus slope near Beşiktaş."
+      "text": "Walk south along Abdi İpekçi toward Maçka to browse established Turkish womenswear and jewellery ateliers alongside flagship European labels. Parallel streets in Teşvikiye, especially Hüsrev Gerede Caddesi and Ahmet Fetgari Sokak, offer quieter neighbourhood bakeries, bookshops, and small galleries showing contemporary Anatolian painting and ceramics. For a midday breather, drop down into Maçka Demokrasi Parkı, where shaded walking loops connect Nişantaşı to the Bosphorus slope near Beşiktaş."
     },
     {
       "type": "h2",
@@ -48,7 +55,7 @@
     },
     {
       "type": "p",
-      "text": "Nişantaşı sits roughly 38 km southeast of Istanbul Airport (IST)—a 45-to-65-minute private car ride in moderate traffic, or roughly 46 minutes by metro via the M11 airport line to Gayrettepe and M2 to Osmanbey. Major private hospitals in Teşvikiye, Fulya, Şişli, and Taksim lie within 5 to 15 minutes by car or short walk."
+      "text": "Nişantaşı sits roughly 38 km southeast of Istanbul Airport (IST): a 45-to-65-minute private car ride in moderate traffic, or roughly 46 minutes by metro via the M11 airport line to Gayrettepe and M2 to Osmanbey. Major private hospitals in Teşvikiye, Fulya, Şişli, and Taksim lie within 5 to 15 minutes by car or short walk."
     },
     {
       "type": "p",
@@ -116,11 +123,11 @@
     },
     {
       "type": "p",
-      "text": "Read how our two founders structure independent city stays and non-clinical travel logistics across Türkiye on the [Itinerary of Türkiye About page](https://itineraryofturkiye.com/about)."
+      "text": "Read how we structure independent city stays and non-clinical travel logistics across Türkiye on the [Itinerary of Türkiye About page](https://itineraryofturkiye.com/about)."
     },
     {
       "type": "p",
-      "text": "Planning a Nişantaşı stay for leisure, business, or medical travel logistics? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. We coordinate your visit. Your licensed medical team makes clinical decisions. When sending a first enquiry, please protect your privacy and do not share passport or ID scans, medical or financial records, or payment details."
+      "text": "Planning a Nişantaşı stay for leisure, business, or medical travel logistics? We coordinate your visit. Your licensed medical team makes clinical decisions."
     }
   ],
   "faq": [
@@ -142,7 +149,7 @@
     },
     {
       "q": "Does Itinerary of Türkiye book medical procedures or recommend clinics for commission?",
-      "a": "No. Itinerary of Türkiye is an independent, client-paid, flat-fee advisory—we never take commissions from clinics or hospitals. We coordinate your visit. Your licensed medical team makes clinical decisions."
+      "a": "No. Itinerary of Türkiye is an independent, client-paid, flat-fee advisory: we never take commissions from clinics or hospitals. We coordinate your visit. Your licensed medical team makes clinical decisions."
     },
     {
       "q": "What is the best season to stay in Nişantaşı?",

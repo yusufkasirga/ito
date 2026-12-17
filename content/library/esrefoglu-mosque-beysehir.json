@@ -12,7 +12,13 @@
   "quickAnswer": "Built in 1299 just 100 metres north of Türkiye's largest freshwater lake, Eşrefoğlu Mosque in Beyşehir is the largest of the five UNESCO-listed Wooden Hypostyle Mosques of Medieval Anatolia. Located 90 km west of Konya and 210 km north of Antalya, it makes a rewarding 2- to 3-hour architectural and lakeside detour on a Central-to-Mediterranean driving route.",
   "category": "Inner Pages — 20 More Boutique Destinations (ITO 52-Destination Hub)",
   "focusKeyword": "esrefoglu mosque beysehir",
-  "cover": "",
+  "cover": "/images/library/esrefoglu-mosque-beysehir.jpg",
+  "coverAlt": "A carved wooden column capital inside the Eşrefoğlu Mosque, Beyşehir",
+  "coverCredit": {
+    "name": "Serra Arslanboğa",
+    "url": "https://www.pexels.com/@serra-arslanboga-2149867254",
+    "sourceUrl": "https://www.pexels.com/photo/intricate-wooden-ceiling-column-at-esrefoglu-mosque-33100736/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",
@@ -21,7 +27,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Travelers searching for the Eşrefoğlu Mosque in Beyşehir are usually driving between Cappadocia, Konya, and the Mediterranean coast—and looking for a genuinely substantive stop rather than a highway rest station. Beyşehir delivers both world-class Seljuk-Beylik timber craftsmanship and calm alpine-lake scenery without tour-bus crowds."
+      "text": "Travelers searching for the Eşrefoğlu Mosque in Beyşehir are usually driving between Cappadocia, Konya, and the Mediterranean coast, and looking for a genuinely substantive stop rather than a highway rest station. Beyşehir delivers both world-class Seljuk-Beylik timber craftsmanship and calm alpine-lake scenery without tour-bus crowds."
     },
     {
       "type": "h2",
@@ -37,7 +43,7 @@
     },
     {
       "type": "p",
-      "text": "At the center of the prayer hall sits a sunken stone pit (karlık) beneath a skylight—historically filled with winter snow from the nearby Taurus peaks. As the snow melted slowly into the stone basin, it humidified the dry Anatolian air, protecting the massive cedar pillars from cracking over seven centuries."
+      "text": "At the center of the prayer hall sits a sunken stone pit (karlık) beneath a skylight: historically filled with winter snow from the nearby Taurus peaks. As the snow melted slowly into the stone basin, it humidified the dry Anatolian air, protecting the massive cedar pillars from cracking over seven centuries."
     },
     {
       "type": "h2",
@@ -92,7 +98,7 @@
     },
     {
       "type": "p",
-      "text": "Lake Beyşehir's eastern shore—especially around the historic 1914 Taşköprü stone regulator bridge, the lakeside promenade (Vuslat Park), and Karaburun Beach 15 km south—frames wide west-facing sunsets directly behind the 2,998-metre Dedegöl (Anamas) Mountains. Because the water stays shallow and calm in late afternoon, golden-hour light reflects cleanly across the reed beds and distant islands."
+      "text": "Lake Beyşehir's eastern shore, especially around the historic 1914 Taşköprü stone regulator bridge, the lakeside promenade (Vuslat Park), and Karaburun Beach 15 km south, frames wide west-facing sunsets directly behind the 2,998-metre Dedegöl (Anamas) Mountains. Because the water stays shallow and calm in late afternoon, golden-hour light reflects cleanly across the reed beds and distant islands."
     },
     {
       "type": "p",
@@ -114,15 +120,15 @@
       "type": "ul",
       "items": [
         "Check daily prayer times before entering Eşrefoğlu Mosque; it remains an active place of worship with free entry and modest dress expectations.",
-        "Bring thick socks in winter—the stone entry vestibule and timber hall stay brisk between November and March (see our [Türkiye winter travel guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)).",
-        "Look up at the painted wooden beams and down into the central karlık snow pit—both details are easy to miss on a rushed walk-through.",
+        "Bring thick socks in winter: the stone entry vestibule and timber hall stay brisk between November and March (see our [Türkiye winter travel guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)).",
+        "Look up at the painted wooden beams and down into the central karlık snow pit, both details are easy to miss on a rushed walk-through.",
         "Schedule lunch along the eastern shoreline near Taşköprü for local freshwater sudak fish before crossing the Taurus Mountains toward Antalya.",
         "Confirm winter snow-tire readiness on the D687 highland section if driving between December and March."
       ]
     },
     {
       "type": "p",
-      "text": "Linking Cappadocia, Konya, and the Mediterranean coast with thoughtful stops? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. Explore our approach on our [About page](https://itineraryofturkiye.com/about) and share your travel dates and pace. For your privacy, please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
+      "text": "Linking Cappadocia, Konya, and the Mediterranean coast with thoughtful stops? Explore our approach on our [About page](https://itineraryofturkiye.com/about) and share your travel dates and pace."
     }
   ],
   "faq": [
@@ -136,7 +142,7 @@
     },
     {
       "q": "Can I combine Eşrefoğlu Mosque with Kubadabad Palace?",
-      "a": "Kubadabad Seljuk summer palace ruins sit on the southwestern lakeshore roughly 60 km from Beyşehir town, though excavation areas can be temporarily closed to visitors—verify access before adding the extra 2-hour round-trip drive."
+      "a": "Kubadabad Seljuk summer palace ruins sit on the southwestern lakeshore roughly 60 km from Beyşehir town, though excavation areas can be temporarily closed to visitors: verify access before adding the extra 2-hour round-trip drive."
     },
     {
       "q": "Is Beyşehir worth an overnight stay?",

@@ -20,7 +20,7 @@
   "body": [
     {
       "type": "p",
-      "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders work exclusively on a client-paid, flat-fee basis—paid by our clients and independent of provider commissions. We do not receive referral fees from doctors or hospitals. We coordinate your visit. Your licensed medical team makes clinical decisions. This guide shares practical verification steps for international travelers and does not constitute medical, legal, or insurance brokerage advice."
+      "text": "We do not receive referral fees from doctors or hospitals. We coordinate your visit. Your licensed medical team makes clinical decisions. This guide shares practical verification steps for international travelers and does not constitute medical, legal, or insurance brokerage advice."
     },
     {
       "type": "h2",
@@ -28,7 +28,7 @@
     },
     {
       "type": "p",
-      "text": "The [Turkish Medical Association (TTB)](https://www.ttb.org.tr/) is Türkiye's statutory medical association, organized through regional provincial medical chambers (Tabip Odaları) across the country. Because there is no open public English lookup by passport number, ask the clinic for the doctor's full Turkish name, diploma registration number (diploma tescil numarası), and provincial chamber affiliation—then confirm membership via the relevant [TTB Provincial Medical Chamber directory](https://www.ttb.org.tr/tabipodalari.php)."
+      "text": "The [Turkish Medical Association (TTB)](https://www.ttb.org.tr/) is Türkiye's statutory medical association, organized through regional provincial medical chambers (Tabip Odaları) across the country. Because there is no open public English lookup by passport number, ask the clinic for the doctor's full Turkish name, diploma registration number (diploma tescil numarası), and provincial chamber affiliation, then confirm membership via the relevant [TTB Provincial Medical Chamber directory](https://www.ttb.org.tr/tabipodalari.php)."
     },
     {
       "type": "p",
@@ -91,7 +91,7 @@
     },
     {
       "type": "p",
-      "text": "Importantly, Turkish law does not recognize a standalone specialty called \"cosmetic surgeon.\" Procedures such as rhinoplasty, abdominoplasty, breast surgery, liposuction, and facelifts fall under recognized specialties—primarily Plastic, Reconstructive and Aesthetic Surgery (Plastik, Rekonstrüktif ve Estetik Cerrahi) or, for specific nasal/facial structures, Otorhinolaryngology (Kulak Burun Boğaz, ENT). Bariatric, orthopedic, and ophthalmic surgeries likewise require board-certified specialists in those exact branches."
+      "text": "Importantly, Turkish law does not recognize a standalone specialty called \"cosmetic surgeon.\" Procedures such as rhinoplasty, abdominoplasty, breast surgery, liposuction, and facelifts fall under recognized specialties: primarily Plastic, Reconstructive and Aesthetic Surgery (Plastik, Rekonstrüktif ve Estetik Cerrahi) or, for specific nasal/facial structures, Otorhinolaryngology (Kulak Burun Boğaz, ENT). Bariatric, orthopedic, and ophthalmic surgeries likewise require board-certified specialists in those exact branches."
     },
     {
       "type": "h2",
@@ -99,7 +99,7 @@
     },
     {
       "type": "p",
-      "text": "Before paying a booking deposit or confirming flights, verify the exact individual who will physically perform your surgery—not just the famous medical director featured in clinic advertisements. Ask for written confirmation of the lead surgeon's full Turkish name, specialty registration, operating hospital privileges, and the anesthesiologist's credentials."
+      "text": "Before paying a booking deposit or confirming flights, verify the exact individual who will physically perform your surgery, not just the famous medical director featured in clinic advertisements. Ask for written confirmation of the lead surgeon's full Turkish name, specialty registration, operating hospital privileges, and the anesthesiologist's credentials."
     },
     {
       "type": "p",
@@ -121,13 +121,13 @@
     },
     {
       "type": "p",
-      "text": "Our [medical tourism advisory service](https://itineraryofturkiye.com/services/medical-tourism) helps international visitors structure these verification requests alongside realistic appointment scheduling and recovery logistics. Learn about our independent two-founder model at [About Itinerary of Türkiye](https://itineraryofturkiye.com/about). If you would like flat-fee, commission-free coordination for your trip to Türkiye, contact us through our website enquiry form—and please do not send passport or ID scans, medical records, financial documents, or payment details in your first enquiry."
+      "text": "Our [medical tourism advisory service](https://itineraryofturkiye.com/services/medical-tourism) helps international visitors structure these verification requests alongside realistic appointment scheduling and recovery logistics. Learn about our independent two-founder model at [About Itinerary of Türkiye](https://itineraryofturkiye.com/about)."
     }
   ],
   "faq": [
     {
       "q": "Is \"Op. Dr.\" always a plastic surgeon in Türkiye?",
-      "a": "No. Op. Dr. (Operatör Doktor) denotes any surgical specialist—including general surgery, ENT, ophthalmology, gynecology, or orthopedics—so always check the exact specialty branch listed on the doctor's registration."
+      "a": "No. Op. Dr. (Operatör Doktor) denotes any surgical specialist, including general surgery, ENT, ophthalmology, gynecology, or orthopedics, so always check the exact specialty branch listed on the doctor's registration."
     },
     {
       "q": "Can a general practitioner legally perform major cosmetic surgery in Türkiye?",

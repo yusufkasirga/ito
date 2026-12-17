@@ -12,7 +12,13 @@
   "quickAnswer": "The Basilica Cistern (Yerebatan Sarnıcı) runs two daily sessions: Daytime (09:00–18:30, 1,950–2,250 TL for foreign visitors) and Night Shift (19:30–22:00, 3,000 TL), separated by a one-hour changeover. Operated by Istanbul's municipal Kültür AŞ rather than the Ministry of Culture, it is excluded from MuseumPass Istanbul and takes 30 to 45 minutes to explore.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "basilica cistern tickets 2027",
-  "cover": "",
+  "cover": "/images/library/basilica-cistern-tickets-2026.jpg",
+  "coverAlt": "Rows of illuminated marble columns inside the Basilica Cistern, Istanbul",
+  "coverCredit": {
+    "name": "Sami TÜRK",
+    "url": "https://www.pexels.com/@trksami",
+    "sourceUrl": "https://www.pexels.com/photo/illuminated-church-interior-14904097/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",
@@ -70,7 +76,7 @@
     },
     {
       "type": "p",
-      "text": "Built under Byzantine Emperor Justinian I between 527 and 565, the 140-by-70-meter underground reservoir rests on 336 recycled Roman marble columns ([Kültür.İstanbul](https://kultur.istanbul/yerebatan-sarnici-muzesi/)). The Weeping Column stands out for its damp surface and teardrop-shaped peacock-eye carvings—traditionally linked to enslaved laborers who died during construction. At the far northwest corner, two monumental Roman Medusa blocks serve as plinths—one turned sideways and one upside down—most likely positioned to match the exact height required by the shafts above them rather than for mythic superstition."
+      "text": "Built under Byzantine Emperor Justinian I between 527 and 565, the 140-by-70-meter underground reservoir rests on 336 recycled Roman marble columns ([Kültür.İstanbul](https://kultur.istanbul/yerebatan-sarnici-muzesi/)). The Weeping Column stands out for its damp surface and teardrop-shaped peacock-eye carvings: traditionally linked to enslaved laborers who died during construction. At the far northwest corner, two monumental Roman Medusa blocks serve as plinths, one turned sideways and one upside down, most likely positioned to match the exact height required by the shafts above them rather than for mythic superstition."
     },
     {
       "type": "h2",
@@ -82,7 +88,7 @@
     },
     {
       "type": "p",
-      "text": "This administrative split surprises travelers who assume one pass covers all of Sultanahmet. Just steps away, Hagia Sophia, Topkapı Palace (Milli Saraylar), and the Basilica Cistern (İBB Kültür AŞ) are each run by three different institutions with three separate tickets. Always budget the cistern as a standalone line item and purchase only from the on-site booth or [Passo](https://www.passo.com.tr/en/event-group/yerebatan-sarnici-the-basilica-cistern-istanbul-muze-biletleri/247613)—skip street resellers offering marked-up \"skip-the-line\" bundles outside the gate."
+      "text": "This administrative split surprises travelers who assume one pass covers all of Sultanahmet. Just steps away, Hagia Sophia, Topkapı Palace (Milli Saraylar), and the Basilica Cistern (İBB Kültür AŞ) are each run by three different institutions with three separate tickets. Always budget the cistern as a standalone line item and purchase only from the on-site booth or [Passo](https://www.passo.com.tr/en/event-group/yerebatan-sarnici-the-basilica-cistern-istanbul-muze-biletleri/247613): skip street resellers offering marked-up \"skip-the-line\" bundles outside the gate."
     },
     {
       "type": "h2",
@@ -104,19 +110,11 @@
       "type": "ul",
       "items": [
         "Book directly via [Passo](https://www.passo.com.tr/en/event-group/yerebatan-sarnici-the-basilica-cistern-istanbul-muze-biletleri/247613) or arrive at 09:00 sharp to skip midday sidewalk queues.",
-        "Do not rely on MuseumPass Istanbul—it is not accepted at the turnstiles.",
+        "Do not rely on MuseumPass Istanbul: it is not accepted at the turnstiles.",
         "Confirm Night Shift is running on your date if targeting the 19:30–22:00 session.",
         "Wear rubber-soled shoes for damp walkways and turn off camera flash before descending.",
         "Pair this 45-minute stop with Hagia Sophia or the Blue Mosque on the same Sultanahmet morning."
       ]
-    },
-    {
-      "type": "h2",
-      "text": "Build a Stress-Free Sultanahmet Schedule"
-    },
-    {
-      "type": "p",
-      "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye. Paid by our clients. Independent of provider commissions. If you want clear ticket math and realistic timing across Istanbul's split municipal and national sites, see [how we work](https://itineraryofturkiye.com/about) and send a brief note—please do not include passport or ID scans, medical or financial records, or payment details in a first enquiry."
     }
   ],
   "faq": [

@@ -97,7 +97,7 @@
     },
     {
       "type": "p",
-      "text": "Under the [Turkish Food Codex Allergen Guideline](https://www.lexpera.com.tr/resmi-gazete/metin/turk-gida-kodeksi-gida-etiketleme-ve-tuketicileri-bilgilendirme-yonetmeligi-hakkinda-kilavuz-5)—outlined by the [Turkish Food Allergy Association](https://besinalerjisi.org.tr/alerjen-etiketleme-kurallari/)—businesses must disclose 14 major allergens. In practice, five-star hotels and fine dining kitchens manage cross-contamination well, whereas neighborhood lokanta and kebab shops rarely separate grills, boards, or fryers."
+      "text": "Under the [Turkish Food Codex Allergen Guideline](https://www.lexpera.com.tr/resmi-gazete/metin/turk-gida-kodeksi-gida-etiketleme-ve-tuketicileri-bilgilendirme-yonetmeligi-hakkinda-kilavuz-5), outlined by the [Turkish Food Allergy Association](https://besinalerjisi.org.tr/alerjen-etiketleme-kurallari/), businesses must disclose 14 major allergens. In practice, five-star hotels and fine dining kitchens manage cross-contamination well, whereas neighborhood lokanta and kebab shops rarely separate grills, boards, or fryers."
     },
     {
       "type": "p",
@@ -119,7 +119,7 @@
       "type": "ul",
       "items": [
         "Carry two printed Turkish allergy cards so one stays at the table while the other goes into the kitchen.",
-        "Confirm cooking fats—ask whether vegetables and rice are cooked in sadece zeytinyağı (olive oil only) or butter.",
+        "Confirm cooking fats: ask whether vegetables and rice are cooked in sadece zeytinyağı (olive oil only) or butter.",
         "Order whole grilled fish (ızgara levrek or çipura) or plain lamb chops (kuzu pirzola) with çoban salata (shepherd salad) as reliable low-risk defaults.",
         "Avoid red lentil soup unless the kitchen confirms no wheat flour (un) was used as a thickener.",
         "Keep your epinephrine auto-injector and emergency insurance details in your day bag, and know the Turkish emergency number (112)."
@@ -127,7 +127,7 @@
     },
     {
       "type": "p",
-      "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders run an independent, client-paid, flat-fee travel, business, and medical travel advisory in Türkiye—paid by our clients and independent of provider commissions. Read about how we pre-brief restaurants and hotels on dietary protocols on our [About page](https://itineraryofturkiye.com/about). When sending your first enquiry, share your dates and general dietary needs only—please do not send passport or ID scans, detailed medical or financial records, or payment details in an initial message."
+      "text": "Read about how we pre-brief restaurants and hotels on dietary protocols on our [About page](https://itineraryofturkiye.com/about)."
     }
   ],
   "faq": [
@@ -141,7 +141,7 @@
     },
     {
       "q": "Is Turkish olive oil cooking (zeytinyağlı) always dairy-free?",
-      "a": "Yes, cold zeytinyağlı vegetable dishes are cooked in olive oil rather than butter, making them reliably dairy-free—just check for pine nuts or walnuts in stuffed dishes."
+      "a": "Yes, cold zeytinyağlı vegetable dishes are cooked in olive oil rather than butter, making them reliably dairy-free, just check for pine nuts or walnuts in stuffed dishes."
     },
     {
       "q": "Can you find gluten-free bread and snacks in Istanbul supermarkets?",
@@ -149,7 +149,7 @@
     },
     {
       "q": "Are Turkish soups safe for people with celiac disease?",
-      "a": "Not automatically. Many traditional soups—including lentil (mercimek) and yogurt (yayla) soup—use wheat flour as a thickener or contain vermicelli (şehriye), so always verify before ordering."
+      "a": "Not automatically. Many traditional soups, including lentil (mercimek) and yogurt (yayla) soup, use wheat flour as a thickener or contain vermicelli (şehriye), so always verify before ordering."
     },
     {
       "q": "Does Turkish ice cream (dondurma) contain nuts or gluten?",
