@@ -12,7 +12,13 @@
   "quickAnswer": "Located 2.5 to 3 hours west of Istanbul, former Ottoman capital Edirne centers on Mimar Sinan's UNESCO-listed Selimiye Mosque—freshly reopened after a four-year restoration—alongside the 15th-century Old Mosque, the Sultan Bayezid II Health Museum, stone Meriç Bridge, and crisp tava ciğer and badem ezmesi.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "edirne travel guide",
-  "cover": "",
+  "cover": "/images/library/edirne-travel-guide.jpg",
+  "coverAlt": "Selimiye Mosque in Edirne behind the statue of Mimar Sinan",
+  "coverCredit": {
+    "name": "Sami TÜRK",
+    "url": "https://www.pexels.com/@trksami",
+    "sourceUrl": "https://www.pexels.com/photo/selimeye-mosque-in-edirne-turkey-under-blue-cloudy-sky-12123499/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

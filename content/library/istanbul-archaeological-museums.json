@@ -12,7 +12,13 @@
   "quickAnswer": "The Istanbul Archaeological Museums sit inside Topkapı Palace's outer courtyard in Fatih and unite three distinct collections under one €15 ticket (covered by MuseumPass Istanbul). All three wings—the Classical Archaeology Museum, the newly reopened Museum of the Ancient Orient, and the 1472 Tiled Kiosk—welcome visitors daily from 09:00 to 18:30.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "istanbul archaeological museums",
-  "cover": "",
+  "cover": "/images/library/istanbul-archaeological-museums.jpg",
+  "coverAlt": "The neoclassical facade of the Istanbul Archaeological Museums",
+  "coverCredit": {
+    "name": "Hilal Dolovac",
+    "url": "https://www.pexels.com/@hilaldolovac",
+    "sourceUrl": "https://www.pexels.com/photo/people-in-front-o-the-archaeological-museum-in-istanbul-7918228/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

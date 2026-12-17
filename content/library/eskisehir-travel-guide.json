@@ -12,7 +12,13 @@
   "quickAnswer": "Eskişehir is Türkiye's easiest cultural high-speed rail escape, sitting roughly 1 hour 25 minutes from Ankara and 3 hours from Istanbul Söğütlüçeşme by YHT train. Visitors come for Kengo Kuma's timber Odunpazarı Modern Museum (OMM), Ottoman-era Odunpazarı lanes, Porsuk River walks, Crimean Tatar çibörek, and hand-carved meerschaum.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "eskisehir travel guide",
-  "cover": "",
+  "cover": "/images/library/eskisehir-travel-guide.jpg",
+  "coverAlt": "A gondola on the Porsuk river in central Eskişehir at sunset",
+  "coverCredit": {
+    "name": "Cem Dolcan",
+    "url": "https://www.pexels.com/@cemdolcan",
+    "sourceUrl": "https://www.pexels.com/photo/view-of-a-man-on-a-gondola-on-a-river-in-eskisehir-turkey-19156026/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "4 min read",

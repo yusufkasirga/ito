@@ -12,7 +12,13 @@
   "quickAnswer": "Istanbul Modern, housed in Renzo Piano's 2023 aluminum-clad waterfront building inside Galataport, is open Tuesday through Sunday (10:00–18:00; Fridays until 20:00) and closed Mondays. Foreign adult tickets cost 900–1,000 TL (excluded from MuseumPass). Arrive via the T1 tram at Tophane or Karaköy ferry to dodge cruise-day taxi congestion on Meclis-i Mebusan Caddesi.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "istanbul modern galataport",
-  "cover": "",
+  "cover": "/images/library/istanbul-modern-galataport.jpg",
+  "coverAlt": "Ferries off the Karaköy and Galataport waterfront in Istanbul",
+  "coverCredit": {
+    "name": "tahsin can önalp",
+    "url": "https://www.pexels.com/@canhkx",
+    "sourceUrl": "https://www.pexels.com/photo/panoramic-view-of-karakoy-istanbul-waterfront-35918755/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

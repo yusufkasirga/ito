@@ -12,7 +12,13 @@
   "quickAnswer": "Built by Mimar Sinan between 1550 and 1557 on Istanbul's Third Hill, Süleymaniye Mosque offers free daily entry outside prayer times, panoramic Golden Horn views, and far thinner crowds than Sultanahmet. Pair the mosque with the garden tombs of Sultan Suleiman and Hürrem Sultan, then cross the street for a classic kuru fasulye lunch.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "suleymaniye mosque istanbul",
-  "cover": "",
+  "cover": "/images/library/suleymaniye-mosque-istanbul.jpg",
+  "coverAlt": "The domes and a minaret of the Süleymaniye Mosque, Istanbul",
+  "coverCredit": {
+    "name": "Burak Başgöze",
+    "url": "https://www.pexels.com/@burakbasgoze",
+    "sourceUrl": "https://www.pexels.com/photo/suleymaniye-mosque-in-istanbul-15187548/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

@@ -12,7 +12,13 @@
   "quickAnswer": "On Lake Van's western shore in Bitlis Province, Ahlat's UNESCO-tentative Seljuk Cemetery preserves thousands of carved 12th-to-15th-century tombstones, just 30 km from Nemrut Crater Lake above Tatvan. Plan a 4x4 caldera ascent between mid-June and mid-October, when snow clears the 2,250 m volcanic rim, and fold both stops into a Lake Van circuit.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "ahlat nemrut crater lake",
-  "cover": "",
+  "cover": "/images/library/ahlat-nemrut-crater-lake.jpg",
+  "coverAlt": "A hiker resting on a rocky rim above the blue Nemrut crater lake near Tatvan",
+  "coverCredit": {
+    "name": "Leyla Helvaci",
+    "url": "https://www.pexels.com/@leyla-helvaci-50263565",
+    "sourceUrl": "https://www.pexels.com/photo/a-woman-sitting-on-a-rock-with-a-view-of-lake-nemrut-13605044/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",

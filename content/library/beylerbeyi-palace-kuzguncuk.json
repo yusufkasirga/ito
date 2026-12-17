@@ -12,7 +12,13 @@
   "quickAnswer": "Beylerbeyi Palace offers an intimate 19th-century Ottoman summer residence on Istanbul's Asian shore—open Tuesday through Sunday from 09:00 to 17:30 and closed Mondays—with far shorter queues than Dolmabahçe. Pair the palace with Kuzguncuk's wooden houses and side-by-side mosque, church, and synagogue, then finish with Bosphorus tea under Çengelköy's historic plane tree.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "beylerbeyi palace kuzguncuk",
-  "cover": "",
+  "cover": "/images/library/beylerbeyi-palace-kuzguncuk.jpg",
+  "coverAlt": "Beylerbeyi Palace on the Asian shore of the Bosphorus",
+  "coverCredit": {
+    "name": "Yasir Gürbüz",
+    "url": "https://www.pexels.com/@yasirgurbuz",
+    "sourceUrl": "https://www.pexels.com/photo/aerial-photography-of-beylerbeyi-palace-12395409/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

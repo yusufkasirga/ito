@@ -12,7 +12,13 @@
   "quickAnswer": "Palandöken Ski Resort sits just 15 km (15 to 20 minutes) from Erzurum Airport (ERZ) and 5 km from downtown's Seljuk monuments. With skiable terrain between 2,200 m and 3,176 m, Erzurum pairs reliable dry-powder skiing from December to April with 13th-century stone madrasas, wood-fired cağ kebabı, and direct rail links to Kars.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "erzurum palandoken guide",
-  "cover": "",
+  "cover": "/images/library/erzurum-palandoken-guide.jpg",
+  "coverAlt": "A mosque with green dome and twin minarets below snowy mountains in Erzurum",
+  "coverCredit": {
+    "name": "Hale Ş",
+    "url": "https://www.pexels.com/@missptr",
+    "sourceUrl": "https://www.pexels.com/photo/snow-covered-mountains-and-mosque-in-erzurum-34741395/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",

@@ -12,7 +12,13 @@
   "quickAnswer": "Yedigöller National Park and Lake Abant sit in Bolu Province roughly 3 to 4 hours east of Istanbul and 2.5 to 3 hours northwest of Ankara. Peak autumn foliage hits between late October and mid-November; visiting Tuesday through Thursday avoids multi-hour weekend gate queues on the narrow 42 km mountain descent into Yedigöller.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "yedigoller abant guide",
-  "cover": "",
+  "cover": "/images/library/yedigoller-abant-guide.jpg",
+  "coverAlt": "Autumn trees and pine forest on the shore of Lake Abant",
+  "coverCredit": {
+    "name": "Vural Yavas",
+    "url": "https://www.pexels.com/@vuralyavas",
+    "sourceUrl": "https://www.pexels.com/photo/scenic-autumn-landscape-at-lake-abant-28740042/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",

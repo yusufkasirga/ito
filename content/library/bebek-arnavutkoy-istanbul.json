@@ -12,7 +12,13 @@
   "quickAnswer": "Walking the European Bosphorus shoreline from Ortaköy through Kuruçeşme and Arnavutköy to Bebek covers roughly 5.2 km of flat waterfront promenade in 75 to 90 minutes at an unhurried pace. Stop in Arnavutköy for Ottoman timber mansions and seasonal fish, take coffee in Bebek Park, and ride a Şehir Hatları ferry back instead of sitting in coastal traffic.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "bebek arnavutkoy istanbul",
-  "cover": "",
+  "cover": "/images/library/bebek-arnavutkoy-istanbul.jpg",
+  "coverAlt": "Waterfront mansions on the Bosphorus shore between Bebek and Arnavutköy",
+  "coverCredit": {
+    "name": "betül aymergen",
+    "url": "https://www.pexels.com/@betul-aymergen-149060776",
+    "sourceUrl": "https://www.pexels.com/photo/charming-waterfront-houses-along-bosphorus-coastline-35909390/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",

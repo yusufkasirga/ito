@@ -12,7 +12,13 @@
   "quickAnswer": "A well-paced Emirgan afternoon centers on the Sakıp Sabancı Museum (SSM), open Tuesday through Sunday from 10:00 to 18:00 and closed Mondays. Pair the Ottoman calligraphy and Turkish painting galleries inside historic Atlı Köşk with a rotating international exhibition, then linger over a Bosphorus-view meal at MSA'nın Restoranı before returning by ferry or car.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "sakip sabanci museum",
-  "cover": "",
+  "cover": "/images/library/sakip-sabanci-museum.jpg",
+  "coverAlt": "Ottoman-era waterfront mansions on the Bosphorus shore in evening light",
+  "coverCredit": {
+    "name": "Eylül Kuşdili",
+    "url": "https://www.pexels.com/@eylulkusdili",
+    "sourceUrl": "https://www.pexels.com/photo/waterfront-apartment-buildings-on-hillside-10670393/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",

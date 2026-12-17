@@ -12,7 +12,13 @@
   "quickAnswer": "Reach Ortaköy Square between 07:30 and 08:45 for unobstructed morning photos of Büyük Mecidiye Camii (Ortaköy Mosque) framed by the Bosphorus Bridge. Walk ten minutes southwest past Çırağan Palace into shaded Yıldız Park toward Malta Köşkü, sample or skip the midday kumpir stalls depending on your appetite, and continue north to Bebek by Bosphorus ferry or car.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "ortakoy yildiz park istanbul",
-  "cover": "",
+  "cover": "/images/library/ortakoy-yildiz-park-istanbul.jpg",
+  "coverAlt": "Ortaköy Mosque on the Bosphorus with the bridge behind",
+  "coverCredit": {
+    "name": "AXP Photography",
+    "url": "https://www.pexels.com/@axp-photography-500641970",
+    "sourceUrl": "https://www.pexels.com/photo/a-view-of-a-mosque-and-a-bench-on-the-water-28141986/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",

@@ -12,7 +12,13 @@
   "quickAnswer": "Eski Foça is an Aegean fishing town north of İzmir, known for Phocaean ruins, stone houses, and boat trips past the Siren Rocks. For a car-free visit, take İZBAN to Hatundere and connect to ESHOT bus 744. Check the return before planning lunch by the harbour.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "foca izmir guide",
-  "cover": "",
+  "cover": "/images/library/foca-izmir-guide.jpg",
+  "coverAlt": "Stone houses and fishing boats along Foça harbour on the Aegean coast",
+  "coverCredit": {
+    "name": "Doğan Alpaslan Demir",
+    "url": "https://www.pexels.com/@izafi",
+    "sourceUrl": "https://www.pexels.com/photo/charming-coastal-view-of-foca-izmir-38161264/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",

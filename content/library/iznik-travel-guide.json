@@ -12,7 +12,13 @@
   "quickAnswer": "Just under two hours south of Istanbul via the Osmangazi Bridge and one hour from Bursa, İznik (ancient Nicaea) blends Roman-Byzantine city gates, the lakeside Basilica of Saint Neophytos linked to the 325 AD First Council of Nicaea, and working quartz-tile studios—ideal as a quiet day trip or paired with Bursa.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "iznik travel guide",
-  "cover": "",
+  "cover": "/images/library/iznik-travel-guide.jpg",
+  "coverAlt": "Calm Lake İznik with golden reeds along a pebble shore",
+  "coverCredit": {
+    "name": "Efdal YILDIZ",
+    "url": "https://www.pexels.com/@efdal-yildiz-325089",
+    "sourceUrl": "https://www.pexels.com/photo/clouds-reflection-in-lake-7832275/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",
