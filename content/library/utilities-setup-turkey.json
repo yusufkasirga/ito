@@ -20,7 +20,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Getting basic utilities connected promptly after closing on an apartment or signing a long-term lease saves days of back-and-forth across municipal counters. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders coordinate relocation ground logistics, appointment sequencing, and bilingual on-the-ground assistance on a flat client fee (\"Paid by our clients. Independent of provider commissions.\"). We do not act as attorneys, tax advisors, or insurance brokers; legal title (TAPU), lease drafting, tax, and insurance underwriting decisions belong strictly to licensed Turkish professionals and official authorities."
+      "text": "Getting basic utilities connected promptly after closing on an apartment or signing a long-term lease saves days of back-and-forth across municipal counters. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), we coordinate relocation ground logistics, appointment sequencing, and bilingual on-the-ground assistance on a flat client fee. We do not act as attorneys, tax advisors, or insurance brokers; legal title (TAPU), lease drafting, tax, and insurance underwriting decisions belong strictly to licensed Turkish professionals and official authorities."
     },
     {
       "type": "h2",
@@ -28,7 +28,7 @@
     },
     {
       "type": "p",
-      "text": "Turkish electricity, water, and natural gas providers will not activate a residential contract without a valid DASK policy number tied to the property's official 10-digit [UAVT address code](https://dask.gov.tr/adreskodu). Alongside DASK, every branch requires proof of occupancy (your TAPU title deed if you own, or a signed lease—notarized when requested for foreign tenants), photo identification, and the unit's meter/installation number (tesisat numarası)."
+      "text": "Turkish electricity, water, and natural gas providers will not activate a residential contract without a valid DASK policy number tied to the property's official 10-digit [UAVT address code](https://dask.gov.tr/adreskodu). Alongside DASK, every branch requires proof of occupancy (your TAPU title deed if you own, or a signed lease: notarized when requested for foreign tenants), photo identification, and the unit's meter/installation number (tesisat numarası)."
     },
     {
       "type": "p",
@@ -93,11 +93,11 @@
     },
     {
       "type": "p",
-      "text": "Electricity, water, and natural gas providers collect a statutory security deposit (güvence bedeli) when opening a new residential account—for example, [İGDAŞ](https://igdas.istanbul/musteri-hizmetleri/abonelik-islemleri/abonelik-sozlesmesi) collects a refundable deposit for mechanical gas meters, and electricity and water utilities hold similar regulated deposits. These deposits are 100% refundable (adjusted for statutory indexation where applicable, minus any final unpaid bill) when you formally terminate the subscription (abonelik feshi)."
+      "text": "Electricity, water, and natural gas providers collect a statutory security deposit (güvence bedeli) when opening a new residential account: for example, [İGDAŞ](https://igdas.istanbul/musteri-hizmetleri/abonelik-islemleri/abonelik-sozlesmesi) collects a refundable deposit for mechanical gas meters, and electricity and water utilities hold similar regulated deposits. These deposits are 100% refundable (adjusted for statutory indexation where applicable, minus any final unpaid bill) when you formally terminate the subscription (abonelik feshi)."
     },
     {
       "type": "p",
-      "text": "Never walk away from an apartment without closing utility accounts in your name. If a subsequent tenant uses power or gas on your open contract, the legal debt remains attached to your tax ID or residence number. When terminating, provide your Turkish IBAN so the utility can wire the refunded deposit directly to your account—usually within 5 to 15 business days after the final meter reading."
+      "text": "Never walk away from an apartment without closing utility accounts in your name. If a subsequent tenant uses power or gas on your open contract, the legal debt remains attached to your tax ID or residence number. When terminating, provide your Turkish IBAN so the utility can wire the refunded deposit directly to your account, usually within 5 to 15 business days after the final meter reading."
     },
     {
       "type": "h2",
@@ -105,7 +105,7 @@
     },
     {
       "type": "p",
-      "text": "Because DASK must be issued before utility counters can process applications—and branch queues across electricity, water, and gas offices can sit in different neighborhoods—sequencing stops in the right order turns a three-day errand into a single structured day."
+      "text": "Because DASK must be issued before utility counters can process applications, and branch queues across electricity, water, and gas offices can sit in different neighborhoods, sequencing stops in the right order turns a three-day errand into a single structured day."
     },
     {
       "type": "p",
@@ -127,7 +127,7 @@
     },
     {
       "type": "p",
-      "text": "Arriving in Türkiye to Set Up Your New Home?If you need structured, client-paid ground coordination for your arrival week in Istanbul, Izmir, or Antalya, reach out through [Itinerary of Türkiye](https://itineraryofturkiye.com/). For your privacy and security, please do not share passport or ID scans, bank account credentials, or payment details in your first enquiry."
+      "text": "Arriving in Türkiye to Set Up Your New Home?If you need structured, client-paid ground coordination for your arrival week in Istanbul, Izmir, or Antalya, reach out through [Itinerary of Türkiye](https://itineraryofturkiye.com/)."
     }
   ],
   "faq": [

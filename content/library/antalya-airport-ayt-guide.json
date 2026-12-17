@@ -9,7 +9,7 @@
   "seoTitle": "Antalya Airport (AYT) Guide: Terminals & Transfers (2027)",
   "metaDescription": "Antalya Airport (AYT) guide covering Terminal 1, Terminal 2, Domestic, AntRay tram to Kaleiçi, driver pickups, and coastal transfer times.",
   "imageIdeas": [],
-  "quickAnswer": "Antalya Airport (AYT) operates three main passenger buildings—International Terminal 1, International Terminal 2, and the Domestic Terminal—plus a dedicated CIP Terminal. Terminal 1 and Domestic sit side by side near the AntRay T1A tram station, while Terminal 2 lies 2.5 kilometers away by road. Confirm your terminal before booking ground transfers so your driver waits at the correct exit.",
+  "quickAnswer": "Antalya Airport (AYT) operates three main passenger buildings, International Terminal 1, International Terminal 2, and the Domestic Terminal, plus a dedicated CIP Terminal. Terminal 1 and Domestic sit side by side near the AntRay T1A tram station, while Terminal 2 lies 2.5 kilometers away by road. Confirm your terminal before booking ground transfers so your driver waits at the correct exit.",
   "category": "Inner Pages — 20 Airport, Cruise Port & Terminal Arrival Guides",
   "focusKeyword": "antalya airport ayt guide",
   "cover": "",
@@ -102,7 +102,7 @@
     {
       "type": "ul",
       "items": [
-        "Confirm your exact terminal building: Send your flight number—not just the airline name—so your driver tracks gate changes between Terminal 1 and Terminal 2.",
+        "Confirm your exact terminal building: Send your flight number, not just the airline name, so your driver tracks gate changes between Terminal 1 and Terminal 2.",
         "Keep mobile data active upon landing: Airport Wi-Fi requires SMS verification; an eSIM lets you message your driver immediately after passport control.",
         "Verify the license plate and company name: Match both the driver's printed sign and the vehicle registration sent in your booking voucher before loading luggage.",
         "Allow 45 minutes for baggage and passports: International arrivals during July and August routinely take 30 to 45 minutes from touchdown to curb."
@@ -122,10 +122,6 @@
     },
     {
       "type": "h2",
-      "text": "Planning Your Arrival With Itinerary of Türkiye"
-    },
-    {
-      "type": "h2",
       "text": "Test the Antalya airport tram route with your luggage"
     },
     {
@@ -142,7 +138,7 @@
     },
     {
       "type": "p",
-      "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye. Paid by our clients. Independent of provider commissions. Learn more on our [About page](https://itineraryofturkiye.com/about) or reach out when you need vetted airport logistics, multi-stop coastal routing, or coordinated family transfers without commission-driven markups. Please do not share passport or ID scans, medical or financial records, or payment details in a first enquiry."
+      "text": "Learn more on our [About page](https://itineraryofturkiye.com/about) or reach out when you need vetted airport logistics, multi-stop coastal routing, or coordinated family transfers without commission-driven markups."
     }
   ],
   "faq": [

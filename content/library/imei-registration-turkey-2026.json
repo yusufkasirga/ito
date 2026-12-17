@@ -9,7 +9,7 @@
   "seoTitle": "2027 Turkey IMEI Registration Fee & 120-Day Rule",
   "metaDescription": "Turkey's IMEI fee is 54,258 TL in 2026, expected about 69,358 TL in 2027. How the 120+120 day rule, SIM-ID lock and e-Devlet registration work.",
   "imageIdeas": [],
-  "quickAnswer": "Türkiye's foreign phone IMEI registration tax is 54,258 TL until 31 December 2026 and is expected to rise to about 69,358 TL from January 2027, in line with the 27.83% revaluation rate. Unregistered devices work on Turkish SIMs for 120 days per IMEI slot each calendar year—up to 240 days on dual-SIM phones. After e-Devlet registration, the phone works only with SIMs under the passport holder's ID for three calendar years.",
+  "quickAnswer": "Türkiye's foreign phone IMEI registration tax is 54,258 TL until 31 December 2026 and is expected to rise to about 69,358 TL from January 2027, in line with the 27.83% revaluation rate. Unregistered devices work on Turkish SIMs for 120 days per IMEI slot each calendar year: up to 240 days on dual-SIM phones. After e-Devlet registration, the phone works only with SIMs under the passport holder's ID for three calendar years.",
   "category": "Inner Pages — 20 Deep Relocation, Tax, Banking & Expat Friction Guides",
   "focusKeyword": "imei registration turkey 2027",
   "cover": "",
@@ -25,7 +25,7 @@
     },
     {
       "type": "p",
-      "text": "Advisory boundary: [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye (\"Paid by our clients. Independent of provider commissions.\"). We do not provide tax or legal advice. Official device taxes and telecom registrations belong exclusively to BTK, the Revenue Administration (GİB), and licensed Turkish accountants (SMMMs) or attorneys."
+      "text": "We do not provide tax or legal advice. Official device taxes and telecom registrations belong exclusively to BTK, the Revenue Administration (GİB), and licensed Turkish accountants (SMMMs) or attorneys."
     },
     {
       "type": "h2",
@@ -37,7 +37,7 @@
     },
     {
       "type": "p",
-      "text": "Because the 54,258 TL fee is a flat tax regardless of your phone's retail value, paying it on a three-year-old smartphone or a budget Android rarely makes financial sense. Registering an imported handset generally only pencils out for top-tier flagship models (such as high-storage iPhone Pro Max or Samsung Galaxy Ultra devices) where the foreign purchase price plus 54,258 TL still beats Turkish retail prices—and where you plan to keep the phone for several years."
+      "text": "Because the 54,258 TL fee is a flat tax regardless of your phone's retail value, paying it on a three-year-old smartphone or a budget Android rarely makes financial sense. Registering an imported handset generally only pencils out for top-tier flagship models (such as high-storage iPhone Pro Max or Samsung Galaxy Ultra devices) where the foreign purchase price plus 54,258 TL still beats Turkish retail prices, and where you plan to keep the phone for several years."
     },
     {
       "type": "table",
@@ -80,7 +80,7 @@
     },
     {
       "type": "p",
-      "text": "BTK tracks each 15-digit IMEI number separately rather than the physical phone body. Each unregistered IMEI slot receives 120 days of local Turkish SIM usage per calendar year, meaning a dual-SIM phone (such as one physical SIM plus one eSIM) gets 120 days on IMEI 1 and another 120 days on IMEI 2—240 days total."
+      "text": "BTK tracks each 15-digit IMEI number separately rather than the physical phone body. Each unregistered IMEI slot receives 120 days of local Turkish SIM usage per calendar year, meaning a dual-SIM phone (such as one physical SIM plus one eSIM) gets 120 days on IMEI 1 and another 120 days on IMEI 2–240 days total."
     },
     {
       "type": "p",
@@ -104,7 +104,7 @@
     },
     {
       "type": "p",
-      "text": "Under BTK's July 2, 2026 Official Gazette regulation update, [e-Devlet Kapısı](https://www.turkiye.gov.tr/btk-imei-kaydet) is now the sole application channel for IMEI registration and defective-device IMEI transfers—in-person operator registration centers are no longer used. First pay the IMEI tax (54,258 TL in 2026) via the Revenue Administration's [Dijital Vergi Dairesi](https://dijital.gib.gov.tr/hizliOdemeler/cepTelefonuHarciOdeme), then complete the pairing on e-Devlet."
+      "text": "Under BTK's July 2, 2026 Official Gazette regulation update, [e-Devlet Kapısı](https://www.turkiye.gov.tr/btk-imei-kaydet) is now the sole application channel for IMEI registration and defective-device IMEI transfers: in-person operator registration centers are no longer used. First pay the IMEI tax (54,258 TL in 2026) via the Revenue Administration's [Dijital Vergi Dairesi](https://dijital.gib.gov.tr/hizliOdemeler/cepTelefonuHarciOdeme), then complete the pairing on e-Devlet."
     },
     {
       "type": "p",
@@ -126,7 +126,7 @@
     },
     {
       "type": "p",
-      "text": "Relocating or planning a multi-month stay in Istanbul or along the Aegean coast? Meet our two founders on our [About page](https://itineraryofturkiye.com/about), review our [medical travel coordination](https://itineraryofturkiye.com/services/medical-tourism), or explore independent planning at [Itinerary of Türkiye](https://itineraryofturkiye.com/). When you reach out for the first time, please do not send passport scans, ID numbers, medical or financial records, or payment details—just share your timeline and what you need help coordinating."
+      "text": "Relocating or planning a multi-month stay in Istanbul or along the Aegean coast? Read more about us on our [About page](https://itineraryofturkiye.com/about), review our [medical travel coordination](https://itineraryofturkiye.com/services/medical-tourism), or explore independent planning at [Itinerary of Türkiye](https://itineraryofturkiye.com/). When you reach out for the first time, please do not send passport scans, ID numbers, medical or financial records, or payment details, just share your timeline and what you need help coordinating."
     }
   ],
   "faq": [

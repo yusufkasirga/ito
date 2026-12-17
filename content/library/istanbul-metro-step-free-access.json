@@ -31,12 +31,27 @@
     },
     {
       "type": "table",
-      "head": ["Part of the trip", "What to confirm"],
+      "head": [
+        "Part of the trip",
+        "What to confirm"
+      ],
       "rows": [
-        ["Entrance", "Find the street exit with a lift to the ticket hall and check whether it is on your side of the road."],
-        ["Platform", "Check the lift for your direction of travel and ask about the platform-to-train gap or boarding assistance."],
-        ["Interchange", "Confirm the complete path from one platform to the next, including any street crossing between operators."],
-        ["Destination", "Check the exit closest to your destination and review the route outside for hills, kerbs and steps."]
+        [
+          "Entrance",
+          "Find the street exit with a lift to the ticket hall and check whether it is on your side of the road."
+        ],
+        [
+          "Platform",
+          "Check the lift for your direction of travel and ask about the platform-to-train gap or boarding assistance."
+        ],
+        [
+          "Interchange",
+          "Confirm the complete path from one platform to the next, including any street crossing between operators."
+        ],
+        [
+          "Destination",
+          "Check the exit closest to your destination and review the route outside for hills, kerbs and steps."
+        ]
       ]
     },
     {
@@ -53,19 +68,67 @@
     }
   ],
   "faq": [
-    { "q": "Does a lift symbol confirm the lift is running today?", "a": "The symbol indicates a facility. Check the equipment notices shortly before departure and confirm your exact route with station staff if you rely on it." },
-    { "q": "What words should I look for in the Turkish fault notices?", "a": "Asansör means lift, arıza means fault, bakım means maintenance, peron means platform and çıkış means exit." },
-    { "q": "Does a lift to the platform guarantee level boarding?", "a": "Platform access and boarding are separate checks. Ask about the horizontal gap, step height and any help you need." },
-    { "q": "Do I need to check a connecting line separately?", "a": "Yes. Ask how to reach the second platform step-free, including any exit or outdoor leg on the transfer." },
-    { "q": "Can I use the same entrance for a pushchair?", "a": "A working lift can help with a pushchair. Check lift access at both ends and leave room for a crowded vehicle or platform." },
-    { "q": "How can I ask for the nearest working lift in Turkish?", "a": "Ask “Çalışan en yakın asansör nerede?” It means “Where is the nearest working lift?”" }
+    {
+      "q": "Does a lift symbol confirm the lift is running today?",
+      "a": "The symbol indicates a facility. Check the equipment notices shortly before departure and confirm your exact route with station staff if you rely on it."
+    },
+    {
+      "q": "What words should I look for in the Turkish fault notices?",
+      "a": "Asansör means lift, arıza means fault, bakım means maintenance, peron means platform and çıkış means exit."
+    },
+    {
+      "q": "Does a lift to the platform guarantee level boarding?",
+      "a": "Platform access and boarding are separate checks. Ask about the horizontal gap, step height and any help you need."
+    },
+    {
+      "q": "Do I need to check a connecting line separately?",
+      "a": "Yes. Ask how to reach the second platform step-free, including any exit or outdoor leg on the transfer."
+    },
+    {
+      "q": "Can I use the same entrance for a pushchair?",
+      "a": "A working lift can help with a pushchair. Check lift access at both ends and leave room for a crowded vehicle or platform."
+    },
+    {
+      "q": "How can I ask for the nearest working lift in Turkish?",
+      "a": "Ask “Çalışan en yakın asansör nerede?” It means “Where is the nearest working lift?”"
+    }
   ],
   "sources": [
-    { "title": "Istanbul railway network map", "url": "https://www.metro.istanbul/Content/assets/uploaded/%C4%B0stanbul%20Rayl%C4%B1%20Sistemler%20Haritas%C4%B1.pdf", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
-    { "title": "Accessibility services", "url": "https://www.metro.istanbul/en/content/accessibility-services", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
-    { "title": "Equipment service status", "url": "https://www.metro.istanbul/Home/Index", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
-    { "title": "Equipment fault notices", "url": "https://www.metro.istanbul/SeferDurumlari/Ariza", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
-    { "title": "M2 line and station list", "url": "https://www.metro.istanbul/Hatlarimiz/HatDetay?hat=M2", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" },
-    { "title": "Travel rules", "url": "https://www.metro.istanbul/en/content/yolculuk_kurallari", "publisher": "Metro İstanbul", "accessedISO": "2026-11-30" }
+    {
+      "title": "Istanbul railway network map",
+      "url": "https://www.metro.istanbul/Content/assets/uploaded/%C4%B0stanbul%20Rayl%C4%B1%20Sistemler%20Haritas%C4%B1.pdf",
+      "publisher": "Metro İstanbul",
+      "accessedISO": "2026-11-30"
+    },
+    {
+      "title": "Accessibility services",
+      "url": "https://www.metro.istanbul/en/content/accessibility-services",
+      "publisher": "Metro İstanbul",
+      "accessedISO": "2026-11-30"
+    },
+    {
+      "title": "Equipment service status",
+      "url": "https://www.metro.istanbul/Home/Index",
+      "publisher": "Metro İstanbul",
+      "accessedISO": "2026-11-30"
+    },
+    {
+      "title": "Equipment fault notices",
+      "url": "https://www.metro.istanbul/SeferDurumlari/Ariza",
+      "publisher": "Metro İstanbul",
+      "accessedISO": "2026-11-30"
+    },
+    {
+      "title": "M2 line and station list",
+      "url": "https://www.metro.istanbul/Hatlarimiz/HatDetay?hat=M2",
+      "publisher": "Metro İstanbul",
+      "accessedISO": "2026-11-30"
+    },
+    {
+      "title": "Travel rules",
+      "url": "https://www.metro.istanbul/en/content/yolculuk_kurallari",
+      "publisher": "Metro İstanbul",
+      "accessedISO": "2026-11-30"
+    }
   ]
 }

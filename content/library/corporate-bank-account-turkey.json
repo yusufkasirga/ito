@@ -21,7 +21,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Incorporating a Turkish Limited Liability Company (Limited Şirket) or Joint Stock Company (Anonim Şirket) is often faster than activating its corporate bank account. Under tightened compliance standards supervised by the [Banking Regulation and Supervision Agency (BDDK)](https://www.bddk.org.tr/Kurulus/Liste/90) and Türkiye's Financial Crimes Investigation Board (MASAK), commercial banks treat foreign-owned entities with thorough Know Your Customer (KYC) scrutiny. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders coordinate Istanbul business visits, scheduling, and independent introductions on a client-paid, flat-fee basis (\"Paid by our clients. Independent of provider commissions.\"). Legal, corporate, banking compliance, and tax filings remain strictly the domain of licensed Turkish attorneys, certified public accountants (SMMM), and official authorities."
+      "text": "Incorporating a Turkish Limited Liability Company (Limited Şirket) or Joint Stock Company (Anonim Şirket) is often faster than activating its corporate bank account. Under tightened compliance standards supervised by the [Banking Regulation and Supervision Agency (BDDK)](https://www.bddk.org.tr/Kurulus/Liste/90) and Türkiye's Financial Crimes Investigation Board (MASAK), commercial banks treat foreign-owned entities with thorough Know Your Customer (KYC) scrutiny. At [Itinerary of Türkiye](https://itineraryofturkiye.com/), we coordinate Istanbul business visits, scheduling, and independent introductions on a client-paid, flat-fee basis. Legal, corporate, banking compliance, and tax filings remain strictly the domain of licensed Turkish attorneys, certified public accountants (SMMM), and official authorities."
     },
     {
       "type": "h2",
@@ -40,7 +40,7 @@
       "items": [
         "Corporate registry pack: Articles of Association published in the Trade Registry Gazette, MERSİS number, and a recent Chamber of Commerce activity certificate (Faaliyet Belgesi).",
         "Authority & tax records: Notarized signature circular (İmza Sirküleri) naming authorized signatories, current tax plate (Vergi Levhası), and valid Turkish Potential Tax IDs for foreign directors.",
-        "UBO & shareholder disclosures: Passports, recent proof of residential address (utility bill or bank statement within 3 months), and—if a foreign parent company owns shares—apostilled and notarized Turkish translations of its Certificate of Incorporation and shareholder registry.",
+        "UBO & shareholder disclosures: Passports, recent proof of residential address (utility bill or bank statement within 3 months), and, if a foreign parent company owns shares, apostilled and notarized Turkish translations of its Certificate of Incorporation and shareholder registry.",
         "Commercial substance evidence: Signed office lease, draft client or supplier contracts, and a concise business plan explaining expected monthly turnover, source of funds, and cross-border counterparties."
       ]
     },
@@ -62,7 +62,7 @@
     },
     {
       "type": "p",
-      "text": "Once your primary Turkish Lira (TRY) corporate account is approved, Turkish commercial banks listed on the [BDDK Deposit Banks registry](https://www.bddk.org.tr/Kurulus/Liste/90) can open linked EUR, USD, GBP, and other foreign-currency sub-accounts under the same customer profile. Each currency receives its own distinct Turkish IBAN (TR...) for domestic EFT/FAST transfers and international SWIFT wires."
+      "text": "Once your primary Turkish Lira (TRY) corporate account is approved, Turkish commercial banks listed on the [BDDK Deposit Banks registry](https://www.bddk.org.tr/Kurulus/Liste/90) can open linked EUR, USD, GBP, and other foreign-currency sub-accounts under the same customer profile. Each currency receives its own distinct Turkish IBAN (TR..) for domestic EFT/FAST transfers and international SWIFT wires."
     },
     {
       "type": "p",
@@ -108,11 +108,11 @@
     },
     {
       "type": "p",
-      "text": "Plan your Istanbul trip accordingly: book your branch appointments early in the week so any follow-up document request can be handled before you fly home. [Itinerary of Türkiye](https://itineraryofturkiye.com/about) coordinates multi-day business itineraries—linking your notary, office-scouting, and branch visits into a calm schedule—and introduces independent licensed Turkish attorneys and SMMM accountants who handle formal company and banking compliance."
+      "text": "Plan your Istanbul trip accordingly: book your branch appointments early in the week so any follow-up document request can be handled before you fly home. [Itinerary of Türkiye](https://itineraryofturkiye.com/about) coordinates multi-day business itineraries, linking your notary, office-scouting, and branch visits into a calm schedule, and introduces independent licensed Turkish attorneys and SMMM accountants who handle formal company and banking compliance."
     },
     {
       "type": "p",
-      "text": "Planning an Istanbul trip for company setup and banking meetings? Contact [Itinerary of Türkiye](https://itineraryofturkiye.com/) for independent, client-paid business travel coordination. For your privacy and security, please do not send passport or ID scans, corporate financial records, or payment details in your first enquiry."
+      "text": "Planning an Istanbul trip for company setup and banking meetings? Contact [Itinerary of Türkiye](https://itineraryofturkiye.com/) for independent, client-paid business travel coordination."
     }
   ],
   "faq": [
@@ -130,7 +130,7 @@
     },
     {
       "q": "Is a minimum initial deposit required to open a Turkish business account?",
-      "a": "Banks do not charge an account-opening fee, though many branches request an initial paid-in capital deposit or operating balance—especially when activating foreign-currency or corporate card facilities."
+      "a": "Banks do not charge an account-opening fee, though many branches request an initial paid-in capital deposit or operating balance, especially when activating foreign-currency or corporate card facilities."
     },
     {
       "q": "Can my company use a virtual office address when applying for a corporate bank account?",

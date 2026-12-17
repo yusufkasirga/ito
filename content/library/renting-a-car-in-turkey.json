@@ -24,11 +24,11 @@
     },
     {
       "type": "p",
-      "text": "Foreign visitors aged 18+ can drive in Türkiye for up to 6 months from entry using a valid national license, though rental agencies typically set a minimum age of 21 (25 for SUVs) and require 1–2 years of license tenure, per the [RAC Türkiye driving checklist](https://www.rac.co.uk/drive/travel/country/turkey/). However, an International Driving Permit (IDP) is mandatory if your license is not in the Latin alphabet—and specifically required under the 1968 Vienna Convention (or a notarized Turkish translation) for UK license holders."
+      "text": "Foreign visitors aged 18+ can drive in Türkiye for up to 6 months from entry using a valid national license, though rental agencies typically set a minimum age of 21 (25 for SUVs) and require 1–2 years of license tenure, per the [RAC Türkiye driving checklist](https://www.rac.co.uk/drive/travel/country/turkey/). However, an International Driving Permit (IDP) is mandatory if your license is not in the Latin alphabet, and specifically required under the 1968 Vienna Convention (or a notarized Turkish translation) for UK license holders."
     },
     {
       "type": "p",
-      "text": "Even if a rental counter hands you keys on a US, Canadian, or EU plastic photocard alone, police checkpoints and insurers can ask for an IDP after an incident. As [Vignetim's 2026 foreign license guide](https://vignetim.com/blog/driving-licence-in-turkey-for-foreigners) and [Türkiye Turing ve Otomobil Kurumu (TURİNG)](https://turing.tr/en/international-driver-permit/) clarify, the older 1949 IDP is not the accepted standard for Türkiye—carry your original home license, a 1968 IDP if applicable, and your passport at all times."
+      "text": "Even if a rental counter hands you keys on a US, Canadian, or EU plastic photocard alone, police checkpoints and insurers can ask for an IDP after an incident. As [Vignetim's 2026 foreign license guide](https://vignetim.com/blog/driving-licence-in-turkey-for-foreigners) and [Türkiye Turing ve Otomobil Kurumu (TURİNG)](https://turing.tr/en/international-driver-permit/) clarify, the older 1949 IDP is not the accepted standard for Türkiye: carry your original home license, a 1968 IDP if applicable, and your passport at all times."
     },
     {
       "type": "h2",
@@ -36,7 +36,7 @@
     },
     {
       "type": "p",
-      "text": "Türkiye's motorways (otoyol) and major Bosphorus crossings are 100% cashless, operating on the HGS (Hızlı Geçiş Sistemi) Fast-Pass System administered by the [General Directorate of Highways (KGM)](https://www.kgm.gov.tr/Sayfalar/KGM/SiteEng/Root/HGSeng.aspx). Reputable Turkish rental cars already carry an HGS windshield sticker linked to the agency's corporate account; you drive straight through HGS lanes at 30 km/h and pay the accumulated tolls—plus a small agency admin fee—upon return."
+      "text": "Türkiye's motorways (otoyol) and major Bosphorus crossings are 100% cashless, operating on the HGS (Hızlı Geçiş Sistemi) Fast-Pass System administered by the [General Directorate of Highways (KGM)](https://www.kgm.gov.tr/Sayfalar/KGM/SiteEng/Root/HGSeng.aspx). Reputable Turkish rental cars already carry an HGS windshield sticker linked to the agency's corporate account; you drive straight through HGS lanes at 30 km/h and pay the accumulated tolls, plus a small agency admin fee, upon return."
     },
     {
       "type": "p",
@@ -102,7 +102,7 @@
       "items": [
         "Credit Card Deposit: Most international and local chains require a physical credit card (not debit or prepaid) in the primary driver's name for a €300–€1,000 security hold.",
         "Glass, Tires & Undercarriage (LCF/GTU): Essential if you plan to drive rural gravel approaches around Cappadocia or Lycian ruin access roads.",
-        "Mandatory Police Report Rule: Under Turkish insurance law, CDW is void—even with full coverage—if you fail to obtain an official accident report (kaza tespit tutanağı) or police/jandarma report (112) before moving a damaged car.",
+        "Mandatory Police Report Rule: Under Turkish insurance law, CDW is void, even with full coverage, if you fail to obtain an official accident report (kaza tespit tutanağı) or police/jandarma report (112) before moving a damaged car.",
         "Automatic vs Manual Transmission: Manual cars still dominate Turkish fleets; reserve an automatic weeks ahead in peak season.",
         "No Cross-Border Driving: Standard Turkish rental contracts prohibit driving into Greece, Bulgaria, or Georgia."
       ]
@@ -149,7 +149,7 @@
     },
     {
       "type": "p",
-      "text": "Debating where to rent a car versus where to use a private driver or [high-speed YHT train](https://itineraryofturkiye.com/blog/trains-in-turkey-guide)? Ask [Itinerary of Türkiye](https://itineraryofturkiye.com/). We are an independent, client-paid, flat-fee advisory run by its two founders—\"Paid by our clients. Independent of provider commissions.\" When sending your first enquiry, please do not include passport or ID scans, medical records, or payment details."
+      "text": "Debating where to rent a car versus where to use a private driver or [high-speed YHT train](https://itineraryofturkiye.com/blog/trains-in-turkey-guide)? Ask [Itinerary of Türkiye](https://itineraryofturkiye.com/)."
     }
   ],
   "faq": [
@@ -167,11 +167,11 @@
     },
     {
       "q": "Is fuel expensive and are gas stations easy to find?",
-      "a": "Gas stations (Opet, Shell, Petrol Ofisi) are plentiful, open 24/7 on main highways, and always full-service—an attendant pumps fuel for you while you pay inside or at the pump by card."
+      "a": "Gas stations (Opet, Shell, Petrol Ofisi) are plentiful, open 24/7 on main highways, and always full-service: an attendant pumps fuel for you while you pay inside or at the pump by card."
     },
     {
       "q": "Should I pick up my rental car at Istanbul Airport or after leaving Istanbul?",
-      "a": "Pick it up only when leaving Istanbul—or fly directly to İzmir, Dalaman, or Antalya and collect the car at the regional airport so you never pay for unused city parking or fight Istanbul traffic."
+      "a": "Pick it up only when leaving Istanbul, or fly directly to İzmir, Dalaman, or Antalya and collect the car at the regional airport so you never pay for unused city parking or fight Istanbul traffic."
     },
     {
       "q": "What happens if I get a speeding ticket in a Turkish rental car?",

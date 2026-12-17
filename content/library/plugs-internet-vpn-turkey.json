@@ -12,7 +12,7 @@
     "European Type F Schuko power outlet and compact USB-C travel adapter on a boutique hotel desk in Istanbul (turkey-type-f-plug-adapter.webp) | Alt Text: Type F wall socket and universal travel adapter charging a laptop on an Istanbul hotel desk",
     "Remote worker on a laptop video call beside a window overlooking the Bosphorus with a mobile hotspot phone (istanbul-hotel-wifi-remote-work.webp) | Alt Text: Traveller taking a video call on a laptop with a smartphone hotspot in a Bosphorus hotel room"
   ],
-  "quickAnswer": "Türkiye uses Type C and Type F plugs at 230V / 50Hz. Install a VPN before arrival if you need domestic Booking.com bookings or restricted work tools. City hotel Wi-Fi handles routine video calls, while foreign phones face a 120-day BTK IMEI limit only on local Turkish SIMs—not international roaming or travel eSIMs.",
+  "quickAnswer": "Türkiye uses Type C and Type F plugs at 230V / 50Hz. Install a VPN before arrival if you need domestic Booking.com bookings or restricted work tools. City hotel Wi-Fi handles routine video calls, while foreign phones face a 120-day BTK IMEI limit only on local Turkish SIMs, not international roaming or travel eSIMs.",
   "category": "Practical Travel Logistics, Money, Visas & Transport",
   "focusKeyword": "plugs internet vpn turkey",
   "cover": "",
@@ -71,7 +71,7 @@
     },
     {
       "type": "p",
-      "text": "Modern phone chargers, laptops, cameras, and CPAP machines are almost always dual-voltage (check the fine print for Input: 100–240V, 50/60Hz). Leave single-voltage 110V North American hairdryers and curling irons at home—even with a travel adapter, 230V power will fry them instantly."
+      "text": "Modern phone chargers, laptops, cameras, and CPAP machines are almost always dual-voltage (check the fine print for Input: 100–240V, 50/60Hz). Leave single-voltage 110V North American hairdryers and curling irons at home, even with a travel adapter, 230V power will fry them instantly."
     },
     {
       "type": "h2",
@@ -103,7 +103,7 @@
     },
     {
       "type": "p",
-      "text": "If you have client presentations or board calls you cannot drop, never rely on hotel Wi-Fi alone. Pair your laptop with a 4.5G/5G smartphone hotspot on Turkcell or Vodafone—Türkiye's mobile data coverage is often faster and more stable than boutique-hotel Wi-Fi, even in rural valleys. Note that public Wi-Fi portals in Türkiye legally require SMS verification to a mobile number, so keep your phone able to receive texts."
+      "text": "If you have client presentations or board calls you cannot drop, never rely on hotel Wi-Fi alone. Pair your laptop with a 4.5G/5G smartphone hotspot on Turkcell or Vodafone: Türkiye's mobile data coverage is often faster and more stable than boutique-hotel Wi-Fi, even in rural valleys. Note that public Wi-Fi portals in Türkiye legally require SMS verification to a mobile number, so keep your phone able to receive texts."
     },
     {
       "type": "h2",
@@ -126,11 +126,11 @@
     },
     {
       "type": "p",
-      "text": "For a standard one- to four-week holiday, you will never come close to the 120-day ceiling—and if you are planning around Turkish national holidays when telecom shops shorten hours, check our [2026–2027 Türkiye public holidays guide](https://itineraryofturkiye.com/blog/turkey-public-holidays-2026)."
+      "text": "For a standard one- to four-week holiday, you will never come close to the 120-day ceiling, and if you are planning around Turkish national holidays when telecom shops shorten hours, check our [2026–2027 Türkiye public holidays guide](https://itineraryofturkiye.com/blog/turkey-public-holidays-2026)."
     },
     {
       "type": "p",
-      "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders advise travellers on practical connectivity, remote-work-friendly hotels, and realistic pacing across every region—strictly on a transparent flat fee (Paid by our clients. Independent of provider commissions.). Please do not send passport or ID scans, medical records, or payment details in a first enquiry; simply share your dates and travel goals."
+      "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), we advise travellers on practical connectivity, remote-work-friendly hotels, and realistic pacing across every region: strictly on a transparent flat fee."
     }
   ],
   "faq": [
@@ -140,7 +140,7 @@
     },
     {
       "q": "Is using a VPN legal for tourists in Türkiye?",
-      "a": "Yes. Using a VPN for privacy, corporate work access, or travel planning is legal for individuals in Türkiye, though some VPN providers' websites are blocked locally—so install yours before you arrive."
+      "a": "Yes. Using a VPN for privacy, corporate work access, or travel planning is legal for individuals in Türkiye, though some VPN providers' websites are blocked locally, so install yours before you arrive."
     },
     {
       "q": "Why can't I book a Turkish hotel on Booking.com while I am in Türkiye?",

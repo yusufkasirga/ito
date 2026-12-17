@@ -21,11 +21,11 @@
   "body": [
     {
       "type": "p",
-      "text": "Moving money across Turkish borders catches many newcomers off guard—not because transfers are impossible, but because choosing the wrong rail can quietly cost 2% to 4% in hidden FX spreads or freeze a closing day over missing compliance paperwork. Knowing when to use a fintech transfer versus a direct bank-to-bank SWIFT wire saves both fees and delays."
+      "text": "Moving money across Turkish borders catches many newcomers off guard, not because transfers are impossible, but because choosing the wrong rail can quietly cost 2% to 4% in hidden FX spreads or freeze a closing day over missing compliance paperwork. Knowing when to use a fintech transfer versus a direct bank-to-bank SWIFT wire saves both fees and delays."
     },
     {
       "type": "p",
-      "text": "Advisory boundary: [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye (\"Paid by our clients. Independent of provider commissions.\"). We do not provide banking, tax, or legal advice, and we hold no commission agreements with any bank or transfer app. Official compliance and tax filings belong to your bank, MASAK, and licensed Turkish attorneys or SMMMs."
+      "text": "We do not provide banking, tax, or legal advice, and we hold no commission agreements with any bank or transfer app. Official compliance and tax filings belong to your bank, MASAK, and licensed Turkish attorneys or SMMMs."
     },
     {
       "type": "h2",
@@ -108,7 +108,7 @@
     },
     {
       "type": "p",
-      "text": "Always check the fee instruction before confirming an outbound wire: SHA splits fees (meaning the receiving bank or intermediary deducts charges from your principal), while OUR pays all known upstream fees upfront so the recipient gets the exact invoice amount. Even with OUR, compare each bank's outgoing SWIFT tariff—fees differ sharply between retail tiers and private banking accounts."
+      "text": "Always check the fee instruction before confirming an outbound wire: SHA splits fees (meaning the receiving bank or intermediary deducts charges from your principal), while OUR pays all known upstream fees upfront so the recipient gets the exact invoice amount. Even with OUR, compare each bank's outgoing SWIFT tariff: fees differ sharply between retail tiers and private banking accounts."
     },
     {
       "type": "h2",
@@ -116,7 +116,7 @@
     },
     {
       "type": "p",
-      "text": "Holding only Turkish lira exposes your savings to currency depreciation when local inflation outpaces exchange stability. Opening linked TRY, EUR, USD, and GBP sub-accounts at a major Turkish bank—paired with an international multi-currency account abroad—lets you keep core reserves in hard currency and convert only 30 to 60 days of local living expenses at a time."
+      "text": "Holding only Turkish lira exposes your savings to currency depreciation when local inflation outpaces exchange stability. Opening linked TRY, EUR, USD, and GBP sub-accounts at a major Turkish bank, paired with an international multi-currency account abroad, lets you keep core reserves in hard currency and convert only 30 to 60 days of local living expenses at a time."
     },
     {
       "type": "p",
@@ -124,7 +124,7 @@
     },
     {
       "type": "p",
-      "text": "Coordinating a relocation, business trip, or medical stay in Türkiye? Learn how our two founders work on our [About page](https://itineraryofturkiye.com/about), see our [medical travel coordination](https://itineraryofturkiye.com/services/medical-tourism), or explore independent planning at [Itinerary of Türkiye](https://itineraryofturkiye.com/). In your first enquiry, please do not share passport or ID scans, financial statements, medical records, or payment details—a short note outlining your plans is all we need."
+      "text": "Coordinating a relocation, business trip, or medical stay in Türkiye? Learn how we work on our [About page](https://itineraryofturkiye.com/about), see our [medical travel coordination](https://itineraryofturkiye.com/services/medical-tourism), or explore independent planning at [Itinerary of Türkiye](https://itineraryofturkiye.com/)."
     }
   ],
   "faq": [
@@ -134,7 +134,7 @@
     },
     {
       "q": "What is a 26-character Turkish IBAN?",
-      "a": "Every Turkish bank account has a 26-character IBAN starting with TR. Note that your TRY, EUR, and USD sub-accounts at the same Turkish bank each have their own distinct IBAN—sending EUR to a TRY IBAN can trigger an automatic, unfavorable conversion."
+      "a": "Every Turkish bank account has a 26-character IBAN starting with TR. Note that your TRY, EUR, and USD sub-accounts at the same Turkish bank each have their own distinct IBAN: sending EUR to a TRY IBAN can trigger an automatic, unfavorable conversion."
     },
     {
       "q": "How long does a SWIFT wire take to reach a Turkish bank?",

@@ -20,7 +20,7 @@
   "body": [
     {
       "type": "p",
-      "text": "No surgical procedure is risk-free, whether performed in London, New York, or Istanbul. The [UK FCDO Turkey travel advice](https://www.gov.uk/foreign-travel-advice/turkey/health) and [GOV.UK Travel Aware surgery abroad guidance](https://travelaware.campaign.gov.uk/surgery-abroad-cut-out-the-risk/) emphasize planning for unexpected clinical events before you leave home rather than improvising during an emergency. At [Itinerary of Türkiye](https://itineraryofturkiye.com/about), our two founders operate on a client-paid, flat-fee model—paid by our clients and independent of provider commissions—so our loyalty sits solely with you when plans change. We coordinate your visit. Your licensed medical team makes clinical decisions."
+      "text": "No surgical procedure is risk-free, whether performed in London, New York, or Istanbul. The [UK FCDO Turkey travel advice](https://www.gov.uk/foreign-travel-advice/turkey/health) and [GOV.UK Travel Aware surgery abroad guidance](https://travelaware.campaign.gov.uk/surgery-abroad-cut-out-the-risk/) emphasize planning for unexpected clinical events before you leave home rather than improvising during an emergency. At [Itinerary of Türkiye](https://itineraryofturkiye.com/about), our two founders operate on a client-paid, flat-fee model, so our loyalty sits solely with you when plans change. We coordinate your visit. Your licensed medical team makes clinical decisions."
     },
     {
       "type": "h2",
@@ -32,12 +32,12 @@
     },
     {
       "type": "p",
-      "text": "Both the [NHS cosmetic surgery abroad guide](https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/advice/cosmetic-surgery-abroad/) and the [British Association of Aesthetic Plastic Surgeons (BAAPS)](https://baaps.org.uk/patients/safety_in_surgery/cosmetic_tourism.aspx) warn that home public health systems generally cover life-threatening emergencies only—not routine wound revisions or delayed follow-up care. Prepare these core items before departure:"
+      "text": "Both the [NHS cosmetic surgery abroad guide](https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/advice/cosmetic-surgery-abroad/) and the [British Association of Aesthetic Plastic Surgeons (BAAPS)](https://baaps.org.uk/patients/safety_in_surgery/cosmetic_tourism.aspx) warn that home public health systems generally cover life-threatening emergencies only, not routine wound revisions or delayed follow-up care. Prepare these core items before departure:"
     },
     {
       "type": "ul",
       "items": [
-        "Signed hospital complication policy: Written terms stating what revision surgery, imaging, antibiotics, or extra inpatient nights are covered—and what costs fall on the patient.",
+        "Signed hospital complication policy: Written terms stating what revision surgery, imaging, antibiotics, or extra inpatient nights are covered, and what costs fall on the patient.",
         "Full English clinical record plan: Confirmation that you will receive operative notes, implant serial numbers, pathology reports, and medication charts before discharge.",
         "24/7 clinical escalation numbers: Direct hospital emergency department phone and Turkish emergency ambulance number (112), not just a sales coordinator's WhatsApp.",
         "Financial & flight buffer: A flexible return ticket and accessible credit limit to cover unexpected hotel nights before insurance reimbursement clears."
@@ -95,7 +95,7 @@
     },
     {
       "type": "p",
-      "text": "Dedicated providers—such as [Medical Travel Shield](https://www.medicaltravelshield.com/) for international travellers or Turkish health-tourism complication policies issued through licensed insurers—must be purchased before your procedure date and verified for your exact surgery type."
+      "text": "Dedicated providers, such as [Medical Travel Shield](https://www.medicaltravelshield.com/) for international travellers or Turkish health-tourism complication policies issued through licensed insurers, must be purchased before your procedure date and verified for your exact surgery type."
     },
     {
       "type": "h2",
@@ -111,7 +111,7 @@
     },
     {
       "type": "p",
-      "text": "If you want a realistic, safety-first itinerary with flexible accommodation and local Istanbul backup, reach out via our [medical tourism coordination page](https://itineraryofturkiye.com/services/medical-tourism) or learn how our two founders work on our [About page](https://itineraryofturkiye.com/about). Please do not send passport or ID scans, medical records, or payment details in your first enquiry—just share your planned dates and logistical questions so we can explain how we support your stay."
+      "text": "If you want a realistic, safety-first itinerary with flexible accommodation and local Istanbul backup, reach out via our [medical tourism coordination page](https://itineraryofturkiye.com/services/medical-tourism) or learn how we work on our [About page](https://itineraryofturkiye.com/about)."
     }
   ],
   "faq": [
@@ -121,7 +121,7 @@
     },
     {
       "q": "Does Turkish law require clinics to offer complication insurance?",
-      "a": "Turkish health tourism regulations require authorized providers to operate within strict licensing frameworks, and many surgical packages include a local complication policy. Always read the actual insurance certificate—coverage periods and exclusions vary widely."
+      "a": "Turkish health tourism regulations require authorized providers to operate within strict licensing frameworks, and many surgical packages include a local complication policy. Always read the actual insurance certificate: coverage periods and exclusions vary widely."
     },
     {
       "q": "Should I fly home early if I feel unwell after discharge?",
