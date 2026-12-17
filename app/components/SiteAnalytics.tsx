@@ -1,8 +1,19 @@
 "use client";
 
-import { Analytics, type BeforeSend } from "@vercel/analytics/react";
+import { useEffect } from "react";
+import { Analytics, track, type BeforeSend } from "@vercel/analytics/react";
+import { isEngaged, isLikelyAutomation } from "@/lib/bot-signals.mjs";
 
-const omitGuideQuery: BeforeSend = (event) => {
+// Otomasyon izi taşıyan tarayıcıları (webdriver bayrağı, HeadlessChrome,
+// bilinen bot kullanıcı aracıları) bir kez tespit et; bu istemcilerden gelen
+// sayfa görüntüleme ve özel olaylar Web Analytics'e hiç gönderilmez.
+function automationDetected() {
+  return typeof navigator !== "undefined" && isLikelyAutomation(navigator);
+}
+
+const filterEvents: BeforeSend = (event) => {
+  if (automationDetected()) return null;
+
   const url = new URL(event.url, window.location.origin);
 
   if (!/^\/(?:de\/)?blog\/?$/.test(url.pathname) || !url.searchParams.has("q")) {
@@ -13,6 +24,78 @@ const omitGuideQuery: BeforeSend = (event) => {
   return { ...event, url: url.href };
 };
 
+const ENGAGED_KEY = "ito:engaged";
+
+/**
+ * "engaged_visit" olayı: gerçek bir okurun güçlü işareti.
+ * Sekme başına bir kez, ancak hem güvenilir (isTrusted) bir kullanıcı
+ * etkileşimi (kaydırma, dokunma, tıklama, tuş) olduğunda hem de sayfa en az
+ * 8 sn görünür kaldığında gönderilir. Botlar genelde ikisini birden yapmaz.
+ * Kişisel veri gönderilmez; yalnızca girişin yolu ve dili.
+ */
+function useEngagedVisit() {
+  useEffect(() => {
+    if (automationDetected()) return;
+    try {
+      if (sessionStorage.getItem(ENGAGED_KEY)) return;
+    } catch {
+      // sessionStorage kapalıysa da ölçmeye devam et
+    }
+
+    let interacted = false;
+    let visibleMs = 0;
+    let visibleSince = document.visibilityState === "visible" ? Date.now() : 0;
+    let done = false;
+    const interactionEvents = ["pointerdown", "keydown", "touchstart", "wheel", "scroll"] as const;
+
+    function check() {
+      if (done) return;
+      const total = visibleMs + (visibleSince ? Date.now() - visibleSince : 0);
+      if (!isEngaged({ visibleMs: total, interacted })) return;
+      done = true;
+      try {
+        sessionStorage.setItem(ENGAGED_KEY, "1");
+      } catch {}
+      const path = window.location.pathname;
+      const locale = path.match(/^\/(de|es|ru|ko|zh-cn)(?:\/|$)/)?.[1] ?? "en";
+      track("engaged_visit", { path, locale });
+      cleanup();
+    }
+
+    function onInteract(e: Event) {
+      if (!e.isTrusted) return;
+      interacted = true;
+      check();
+    }
+
+    function onVisibility() {
+      if (document.visibilityState === "visible") {
+        visibleSince = Date.now();
+      } else if (visibleSince) {
+        visibleMs += Date.now() - visibleSince;
+        visibleSince = 0;
+      }
+    }
+
+    const timer = window.setInterval(check, 2000);
+    interactionEvents.forEach((name) =>
+      window.addEventListener(name, onInteract, { passive: true, capture: true }),
+    );
+    document.addEventListener("visibilitychange", onVisibility);
+
+    function cleanup() {
+      window.clearInterval(timer);
+      interactionEvents.forEach((name) =>
+        window.removeEventListener(name, onInteract, { capture: true }),
+      );
+      document.removeEventListener("visibilitychange", onVisibility);
+    }
+
+    return cleanup;
+  }, []);
+}
+
 export default function SiteAnalytics() {
-  return <Analytics beforeSend={omitGuideQuery} />;
+  useEngagedVisit();
+  return <Analytics beforeSend={filterEvents} />;
 }
