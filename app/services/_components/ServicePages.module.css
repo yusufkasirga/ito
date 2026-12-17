@@ -159,3 +159,6 @@
   .footer { gap: 23px; }
 }
 @media (prefers-reduced-motion: reduce) { .primary, .guidePhoto img { transition: none; } }
+
+/* Page and section titles share the site display face (see --ito-display in globals.css). */
+.heroCopy h1, .section h2, .enquiry h2 { font-family: var(--ito-display); letter-spacing: -.045em; }

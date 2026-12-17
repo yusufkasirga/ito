@@ -10,6 +10,8 @@
   --ito-line: #d5dcd7;
   --ito-muted: #455c64;
   --ito-danger: #96382d;
+  /* One display face for every page title. Change it here to restyle the whole site. */
+  --ito-display: var(--font-playfair), Georgia, serif;
 }
 
 html { scroll-behavior: smooth; scroll-padding-top: 100px; }

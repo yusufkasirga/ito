@@ -11,6 +11,7 @@ import {
   type GuideSearchParams,
   type GuideTopicId,
 } from '@/lib/guide-topics';
+import SiteFooter from '@/app/components/SiteFooter';
 import SiteHeader from '@/app/components/SiteHeader';
 import EditorialPhoto from '@/app/components/EditorialPhoto';
 import photoStyles from '@/app/components/EditorialPhoto.module.css';
@@ -134,6 +135,7 @@ export default async function BlogIndex({ searchParams }: GuideIndexProps) {
   const pageHref = (page: number) => `${guideListingHref({ ...listing, collection, page })}#guide-results`;
 
   return (
+    <>
     <main className={`${styles.page} ${!isUnfiltered ? styles.filtered : ''}`}>
       <SiteHeader />
       <div className={styles.wrap}>
@@ -267,14 +269,15 @@ export default async function BlogIndex({ searchParams }: GuideIndexProps) {
           </div>
           <Link href="/contact" className={styles.primaryLink}>Tell us about your visit</Link>
         </section>
-        <footer className={styles.footer}>
-          <Link href="/" className={styles.footerBrand}>Itinerary of Türkiye</Link>
+        <div className={styles.footer}>
           <div className={styles.languages}>
             <span>Guides in other languages</span>
             <BlogLanguageLinks locale="en" />
           </div>
-        </footer>
+        </div>
       </div>
     </main>
+    <SiteFooter />
+    </>
   );
 }

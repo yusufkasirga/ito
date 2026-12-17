@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SITE_URL } from '@/lib/config';
 import SiteHeader from '@/app/components/SiteHeader';
+import SiteFooter from '@/app/components/SiteFooter';
 import EditorialPhoto from '@/app/components/EditorialPhoto';
 import Link from 'next/link';
 import { getDestination, destinationSlugs } from '../destinationData';
@@ -154,6 +155,6 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         <Link href="/services/tourism"><span>Personal planning</span><h3>Bring your route together.</h3><p>See how client-paid planning works, what ITO can coordinate and how fees are agreed.</p><strong>Explore private journey support</strong></Link>
       </div></section>
     </main>
-    <footer className={styles.footer}><Link className={styles.brand} href="/" aria-label="Itinerary of Türkiye home">ito.</Link><span>A local perspective on Türkiye.</span><nav aria-label="ITO information"><Link href="/about">About ITO</Link><Link href="/editorial-policy">Editorial policy</Link><Link href="/standard">Provider review criteria</Link><Link href="/legal-notice">Company details</Link></nav></footer>
+    <SiteFooter />
   </div>;
 }
