@@ -226,13 +226,42 @@ export function articlePhotoDescription(src: string): PhotoDescription {
   return stockDescriptions[src] ?? { alt: '' };
 }
 
+// Istanbul is the subject of far more guides than any other place, so one
+// stock cover would repeat on dozens of pages. Match the photo to the subject
+// where the slug names one, and otherwise spread guides across the set.
+const istanbulSubjects: readonly [RegExp, string][] = [
+  [/(?:^|-)(?:tram|trams|metro|metrobus|marmaray|istanbulkart|transport|taxi|taxis|funicular)(?:-|$)/, '/images/hero-tram-1000x1250.jpg'],
+  [/(?:^|-)(?:bosphorus|bridge|night|nightlife|evening|sunset|new-years?|nye|ortakoy|uskudar)(?:-|$)/, '/images/pexels-1549326-800x1200.jpg'],
+  [/(?:^|-)(?:galata|karakoy|beyoglu|pera|taksim|istiklal|cihangir|balat|fener|neighbou?rhoods?|stay|hotels?)(?:-|$)/, '/images/home/galata-route.webp'],
+  [/(?:^|-)(?:museums?|topkapi|hagia|sultanahmet|cistern|palace|palaces|archaeology|history|heritage|old-city)(?:-|$)/, '/images/hero-poster-1920x1080.jpg'],
+  [/(?:^|-)(?:mosques?|ramadan|eid|bayram|prayer|etiquette)(?:-|$)/, '/images/about-bluemosque-1200x1040.jpg'],
+  [/(?:^|-)(?:bazaars?|shopping|markets?|souvenirs?|crafts?|carpets?)(?:-|$)/, '/images/home/grand-bazaar-lamps.jpg'],
+  [/(?:^|-)(?:food|breakfast|cuisine|eat|eating|meze|desserts?|kebabs?|restaurants?|coffee|tea)(?:-|$)/, '/images/home/turkish-breakfast.jpg'],
+];
+const istanbulSet = [
+  '/images/dest/istanbul.jpg',
+  '/images/home/galata-tower.jpg',
+  '/images/hero-poster-1920x1080.jpg',
+  '/images/home/galata-route.webp',
+  '/images/hero-galata-1000x1250.jpg',
+  '/images/about-bluemosque-1200x1040.jpg',
+] as const;
+
+export function istanbulPhoto(slug: string): string {
+  const subject = istanbulSubjects.find(([pattern]) => pattern.test(slug))?.[1];
+  if (subject) return subject;
+  let hash = 0;
+  for (const character of slug) hash = (hash * 31 + character.charCodeAt(0)) >>> 0;
+  return istanbulSet[hash % istanbulSet.length];
+}
+
 /** Explicit editorial covers take precedence over topic and destination stock. */
 export function articleIllustration(view: {
   slug: string; title: string; category?: string; heroPrimary: string; heroFallback: string; coverAlt?: string; coverPosition?: string;
 }) {
   const primary = view.heroPrimary;
   const supplied = view.heroFallback || (destinationPhotoPaths.has(primary) || !/^\/images\/(blog|dest)\//.test(primary) ? primary : '');
-  if (supplied) return { src: supplied, ...articlePhotoDescription(supplied), ...(view.coverAlt ? { alt: view.coverAlt } : {}), ...(view.coverPosition ? { position: view.coverPosition } : {}) };
+  if (supplied && supplied !== '/images/dest/istanbul.jpg') return { src: supplied, ...articlePhotoDescription(supplied), ...(view.coverAlt ? { alt: view.coverAlt } : {}), ...(view.coverPosition ? { position: view.coverPosition } : {}) };
 
   const topic = getGuideTopic({ ...view, category: view.category ?? '' }).id;
   const parts = view.slug.split('-');
@@ -262,5 +291,6 @@ export function articleIllustration(view: {
   } else if (topic === 'seasons' || topic === 'destinations') {
     src = '/images/home/uchisar-guide.webp';
   }
-  return { src, ...articlePhotoDescription(src) };
+  if (supplied === '/images/dest/istanbul.jpg' || src === '/images/dest/istanbul.jpg') src = istanbulPhoto(view.slug);
+  return { src, ...articlePhotoDescription(src), ...(src === supplied && view.coverAlt ? { alt: view.coverAlt } : {}) };
 }
