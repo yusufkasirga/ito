@@ -15,7 +15,7 @@ export type ContentArticle = {
   body: ({ type: 'h2' | 'p'; text: string } | { type: 'ul'; items: string[] })[];
   sources: { title: string; url: string; publisher?: string; accessedISO?: string }[];
   author?: { name: string; url: string; type?: 'Person' | 'Organization' };
-  seo: { intent: string; keywords: string[]; topicKey: string; uniqueValue: string };
+  seo: { intent: string; keywords: string[]; topicKey: string; uniqueValue: string; title?: string; description?: string };
   quality: { score: number; factChecked: boolean; semanticReviewed: boolean; localizationReviewed: boolean; risk: 'low' | 'sensitive'; reviewNotes: string };
 };
 export const CONTENT_LOCALES: ContentLocale[];

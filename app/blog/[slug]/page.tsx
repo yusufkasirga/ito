@@ -26,8 +26,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const authorName = entry.author?.name ?? 'Itinerary of Türkiye';
   const image = new URL(entry.cover, SITE_URL).toString();
   return {
-    title: `${entry.title} — Itinerary of Türkiye`,
-    description: entry.excerpt,
+    title: entry.seoTitle ? { absolute: entry.seoTitle } : `${entry.title} — Itinerary of Türkiye`,
+    description: entry.metaDescription ?? entry.excerpt,
     authors: [{ name: authorName, url: new URL(entry.author?.url ?? '/about', SITE_URL).toString() }],
     alternates: getBlogAlternates(slug),
     openGraph: {
