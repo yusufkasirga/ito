@@ -12,7 +12,13 @@
   "quickAnswer": "Diyarbakır anchors Upper Mesopotamia with 5.8 km of UNESCO-listed Roman-Byzantine basalt walls overlooking the Tigris River and Hevsel Gardens. Inside Sur's historic core, walk between Hasan Paşa Hanı, the Great Mosque, and İçkale before pairing the city with Mardin (95 km south) and Hasankeyf in spring or autumn.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "diyarbakir travel guide",
-  "cover": "",
+  "cover": "/images/library/diyarbakir-travel-guide.jpg",
+  "coverAlt": "Diyarbakır's black basalt city walls above the old town houses",
+  "coverCredit": {
+    "name": "HÜSEYİN AVCI",
+    "url": "https://www.pexels.com/@huseyi-n-avci-351050981",
+    "sourceUrl": "https://www.pexels.com/photo/historic-diyarbakir-city-walls-and-fortification-29452195/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",
@@ -44,7 +50,7 @@
     },
     {
       "type": "p",
-      "text": "Start early at Hasan Paşa Hanı—described by 17th-century chronicler Evliya Çelebi as solid as a castle—for a traditional Diyarbakır breakfast of braided örgü peyniri cheese, clotted cream, and warm flatbread ([Go Türkiye](https://goturkiye.com/diyarbakir/see)). Step directly across Gazi Caddesi into Ulu Cami, converted after 639 CE and rebuilt in 1091 under Great Seljuk Sultan Malik-Shah I; its courtyard arcades reuse Roman-era Corinthian columns and border the Mesudiye Madrasa. Before dusk, drive or take a short taxi south to On Gözlü Köprü (built in 1065 under the Marwanid dynasty) for tea beside the Tigris as the sun drops behind the basalt ridges."
+      "text": "Start early at Hasan Paşa Hanı, described by 17th-century chronicler Evliya Çelebi as solid as a castle, for a traditional Diyarbakır breakfast of braided örgü peyniri cheese, clotted cream, and warm flatbread ([Go Türkiye](https://goturkiye.com/diyarbakir/see)). Step directly across Gazi Caddesi into Ulu Cami, converted after 639 CE and rebuilt in 1091 under Great Seljuk Sultan Malik-Shah I; its courtyard arcades reuse Roman-era Corinthian columns and border the Mesudiye Madrasa. Before dusk, drive or take a short taxi south to On Gözlü Köprü (built in 1065 under the Marwanid dynasty) for tea beside the Tigris as the sun drops behind the basalt ridges."
     },
     {
       "type": "h2",
@@ -116,11 +122,11 @@
     },
     {
       "type": "p",
-      "text": "Spring turns Hevsel Gardens lush green and fills the Tigris with snowmelt, while October brings mild afternoons, pomegranate harvests, and crisp photography light across the walls. Winter (December to February) is cool and quiet—averaging 6°C to 11°C by day with occasional rain—and can work well for museum-focused trips; compare winter conditions nationwide in our [winter travel guide to Türkiye](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)."
+      "text": "Spring turns Hevsel Gardens lush green and fills the Tigris with snowmelt, while October brings mild afternoons, pomegranate harvests, and crisp photography light across the walls. Winter (December to February) is cool and quiet, averaging 6°C to 11°C by day with occasional rain, and can work well for museum-focused trips; compare winter conditions nationwide in our [winter travel guide to Türkiye](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide)."
     },
     {
       "type": "p",
-      "text": "Planning a Diyarbakır, Mardin, and Upper Mesopotamia route? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. When you send your first enquiry, please share your rough travel dates and interests only; do not include passport or ID scans, medical or financial records, or payment details."
+      "text": "Planning a Diyarbakır, Mardin, and Upper Mesopotamia route?"
     }
   ],
   "faq": [
@@ -134,7 +140,7 @@
     },
     {
       "q": "Can you walk on top of the Diyarbakır City Walls?",
-      "a": "Selected restored bastions and wall sections—including Keçi Burcu (Goat Bastion), Ulu Beden, and areas near İçkale—are open for panoramic views, though not the entire 5.8 km circuit is continuously walkable along the parapet."
+      "a": "Selected restored bastions and wall sections, including Keçi Burcu (Goat Bastion), Ulu Beden, and areas near İçkale, are open for panoramic views, though not the entire 5.8 km circuit is continuously walkable along the parapet."
     },
     {
       "q": "What is the best food to try in Diyarbakır?",

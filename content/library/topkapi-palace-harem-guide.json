@@ -12,7 +12,13 @@
   "quickAnswer": "Foreign visitors to Topkapı Palace buy a single 2,750 TL combined ticket covering the four courtyards, the Harem, and Hagia Irene via [Milli Saraylar](https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi). Arrive at 09:00, walk straight to the Treasury and Sacred Relics before tour groups peak at 10:30, budget 3 to 4 hours, and remember Topkapı is closed Tuesdays.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "topkapi palace harem guide",
-  "cover": "",
+  "cover": "/images/library/topkapi-palace-harem-guide.jpg",
+  "coverAlt": "The Baghdad Kiosk on a marble terrace at Topkapı Palace",
+  "coverCredit": {
+    "name": "Mert aslan",
+    "url": "https://www.pexels.com/@gezginfoto",
+    "sourceUrl": "https://www.pexels.com/photo/pavilion-with-dome-roof-12842870/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",
@@ -102,7 +108,7 @@
     },
     {
       "type": "p",
-      "text": "Topkapı Palace—including the Harem and Hagia Irene—is closed every Tuesday, per the official [Milli Saraylar visiting schedule](https://www.millisaraylar.gov.tr/AnaSayfa/ZiyaretBilgileri). This trips up many travelers because Dolmabahçe Palace and most other National Palaces in Istanbul close on Mondays instead, making Monday an active day at Topkapı and Tuesday a quiet one."
+      "text": "Topkapı Palace, including the Harem and Hagia Irene, is closed every Tuesday, per the official [Milli Saraylar visiting schedule](https://www.millisaraylar.gov.tr/AnaSayfa/ZiyaretBilgileri). This trips up many travelers because Dolmabahçe Palace and most other National Palaces in Istanbul close on Mondays instead, making Monday an active day at Topkapı and Tuesday a quiet one."
     },
     {
       "type": "p",
@@ -119,16 +125,8 @@
         "Wear supportive flat shoes for uneven courtyard cobbles and bring a light scarf or layer for the Sacred Relics Chamber.",
         "Enter via the Sultanahmet or Gülhane T1 tram stop before 09:00.",
         "Start at the Treasury and Sacred Relics before looping back to the Harem.",
-        "Keep your combined QR ticket accessible—staff scan it again at the Harem and Hagia Irene entrances."
+        "Keep your combined QR ticket accessible: staff scan it again at the Harem and Hagia Irene entrances."
       ]
-    },
-    {
-      "type": "h2",
-      "text": "Plan Your Historic Peninsula Logistics Independently"
-    },
-    {
-      "type": "p",
-      "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye. Paid by our clients. Independent of provider commissions. If you want a crowd-proof Sultanahmet schedule that aligns Tuesday closures with your hotel location, read [how we work](https://itineraryofturkiye.com/about) and reach out—please do not send passport or ID scans, medical or financial records, or payment details in a first enquiry."
     }
   ],
   "faq": [
@@ -142,7 +140,7 @@
     },
     {
       "q": "Is Topkapı Palace open on Mondays?",
-      "a": "Yes. Topkapı Palace is open on Mondays from 09:00 and closes on Tuesdays—the exact opposite of Dolmabahçe Palace."
+      "a": "Yes. Topkapı Palace is open on Mondays from 09:00 and closes on Tuesdays, the exact opposite of Dolmabahçe Palace."
     },
     {
       "q": "Are audio guides included with the combined ticket?",

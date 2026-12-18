@@ -216,3 +216,7 @@
   .intro h1 { font-size: clamp(36px, 7.3vw, 55px); }
   .intro .searchField { flex-basis: 100%; }
 }
+
+/* Page and section titles share the site display face (see --ito-display in globals.css). */
+.intro h1, .sectionHeading h2, .resultsHeading h2, .helpPanel h2, .emptyState h3 { font-family: var(--ito-display); letter-spacing: -.04em; }
+.footer { justify-content: flex-end; }

@@ -20,7 +20,7 @@
   "body": [
     {
       "type": "p",
-      "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders organize flat-fee scouting trips, neighborhood orientation, and independent local introductions across Istanbul, Antalya, and other Turkish cities. Paid by our clients and independent of provider commissions, we do not issue legal determinations, review leases, or file immigration applications—those belong exclusively to licensed Turkish attorneys and official authorities (Göç İdaresi and Nüfus)."
+      "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), we organize flat-fee scouting trips, neighborhood orientation, and independent local introductions across Istanbul, Antalya, and other Turkish cities. Paid by our clients and independent of provider commissions, we do not issue legal determinations, review leases, or file immigration applications: those belong exclusively to licensed Turkish attorneys and official authorities (Göç İdaresi and Nüfus)."
     },
     {
       "type": "h2",
@@ -40,7 +40,7 @@
     },
     {
       "type": "p",
-      "text": "Never rely on a landlord's or broker's verbal assurance that an area is \"open.\" Verify the exact administrative mahalle name—not the informal marketing name of a residential complex—against the official [Göç İdaresi Mahalle Kapatma Duyurusu](https://www.goc.gov.tr/mahalle-kapatma-duyurusu-hk2), the [Istanbul Provincial Migration Announcement](https://istanbul.goc.gov.tr/-mahalle-kapatma-duyurusu-hk-), and the live address screen on [e-Ikamet](https://e-ikamet.goc.gov.tr/)."
+      "text": "Never rely on a landlord's or broker's verbal assurance that an area is \"open.\" Verify the exact administrative mahalle name, not the informal marketing name of a residential complex, against the official [Göç İdaresi Mahalle Kapatma Duyurusu](https://www.goc.gov.tr/mahalle-kapatma-duyurusu-hk2), the [Istanbul Provincial Migration Announcement](https://istanbul.goc.gov.tr/-mahalle-kapatma-duyurusu-hk-), and the live address screen on [e-Ikamet](https://e-ikamet.goc.gov.tr/)."
     },
     {
       "type": "p",
@@ -61,11 +61,11 @@
     },
     {
       "type": "p",
-      "text": "In Istanbul, Göç İdaresi's July 2022 list closed 54 individual neighborhoods across 15 districts—with the highest counts in Fatih, Beyoğlu, and Esenyurt—plus selected pockets in Şişli (such as Mecidiyeköy) and Beşiktaş. Separately, a 2023 [Göç İdaresi Istanbul Press Release](https://www.goc.gov.tr/istanbulda-39-ilcenin-yabancilarin-ikamet-izinlerine-kapatildigi-iddialarina-iliskin-basin-aciklamasi) confirmed district-wide first-application restrictions in Fatih and Esenyurt alongside eight other European-side districts."
+      "text": "In Istanbul, Göç İdaresi's July 2022 list closed 54 individual neighborhoods across 15 districts, with the highest counts in Fatih, Beyoğlu, and Esenyurt, plus selected pockets in Şişli (such as Mecidiyeköy) and Beşiktaş. Separately, a 2023 [Göç İdaresi Istanbul Press Release](https://www.goc.gov.tr/istanbulda-39-ilcenin-yabancilarin-ikamet-izinlerine-kapatildigi-iddialarina-iliskin-basin-aciklamasi) confirmed district-wide first-application restrictions in Fatih and Esenyurt alongside eight other European-side districts."
     },
     {
       "type": "p",
-      "text": "Even where provincial enforcement shifts over time—as legal practitioners reported across parts of Istanbul and Alanya in mid-2026—treat historically restricted districts with caution until confirmed on the day you apply. Antalya also had prominent closed pockets on the 2022 list, particularly in Konyaaltı, Muratpaşa, and Alanya (Mahmutlar, Kestel, Avsallar, Kargıcak)."
+      "text": "Even where provincial enforcement shifts over time, as legal practitioners reported across parts of Istanbul and Alanya in mid-2026, treat historically restricted districts with caution until confirmed on the day you apply. Antalya also had prominent closed pockets on the 2022 list, particularly in Konyaaltı, Muratpaşa, and Alanya (Mahmutlar, Kestel, Avsallar, Kargıcak)."
     },
     {
       "type": "table",
@@ -108,7 +108,7 @@
     },
     {
       "type": "p",
-      "text": "If you submit a first-time Ikamet application using a restricted address, Göç İdaresi will reject the application on address grounds—even if your lease is notarized, your rent is paid a year upfront, or you purchased property. A refusal does not legally void your private rental contract, leaving you liable for lease obligations unless you negotiate an exit."
+      "text": "If you submit a first-time Ikamet application using a restricted address, Göç İdaresi will reject the application on address grounds, even if your lease is notarized, your rent is paid a year upfront, or you purchased property. A refusal does not legally void your private rental contract, leaving you liable for lease obligations unless you negotiate an exit."
     },
     {
       "type": "p",
@@ -116,7 +116,7 @@
     },
     {
       "type": "p",
-      "text": "When you are ready to scout open neighborhoods in person with independent, commission-free guidance, learn more [about Itinerary of Türkiye](https://itineraryofturkiye.com/about) and send us a brief note. Please never include passport or ID scans, medical or financial records, or payment details in your first enquiry."
+      "text": "When you are ready to scout open neighborhoods in person with independent, commission-free guidance, learn more [about Itinerary of Türkiye](https://itineraryofturkiye.com/about) and send us a brief note."
     }
   ],
   "faq": [
@@ -134,7 +134,7 @@
     },
     {
       "q": "Why do two apartments on the same street sometimes have different Ikamet eligibility?",
-      "a": "Because Turkish administrative boundaries follow mahalle lines—one side of a boulevard can sit in a closed mahalle while the opposite side belongs to an open one."
+      "a": "Because Turkish administrative boundaries follow mahalle lines: one side of a boulevard can sit in a closed mahalle while the opposite side belongs to an open one."
     },
     {
       "q": "How can I find the official mahalle name for an apartment listing?",

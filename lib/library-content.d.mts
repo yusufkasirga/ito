@@ -22,6 +22,8 @@ export type LibraryArticle = {
   cover: string;
   textOnly?: boolean;
   coverAlt?: string;
+  /** CSS object-position for the cover, e.g. "50% 20%", when a centred crop cuts the subject. */
+  coverPosition?: string;
   coverCredit?: { name: string; url: string; sourceUrl: string };
   images: LibraryImage[];
   imageIdeas?: string[];

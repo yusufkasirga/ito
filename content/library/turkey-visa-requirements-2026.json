@@ -91,12 +91,12 @@
     },
     {
       "type": "p",
-      "text": "Copycat sites buy top search ads and charge two to four times the government fee—or issue invalid PDFs. Follow four strict rules:"
+      "text": "Copycat sites buy top search ads and charge two to four times the government fee, or issue invalid PDFs. Follow four strict rules:"
     },
     {
       "type": "ul",
       "items": [
-        "Use only .gov.tr: The sole official portal is [evisa.gov.tr](https://evisa.gov.tr/register/) (FAQs at [evisa.gov.tr/faq](https://evisa.gov.tr/faq/)). Avoid every .com or .org lookalike.",
+        "Use only.gov.tr: The sole official portal is [evisa.gov.tr](https://evisa.gov.tr/register/) (FAQs at [evisa.gov.tr/faq](https://evisa.gov.tr/faq/)). Avoid every.com or.org lookalike.",
         "Check if you are already exempt: Unscrupulous brokers still bill US, UK, Canadian, and Australian citizens who need no visa.",
         "Carry original supporting visas: Airlines and border officers inspect physical US/UK/Schengen visas on arrival ([Turkish Embassy New Delhi](https://newdelhi-emb.mfa.gov.tr/Mission/ShowAnnouncement/361514)).",
         "Apply 72 hours early: Never leave payment or downloads to airport check-in."
@@ -184,7 +184,7 @@
     },
     {
       "type": "p",
-      "text": "Planning a trip to Türkiye? [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel advisory run by its two founders—paid by our clients, independent of provider commissions. Alongside custom itineraries, we share practical entry and [currency guidance](https://itineraryofturkiye.com/blog/currency-money-in-turkey-2026). We do not process visas—and when sending your first enquiry via [itineraryofturkiye.com](https://itineraryofturkiye.com/), share only your travel dates, group size, and goals; never send passport or ID scans, medical records, or payment details in an initial message."
+      "text": "Planning a trip to Türkiye? Alongside custom itineraries, we share practical entry and [currency guidance](https://itineraryofturkiye.com/blog/currency-money-in-turkey-2026)."
     }
   ],
   "faq": [
@@ -202,7 +202,7 @@
     },
     {
       "q": "Can I enter Türkiye with an expired European passport?",
-      "a": "Although narrow bilateral rules exist for select European states ([MFA](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa)), airlines routinely deny boarding on expired passports—always travel with a valid document."
+      "a": "Although narrow bilateral rules exist for select European states ([MFA](https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa)), airlines routinely deny boarding on expired passports: always travel with a valid document."
     },
     {
       "q": "What if I want to stay longer than 90 days?",

@@ -12,7 +12,13 @@
   "quickAnswer": "Reached by a 35-minute GESTAŞ ferry from Geyikli Pier, Bozcaada pairs centuries-old Aegean vineyards with clear southern coves like Ayazma and Akvaryum Koyu, sunset views at Polente Lighthouse, and stone boutique hotels in its Greek Quarter. Book vehicle ferries and stone inns two to three months ahead for summer stays.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "bozcaada travel guide",
-  "cover": "",
+  "cover": "/images/library/bozcaada-travel-guide.jpg",
+  "coverAlt": "Aerial view of Bozcaada castle, the harbour and the island town",
+  "coverCredit": {
+    "name": "mr. gezginus",
+    "url": "https://www.pexels.com/@mr-gezginus-1637516199",
+    "sourceUrl": "https://www.pexels.com/photo/aerial-view-of-bozcaada-castle-and-harbor-34249315/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",
@@ -28,7 +34,7 @@
     },
     {
       "type": "p",
-      "text": "Because ferry schedules shift between winter and summer seasons, always verify exact sailing times on the [GESTAŞ ferry timetable](https://gdu.com.tr/sefer-tarifeleri) and reserve vehicle spots through [GESTAŞ online ticketing](https://gdu.com.tr/online-bilet). Crossing times average [35 minutes](https://www.feribotseferleri.com.tr/seferler/geyikli-bozcaada), dropping you directly beneath Bozcaada Castle. If you travel on foot during July or August, leaving your rental car in the guarded lot at Geyikli Pier often saves hours of boarding queues—especially on Sunday afternoons when mainland return lines peak."
+      "text": "Because ferry schedules shift between winter and summer seasons, always verify exact sailing times on the [GESTAŞ ferry timetable](https://gdu.com.tr/sefer-tarifeleri) and reserve vehicle spots through [GESTAŞ online ticketing](https://gdu.com.tr/online-bilet). Crossing times average [35 minutes](https://www.feribotseferleri.com.tr/seferler/geyikli-bozcaada), dropping you directly beneath Bozcaada Castle. If you travel on foot during July or August, leaving your rental car in the guarded lot at Geyikli Pier often saves hours of boarding queues, especially on Sunday afternoons when mainland return lines peak."
     },
     {
       "type": "h2",
@@ -129,7 +135,7 @@
     },
     {
       "type": "p",
-      "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), our two founders design independent, flat-fee Aegean itineraries—Paid by our clients. Independent of provider commissions.—combining Bozcaada with Troy, Assos, or Istanbul. Visit our [About page](https://itineraryofturkiye.com/about) or send us your preferred dates and travel style to start planning. For your privacy, please do not include passport or ID scans, medical records, or payment details in your first enquiry."
+      "text": "At [Itinerary of Türkiye](https://itineraryofturkiye.com/), we design independent, flat-fee Aegean itineraries: combining Bozcaada with Troy, Assos, or Istanbul. Visit our [About page](https://itineraryofturkiye.com/about) or send us your preferred dates and travel style to start planning."
     }
   ],
   "faq": [

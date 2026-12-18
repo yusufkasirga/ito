@@ -12,7 +12,13 @@
   "quickAnswer": "Istanbul Modern, housed in Renzo Piano's 2023 aluminum-clad waterfront building inside Galataport, is open Tuesday through Sunday (10:00–18:00; Fridays until 20:00) and closed Mondays. Foreign adult tickets cost 900–1,000 TL (excluded from MuseumPass). Arrive via the T1 tram at Tophane or Karaköy ferry to dodge cruise-day taxi congestion on Meclis-i Mebusan Caddesi.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "istanbul modern galataport",
-  "cover": "",
+  "cover": "/images/library/istanbul-modern-galataport.jpg",
+  "coverAlt": "Ferries off the Karaköy and Galataport waterfront in Istanbul",
+  "coverCredit": {
+    "name": "tahsin can önalp",
+    "url": "https://www.pexels.com/@canhkx",
+    "sourceUrl": "https://www.pexels.com/photo/panoramic-view-of-karakoy-istanbul-waterfront-35918755/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "updatedISO": "2026-12-16",
@@ -29,7 +35,7 @@
     },
     {
       "type": "p",
-      "text": "Rather than closing off the shoreline like a conventional box museum, Piano lifted the upper gallery volumes on slender columns so pedestrians see straight through the glass lobby toward the water and Topkapı Palace across the mouth of the Golden Horn ([Istanbul Modern](https://www.istanbulmodern.org/en/visit/museum)). Inside, permanent and rotating exhibitions cover post-1945 Turkish painting, sculpture, video art, and photography—including dedicated architectural notes on the building's design. Give yourself 90 to 120 minutes, finishing on the rooftop viewing terrace where the reflection pool frames the Historic Peninsula and the Princes' Islands on clear days."
+      "text": "Rather than closing off the shoreline like a conventional box museum, Piano lifted the upper gallery volumes on slender columns so pedestrians see straight through the glass lobby toward the water and Topkapı Palace across the mouth of the Golden Horn ([Istanbul Modern](https://www.istanbulmodern.org/en/visit/museum)). Inside, permanent and rotating exhibitions cover post-1945 Turkish painting, sculpture, video art, and photography, including dedicated architectural notes on the building's design. Give yourself 90 to 120 minutes, finishing on the rooftop viewing terrace where the reflection pool frames the Historic Peninsula and the Princes' Islands on clear days."
     },
     {
       "type": "h2",
@@ -37,7 +43,7 @@
     },
     {
       "type": "p",
-      "text": "Galataport's 1.2-kilometer waterfront promenade conceals an underground cruise terminal beneath a hydraulic hatch system, keeping pedestrian walkways open when no ship is docked. However, private cars and street taxis cannot drive onto the promenade—all drop-offs funnel onto Meclis-i Mebusan Caddesi or underground parking bays, creating sharp traffic bottlenecks on multi-ship turnaround mornings."
+      "text": "Galataport's 1.2-kilometer waterfront promenade conceals an underground cruise terminal beneath a hydraulic hatch system, keeping pedestrian walkways open when no ship is docked. However, private cars and street taxis cannot drive onto the promenade: all drop-offs funnel onto Meclis-i Mebusan Caddesi or underground parking bays, creating sharp traffic bottlenecks on multi-ship turnaround mornings."
     },
     {
       "type": "p",
@@ -115,14 +121,6 @@
         "Reserve Friday late afternoon (17:00–19:30) for quieter galleries and golden-hour rooftop views.",
         "Walk west into Karaköy's side streets for coffee or lunch instead of chain outlets on the pier."
       ]
-    },
-    {
-      "type": "h2",
-      "text": "Plan Your Istanbul Waterfront & Transfer Logistics Independently"
-    },
-    {
-      "type": "p",
-      "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, client-paid, flat-fee travel, business, and medical travel advisory run by its two founders in Türkiye. Paid by our clients. Independent of provider commissions. If you are coordinating cruise embarkation, airport transfers, or museum days around Beyoğlu and Karaköy, see [how we work](https://itineraryofturkiye.com/about) and send a short enquiry—please do not include passport or ID scans, medical or financial records, or payment details in a first enquiry."
     }
   ],
   "faq": [

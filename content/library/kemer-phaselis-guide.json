@@ -12,7 +12,13 @@
   "quickAnswer": "South of Antalya, the Kemer coastline pairs pine-covered Beydağları peaks with ancient Phaselis's three swimmable harbours and the Olympos Teleferik cable car up 2,365-metre Mount Tahtalı. Situated roughly 58 km from Antalya Airport, the area rewards travellers who trade central resort strips for quieter southern coves like Çıralı and Maden Koyu.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "kemer phaselis guide",
-  "cover": "",
+  "cover": "/images/library/kemer-phaselis-guide.jpg",
+  "coverAlt": "Ancient ruins beside a turquoise cove at Phaselis near Kemer",
+  "coverCredit": {
+    "name": "Adem Albayrak",
+    "url": "https://www.pexels.com/@adem-albayrak-383796555",
+    "sourceUrl": "https://www.pexels.com/photo/scenic-view-of-ancient-ruins-at-phaselis-bay-41667857/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "4 min read",
@@ -24,7 +30,7 @@
     },
     {
       "type": "p",
-      "text": "Phaselis stands on a narrow pine-shaded peninsula flanked by three ancient harbours—North, Central (Military), and South—allowing visitors to walk a Roman colonnaded avenue and step straight into calm, clear water beside ruined quays and aqueducts. Unlike fenced inland excavations, archaeology and swimming share the exact same shoreline."
+      "text": "Phaselis stands on a narrow pine-shaded peninsula flanked by three ancient harbours, North, Central (Military), and South, allowing visitors to walk a Roman colonnaded avenue and step straight into calm, clear water beside ruined quays and aqueducts. Unlike fenced inland excavations, archaeology and swimming share the exact same shoreline."
     },
     {
       "type": "p",
@@ -62,7 +68,7 @@
     },
     {
       "type": "p",
-      "text": "Çıralı offers a 3.2-kilometre pebble-and-sand bay backed by orange groves, family-run bungalows, the ancient ruins of Olympos, and the eternal natural gas flames of Yanartaş (Chimaera). Hikers following the [Tekirova–Maden Koyu–Çıralı coastal stage](https://www.ultratdk.com/rota/123) of the Lycian Way reach Maden Koyu—a pine-rimmed bay beside an abandoned chrome mine—accessible only on foot, by boat, or via rough forest track. Further south, Adrasan Bay curves into a wide, calm horseshoe suited to unhurried mornings and day boats heading out to Suluada."
+      "text": "Çıralı offers a 3.2-kilometre pebble-and-sand bay backed by orange groves, family-run bungalows, the ancient ruins of Olympos, and the eternal natural gas flames of Yanartaş (Chimaera). Hikers following the [Tekirova–Maden Koyu–Çıralı coastal stage](https://www.ultratdk.com/rota/123) of the Lycian Way reach Maden Koyu, a pine-rimmed bay beside an abandoned chrome mine, accessible only on foot, by boat, or via rough forest track. Further south, Adrasan Bay curves into a wide, calm horseshoe suited to unhurried mornings and day boats heading out to Suluada."
     },
     {
       "type": "table",
@@ -129,7 +135,7 @@
     },
     {
       "type": "p",
-      "text": "Want help routing the pine-fringed Antalya coast without landing in a package-resort corridor? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, client-paid, flat-fee travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. Start a conversation through [Itinerary of Türkiye](https://itineraryofturkiye.com/) with your dates and priorities, and please avoid sending passport or ID scans, medical records, or payment details in your initial enquiry."
+      "text": "Want help routing the pine-fringed Antalya coast without landing in a package-resort corridor?"
     }
   ],
   "faq": [

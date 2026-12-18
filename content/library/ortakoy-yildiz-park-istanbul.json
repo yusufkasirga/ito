@@ -12,7 +12,13 @@
   "quickAnswer": "Reach Ortaköy Square between 07:30 and 08:45 for unobstructed morning photos of Büyük Mecidiye Camii (Ortaköy Mosque) framed by the Bosphorus Bridge. Walk ten minutes southwest past Çırağan Palace into shaded Yıldız Park toward Malta Köşkü, sample or skip the midday kumpir stalls depending on your appetite, and continue north to Bebek by Bosphorus ferry or car.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "ortakoy yildiz park istanbul",
-  "cover": "",
+  "cover": "/images/library/ortakoy-yildiz-park-istanbul.jpg",
+  "coverAlt": "Ortaköy Mosque on the Bosphorus with the bridge behind",
+  "coverCredit": {
+    "name": "AXP Photography",
+    "url": "https://www.pexels.com/@axp-photography-500641970",
+    "sourceUrl": "https://www.pexels.com/photo/a-view-of-a-mosque-and-a-bench-on-the-water-28141986/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "5 min read",
@@ -28,7 +34,7 @@
     },
     {
       "type": "p",
-      "text": "Commissioned in 1853 by Sultan Abdülmecid and designed by father-and-son imperial architects Garabet Amira Balyan and Nigoğayos Balyan, [Ortaköy's Büyük Mecidiye Camii](https://goturkiye.com/tr/istanbul/ortakoy) pairs Neo-Baroque stonework with tall arched windows that flood the prayer hall with Bosphorus reflections—and carries calligraphy panels penned by the Sultan himself. Standing on the northern stone jetty beside the pier frames both the twin minarets and the 15 July Martyrs Bridge directly behind the dome. If you step inside outside prayer times, dress modestly and remove your shoes at the entry."
+      "text": "Commissioned in 1853 by Sultan Abdülmecid and designed by father-and-son imperial architects Garabet Amira Balyan and Nigoğayos Balyan, [Ortaköy's Büyük Mecidiye Camii](https://goturkiye.com/tr/istanbul/ortakoy) pairs Neo-Baroque stonework with tall arched windows that flood the prayer hall with Bosphorus reflections, and carries calligraphy panels penned by the Sultan himself. Standing on the northern stone jetty beside the pier frames both the twin minarets and the 15 July Martyrs Bridge directly behind the dome. If you step inside outside prayer times, dress modestly and remove your shoes at the entry."
     },
     {
       "type": "h2",
@@ -117,7 +123,7 @@
     },
     {
       "type": "p",
-      "text": "If you want a calm, well-timed Bosphorus morning sequenced with your hotel location, museum tickets, or onward transfers, contact [Itinerary of Türkiye](https://itineraryofturkiye.com/). We are an independent, client-paid, flat-fee travel, business, and medical travel advisory run by our two founders in Türkiye—learn [more about our advisory](https://itineraryofturkiye.com/about). Paid by our clients. Independent of provider commissions. For your privacy, please do not share passport or ID scans, medical or financial records, or payment details in your first enquiry."
+      "text": "If you want a calm, well-timed Bosphorus morning sequenced with your hotel location, museum tickets, or onward transfers, contact [Itinerary of Türkiye](https://itineraryofturkiye.com/)."
     }
   ],
   "faq": [

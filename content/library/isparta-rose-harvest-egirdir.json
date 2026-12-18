@@ -12,7 +12,13 @@
   "quickAnswer": "Türkiye's Lake District pairs the fragrant May–June Rosa damascena harvest around Güneykent with the mountain-ringed waters of Lake Eğirdir and the high-altitude Roman city of Sagalassos. Located roughly 135 km north of Antalya, the region rewards self-drive travellers seeking cool highland air, dawn rose distilleries, and uncrowded classical ruins.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "isparta rose harvest egirdir",
-  "cover": "",
+  "cover": "/images/library/isparta-rose-harvest-egirdir.jpg",
+  "coverAlt": "Aerial view of the Eğirdir peninsula reaching into Lake Eğirdir, Isparta",
+  "coverCredit": {
+    "name": "Olcay Ayvaz",
+    "url": "https://www.pexels.com/@olcay-ayvaz-264852577",
+    "sourceUrl": "https://www.pexels.com/photo/scenic-view-of-egirdir-peninsula-in-isparta-turkiye-41267282/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "4 min read",
@@ -36,7 +42,7 @@
     },
     {
       "type": "p",
-      "text": "Yes—visitors can join local growers in Güneykent and surrounding villages between 05:00 and 09:00 AM to hand-pick blossoms before midday heat evaporates their volatile essential oils. Afterwards, small family workshops and larger factories welcome guests to watch petals steam-distilled in traditional copper alembics or modern stainless-steel stills."
+      "text": "Yes: visitors can join local growers in Güneykent and surrounding villages between 05:00 and 09:00 AM to hand-pick blossoms before midday heat evaporates their volatile essential oils. Afterwards, small family workshops and larger factories welcome guests to watch petals steam-distilled in traditional copper alembics or modern stainless-steel stills."
     },
     {
       "type": "p",
@@ -58,11 +64,11 @@
     },
     {
       "type": "p",
-      "text": "Around Lake Eğirdir, two causeway-linked islets—tiny picnic-focused Can Ada and historic Yeşilada (Nis)—sit below dramatic limestone peaks, while Kovada Lake National Park lies 23–29 km south amid oak and cedar woods. Forty-five minutes west in Burdur province, Sagalassos stands at 1,500–1,700 metres with a restored Antonine Nymphaeum still flowing with mountain spring water."
+      "text": "Around Lake Eğirdir, two causeway-linked islets, tiny picnic-focused Can Ada and historic Yeşilada (Nis), sit below dramatic limestone peaks, while Kovada Lake National Park lies 23–29 km south amid oak and cedar woods. Forty-five minutes west in Burdur province, Sagalassos stands at 1,500–1,700 metres with a restored Antonine Nymphaeum still flowing with mountain spring water."
     },
     {
       "type": "p",
-      "text": "Official [Eğirdir District records](https://www.egirdir.gov.tr/adalar) highlight Yeşilada's 9-hectare cluster of timber-and-stone houses, the 19th-century Aya Stefanos Church, and lakeside fish restaurants serving freshwater pike-perch (levrek), while [Kovada Lake National Park](https://www.ktb.gov.tr/EN-99794/isparta---kovada-lake-national-park.html) offers quiet lakeside walking trails. At [Sagalassos Archaeological Site](https://muze.gov.tr/muze-detay?sectionId=SAG01&distId=MRK)—listed on the [UNESCO World Heritage Tentative List](https://whc.unesco.org/en/tentativelists/5409/)—visitors walk nearly empty Upper and Lower Agoras, a Neon Library, and a mountain-rimmed theatre that saw a thousand years of Roman pottery production."
+      "text": "Official [Eğirdir District records](https://www.egirdir.gov.tr/adalar) highlight Yeşilada's 9-hectare cluster of timber-and-stone houses, the 19th-century Aya Stefanos Church, and lakeside fish restaurants serving freshwater pike-perch (levrek), while [Kovada Lake National Park](https://www.ktb.gov.tr/EN-99794/isparta---kovada-lake-national-park.html) offers quiet lakeside walking trails. At [Sagalassos Archaeological Site](https://muze.gov.tr/muze-detay?sectionId=SAG01&distId=MRK), listed on the [UNESCO World Heritage Tentative List](https://whc.unesco.org/en/tentativelists/5409/), visitors walk nearly empty Upper and Lower Agoras, a Neon Library, and a mountain-rimmed theatre that saw a thousand years of Roman pottery production."
     },
     {
       "type": "h2",
@@ -107,7 +113,7 @@
     },
     {
       "type": "p",
-      "text": "Planning a May–June Lake District loop with reliable local timing for rose fields and highland ruins? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, client-paid, flat-fee travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. Share your preferred dates and route ideas via [Itinerary of Türkiye](https://itineraryofturkiye.com/), and please do not send passport or ID scans, medical records, or payment details in a first enquiry."
+      "text": "Planning a May–June Lake District loop with reliable local timing for rose fields and highland ruins?"
     }
   ],
   "faq": [
@@ -121,7 +127,7 @@
     },
     {
       "q": "Where are the original colossal statues from Sagalassos displayed?",
-      "a": "Original sculptures—including fragments of Hadrian and Marcus Aurelius and statues from the Antonine Nymphaeum—are housed in the Burdur Archaeological Museum, 35 minutes away."
+      "a": "Original sculptures, including fragments of Hadrian and Marcus Aurelius and statues from the Antonine Nymphaeum, are housed in the Burdur Archaeological Museum, 35 minutes away."
     },
     {
       "q": "Can you swim in Lake Eğirdir?",

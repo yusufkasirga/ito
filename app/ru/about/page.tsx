@@ -1,189 +1,32 @@
 import Link from 'next/link';
-import Image from 'next/image';
-import EditorialPhoto from '@/app/components/EditorialPhoto';
+import AboutView from '@/app/components/page/AboutView';
+import { pageStyles as s } from '@/app/components/page/PageShell';
+
 export default function AboutPage() {
-  const features = [
-    {
-      icon: '🏛️',
-      title: 'Путешествия и туризм',
-      desc: 'Продуманные маршруты и отдых по всей Турции',
+  return <AboutView locale="ru" copy={{
+    eyebrow: 'Об ITO',
+    title: <>Частные поездки по Турции. <em>Планируем из Стамбула.</em></>,
+    lede: 'Itinerary of Türkiye публикует путеводители и помогает планировать частные поездки.',
+    heroPhoto: { src: '/images/home/galata-tower.jpg', alt: 'Галатская башня над крышами Стамбула', caption: 'Галата, Стамбул' },
+    paragraphs: [
+      'Мы обсуждаем ваши интересы и даты частной поездки. Объём работы и стоимость услуги согласуются письменно до начала работы.',
+      'Наши материалы о направлениях, прибытии и размещении помогут подготовиться к поездке самостоятельно.',
+      <><Link className={s.inline} href="/services/medical-tourism" hrefLang="en">Материалы о поездках на лечение (на английском)</Link> содержат общую информацию. Вопросы о вашем лечении обсуждайте с медицинским специалистом.</>,
+    ],
+    sidePhoto: { src: '/images/home/uchisar-guide.webp', alt: 'Крепость Учхисар над крышами деревни в Каппадокии', caption: 'Учхисар, Каппадокия' },
+    offerEyebrow: 'Что мы предлагаем',
+    offerTitle: <>Частные поездки <em>и путеводители.</em></>,
+    offers: [
+      { title: 'Частные поездки', text: 'Маршрут, размещение и организация с учётом ваших интересов. Объём и стоимость согласуем письменно.', href: '/ru/services', action: 'Об услугах' },
+      { title: 'Подготовка к поездке', text: 'Информация о прибытии, транспорте и размещении.', href: '/ru/blog', action: 'Читать статьи' },
+      { title: 'Поездки на лечение', text: 'Справочные материалы о подготовке, письменных предложениях и вопросах для лечащего специалиста.', href: '/services/medical-tourism', hrefLang: 'en', action: 'К материалам (на английском)' },
+      { title: 'Путеводители', text: 'Статьи о направлениях и подготовке к поездке.', href: '/ru/blog', action: 'Все статьи' },
+    ],
+    cta: {
+      title: <>Расскажите <em>о вашей поездке.</em></>,
+      text: 'Расскажите о частной поездке и о том, какая помощь с планированием вам нужна.',
+      href: '/ru#contact',
+      action: 'Запросить консультацию',
     },
-    {
-      icon: '🏥',
-      title: 'Поездки на лечение',
-      desc: 'Справочные материалы о подготовке, письменных предложениях и вопросах для лечащего специалиста',
-    },
-    {
-      icon: '💼',
-      title: 'Подготовка к поездке',
-      desc: 'Информация о прибытии, транспорте и размещении',
-    },
-    {
-      icon: '🌐',
-      title: 'Путеводители',
-      desc: 'Статьи о направлениях и подготовке к поездке',
-    },
-  ];
-
-  return (
-    <main lang="ru" style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
-      <style>{`
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        :root {
-          --ink: #071726; --navy: #081f35; --navy-2: #0c3555;
-          --gold: #c9a96a; --aqua: #8ed8dc; --ivory: #fffaf1;
-          --muted: #647889; --line: rgba(8,31,53,.14);
-          --shadow-sm: 0 2px 8px rgba(7,23,38,.08);
-          --shadow-md: 0 8px 24px rgba(7,23,38,.12);
-          --shadow-lg: 0 20px 60px rgba(7,23,38,.16);
-        }
-        .nav { position: sticky; top: 0; z-index: 50; background: rgba(255,250,241,.95); border-bottom: 1px solid var(--line); backdrop-filter: blur(20px); }
-        .nav-inner { max-width: 1240px; margin: 0 auto; height: 92px; display: flex; align-items: center; justify-content: space-between; padding: 0 32px; }
-        .brand { text-decoration: none; display: flex; align-items: center; }
-        .brand img { height: 84px; width: 84px; object-fit: contain; background: #fffdf7; border-radius: 50%; padding: 6px; box-shadow: 0 2px 12px rgba(0,0,0,.22); }
-        .nav-links { display: flex; align-items: center; gap: 28px; }
-        .nav-links a { color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 600; transition: color 0.2s; }
-        .nav-links a:hover, .nav-links a.active { color: var(--gold); }
-        .btn-primary { min-height: 44px; padding: 0 22px; border-radius: 999px; background: linear-gradient(135deg, #0f6ea8, var(--navy-2)); color: #fff; font-size: 13px; font-weight: 800; border: none; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; transition: all 0.3s; box-shadow: var(--shadow-md); }
-        .btn-primary:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
-
-        /* HERO */
-        .hero { background: linear-gradient(135deg, #10243a, #203d52); color: #fff; padding: clamp(38px, 6vw, 76px) 0; position: relative; overflow: hidden; }
-        .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 80% 20%, rgba(142,216,220,.12), transparent 40%); }
-        .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 4vw, 56px); max-width: 1240px; margin: 0 auto; padding: 0 32px; position: relative; z-index: 1; }
-        .eyebrow { display: inline-flex; align-items: center; color: var(--gold); font-size: 11px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 20px; }
-        .eyebrow::before { content: ''; width: 34px; height: 1px; margin-right: 12px; background: currentColor; }
-        .hero h1 { font-family: var(--font-playfair), serif; font-size: clamp(38px, 5.4vw, 76px); line-height: 1.02; color: #fff; margin-bottom: 24px; overflow-wrap: anywhere; }
-        .hero h1 span { color: var(--aqua); }
-        .hero p { max-width: 620px; color: rgba(255,250,241,.75); font-size: 17px; line-height: 1.8; }
-
-        /* CONTENT */
-        .content { max-width: 860px; margin: 0 auto; padding: clamp(44px, 6vw, 80px) 32px; }
-        .section-text p { color: var(--muted); font-size: 16px; line-height: 1.85; margin-bottom: 20px; }
-        .section-text p:last-child { margin-bottom: 0; }
-
-        /* FEATURES GRID */
-        .features-section { background: linear-gradient(135deg, var(--navy), var(--navy-2)); padding: 80px 0; }
-        .features-inner { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
-        .features-title { font-family: var(--font-playfair), serif; font-size: clamp(32px, 5vw, 56px); color: #fff; margin: 16px 0 48px; line-height: 1; }
-        .features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
-        .feature-card { padding: 28px; border: 1px solid rgba(255,250,241,.12); border-radius: 20px; background: rgba(255,255,255,.06); transition: all 0.3s; }
-        .feature-card:hover { background: rgba(255,255,255,.1); border-color: rgba(201,169,106,.3); transform: translateY(-4px); }
-        .feature-icon { font-size: 32px; margin-bottom: 16px; }
-        .feature-title { color: #fff; font-size: 16px; font-weight: 900; margin-bottom: 8px; }
-        .feature-desc { color: rgba(255,250,241,.65); font-size: 13px; line-height: 1.6; }
-
-        /* CTA */
-        .cta-section { padding: 80px 0; text-align: center; background: #fff; }
-        .cta-inner { max-width: 640px; margin: 0 auto; padding: 0 32px; }
-        .cta-inner h2 { font-family: var(--font-playfair), serif; font-size: clamp(28px, 4vw, 48px); color: var(--navy); margin-bottom: 16px; }
-        .cta-inner p { color: var(--muted); font-size: 16px; line-height: 1.75; margin-bottom: 32px; }
-
-        /* FOOTER */
-        .footer { background: var(--ink); color: rgba(255,250,241,.6); padding: 40px 0; text-align: center; font-size: 13px; }
-
-        @media (max-width: 900px) {
-          .hero-inner { grid-template-columns: minmax(0, 1fr); }
-          .features-grid { grid-template-columns: repeat(2, 1fr); }
-          .nav-links { gap: 16px; }
-        }
-        @media (max-width: 600px) {
-          .features-grid { grid-template-columns: 1fr; }
-        }
-        @media (max-width: 700px) {
-          .nav-inner { height: auto; flex-wrap: wrap; padding: 10px 16px; gap: 6px; justify-content: center; }
-          .brand img { height: 62px; width: 62px; padding: 5px; }
-          .nav-links { flex-wrap: wrap; justify-content: center; gap: 12px 16px; }
-          .nav-links a { font-size: 13px; }
-        }
-        a:focus-visible, button:focus-visible { outline: 3px solid #8ed8dc; outline-offset: 2px; border-radius: 6px; }
-        @media (prefers-reduced-motion: reduce) {
-          *, *::before, *::after { animation: none !important; transition: none !important; }
-        }
-      `}</style>
-
-      {/* NAVBAR */}
-      <header className="nav">
-        <div className="nav-inner">
-          <Link className="brand" href="/ru">
-            <Image src="/logo.png" alt="Itinerary of Türkiye" width={96} height={96} />
-          </Link>
-          <nav className="nav-links">
-            <Link href="/ru/about" className="active">О нас</Link>
-            <Link href="/ru/services">Услуги</Link>
-            <Link href="/testimonials">Отзывы</Link>
-            <Link href="/ru#contact">Контакты</Link>
-            <Link className="btn-primary" href="/ru#contact">Связаться с нами</Link>
-                      <Link href="/about" style={{fontWeight:800, opacity:.85}} aria-label="English version">EN</Link>
-                      <Link href="/de/about" style={{fontWeight:800, opacity:.85}} aria-label="Deutsche Version">DE</Link>
-          </nav>
-        </div>
-      </header>
-
-      {/* HERO */}
-      <section className="hero">
-        <div className="hero-inner">
-          <div>
-            <div className="eyebrow">Кто мы</div>
-            <h1>Ваш надёжный проводник<br /><span>в Турции.</span></h1>
-            <p>
-              Itinerary of Türkiye создан с одной целью: чтобы каждый гость этой удивительной страны нашёл именно то, что ищет.
-            </p>
-          </div>
-          <EditorialPhoto
-            src="/images/home/galata-tower.jpg"
-            alt="Галатская башня над крышами Стамбула"
-            sizes="(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 45vw, 560px"
-            priority
-          />
-        </div>
-      </section>
-
-      {/* MAIN CONTENT */}
-      <section className="content">
-        <div className="section-text">
-          <p>
-            Itinerary of Türkiye публикует путеводители и помогает планировать частные поездки.
-          </p>
-          <p>
-            Мы обсуждаем ваши интересы и даты частной поездки. Объём работы и стоимость услуги согласуются письменно до начала работы.
-          </p>
-          <p>
-            <Link href="/services/medical-tourism" hrefLang="en">Материалы о поездках на лечение (на английском)</Link> содержат общую информацию. Вопросы о вашем лечении обсуждайте с медицинским специалистом.
-          </p>
-        </div>
-      </section>
-
-      {/* FEATURES */}
-      <section className="features-section">
-        <div className="features-inner">
-          <div className="eyebrow" style={{color: 'var(--gold)'}}>Что мы предлагаем</div>
-          <h2 className="features-title">Частные поездки и путеводители</h2>
-          <div className="features-grid">
-            {features.map((f) => (
-              <div key={f.title} className="feature-card">
-                <div className="feature-icon">{f.icon}</div>
-                <div className="feature-title">{f.title}</div>
-                <div className="feature-desc">{f.desc}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="cta-section">
-        <div className="cta-inner">
-          <h2>Готовы начать своё путешествие?</h2>
-          <p>Расскажите о частной поездке и о том, какая помощь с планированием вам нужна.</p>
-          <Link className="btn-primary" href="/ru#contact">Запросить консультацию</Link>
-        </div>
-      </section>
-
-      {/* FOOTER */}
-      <footer className="footer">
-        <p>© {new Date().getFullYear()} Itinerary of Türkiye. All rights reserved. · <Link href="/privacy" hrefLang="en" style={{color:'inherit'}}>Конфиденциальность (на английском)</Link> · <Link href="/terms" hrefLang="en" style={{color:'inherit'}}>Условия (на английском)</Link> · <Link href="/ru/future-services" style={{color:'inherit'}}>Другие темы поездок</Link> · <Link href="/blog" style={{color:'inherit'}}>Статьи</Link></p>
-      </footer>
-    </main>
-  );
+  }} />;
 }

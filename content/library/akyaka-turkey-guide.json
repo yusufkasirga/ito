@@ -12,7 +12,13 @@
   "quickAnswer": "Akyaka sits at the pine-backed head of Gökova Bay in Muğla, combining Aga Khan Award-winning timber architecture, icy spring-fed Azmak River boat trips, and steady afternoon thermal winds at Akçapınar kitesurf beach. Recognised by Cittaslow and UN Tourism, it lies about 73 km from Dalaman Airport.",
   "category": "Inner Pages — 20 Boutique Destination Guides (ITO 52-Destination Hub)",
   "focusKeyword": "akyaka turkey guide",
-  "cover": "",
+  "cover": "/images/library/akyaka-turkey-guide.jpg",
+  "coverAlt": "Small boats on the clear Azmak river lined with palm trees in Akyaka",
+  "coverCredit": {
+    "name": "Ceren Büşra SEVTEKİN KÖKMEN",
+    "url": "https://www.pexels.com/@cerenvisuals",
+    "sourceUrl": "https://www.pexels.com/photo/scenic-boat-ride-in-akyaka-mugla-turkiye-41339710/"
+  },
   "images": [],
   "dateISO": "2026-11-21",
   "readTime": "4 min read",
@@ -107,7 +113,7 @@
     },
     {
       "type": "p",
-      "text": "Want a grounded Aegean-Mediterranean itinerary built around your pace rather than hotel kickbacks? [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, client-paid, flat-fee travel advisory run by its two founders in Türkiye—paid by our clients and independent of provider commissions. Reach out via [our planning home](https://itineraryofturkiye.com/) with your preferred dates and travel style, and please remember not to share passport or ID scans, medical records, or payment details in a first enquiry."
+      "text": "Want a grounded Aegean-Mediterranean itinerary built around your pace rather than hotel kickbacks?"
     }
   ],
   "faq": [

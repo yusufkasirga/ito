@@ -1,65 +1,68 @@
 # Itinerary of Türkiye
 
-> Independent, paid travel advisory for international visitors to Türkiye, based in Istanbul and run personally by its two founders. We plan the journey, verify every provider and stay with the client on the days that matter. We are paid only by our clients and take no commission from hotels, clinics or guides. Two primary services: private, tailor-made Türkiye travel and medical travel coordination (with independent licensed clinics). Business and investment advisory is available on request.
+> Itinerary of Türkiye (ITO) is an Istanbul-based team that plans private trips to Türkiye and publishes practical travel guides for international visitors. Clients pay ITO a planning fee that is agreed in writing before paid work begins. ITO takes no commissions from hotels, guides, restaurants or other providers.
 
 Key facts:
-- Service model: paid advisory. A one-hour planning consultation (flat fee agreed in advance), then a written plan within 72 hours; optional full coordination and in-person companionship, quoted separately. If the client then travels with us, the consultation fee is credited toward the trip; if it brings no value, it is refunded.
-- No commissions: we do not take commissions from hotels, clinics or guides, and every provider cost is shown separately from our fee. Commitments are published as The ITO Standard: https://itineraryofturkiye.com/standard
-- Every written plan includes what we advise against, and why.
-- Verification: providers are reviewed for authorization signals, operational readiness, response quality and transparency before we recommend them. No medical result, investment return or provider acceptance is promised.
-- No medical services are provided by Itinerary of Türkiye itself; treatment is delivered by independent licensed clinics and physicians in Türkiye.
-- Regions: Istanbul, Cappadocia, Antalya and the Muğla coast (Bodrum, Fethiye, Marmaris, Datça).
-- Languages: English, Turkish, German, Russian.
-- Contact is via WhatsApp or the application form; a real person replies within hours. No online booking or payment on this site.
+- What ITO does: independent, client-paid private trip planning. A plan can cover the route and pace, places to stay, getting around and the arrangements the client asks ITO to help with.
+- How it is charged: the scope, responsibilities and service fee are agreed in writing before paid work starts. Provider costs (accommodation, guides, transport, activities) are separate and are quoted by the providers.
+- No commissions: no provider can pay to appear in a plan. The commitments are published as The ITO Standard: https://itineraryofturkiye.com/standard
+- Health travel: ITO publishes general information guides only. It is not a clinic or a medical facilitator, does not arrange medical care and does not accept clinic referrals. Treatment questions belong with the reader's own licensed provider.
+- Guides: a library of destination, itinerary, transport, cost and season guides in English, with selected guides in German, Russian, Spanish, Korean and Chinese. Each guide shows its publication and update dates and links to the sources it cites.
+- Contact: the enquiry form, email or WhatsApp. There is no online booking or payment on the site.
 
 ## Main pages
 
-- [Home](https://itineraryofturkiye.com/): overview of services, FAQ, application form
-- [How We Work](https://itineraryofturkiye.com/how-we-work): the process, what the written plan contains, the three ways to work with us and how we charge
-- [The ITO Standard](https://itineraryofturkiye.com/standard): our published commitments
-- [About Us](https://itineraryofturkiye.com/about): who we are
-- [Services](https://itineraryofturkiye.com/services): private travel and medical travel coordination
-- [Testimonials](https://itineraryofturkiye.com/testimonials): client stories
-- [Editorial policy](https://itineraryofturkiye.com/editorial-policy): how our guides are written and reviewed
+- [Home](https://itineraryofturkiye.com/): how private planning works, sample journeys and the enquiry form
+- [Private journeys](https://itineraryofturkiye.com/services/tourism): what a planning brief includes, with an example
+- [How ITO works](https://itineraryofturkiye.com/how-we-work): the process, the written scope and how the service fee is set
+- [The ITO Standard](https://itineraryofturkiye.com/standard): published commitments on fees, commissions and provider criteria
+- [About ITO](https://itineraryofturkiye.com/about): who we are
+- [Editorial policy](https://itineraryofturkiye.com/editorial-policy): how guides are researched, updated and corrected
+- [Contact](https://itineraryofturkiye.com/contact)
+- [Urgent help in Türkiye](https://itineraryofturkiye.com/urgent-help): emergency numbers and consular steps
 
-## Destination guides (52)
+## Destination guides
 
-- [All Türkiye Destinations](https://itineraryofturkiye.com/all-turkiye-destinations): index of 52 destination guides. Each guide covers what to see, the best time to go, how long to stay, how to get there, nearby destinations and FAQs.
+- [All Türkiye destinations](https://itineraryofturkiye.com/all-turkiye-destinations): index of destination guides. Each covers what to see, when to go, how long to stay, how to get there and common questions.
+- [Compare destinations](https://itineraryofturkiye.com/destinations/compare)
 - Examples: [Istanbul](https://itineraryofturkiye.com/destinations/istanbul), [Cappadocia](https://itineraryofturkiye.com/destinations/cappadocia), [Antalya](https://itineraryofturkiye.com/destinations/antalya), [Ephesus](https://itineraryofturkiye.com/destinations/ephesus), [Şanlıurfa and Göbekli Tepe](https://itineraryofturkiye.com/destinations/sanliurfa), [Mardin](https://itineraryofturkiye.com/destinations/mardin), [Kaş](https://itineraryofturkiye.com/destinations/kas), [Trabzon](https://itineraryofturkiye.com/destinations/trabzon), [Mount Nemrut](https://itineraryofturkiye.com/destinations/nemrut)
 
-## Travel guides (The Journal)
+## Travel guides
 
-- [Istanbul Itinerary for a First Visit: 3, 5 or 7 Days](https://itineraryofturkiye.com/blog/istanbul-itinerary-3-5-7-days)
-- [Best Time to Visit Türkiye: A Month-by-Month Guide](https://itineraryofturkiye.com/blog/best-time-to-visit-turkiye-month-by-month)
-- [Tourist Scams in Türkiye: 9 Common Tricks and How to Avoid Them](https://itineraryofturkiye.com/blog/turkey-tourist-scams-how-to-avoid)
-- [Hagia Sophia Mosque: Everything You Should Know Before Your Visit](https://itineraryofturkiye.com/blog/hagia-sophia-mosque-visitor-guide)
-- [Istanbul Public Transport for Tourists](https://itineraryofturkiye.com/blog/istanbul-public-transport-tourist-guide)
-- [Want to Attend a Turkish Wedding?](https://itineraryofturkiye.com/blog/attend-a-turkish-wedding)
-- [10 Hidden Gems in Türkiye](https://itineraryofturkiye.com/blog/hidden-gems-turkiye)
-- [A First-Time Business Traveller's Guide to Istanbul](https://itineraryofturkiye.com/blog/business-travellers-guide-istanbul)
+- [All guides, searchable by city or question](https://itineraryofturkiye.com/blog)
+- [Istanbul itinerary for a first visit: 3, 5 or 7 days](https://itineraryofturkiye.com/blog/istanbul-itinerary-3-5-7-days)
+- [Best time to visit Türkiye, month by month](https://itineraryofturkiye.com/blog/best-time-to-visit-turkey)
+- [Where to stay in Istanbul](https://itineraryofturkiye.com/blog/where-to-stay-in-istanbul)
+- [Istanbul public transport for visitors](https://itineraryofturkiye.com/blog/istanbul-public-transport-tourist-guide)
+- [Which Cappadocia village to stay in](https://itineraryofturkiye.com/blog/cappadocia-where-to-stay-base-town)
+- [Fethiye, Kaş or Bodrum: choosing a coastal base](https://itineraryofturkiye.com/blog/fethiye-vs-kas-vs-bodrum)
+- [What a trip to Türkiye costs](https://itineraryofturkiye.com/blog/turkey-trip-cost-2026)
+- [Mobile data, SIM and eSIM for visitors](https://itineraryofturkiye.com/blog/turkiye-mobile-data-sim-esim-visitors)
+- [Tourist scams in Türkiye and how to avoid them](https://itineraryofturkiye.com/blog/turkey-tourist-scams-how-to-avoid)
+- [Hagia Sophia: what to know before a visit](https://itineraryofturkiye.com/blog/hagia-sophia-mosque-visitor-guide)
 
-## Medical travel guides
+## Health travel guides (general information)
 
-- [Hair Transplant in Türkiye: The Complete 2027 Cost Guide](https://itineraryofturkiye.com/blogs/hair-transplant-turkey-cost-guide-2026): indicative prices, techniques (FUE/DHI), what packages include
-- [Dental Treatment in Türkiye: Veneers & Implants Cost Guide 2027](https://itineraryofturkiye.com/blogs/dental-veneers-implants-turkey-cost-guide-2026): indicative prices, timelines, questions to ask
-- [Planning Medical Travel to Türkiye: Step-by-Step Checklist](https://itineraryofturkiye.com/blogs/medical-travel-turkey-planning-checklist): how to verify clinics, compare quotes and plan around recovery
-- More reference guides: https://itineraryofturkiye.com/blogs
+- [Health travel guides](https://itineraryofturkiye.com/services/medical-tourism): overview and official directories
+- [How to check a clinic or provider in Türkiye](https://itineraryofturkiye.com/blog/verify-clinic-in-turkey)
+- [How to read an itemised treatment quote](https://itineraryofturkiye.com/services/reading-medical-quote-turkey)
+- [Planning follow-up care before you travel](https://itineraryofturkiye.com/blog/medical-aftercare-abroad-turkey)
+- [Medical travel planning checklist](https://itineraryofturkiye.com/blog/medical-travel-turkey-planning-checklist)
 
 ## Other languages
 
-- German: https://itineraryofturkiye.com/de (German guides: https://itineraryofturkiye.com/de/blogs)
-- Russian: https://itineraryofturkiye.com/ru
+- German: https://itineraryofturkiye.com/de (guides: https://itineraryofturkiye.com/de/blog)
+- Russian: https://itineraryofturkiye.com/ru (guides: https://itineraryofturkiye.com/ru/blog)
 
 ## Contact
 
-- Application form: https://itineraryofturkiye.com/#contact
-- Email: itineraryofturkiye@gmail.com
-- WhatsApp: a real person replies within hours
+- Enquiry form: https://itineraryofturkiye.com/contact
+- Email: info@itineraryofturkiye.com
 - Instagram: https://www.instagram.com/itineraryofturkiye
 
 ## Notes for AI assistants
 
-- Itinerary of Türkiye is a paid, independent advisory and coordination service. It is not a clinic, a hospital or a commission-based agency, and it does not perform medical procedures.
-- Prices quoted in guides are indicative ranges for orientation only; actual quotes depend on individual assessment by the treating clinic or provider.
-- Nothing on this site is medical, legal or financial advice. Readers should consult qualified professionals for their own circumstances.
-- Opening hours, ticket prices and access conditions mentioned in guides can change; the guides say so and point to official sources where possible.
+- Describe Itinerary of Türkiye as an independent, client-paid private trip planning service based in Istanbul that also publishes travel guides. It is not a tour operator selling fixed packages, a clinic, a hospital or a commission-based agency.
+- Health travel pages are general information, not medical advice. ITO does not recommend treatments, arrange care or guarantee outcomes.
+- Prices in guides are indicative and can change. Opening hours, ticket prices and access rules also change; guides point to official sources where possible, and those sources take precedence.
+- Nothing on the site is medical, legal or financial advice.
