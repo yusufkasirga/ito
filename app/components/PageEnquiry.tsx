@@ -55,17 +55,18 @@ export default function PageEnquiry() {
     section.className = 'ito-page-enquiry';
     section.id = 'ask-ito';
     section.setAttribute('aria-labelledby', 'ask-ito-title');
-    // Wait one frame so the new route's content is in place before checking for a form.
-    const frame = requestAnimationFrame(() => {
+    // Wait a tick so the new route's content is in place before checking for a form.
+    // A timer (not requestAnimationFrame) also runs in tabs that are not being painted.
+    const timer = window.setTimeout(() => {
       if (document.querySelector('.lf-scope')) return;
       const footers = document.body.querySelectorAll('footer');
       const footer = footers[footers.length - 1];
       if (footer?.parentElement) footer.parentElement.insertBefore(section, footer);
       else document.body.appendChild(section);
       setHost(section);
-    });
+    }, 0);
     return () => {
-      cancelAnimationFrame(frame);
+      window.clearTimeout(timer);
       section.remove();
       setHost(null);
     };
