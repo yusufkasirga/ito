@@ -27,7 +27,7 @@ export default function PrivacyPageDe() {
       <div style={S.wrap}>
         <Link href="/de" style={S.back}>← Zur Startseite</Link>
         <h1 style={S.h1}>Datenschutzerklärung</h1>
-        <p style={S.meta}>Zuletzt aktualisiert: 30. November 2026</p>
+        <p style={S.meta}>Zuletzt aktualisiert: 18. Dezember 2026</p>
         <p style={S.note}>Diese Übersetzung dient Ihrer Information. Rechtlich maßgeblich ist die <Link href="/privacy" style={{color:'#8a6d33'}}>englische Fassung</Link>.</p>
 
         <EditorialPhoto
@@ -57,6 +57,8 @@ export default function PrivacyPageDe() {
 
         <h2 style={S.h2}>Website-Analyse</h2>
         <p style={S.p}>Wenn Vercel Web Analytics aktiviert ist, messen wir damit Seitenaufrufe, Formularübermittlungen und Klicks auf WhatsApp-Links. Die Ereignisdaten können den Seitenpfad, die Sprache und die Position des angeklickten Links auf der Seite enthalten. Formularwerte und Nachrichten sind darin nicht enthalten. Die Website entfernt den Suchbegriff aus der Seiten-URL in den Analyseereignissen. Der Begriff bleibt Teil der Seitenanfrage und kann daher in Hosting-Protokollen erscheinen. Weitere Angaben finden Sie in den <a href="https://vercel.com/docs/analytics/privacy-policy" style={{color:'#8a6d33'}}>Datenschutzinformationen zu Vercel Web Analytics</a>.</p>
+
+        <p style={S.p}>Außerdem verwenden wir Google Tag Manager und Google Analytics (Google Ireland Ltd. / Google LLC), um zu verstehen, wie Besucher die Website finden und nutzen. Google Analytics kann eigene Cookies setzen und erhält Informationen wie die Seitenadresse (einschließlich eines Suchbegriffs in den Reiseführern), die verweisende Seite, den ungefähren Standort, Geräte- und Browserangaben sowie die oben beschriebenen Ereignisse zu Formularübermittlungen und WhatsApp-Klicks. Formularwerte und Nachrichten werden nicht übermittelt. Für Besucher aus dem Europäischen Wirtschaftsraum, dem Vereinigten Königreich und der Schweiz sind Analyse- und Werbespeicherung standardmäßig deaktiviert, sodass Google nur cookielose Signale erhält. Der Verwaltungsbereich lädt diese Tags nicht. Siehe <a href="https://policies.google.com/technologies/partner-sites?hl=de" style={{color:'#8a6d33'}}>wie Google Daten von Websites verwendet, die Google-Dienste nutzen</a>; Sie können auch das <a href="https://tools.google.com/dlpage/gaoptout?hl=de" style={{color:'#8a6d33'}}>Browser-Add-on zur Deaktivierung von Google Analytics</a> verwenden.</p>
 
         <h2 style={S.h2}>Speicherdauer</h2>
         <p style={S.p}>Die erforderliche Aufbewahrungsdauer für Anfragedaten, Notizen und Korrespondenz richtet sich danach, ob die Anfrage noch bearbeitet wird, ob sie zu einer Beauftragung führt und welche Aufbewahrungspflichten gelten. Wenn eine Anfrage im Verwaltungsbereich als abgeschlossen markiert wird, wird sie dadurch nicht automatisch gelöscht. Fragen zur Aufbewahrung Ihrer Daten und Löschanfragen richten Sie an <a href="mailto:info@itineraryofturkiye.com" style={{color:'#8a6d33'}}>info@itineraryofturkiye.com</a>.</p>

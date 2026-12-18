@@ -2,6 +2,7 @@
 
 import { useEffect } from 'react';
 import { track } from '@vercel/analytics';
+import { pushDataLayer } from '@/lib/gtm';
 
 /**
  * WhatsApp tıklama ölçümü (denetim bulgusu Y-01).
@@ -12,7 +13,7 @@ import { track } from '@vercel/analytics';
  *
  * Gizlilik: sunucuya kişisel veri gitmez. Yalnızca hangi bölümden tıklandığı,
  * sayfa yolu ve dil gönderilir — form içeriği veya kullanıcı bilgisi değil.
- * Bu, /privacy sayfasındaki "çerez ve sunucu tarafı form yok" beyanıyla uyumludur.
+ * Aynı olay GTM dataLayer'ına da gönderilir (GA4 dönüşümü için).
  */
 export default function WhatsAppTracker() {
   useEffect(() => {
@@ -36,6 +37,7 @@ export default function WhatsAppTracker() {
       const locale = path.startsWith('/de') ? 'de' : path.startsWith('/ru') ? 'ru' : 'en';
 
       track('whatsapp_click', { source, locale, path });
+      pushDataLayer('whatsapp_click', { wa_source: source, locale });
     }
 
     document.addEventListener('click', onClick, { capture: true });
