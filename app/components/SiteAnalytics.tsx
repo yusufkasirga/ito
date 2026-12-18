@@ -2,13 +2,15 @@
 
 import { useEffect } from "react";
 import { Analytics, track, type BeforeSend } from "@vercel/analytics/react";
-import { isEngaged, isLikelyAutomation } from "@/lib/bot-signals.mjs";
+import { isEngaged, isLikelyAutomation, isSpamReferrer } from "@/lib/bot-signals.mjs";
 
 // Otomasyon izi taşıyan tarayıcıları (webdriver bayrağı, HeadlessChrome,
 // bilinen bot kullanıcı aracıları) bir kez tespit et; bu istemcilerden gelen
 // sayfa görüntüleme ve özel olaylar Web Analytics'e hiç gönderilmez.
+// Sahte referansla gelen (referrer spam) ziyaretler de aynı şekilde elenir.
 function automationDetected() {
-  return typeof navigator !== "undefined" && isLikelyAutomation(navigator);
+  if (typeof navigator !== "undefined" && isLikelyAutomation(navigator)) return true;
+  return typeof document !== "undefined" && isSpamReferrer(document.referrer);
 }
 
 const filterEvents: BeforeSend = (event) => {

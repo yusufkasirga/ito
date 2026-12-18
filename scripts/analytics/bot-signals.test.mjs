@@ -33,3 +33,14 @@ test('etkileşimli ziyaret için hem etkileşim hem süre gerekir', () => {
   assert.equal(isEngaged({ visibleMs: ENGAGED_MIN_VISIBLE_MS - 1, interacted: true }), false);
   assert.equal(isEngaged({ visibleMs: 60_000, interacted: false }), false);
 });
+
+test('sahte referans kaynakları elenir, gerçek kaynaklar kalır', async () => {
+  const { isSpamReferrer } = await import('../../lib/bot-signals.mjs');
+  assert.equal(isSpamReferrer('https://www.aocr.org/?'), true);
+  assert.equal(isSpamReferrer('https://aocr.org/'), true);
+  assert.equal(isSpamReferrer('aocr.org'), true);
+  assert.equal(isSpamReferrer('https://www.google.com/'), false);
+  assert.equal(isSpamReferrer('https://notaocr.org/'), false);
+  assert.equal(isSpamReferrer(''), false);
+  assert.equal(isSpamReferrer('::bozuk'), false);
+});
