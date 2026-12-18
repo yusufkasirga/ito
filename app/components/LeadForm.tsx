@@ -5,6 +5,7 @@ import { whatsAppUrl } from '@/lib/config';
 import { LEAD_TIMELINES, QUESTION_LIMIT, TRIP_DETAILS, TRIP_STYLES, contactRequirements, readTripContext, sendLead, validateLeadStep } from '@/lib/lead-form.mjs';
 import type { LeadData, LeadErrorCode, TripStyle } from '@/lib/lead-form.mjs';
 import { track } from '@vercel/analytics';
+import { pushDataLayer } from '@/lib/gtm';
 import Icon from './Icon';
 
 const COPY = {
@@ -279,6 +280,7 @@ export default function LeadForm({
     setSubmitted(true);
     try {
       track('lead_submit', { source: 'form_submit', result: 'recorded', locale, path: window.location.pathname });
+      pushDataLayer('generate_lead', { form_source: 'form_submit', locale });
     } catch {
       // Analytics availability must not change a confirmed intake result.
     }

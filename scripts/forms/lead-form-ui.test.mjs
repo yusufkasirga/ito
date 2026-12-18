@@ -15,6 +15,7 @@ const componentJs = ts.transpileModule(
 function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example', props = {}, search = '') {
   const state = [];
   const events = [];
+  const dataLayer = [];
   let cursor = 0;
   let idCount = 0;
   let rendering = false;
@@ -46,6 +47,7 @@ function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example
     '@/lib/config': { whatsAppUrl: (message) => message ? `${whatsappUrl}?text=${encodeURIComponent(message)}` : whatsappUrl },
     '@/lib/lead-form.mjs': { ...lead, sendLead: (data, options) => lead.sendLead(data, { ...options, fetchImpl, timeoutMs: 1000 }) },
     '@vercel/analytics': { track: (...args) => events.push(args) },
+    '@/lib/gtm': { pushDataLayer: (event, params) => dataLayer.push({ event, ...params }) },
     './Icon': { default: () => null },
   };
   const evaluated = { exports: {} };
@@ -85,7 +87,7 @@ function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example
     fill('contact', 'Email'); fill('email', 'visitor@example.test');
   }
   return {
-    nodes, fill, submit, prepare, events,
+    nodes, fill, submit, prepare, events, dataLayer,
     setProps(nextProps) { props = { ...props, ...nextProps }; },
     get idCount() { return idCount; },
   };
@@ -113,6 +115,7 @@ test('real form prevents repeated pending submissions and tracks only confirmed 
   assert.equal(confirmation.props.children[0].props.children, 'Thank you. Your enquiry was recorded.');
   assert.equal(host.events.length, 1);
   assert.equal(host.events[0][0], 'lead_submit');
+  assert.deepEqual(host.dataLayer, [{ event: 'generate_lead', form_source: 'form_submit', locale: 'en' }]);
   host.submit();
   assert.equal(calls, 1);
 });

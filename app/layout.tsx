@@ -5,6 +5,7 @@ import WhatsAppTracker from "./components/WhatsAppTracker";
 import PageEnquiry from "./components/PageEnquiry";
 import { SITE_URL } from "@/lib/config";
 import { isSearchPreview } from "@/lib/site-seo";
+import { GTM_ID, gtmBootstrap } from "@/lib/gtm";
 import "./globals.css";
 
 // Fontlar derleme sırasında indirilip sitemizden sunulur (Google'a istek yok,
@@ -51,12 +52,15 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  // Önizleme ve yerel ortamlar GA verisini kirletmesin; GTM yalnız canlıda yüklenir.
+  const loadGtm = !isSearchPreview() && Boolean(GTM_ID);
   return (
     <html lang="en" className={`${playfair.variable} ${inter.variable}`}>
       <head>
         {/* Child routes may override Metadata. Keep a preview-wide noindex rule
             independently of their production indexing preferences. */}
         {isSearchPreview() && <meta name="robots" content="noindex, follow" />}
+        {loadGtm && <script dangerouslySetInnerHTML={{ __html: gtmBootstrap(GTM_ID) }} />}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -95,7 +99,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
       </head>
-      <body style={{margin:0, padding:0}}>{children}<PageEnquiry /><SiteAnalytics /><WhatsAppTracker /></body>
+      <body style={{margin:0, padding:0}}>
+        {loadGtm && (
+          <noscript>
+            <iframe src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`} height="0" width="0" style={{ display: "none", visibility: "hidden" }} />
+          </noscript>
+        )}
+        {children}<PageEnquiry /><SiteAnalytics /><WhatsAppTracker /></body>
     </html>
   );
 }

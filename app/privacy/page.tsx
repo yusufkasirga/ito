@@ -26,7 +26,7 @@ export default function PrivacyPage() {
       <div style={S.wrap}>
         <Link href="/" style={S.back}>← Back to home</Link>
         <h1 style={S.h1}>Privacy Policy</h1>
-        <p style={S.meta}>Last updated: 30 November 2026</p>
+        <p style={S.meta}>Last updated: 18 December 2026</p>
         <EditorialPhoto className={photoStyles.band} src="/images/dest/antalya.jpg" alt="" sizes="(max-width: 920px) calc(100vw - 56px), 820px" position="center 54%" />
 
         <h2 style={S.h2}>Who we are</h2>
@@ -50,6 +50,8 @@ export default function PrivacyPage() {
 
         <h2 style={S.h2}>Website analytics</h2>
         <p style={S.p}>When enabled, Vercel Web Analytics helps us measure page visits, form submissions and clicks on WhatsApp links. Our action events may include the page path, language and the location of the link on the page. They do not contain form field values or messages. The site removes the guide search term from the page URL in analytics events. The search term is part of the page request and may still appear in hosting logs. See <a href="https://vercel.com/docs/analytics/privacy-policy" style={{color:'#8a6d33'}}>Vercel&apos;s Web Analytics privacy information</a>.</p>
+
+        <p style={S.p}>We also use Google Tag Manager and Google Analytics (Google Ireland Ltd. / Google LLC) to understand how visitors find and use the site. Google Analytics may set first-party cookies and receives information such as the page address (including any guide search term), referrer, approximate location, device and browser details, and the form submission and WhatsApp click events described above. It does not receive form field values or messages. For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics and advertising storage are switched off by default, so Google only receives cookieless signals. The administration area does not load these tags. See <a href="https://policies.google.com/technologies/partner-sites" style={{color:'#8a6d33'}}>how Google uses data from sites that use its services</a>; you can also use the <a href="https://tools.google.com/dlpage/gaoptout" style={{color:'#8a6d33'}}>Google Analytics opt-out add-on</a>.</p>
 
         <h2 style={S.h2}>Retention</h2>
         <p style={S.p}>How long enquiry records, notes and correspondence need to be kept depends on whether the enquiry is still being handled, whether it leads to an engagement, and any applicable record-keeping obligations. Marking an enquiry complete in the administration area does not automatically erase it. You can ask about the retention of your records or request deletion by emailing <a href="mailto:info@itineraryofturkiye.com" style={{color:'#8a6d33'}}>info@itineraryofturkiye.com</a>.</p>
