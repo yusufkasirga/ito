@@ -20,6 +20,8 @@ export type BlogEntry = {
   title: string;
   category: string;
   excerpt: string;
+  seoTitle?: string;
+  metaDescription?: string;
   cover: string;
   primaryImage: string;
   textOnly?: boolean;
@@ -38,6 +40,8 @@ const legacyEnglishEntries: BlogEntry[] = [
     title: article.title,
     category: article.category,
     excerpt: article.excerpt,
+    seoTitle: article.seoTitle,
+    metaDescription: article.metaDescription,
     cover: article.cover,
     primaryImage: `/images/blog/${article.slug}.jpg`,
     accent: article.accent,
@@ -52,6 +56,8 @@ const legacyEnglishEntries: BlogEntry[] = [
     title: post.title,
     category: post.category,
     excerpt: post.excerpt,
+    seoTitle: post.seoTitle,
+    metaDescription: post.metaDescription,
     cover: post.coverImage,
     primaryImage: post.coverImage,
     accent: '#10243a',

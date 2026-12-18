@@ -18,8 +18,8 @@ export function contentMetadata(article: ContentArticle): Metadata {
   const copy = blogCopy[article.locale];
   const image = new URL(article.cover, SITE_URL).toString();
   return {
-    title: `${article.title} — Itinerary of Türkiye`,
-    description: article.excerpt,
+    title: article.seo.title ? { absolute: article.seo.title } : `${article.title} — Itinerary of Türkiye`,
+    description: article.seo.description ?? article.excerpt,
     keywords: article.seo.keywords,
     authors: [{ name: article.author?.name ?? 'Itinerary of Türkiye', url: new URL(article.author?.url ?? '/about', SITE_URL).toString() }],
     alternates: getBlogAlternates(article.slug, article.locale),

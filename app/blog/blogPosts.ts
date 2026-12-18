@@ -22,6 +22,8 @@ export interface BlogArticle {
   slug: string; title: string; shortTitle: string; category: string;
   accent: string; cover: string; dateISO: string; updatedISO?: string;
   readTime: string; excerpt: string;
+  // Optional search-result title and meta description (title <= 60, description <= 150 chars).
+  seoTitle?: string; metaDescription?: string;
   body: BlogSection[];
   author?: BlogAuthor;
   sources?: BlogSource[];
@@ -2741,6 +2743,8 @@ export const blogArticles: BlogArticle[] = [
     ],
     "title": "Best Time to Visit Türkiye: A Month-by-Month Guide",
     "shortTitle": "Best Time to Visit Türkiye",
+    "seoTitle": "Best Time to Visit Turkey and Istanbul, Month by Month",
+    "metaDescription": "April to early June and September to October suit most trips. What each month is like in Istanbul, Cappadocia, on the coast and in the east.",
     "category": "Travel",
     "accent": "#8a4b2b",
     "cover": "/images/pexels-2325446-1920x1080.jpg",

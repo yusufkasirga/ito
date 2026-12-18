@@ -17,6 +17,9 @@ export type BlogPost = {
   title: string;
   category: string;
   excerpt: string;
+  // Optional search-result title and meta description (title <= 60, description <= 150 chars).
+  seoTitle?: string;
+  metaDescription?: string;
   coverImage: string;
   date: string;
   dateISO: string;       // yayın tarihi, YYYY-MM-DD
@@ -333,6 +336,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: '7-day-turkey-itinerary-istanbul-cappadocia',
     title: '7-Day Türkiye Itinerary: Istanbul and Cappadocia Done Right',
+    seoTitle: "7-Day Turkey Itinerary: 4 Days Istanbul, 3 Days Cappadocia",
+    metaDescription: "A day-by-day week for a first trip: Istanbul sights, the one-hour flight to Cappadocia, a spare morning for the balloon and what to book first.",
     category: 'Tourism',
     excerpt: 'One week, two unforgettable regions. A realistic day-by-day plan for combining Istanbul and Cappadocia — with pacing, logistics and when to book what.',
     coverImage: '/images/pexels-1268855-800x1200.jpg',
