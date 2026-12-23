@@ -14,9 +14,10 @@
     "blog:publish": "node scripts/blog/pipeline.mjs publish",
     "blog:test": "node --test scripts/blog/*.test.mjs",
     "library:validate": "node scripts/library/validate.mjs",
-    "prebuild": "npm run library:validate && npm run blog:validate && npm run blog:test && npm run form:test && npm run admin:test",
+    "prebuild": "npm run library:validate && npm run blog:validate && npm run blog:test && npm run form:test && npm run admin:test && npm run analytics:test",
     "form:test": "node --test scripts/forms/*.test.mjs",
-    "admin:test": "node --test scripts/admin/*.test.mjs"
+    "admin:test": "node --test scripts/admin/*.test.mjs",
+    "analytics:test": "node --test scripts/analytics/*.test.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
