@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-20261225-power-bank-flights",
+  "slug": "turkiye-flights-power-bank-rules-2027",
+  "locale": "ko",
+  "status": "published",
+  "title": "튀르키예행 비행기 보조배터리 규정: 2027년 1월 1일부터 달라지는 점",
+  "excerpt": "2027년 1월 1일부터 항공업계 규정에 따라 100Wh를 넘는 보조배터리는 항공사 승인을 받아도 가지고 탈 수 없습니다. 라벨 확인 방법과 터키항공, 에이젯, 페가수스, 선익스프레스의 기내 규정을 정리했습니다.",
+  "category": "여행",
+  "cover": "/images/istanbul/golden-horn-rooftops.jpg",
+  "dateISO": "2026-12-25",
+  "readTime": "5분 읽기",
+  "body": [
+    {
+      "type": "p",
+      "text": "1월에 비행기를 탄다면 보조배터리 라벨부터 확인하세요. 항공사들이 따르는 IATA 위험물 규정 제68판이 2027년 1월 1일부터 적용되며, [승객과 승무원이 100Wh를 넘는 보조배터리를 휴대하는 것을 금지합니다](https://www.iata.org/contentassets/852fbcbda9c540b893adee66e9ad81ad/dgr-68-en-significant-changes.pdf). 지금까지는 항공사가 승인하면 160Wh까지 가능했습니다. 흔히 쓰는 휴대폰용 제품은 대부분 기준보다 훨씬 작습니다. 노트북용이나 캠핑용 대용량 제품은 기준을 넘을 수 있습니다."
+    },
+    {
+      "type": "h2",
+      "text": "핵심 규정"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "용량: 최대 100Wh. [IATA 2027년 표](https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/dgr-68-en-2.3.b.pdf)에 따르면 이 용량까지는 항공사 승인 없이 기내에 가져갈 수 있습니다.",
+        "개수: 1인당 2개. 항공사도 세 번째 보조배터리는 승인할 수 없습니다.",
+        "위치: 기내 휴대만 가능하며 위탁 수하물에는 넣을 수 없습니다.",
+        "충전: 기내 전원으로 보조배터리를 충전할 수 없습니다.",
+        "보호: 원래 포장에 넣거나 단자에 테이프를 붙여 하나씩 합선을 막아야 합니다."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "1월에 새로 바뀌는 것은 용량 제한뿐입니다. 2개 제한과 기내 충전 금지는 2026년 3월 27일부터 이미 시행 중이며, 튀르키예 민간항공청(SHGM)은 [4월 21일 자 지침](https://web.shgm.gov.tr/documents/sivilhavacilik/files/mevzuat/2026_01P_K.pdf)으로 이를 항공사에 전달했습니다. 이 지침은 비행 중 보조배터리로 휴대폰을 충전하지 않는 것도 권고합니다. 100Wh 변경에 대한 SHGM의 별도 공지는 찾지 못했습니다."
+    },
+    {
+      "type": "h2",
+      "text": "Wh 계산하기"
+    },
+    {
+      "type": "p",
+      "text": "본체에 적힌 Wh 숫자를 찾으세요. mAh만 있다면 1,000으로 나눈 뒤 배터리 전압을 곱하면 됩니다. 배터리 전압은 보통 3.7V입니다. USB 출력 전압인 5V로 계산하면 안 됩니다."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "10,000mAh(3.7V): 37Wh, 가능",
+        "20,000mAh(3.7V): 74Wh, 가능",
+        "26,800mAh(3.7V): 약 99Wh, 기준을 간신히 넘지 않아 가능",
+        "30,000mAh(3.7V): 111Wh, 1월 1일부터 불가"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "라벨이 지워졌거나 없어도 문제가 될 수 있습니다. [IATA 승객 안내서](https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passengers_travelling_with_lithium_batteries.pdf)에 따르면 직원이 배터리나 설명서에서 용량을 확인하지 못하면 항공사가 반입을 거절할 수 있습니다. 글자가 지워졌다면 설명서를 챙기거나 다른 제품을 가져가세요."
+    },
+    {
+      "type": "h2",
+      "text": "튀르키예 항공사별 규정"
+    },
+    {
+      "type": "p",
+      "text": "아래 내용은 2026년 12월 25일에 각 항공사 페이지에서 확인했습니다. 항공사는 일반 규정보다 엄격한 조건을 둘 수 있고, 실제로 더 엄격한 곳도 있습니다."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "[터키항공](https://www.turkishairlines.com/en-int/any-questions/restrictions/): 1인당 2개, 각각 100Wh 이하, 기내 휴대만 가능합니다. 머리 위 선반이 아니라 앞좌석 아래나 좌석 주머니에 두어야 합니다. 비행 중에는 보조배터리를 충전할 수도, 보조배터리로 다른 기기를 충전할 수도 없습니다.",
+        "[에이젯(AJet)](https://ajet.com/en/corporate/rules-and-conditions/baggage): 규정이 같습니다. 보조배터리로 휴대폰을 충전하는 것도 금지입니다.",
+        "[선익스프레스(SunExpress)](https://www.sunexpress.com/en-gb/information/luggage-info/electronic-devices/): 기내 수하물로 2개까지 가능하며, 보조배터리 충전은 금지입니다. 비행 내내 전원을 끄고 넣어 두어야 하는 기기 목록에도 보조배터리가 들어 있습니다.",
+        "페가수스(Pegasus): 자료마다 내용이 다릅니다. [일반 규정](https://www.flypgs.com/en/useful-info/info-about-flights/general-rules)에는 승무원의 안내에 따라 사용할 수 있다고 되어 있지만, [2025년 8월 보도](https://www.posta.com.tr/ekonomi/pegasus-powerbank-kullanimini-yasakladi-2893518)는 항공사가 비행 중 사용을 금지했다고 전했습니다. 사용할 수 없다고 생각하고 준비하되, 꼭 필요하면 승무원에게 물어보세요."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "다른 항공사로 입국한다면 그 항공사의 안내도 읽어 보세요. 환승 일정이라면 항공권에 포함된 항공사 중 가장 엄격한 규정에 맞추면 됩니다."
+    },
+    {
+      "type": "h2",
+      "text": "12월에 출발해 1월에 돌아온다면"
+    },
+    {
+      "type": "p",
+      "text": "놓치기 쉬운 부분입니다. 12월 출국편에서 항공사 승인을 받은 100~160Wh 보조배터리도 1월 귀국편에서는 새 규정의 적용을 받습니다. 위탁 수하물에는 용량과 관계없이 보조배터리를 넣을 수 없으니 부치는 가방으로 옮겨 담을 수도 없습니다. 대용량 제품은 집에 두고 작은 것으로 한두 개 가져가세요."
+    },
+    {
+      "type": "h2",
+      "text": "스마트 캐리어, 카메라, 전자담배"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "스마트 캐리어: 배터리가 2.7Wh를 넘으면 분리할 수 있는 제품이어야 합니다. 캐리어를 부칠 때는 배터리를 빼서 기내로 가져가세요.",
+        "노트북, 휴대폰, 카메라: 기기 안에 들어 있는 배터리에는 보조배터리 규정이 적용되지 않습니다. IATA는 이런 기기를 기내 수하물에 넣도록 권합니다.",
+        "카메라 예비 배터리: 기내 휴대만 가능하며 하나씩 보호해야 합니다. 보조배터리 개수에는 포함되지 않습니다.",
+        "전자담배: 기내 휴대만 가능하고 기내 충전은 금지입니다."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "비행 당일"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "비행 중에 보조배터리를 못 쓸 수 있으니 공항으로 가기 전에 휴대폰을 완전히 충전하세요.",
+        "보안 검색 때 쓸 배터리를 남겨 두세요. [튀르키예 공항공사(DHMİ)](https://www.dhmi.gov.tr/Sayfalar/EN/FlightNotifications.aspx)는 직원이 전자기기를 켜고 꺼 보라고 요청할 수 있다고 안내합니다.",
+        "막 충전한 보조배터리를 바로 들고 타지 마세요. IATA는 먼저 식히라고 안내하며, 항공사는 충전량 25% 미만을 선호한다고 설명합니다.",
+        "탑승구에서 기내 수하물을 맡기게 되면 보조배터리와 예비 배터리, 전자담배, 그 밖의 배터리 내장 기기를 먼저 꺼내세요.",
+        "무선 보조배터리는 전원을 끄고, 저절로 충전이 시작되지 않도록 휴대폰과 떨어뜨려 두세요.",
+        "보조배터리가 뜨거워지거나 부풀거나 연기가 나면 곧바로 승무원에게 알리세요."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "이스탄불에는 큰 공항이 두 곳 있으니 일정을 짜기 전에 [내 항공편이 어느 공항을 쓰는지](/ko/blog/istanbul-airport-or-sabiha-gokcen) 확인하세요. 나머지 짐은 [세관 면세 한도 체크리스트](/ko/blog/turkiye-customs-allowances-arrival-checklist)를, 도착 후 휴대폰 데이터는 [SIM과 eSIM 안내](/ko/blog/turkiye-mobile-data-sim-esim-visitors)를 참고하세요."
+    },
+    {
+      "type": "h2",
+      "text": "확인하지 못한 점"
+    },
+    {
+      "type": "p",
+      "text": "공항에서 반입이 거절된 보조배터리를 어떻게 처리하는지는 항공사 페이지에 나와 있지 않습니다. 돌려받지 못한다고 생각하는 편이 안전합니다. 1월 1일 이후에도 규정이 바뀔 수 있으니 출발 전날 항공사 페이지를 다시 확인하세요."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Significant Changes and Amendments in the 68th Edition (2027)",
+      "url": "https://www.iata.org/contentassets/852fbcbda9c540b893adee66e9ad81ad/dgr-68-en-significant-changes.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Dangerous Goods Regulations, 68th edition, Table 2.3.B",
+      "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/dgr-68-en-2.3.b.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Passengers Travelling with Lithium Batteries (31 March 2026)",
+      "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passengers_travelling_with_lithium_batteries.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Changes Regarding Power Banks: Guidance for Operators (31 March 2026)",
+      "url": "https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Uçuş Operasyon Direktifi UOD/2026-01 (21 April 2026)",
+      "url": "https://web.shgm.gov.tr/documents/sivilhavacilik/files/mevzuat/2026_01P_K.pdf",
+      "publisher": "Sivil Havacılık Genel Müdürlüğü (SHGM)",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Restrictions",
+      "url": "https://www.turkishairlines.com/en-int/any-questions/restrictions/",
+      "publisher": "Turkish Airlines",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Rules and Conditions: Baggage",
+      "url": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+      "publisher": "AJet",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Electronic devices",
+      "url": "https://www.sunexpress.com/en-gb/information/luggage-info/electronic-devices/",
+      "publisher": "SunExpress",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "General Rules",
+      "url": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+      "publisher": "Pegasus Airlines",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Pegasus powerbank kullanımını yasakladı (6 August 2025)",
+      "url": "https://www.posta.com.tr/ekonomi/pegasus-powerbank-kullanimini-yasakladi-2893518",
+      "publisher": "Posta",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Pre Flight Notifications",
+      "url": "https://www.dhmi.gov.tr/Sayfalar/EN/FlightNotifications.aspx",
+      "publisher": "DHMİ, General Directorate of State Airports Authority",
+      "accessedISO": "2026-12-25"
+    }
+  ],
+  "seo": {
+    "intent": "2027년 1월 1일부터 튀르키예행, 튀르키예발, 튀르키예 국내선에 보조배터리를 가져갈 수 있는지, 기내에서 어떻게 써야 하는지 확인하기.",
+    "keywords": [
+      "튀르키예 비행기 보조배터리",
+      "보조배터리 규정 2027",
+      "보조배터리 100Wh",
+      "터키항공 보조배터리",
+      "페가수스항공 보조배터리",
+      "터키 여행 준비물"
+    ],
+    "uniqueValue": "2027년 1월 IATA 규정과 튀르키예 네 항공사의 현재 안내를 함께 정리하고, mAh를 Wh로 바꾸는 방법과 1월 귀국편의 주의점을 알려 줍니다.",
+    "topicKey": "power-bank-rules-flights-turkiye-2027"
+  },
+  "quality": {
+    "score": 88,
+    "factChecked": true,
+    "semanticReviewed": true,
+    "localizationReviewed": true,
+    "risk": "low",
+    "reviewNotes": "Prepared 2026-12-25. The 100 Wh ban, the two-bank limit and the recharging ban were read in IATA's own 68th-edition documents and in SHGM directive UOD/2026-01. Turkish Airlines, AJet, SunExpress and Pegasus rules were read on the airlines' own pages on 25 December 2026. Pegasus's general rules and an August 2025 press report disagree on in-flight use, and the text says so. No separate SHGM notice for January 2027 was found, and the text says so. The mAh conversions are arithmetic at 3.7 V. The return-flight warning and the packing steps are editorial synthesis. Cover is a general aerial view of Istanbul, not an airport or a flight. An independent reviewer checked the English claims and all localizations; its corrections were applied. No first-hand test claimed."
+  }
+}

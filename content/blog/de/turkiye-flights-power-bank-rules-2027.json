@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-20261225-power-bank-flights",
+  "slug": "turkiye-flights-power-bank-rules-2027",
+  "locale": "de",
+  "status": "published",
+  "title": "Powerbank im Flugzeug: Was ab 1. Januar 2027 auf Türkei-Flügen gilt",
+  "excerpt": "Ab dem 1. Januar 2027 sind Powerbanks über 100 Wh nach den Regeln der Luftfahrtbranche im Passagiergepäck verboten, auch mit Zustimmung der Airline. So lesen Sie das Etikett, und das erlauben Turkish Airlines, AJet, Pegasus und SunExpress an Bord.",
+  "category": "Reisen",
+  "cover": "/images/istanbul/golden-horn-rooftops.jpg",
+  "dateISO": "2026-12-25",
+  "readTime": "5 Min. Lesezeit",
+  "body": [
+    {
+      "type": "p",
+      "text": "Wer im Januar fliegt, sollte vorher auf das Etikett der Powerbank schauen. Am 1. Januar 2027 tritt die 68. Ausgabe der IATA-Gefahrgutvorschriften in Kraft, nach denen die Fluggesellschaften arbeiten. Sie [verbietet Passagieren und Crew Powerbanks mit mehr als 100 Wh](https://www.iata.org/contentassets/852fbcbda9c540b893adee66e9ad81ad/dgr-68-en-significant-changes.pdf). Bisher konnte eine Airline Geräte bis 160 Wh genehmigen. Die üblichen Powerbanks fürs Handy liegen deutlich unter der Grenze. Bei großen Modellen für Laptop oder Camping kann es anders aussehen."
+    },
+    {
+      "type": "h2",
+      "text": "Die Regeln in Kürze"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Größe: höchstens 100 Wh. Bis zu diesem Wert führt die [IATA-Tabelle für 2027](https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/dgr-68-en-2.3.b.pdf) Powerbanks als Handgepäck, das keine Genehmigung braucht.",
+        "Anzahl: zwei pro Person. Eine dritte kann auch die Airline nicht erlauben.",
+        "Ort: in der Kabine, nie im aufgegebenen Koffer.",
+        "Laden: Die Powerbank darf nicht an der Bordsteckdose aufgeladen werden.",
+        "Schutz: jede Powerbank gegen Kurzschluss sichern, etwa in der Originalverpackung oder mit abgeklebten Kontakten."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Neu ist im Januar nur die Größengrenze. Das Limit von zwei Stück und das Ladeverbot gelten seit dem 27. März 2026. Die türkische Luftfahrtbehörde SHGM hat beides in einer [Direktive vom 21. April](https://web.shgm.gov.tr/documents/sivilhavacilik/files/mevzuat/2026_01P_K.pdf) an die Airlines weitergegeben. Darin empfiehlt sie auch, während des Flugs kein Handy an der Powerbank zu laden. Eine eigene SHGM-Mitteilung zur 100-Wh-Änderung haben wir nicht gefunden."
+    },
+    {
+      "type": "h2",
+      "text": "Wattstunden ausrechnen"
+    },
+    {
+      "type": "p",
+      "text": "Suchen Sie auf dem Gehäuse nach einer Angabe in Wh. Steht dort nur ein mAh-Wert, teilen Sie ihn durch 1.000 und multiplizieren Sie mit der Akkuspannung, meist 3,7 V. Die 5 V des USB-Ausgangs sind dafür der falsche Wert."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "10.000 mAh bei 3,7 V: 37 Wh, erlaubt.",
+        "20.000 mAh bei 3,7 V: 74 Wh, erlaubt.",
+        "26.800 mAh bei 3,7 V: rund 99 Wh, gerade noch erlaubt.",
+        "30.000 mAh bei 3,7 V: 111 Wh, ab 1. Januar nicht mehr erlaubt."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Auch ein abgeriebenes oder fehlendes Etikett kann Ärger machen. Laut den [IATA-Hinweisen für Passagiere](https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passengers_travelling_with_lithium_batteries.pdf) darf die Airline einen Akku ablehnen, wenn das Personal den Wh-Wert weder am Akku noch in den Unterlagen prüfen kann. Nehmen Sie dann die Anleitung mit oder eine andere Powerbank."
+    },
+    {
+      "type": "h2",
+      "text": "Was die Airlines in der Türkei vorschreiben"
+    },
+    {
+      "type": "p",
+      "text": "Wir haben diese Seiten am 25. Dezember 2026 gelesen. Airlines dürfen strenger sein als die allgemeine Regel, und einige sind es."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "[Turkish Airlines](https://www.turkishairlines.com/en-int/any-questions/restrictions/): zwei pro Passagier, je höchstens 100 Wh, nur in der Kabine. Sie gehören unter den Vordersitz oder in die Sitztasche, nicht ins Gepäckfach. Während des gesamten Flugs dürfen Sie die Powerbank weder aufladen noch andere Geräte daran laden.",
+        "[AJet](https://ajet.com/en/corporate/rules-and-conditions/baggage): dieselben Regeln, auch das Verbot, das Handy an der Powerbank zu laden.",
+        "[SunExpress](https://www.sunexpress.com/en-gb/information/luggage-info/electronic-devices/): zwei im Handgepäck, kein Aufladen. Powerbanks stehen außerdem auf der Liste der Geräte, die den ganzen Flug über ausgeschaltet und verstaut bleiben müssen.",
+        "Pegasus: Hier widersprechen sich die Quellen. Nach den [Allgemeinen Regeln](https://www.flypgs.com/en/useful-info/info-about-flights/general-rules) dürfen Powerbanks nach Anweisung der Crew benutzt werden. Ein [Pressebericht vom August 2025](https://www.posta.com.tr/ekonomi/pegasus-powerbank-kullanimini-yasakladi-2893518) meldet dagegen ein Nutzungsverbot während des Flugs. Rechnen Sie damit, dass Sie sie nicht benutzen dürfen, und fragen Sie im Zweifel die Crew."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Sie fliegen mit einer anderen Airline in die Türkei? Lesen Sie auch deren Seite. Bei Umsteigeverbindungen richten Sie sich nach der strengsten Airline auf dem Ticket."
+    },
+    {
+      "type": "h2",
+      "text": "Hinflug im Dezember, Rückflug im Januar"
+    },
+    {
+      "type": "p",
+      "text": "Das wird leicht übersehen: Eine Powerbank zwischen 100 und 160 Wh, die Ihnen die Airline für den Hinflug im Dezember genehmigt hat, fällt auf dem Rückflug unter die neue Regel. In den Koffer darf sie auch nicht, denn dort sind Powerbanks jeder Größe verboten. Lassen Sie sie zu Hause und nehmen Sie eine oder zwei kleinere mit."
+    },
+    {
+      "type": "h2",
+      "text": "Koffer, Kamera, E-Zigarette"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Smart-Koffer: Hat der Akku mehr als 2,7 Wh, muss er sich herausnehmen lassen. Geben Sie den Koffer auf, kommt der Akku mit in die Kabine.",
+        "Laptop, Handy, Kamera: Für Akkus, die im Gerät stecken, gilt die Powerbank-Regel nicht. Die IATA rät, solche Geräte im Handgepäck zu lassen.",
+        "Ersatzakkus für die Kamera: nur in der Kabine und einzeln geschützt. Sie zählen nicht als Powerbank.",
+        "E-Zigaretten: nur in der Kabine, Aufladen an Bord ist verboten."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Am Reisetag"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Laden Sie das Handy vor der Fahrt zum Flughafen voll. In der Luft hilft Ihnen die Powerbank vielleicht nicht.",
+        "Heben Sie etwas Akkuladung für die Sicherheitskontrolle auf. Laut der [Flughafenbehörde DHMİ](https://www.dhmi.gov.tr/Sayfalar/EN/FlightNotifications.aspx) kann das Personal verlangen, dass Sie elektronische Geräte ein- und ausschalten.",
+        "Nehmen Sie die Powerbank nicht direkt vom Ladegerät mit an Bord. Die IATA rät, sie erst abkühlen zu lassen, und schreibt, dass Airlines einen Ladestand unter 25 % bevorzugen.",
+        "Wird Ihr Handgepäck am Gate eingesammelt, nehmen Sie vorher Powerbank, Ersatzakkus, E-Zigaretten und andere Akkugeräte heraus.",
+        "Schalten Sie kabellose Powerbanks aus und bewahren Sie sie getrennt vom Handy auf, damit der Ladevorgang nicht von selbst startet.",
+        "Wird eine Powerbank heiß, bläht sie sich auf oder raucht sie, sagen Sie sofort der Crew Bescheid."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Istanbul hat zwei große Flughäfen. Prüfen Sie, [welchen Ihr Flug nutzt](/de/blog/istanbul-airport-or-sabiha-gokcen), bevor Sie den Morgen planen. Was sonst ins Gepäck darf, steht in unserer [Zoll-Checkliste](/de/blog/turkiye-customs-allowances-arrival-checklist), und wie Sie nach der Landung online bleiben, im [Ratgeber zu SIM und eSIM](/de/blog/turkiye-mobile-data-sim-esim-visitors)."
+    },
+    {
+      "type": "h2",
+      "text": "Was wir nicht klären konnten"
+    },
+    {
+      "type": "p",
+      "text": "Auf den Seiten der Airlines steht nicht, was mit einer am Flughafen abgelehnten Powerbank passiert. Gehen Sie davon aus, dass Sie sie nicht zurückbekommen. Auch nach dem 1. Januar können sich Regeln ändern. Schauen Sie am Tag vor dem Abflug noch einmal auf die Seite Ihrer Airline."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Significant Changes and Amendments in the 68th Edition (2027)",
+      "url": "https://www.iata.org/contentassets/852fbcbda9c540b893adee66e9ad81ad/dgr-68-en-significant-changes.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Dangerous Goods Regulations, 68th edition, Table 2.3.B",
+      "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/dgr-68-en-2.3.b.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Passengers Travelling with Lithium Batteries (31 March 2026)",
+      "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passengers_travelling_with_lithium_batteries.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Changes Regarding Power Banks: Guidance for Operators (31 March 2026)",
+      "url": "https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Uçuş Operasyon Direktifi UOD/2026-01 (21 April 2026)",
+      "url": "https://web.shgm.gov.tr/documents/sivilhavacilik/files/mevzuat/2026_01P_K.pdf",
+      "publisher": "Sivil Havacılık Genel Müdürlüğü (SHGM)",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Restrictions",
+      "url": "https://www.turkishairlines.com/en-int/any-questions/restrictions/",
+      "publisher": "Turkish Airlines",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Rules and Conditions: Baggage",
+      "url": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+      "publisher": "AJet",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Electronic devices",
+      "url": "https://www.sunexpress.com/en-gb/information/luggage-info/electronic-devices/",
+      "publisher": "SunExpress",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "General Rules",
+      "url": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+      "publisher": "Pegasus Airlines",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Pegasus powerbank kullanımını yasakladı (6 August 2025)",
+      "url": "https://www.posta.com.tr/ekonomi/pegasus-powerbank-kullanimini-yasakladi-2893518",
+      "publisher": "Posta",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Pre Flight Notifications",
+      "url": "https://www.dhmi.gov.tr/Sayfalar/EN/FlightNotifications.aspx",
+      "publisher": "DHMİ, General Directorate of State Airports Authority",
+      "accessedISO": "2026-12-25"
+    }
+  ],
+  "seo": {
+    "intent": "Klären, ob eine Powerbank ab 1. Januar 2027 auf Flügen in die, aus der und innerhalb der Türkei mitdarf und wie man sie an Bord nutzen darf.",
+    "keywords": [
+      "Powerbank Flugzeug Türkei",
+      "Powerbank Flug 2027",
+      "Powerbank 100 Wh",
+      "Turkish Airlines Powerbank",
+      "SunExpress Powerbank",
+      "Pegasus Powerbank"
+    ],
+    "uniqueValue": "Verbindet die IATA-Regel ab Januar 2027 mit den aktuellen Seiten von vier Airlines in der Türkei, rechnet mAh in Wh um und warnt vor dem Rückflug nach dem Stichtag.",
+    "topicKey": "power-bank-rules-flights-turkiye-2027"
+  },
+  "quality": {
+    "score": 88,
+    "factChecked": true,
+    "semanticReviewed": true,
+    "localizationReviewed": true,
+    "risk": "low",
+    "reviewNotes": "Prepared 2026-12-25. The 100 Wh ban, the two-bank limit and the recharging ban were read in IATA's own 68th-edition documents and in SHGM directive UOD/2026-01. Turkish Airlines, AJet, SunExpress and Pegasus rules were read on the airlines' own pages on 25 December 2026. Pegasus's general rules and an August 2025 press report disagree on in-flight use, and the text says so. No separate SHGM notice for January 2027 was found, and the text says so. The mAh conversions are arithmetic at 3.7 V. The return-flight warning and the packing steps are editorial synthesis. Cover is a general aerial view of Istanbul, not an airport or a flight. An independent reviewer checked the English claims and all localizations; its corrections were applied. No first-hand test claimed."
+  }
+}
