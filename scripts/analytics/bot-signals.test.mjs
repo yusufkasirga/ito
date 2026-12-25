@@ -44,3 +44,11 @@ test('sahte referans kaynakları elenir, gerçek kaynaklar kalır', async () => 
   assert.equal(isSpamReferrer(''), false);
   assert.equal(isSpamReferrer('::bozuk'), false);
 });
+
+test('analitik yalnızca insan işaretiyle başlar', async () => {
+  const { shouldStartAnalytics, HUMAN_FALLBACK_VISIBLE_MS } = await import('../../lib/bot-signals.mjs');
+  assert.equal(shouldStartAnalytics({ interacted: false, visibleMs: 0 }), false);
+  assert.equal(shouldStartAnalytics({ interacted: false, visibleMs: HUMAN_FALLBACK_VISIBLE_MS - 1 }), false);
+  assert.equal(shouldStartAnalytics({ interacted: true, visibleMs: 0 }), true);
+  assert.equal(shouldStartAnalytics({ interacted: false, visibleMs: HUMAN_FALLBACK_VISIBLE_MS }), true);
+});
