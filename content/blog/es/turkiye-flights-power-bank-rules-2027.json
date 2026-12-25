@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-20261225-power-bank-flights",
+  "slug": "turkiye-flights-power-bank-rules-2027",
+  "locale": "es",
+  "status": "published",
+  "title": "Baterías externas en vuelos a Türkiye: qué cambia el 1 de enero de 2027",
+  "excerpt": "Desde el 1 de enero de 2027, las normas del sector aéreo prohíben llevar baterías externas de más de 100 Wh, ni siquiera con autorización de la aerolínea. Cómo leer la etiqueta y qué permiten a bordo Turkish Airlines, AJet, Pegasus y SunExpress.",
+  "category": "Viajes",
+  "cover": "/images/istanbul/golden-horn-rooftops.jpg",
+  "dateISO": "2026-12-25",
+  "readTime": "5 min de lectura",
+  "body": [
+    {
+      "type": "p",
+      "text": "Si vuelas en enero, mira antes la etiqueta de tu batería externa. El 1 de enero de 2027 entra en vigor la 68.ª edición del reglamento de mercancías peligrosas de la IATA, el que siguen las aerolíneas, y [prohíbe a pasajeros y tripulación llevar baterías externas de más de 100 Wh](https://www.iata.org/contentassets/852fbcbda9c540b893adee66e9ad81ad/dgr-68-en-significant-changes.pdf). Hasta ahora la aerolínea podía autorizar las de hasta 160 Wh. Las que se usan para el móvil suelen quedar muy por debajo del límite. Las grandes, pensadas para portátiles o acampada, quizá no."
+    },
+    {
+      "type": "h2",
+      "text": "Las normas, en breve"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Tamaño: 100 Wh como máximo. Hasta ese valor, la [tabla de la IATA para 2027](https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/dgr-68-en-2.3.b.pdf) las admite en cabina sin pedir permiso.",
+        "Cantidad: dos por persona. La aerolínea no puede autorizar una tercera.",
+        "Dónde: en la cabina, nunca en la maleta facturada.",
+        "Carga: no se puede recargar la batería externa en el enchufe del avión.",
+        "Protección: protege cada una contra cortocircuitos, por ejemplo con el embalaje original o cinta sobre los contactos."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Lo único nuevo en enero es el límite de tamaño. El máximo de dos unidades y la prohibición de recargarlas rigen desde el 27 de marzo de 2026, y la autoridad de aviación civil turca, la SHGM, los trasladó a las aerolíneas en una [directiva del 21 de abril](https://web.shgm.gov.tr/documents/sivilhavacilik/files/mevzuat/2026_01P_K.pdf). Ese mismo texto recomienda no cargar el móvil con la batería externa durante el vuelo. No hemos encontrado un aviso propio de la SHGM sobre el cambio de los 100 Wh."
+    },
+    {
+      "type": "h2",
+      "text": "Calcula los vatios hora"
+    },
+    {
+      "type": "p",
+      "text": "Busca en la carcasa una cifra en Wh. Si solo aparecen mAh, divídelos entre 1.000 y multiplica por el voltaje de la batería, que suele ser de 3,7 V. No uses los 5 V de la salida USB."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "10.000 mAh a 3,7 V: 37 Wh, permitida.",
+        "20.000 mAh a 3,7 V: 74 Wh, permitida.",
+        "26.800 mAh a 3,7 V: unos 99 Wh, permitida por muy poco.",
+        "30.000 mAh a 3,7 V: 111 Wh, prohibida desde el 1 de enero."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Una etiqueta borrada o inexistente también puede darte problemas. Según la [guía de la IATA para pasajeros](https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passengers_travelling_with_lithium_batteries.pdf), la aerolínea puede rechazar una batería si el personal no logra comprobar su capacidad en el aparato o en su documentación. En ese caso, lleva el manual o elige otra."
+    },
+    {
+      "type": "h2",
+      "text": "Qué dicen las aerolíneas en Türkiye"
+    },
+    {
+      "type": "p",
+      "text": "Consultamos estas páginas el 25 de diciembre de 2026. Una aerolínea puede ser más estricta que la norma general, y varias lo son."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "[Turkish Airlines](https://www.turkishairlines.com/en-int/any-questions/restrictions/): dos por pasajero, de 100 Wh como máximo cada una y solo en cabina. Van debajo del asiento delantero o en el bolsillo del asiento, no en el compartimento superior. En ningún momento del vuelo puedes recargarlas ni usarlas para cargar otros aparatos.",
+        "[AJet](https://ajet.com/en/corporate/rules-and-conditions/baggage): las mismas normas, incluida la prohibición de cargar el móvil con ellas.",
+        "[SunExpress](https://www.sunexpress.com/en-gb/information/luggage-info/electronic-devices/): dos en el equipaje de mano y sin recargarlas. Además, figuran en su lista de aparatos que deben ir apagados y guardados durante todo el vuelo.",
+        "Pegasus: las fuentes no coinciden. Sus [normas generales](https://www.flypgs.com/en/useful-info/info-about-flights/general-rules) permiten usarlas siguiendo las instrucciones de la tripulación, mientras que una [noticia de agosto de 2025](https://www.posta.com.tr/ekonomi/pegasus-powerbank-kullanimini-yasakladi-2893518) dice que la compañía prohibió su uso en vuelo. Cuenta con no poder usarla y, si la necesitas, pregunta a la tripulación."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "¿Llegas con otra aerolínea? Lee también su página. Si haces escala, sigue la norma de la compañía más estricta del billete."
+    },
+    {
+      "type": "h2",
+      "text": "Si vas en diciembre y vuelves en enero"
+    },
+    {
+      "type": "p",
+      "text": "Es fácil pasarlo por alto. Una batería externa de entre 100 y 160 Wh que la aerolínea te autorizó para la ida en diciembre queda sujeta a la nueva norma en la vuelta. Tampoco puedes meterla en la maleta facturada, donde no se admite ninguna, sea del tamaño que sea. Déjala en casa y lleva una o dos más pequeñas."
+    },
+    {
+      "type": "h2",
+      "text": "Maletas, cámaras y vapeadores"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Maleta inteligente: si la batería supera los 2,7 Wh, tiene que poder extraerse. Al facturar la maleta, sácala y llévala contigo en cabina.",
+        "Portátiles, móviles y cámaras: la norma de las baterías externas no afecta a la batería que llevan dentro. La IATA aconseja llevar estos aparatos en el equipaje de mano.",
+        "Baterías de repuesto para la cámara: solo en cabina y protegidas una a una. Se cuentan aparte de las externas.",
+        "Cigarrillos electrónicos: solo en cabina, y no se pueden recargar a bordo."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "El día del vuelo"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Carga el móvil del todo antes de salir hacia el aeropuerto, porque quizá no puedas usar la batería externa en el aire.",
+        "Reserva algo de carga para el control de seguridad. La [autoridad aeroportuaria DHMİ](https://www.dhmi.gov.tr/Sayfalar/EN/FlightNotifications.aspx) avisa de que el personal puede pedirte que enciendas y apagues los aparatos electrónicos.",
+        "No subas con la batería externa recién cargada. La IATA pide dejarla enfriar antes y dice que las aerolíneas la prefieren por debajo del 25 % de carga.",
+        "Si en la puerta de embarque te piden el equipaje de mano para llevarlo en bodega, saca antes la batería externa, las de repuesto, los vapeadores y los demás aparatos con batería.",
+        "Apaga las inalámbricas y sepáralas del móvil para que no empiecen a cargarlo solas.",
+        "Si alguna se calienta, se hincha o echa humo, avisa enseguida a la tripulación."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Estambul tiene dos grandes aeropuertos, así que comprueba [cuál usa tu vuelo](/es/blog/istanbul-airport-or-sabiha-gokcen) antes de organizar la mañana. Para el resto del equipaje, consulta la [lista de franquicias de aduana](/es/blog/turkiye-customs-allowances-arrival-checklist), y para tener datos al aterrizar, la [guía de SIM y eSIM](/es/blog/turkiye-mobile-data-sim-esim-visitors)."
+    },
+    {
+      "type": "h2",
+      "text": "Lo que no pudimos confirmar"
+    },
+    {
+      "type": "p",
+      "text": "Las páginas de las aerolíneas no explican qué ocurre con una batería externa rechazada en el aeropuerto, así que da por hecho que no la recuperarás. Las normas también pueden cambiar después del 1 de enero. Vuelve a mirar la página de tu aerolínea el día antes de volar."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Significant Changes and Amendments in the 68th Edition (2027)",
+      "url": "https://www.iata.org/contentassets/852fbcbda9c540b893adee66e9ad81ad/dgr-68-en-significant-changes.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Dangerous Goods Regulations, 68th edition, Table 2.3.B",
+      "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/dgr-68-en-2.3.b.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Passengers Travelling with Lithium Batteries (31 March 2026)",
+      "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passengers_travelling_with_lithium_batteries.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Changes Regarding Power Banks: Guidance for Operators (31 March 2026)",
+      "url": "https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf",
+      "publisher": "IATA",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Uçuş Operasyon Direktifi UOD/2026-01 (21 April 2026)",
+      "url": "https://web.shgm.gov.tr/documents/sivilhavacilik/files/mevzuat/2026_01P_K.pdf",
+      "publisher": "Sivil Havacılık Genel Müdürlüğü (SHGM)",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Restrictions",
+      "url": "https://www.turkishairlines.com/en-int/any-questions/restrictions/",
+      "publisher": "Turkish Airlines",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Rules and Conditions: Baggage",
+      "url": "https://ajet.com/en/corporate/rules-and-conditions/baggage",
+      "publisher": "AJet",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Electronic devices",
+      "url": "https://www.sunexpress.com/en-gb/information/luggage-info/electronic-devices/",
+      "publisher": "SunExpress",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "General Rules",
+      "url": "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+      "publisher": "Pegasus Airlines",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Pegasus powerbank kullanımını yasakladı (6 August 2025)",
+      "url": "https://www.posta.com.tr/ekonomi/pegasus-powerbank-kullanimini-yasakladi-2893518",
+      "publisher": "Posta",
+      "accessedISO": "2026-12-25"
+    },
+    {
+      "title": "Pre Flight Notifications",
+      "url": "https://www.dhmi.gov.tr/Sayfalar/EN/FlightNotifications.aspx",
+      "publisher": "DHMİ, General Directorate of State Airports Authority",
+      "accessedISO": "2026-12-25"
+    }
+  ],
+  "seo": {
+    "intent": "Saber si una batería externa puede viajar en vuelos hacia, desde o dentro de Türkiye a partir del 1 de enero de 2027 y cómo se puede usar a bordo.",
+    "keywords": [
+      "batería externa avión Turquía",
+      "power bank avión 2027",
+      "batería externa 100 Wh",
+      "Turkish Airlines batería externa",
+      "Pegasus power bank",
+      "SunExpress batería externa"
+    ],
+    "uniqueValue": "Une la norma de la IATA de enero de 2027 con las páginas actuales de cuatro aerolíneas en Türkiye, explica el paso de mAh a Wh y avisa a quien vuelve después del cambio.",
+    "topicKey": "power-bank-rules-flights-turkiye-2027"
+  },
+  "quality": {
+    "score": 88,
+    "factChecked": true,
+    "semanticReviewed": true,
+    "localizationReviewed": true,
+    "risk": "low",
+    "reviewNotes": "Prepared 2026-12-25. The 100 Wh ban, the two-bank limit and the recharging ban were read in IATA's own 68th-edition documents and in SHGM directive UOD/2026-01. Turkish Airlines, AJet, SunExpress and Pegasus rules were read on the airlines' own pages on 25 December 2026. Pegasus's general rules and an August 2025 press report disagree on in-flight use, and the text says so. No separate SHGM notice for January 2027 was found, and the text says so. The mAh conversions are arithmetic at 3.7 V. The return-flight warning and the packing steps are editorial synthesis. Cover is a general aerial view of Istanbul, not an airport or a flight. An independent reviewer checked the English claims and all localizations; its corrections were applied. No first-hand test claimed."
+  }
+}
