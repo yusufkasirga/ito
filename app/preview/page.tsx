@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import AdvisorForm from './AdvisorForm';
 import CompareTool from './CompareTool';
-import HeroSlider from './HeroSlider';
+import HeroLooks from './HeroLooks';
 import Shell from './Shell';
 import { categories, cities, criteria, tiers } from './data';
 import styles from './Preview.module.css';
@@ -13,10 +13,30 @@ const asks = [
   { title: 'Both', text: 'Recover somewhere worth staying. Tell us the dates and we design the whole visit.', href: '#advisor' },
 ];
 
+const worries = [
+  { question: 'Who will actually do the procedure?', reality: 'In high-volume clinics the doctor on the website is not always the person in the room.', answer: 'We ask in writing who performs each stage, and show the answer on the profile.' },
+  { question: 'What does the quote leave out?', reality: 'Packages differ in what they count: grafts, crowns, nights, medication, a second visit.', answer: 'We compare itemised quotes line by line, so you see the real total before you pay a deposit.' },
+  { question: 'Who answers once you are home?', reality: 'Results show months later, when the sales contact has moved on to the next patient.', answer: 'We check how follow-up works before you travel, and stay reachable after you leave.' },
+];
+
+const steps = [
+  { title: 'Tell us the dates and the reason', text: 'Three fields and a note. No documents, photos or medical reports at this stage.', cost: 'Free' },
+  { title: 'A person replies within one working day', text: 'You get honest first thoughts: what is realistic, what to ask, and whether we can help at all.', cost: 'Free' },
+  { title: 'Choose how much we should arrange', text: 'Guidance, a fully planned stay, or someone beside you. The fee is written down before work begins.', cost: 'Written fee' },
+  { title: 'Travel with someone on your side', text: 'A day-by-day plan, a contact who speaks your language, and a follow-up after you are home.', cost: 'Included in your level' },
+];
+
+const proof = [
+  { figure: '0', label: 'Paid listings', text: 'No clinic, hotel or restaurant can buy a place or a higher position.' },
+  { figure: '6', label: 'Checks per entry', text: 'The same six for every name, each with the source and the date we looked.' },
+  { figure: '578', label: 'Guides in our library', text: 'Written by the ITO Editorial Team, with official sources linked.' },
+  { figure: '1 day', label: 'To a first reply', text: 'From a person, on working days. If we cannot help, we say so.' },
+];
+
 export default function PreviewHome() {
   return (
     <Shell>
-      <HeroSlider />
+      <HeroLooks />
 
       <section className={styles.askBand} aria-labelledby="ask-title">
         <div className={styles.wrap}>
@@ -32,24 +52,48 @@ export default function PreviewHome() {
         </div>
       </section>
 
-      <div className={styles.promiseBand}>
-        <ul className={`${styles.wrap} ${styles.promise}`}>
-          <li><strong>Paid only by you</strong>No clinic, hotel or restaurant pays to be listed or ranked.</li>
-          <li><strong>Every score has a source</strong>Licences, written quotes and dated reviews you can open.</li>
-          <li><strong>A person, not a call centre</strong>One advisor in Istanbul from first message to follow-up.</li>
-        </ul>
-      </div>
-
-      <section className={styles.section} id="selection" aria-labelledby="selection-title">
+      <section className={styles.section} id="why" aria-labelledby="why-title">
         <div className={styles.wrap}>
           <header className={styles.head}>
             <div>
-              <p className={styles.label}>The ITO List</p>
-              <h2 id="selection-title">Compare before <em>you commit.</em></h2>
+              <p className={styles.label}>Why people write to us</p>
+              <h2 id="why-title">The price is rarely the problem. <em>Choosing blind is.</em></h2>
             </div>
-            <p>Each place answers the same questions. Pick two or three and read the evidence side by side, including what is still unanswered.</p>
+            <p>Most people who plan treatment or a serious trip in Türkiye are not short of offers. They are short of a way to tell them apart.</p>
           </header>
-          <CompareTool />
+          <ol className={styles.worries}>
+            {worries.map((worry, index) => (
+              <li key={worry.question}>
+                <span>0{index + 1}</span>
+                <h3>{worry.question}</h3>
+                <p>{worry.reality}</p>
+                <p className={styles.worryAnswer}><b>What we do</b>{worry.answer}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className={`${styles.section} ${styles.sectionSand}`} id="about" aria-labelledby="about-title">
+        <div className={`${styles.wrap} ${styles.side}`}>
+          <figure className={styles.sidePhoto}>
+            <Image src="/images/istanbul/bosphorus-ferry.jpg" alt="A ferry crossing the Bosphorus in Istanbul" fill sizes="(max-width: 980px) 100vw, 44vw" />
+            <figcaption>Istanbul, where our advisors live and work.</figcaption>
+          </figure>
+          <div>
+            <p className={styles.label}>Who we are</p>
+            <h2 id="about-title">We work for one side. <em>Yours.</em></h2>
+            <p className={styles.sideLede}>Itinerary of Türkiye is a small advisory team in Istanbul. We research clinics, hotels and tables against published checks, plan the visit around your dates, and stay with you in your own language while you are here.</p>
+            <table className={styles.ledger}>
+              <caption>Where our income comes from</caption>
+              <tbody>
+                <tr><th scope="row">You</th><td>One written fee, agreed before any work starts</td></tr>
+                <tr><th scope="row">Clinics, hotels, restaurants</th><td>Nothing. No listing fee, no paid placement</td></tr>
+                <tr><th scope="row">Commission on what you book</th><td>None. You pay each provider directly</td></tr>
+              </tbody>
+            </table>
+            <p className={styles.sideNote}>That is why a place can leave the ITO List the day it stops passing, and why we can tell you when we are not the right help.</p>
+          </div>
         </div>
       </section>
 
@@ -78,27 +122,38 @@ export default function PreviewHome() {
         </div>
       </section>
 
-      <section className={`${styles.section} ${styles.sectionSand}`} id="cities" aria-labelledby="cities-title">
+      <section className={styles.section} id="selection" aria-labelledby="selection-title">
         <div className={styles.wrap}>
           <header className={styles.head}>
             <div>
-              <p className={styles.label}>Cities</p>
-              <h2 id="cities-title">Start with <em>a place.</em></h2>
+              <p className={styles.label}>The ITO List</p>
+              <h2 id="selection-title">Compare before <em>you commit.</em></h2>
             </div>
-            <p>Each city page brings together its ITO List, the neighbourhoods to stay in, ready-made plans and every guide we have written about it.</p>
+            <p>Each place answers the same questions. Pick two or three and read the evidence side by side, including what is still unanswered.</p>
           </header>
+          <CompareTool />
         </div>
-        <div className={styles.rail}>
-          {cities.map((city, index) => (
-            <Link key={city.name} className={styles.city} href={city.href} prefetch={false}>
-              <Image src={city.image} alt="" fill sizes="(max-width: 640px) 78vw, 380px" />
-              <span className={styles.cityNo}>0{index + 1}</span>
-              <span className={styles.cityText}><strong>{city.name}</strong><span>{city.line}</span></span>
-            </Link>
-          ))}
-        </div>
+      </section>
+
+      <section className={styles.section} id="steps" aria-labelledby="steps-title">
         <div className={styles.wrap}>
-          <p className={styles.railHint}>Drag or scroll sideways for more cities.</p>
+          <header className={styles.head}>
+            <div>
+              <p className={styles.label}>How it works</p>
+              <h2 id="steps-title">Four steps. <em>No commitment in the first two.</em></h2>
+            </div>
+            <p>You always know what happens next, what it costs and who is responsible for it.</p>
+          </header>
+          <ol className={styles.steps}>
+            {steps.map((step, index) => (
+              <li key={step.title}>
+                <span>{index + 1}</span>
+                <h3>{step.title}</h3>
+                <p>{step.text}</p>
+                <small>{step.cost}</small>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
@@ -123,6 +178,45 @@ export default function PreviewHome() {
             ))}
           </div>
           <p className={styles.tierNote}>Fees are agreed in writing before any work starts. Treatment and hotels are paid directly to the provider.</p>
+        </div>
+      </section>
+
+      <section className={`${styles.section} ${styles.sectionDark}`} id="proof" aria-labelledby="proof-title">
+        <div className={styles.wrap}>
+          <header className={styles.head}>
+            <div>
+              <p className={styles.label}>Check us yourself</p>
+              <h2 id="proof-title">Nothing here asks you <em>to take our word.</em></h2>
+            </div>
+            <p>We do not publish testimonials we cannot trace. What we can show is the work, and where each claim comes from.</p>
+          </header>
+          <dl className={styles.proof}>
+            {proof.map((item) => <div key={item.label}><dt>{item.figure}</dt><dd><b>{item.label}</b>{item.text}</dd></div>)}
+          </dl>
+        </div>
+      </section>
+
+      <section className={`${styles.section} ${styles.sectionSand}`} id="cities" aria-labelledby="cities-title">
+        <div className={styles.wrap}>
+          <header className={styles.head}>
+            <div>
+              <p className={styles.label}>Cities</p>
+              <h2 id="cities-title">Start with <em>a place.</em></h2>
+            </div>
+            <p>Each city page brings together its ITO List, the neighbourhoods to stay in, ready-made plans and every guide we have written about it.</p>
+          </header>
+        </div>
+        <div className={styles.rail}>
+          {cities.map((city, index) => (
+            <Link key={city.name} className={styles.city} href={city.href} prefetch={false}>
+              <Image src={city.image} alt="" fill sizes="(max-width: 640px) 78vw, 380px" />
+              <span className={styles.cityNo}>0{index + 1}</span>
+              <span className={styles.cityText}><strong>{city.name}</strong><span>{city.line}</span></span>
+            </Link>
+          ))}
+        </div>
+        <div className={styles.wrap}>
+          <p className={styles.railHint}>Drag or scroll sideways for more cities.</p>
         </div>
       </section>
 

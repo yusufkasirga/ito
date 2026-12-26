@@ -13,8 +13,8 @@ type Photo = { src: string; alt: string; subject: string; credit?: { name: strin
 // photo sets the city-pages work has already verified.
 const previewGalleries: Record<string, Photo[]> = {
   kayseri: [
-    { src: '/images/dest/kayseri/01-erciyes.jpg', alt: 'Mount Erciyes and the ski lifts above Kayseri', subject: 'Mount Erciyes', credit: { name: 'Ahmed', url: 'https://www.pexels.com/photo/welcome-billboard-of-mount-erciyes-kayseri-turkey-19271759/' } },
     { src: '/images/dest/kayseri/02-castle-square-night.jpg', alt: 'Bürüngüz Mosque and the walls of Kayseri Castle at night', subject: 'City centre and castle', credit: { name: 'Yusuf Eray Sayıcı', url: 'https://www.pexels.com/photo/people-on-the-street-near-burunguz-camii-mosque-and-kayseri-castle-in-kayseri-turkey-during-nighttime-10860991/' } },
+    { src: '/images/dest/kayseri/01-erciyes.jpg', alt: 'Mount Erciyes and the ski lifts above Kayseri', subject: 'Mount Erciyes', credit: { name: 'Ahmed', url: 'https://www.pexels.com/photo/welcome-billboard-of-mount-erciyes-kayseri-turkey-19271759/' } },
     { src: '/images/dest/kayseri/03-hunat-hatun.jpg', alt: 'The tomb and minaret of the Hunat Hatun Complex in Kayseri', subject: 'Hunat Hatun Complex', credit: { name: 'Mehmet Turgut Kirkgoz', url: 'https://www.pexels.com/photo/hunat-hatun-complex-buildings-in-kayseri-turkey-19185826/' } },
     { src: '/images/dest/kayseri/04-talas-houses.jpg', alt: 'Old stone houses on the hillside at Talas, Kayseri', subject: 'Talas', credit: { name: 'Ahmed', url: 'https://www.pexels.com/photo/cityscape-of-kayseri-19299645/' } },
   ],
@@ -63,15 +63,19 @@ export default async function CityStory({ params }: { params: Promise<{ slug: st
         <Image src={lead.src} alt={lead.alt} fill priority sizes="100vw" />
         <div className={styles.csOpenShade} />
         <div className={`${styles.wrap} ${styles.csOpenInner}`}>
-          <p className={styles.csRegion}>{city.region}</p>
-          <h1 id="city-title">{city.name}</h1>
-          <p className={styles.csTagline}>{city.tagline}</p>
-          <nav className={styles.csIndex} aria-label="On this page">
-            <a href="#place"><b>01</b>The place</a>
-            <a href="#sights"><b>02</b>What to see</a>
-            <a href="#around"><b>03</b>Around the province</a>
-            <a href="#plan"><b>04</b>Plan it</a>
-          </nav>
+          <div>
+            <p className={styles.csRegion}>{city.region}</p>
+            <h1 id="city-title">{city.name}</h1>
+          </div>
+          <div className={styles.csOpenFoot}>
+            <p className={styles.csTagline}>{city.tagline}</p>
+            <nav className={styles.csIndex} aria-label="On this page">
+              <a href="#place"><b>01</b>The place</a>
+              <a href="#sights"><b>02</b>What to see</a>
+              <a href="#around"><b>03</b>Around the province</a>
+              <a href="#plan"><b>04</b>Plan it</a>
+            </nav>
+          </div>
         </div>
       </section>
 

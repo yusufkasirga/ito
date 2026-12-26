@@ -185,7 +185,7 @@ export const cities = [
 
 export const tiers = [
   { name: 'Guidance', cabin: 'Like economy: you fly the same route', who: 'You book everything yourself and want an expert check.', includes: ['A one-hour call with an advisor', 'Your plan or quotes reviewed against our criteria', 'A written shortlist from the ITO List'] },
-  { name: 'Planned', cabin: 'Like business: the journey is arranged', who: 'You want the whole stay designed and reserved.', includes: ['Everything in Guidance', 'Day-by-day plan with hotels, tables and transfers', 'Clinic appointments coordinated with your stay', 'Changes handled before you travel'], featured: true },
+  { name: 'Planned', cabin: 'Like business: the journey is arranged', who: 'You want the whole stay designed and reserved.', includes: ['Everything in Guidance', 'Day-by-day plan with hotels, tables and transfers', 'Your appointment dates fitted into the planr stay', 'Changes handled before you travel'], featured: true },
   { name: 'Private', cabin: 'Like first: someone is with you', who: 'You want a person in Istanbul on your side throughout.', includes: ['Everything in Planned', 'A named advisor reachable during the stay', 'Airport welcome and private driver', 'Interpreter at clinic visits', 'Follow-up after you are home'] },
 ];
 
