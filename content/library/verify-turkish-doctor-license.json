@@ -28,11 +28,11 @@
     },
     {
       "type": "p",
-      "text": "The [Turkish Medical Association (TTB)](https://www.ttb.org.tr/) is Türkiye's statutory medical association, organized through regional provincial medical chambers (Tabip Odaları) across the country. Because there is no open public English lookup by passport number, ask the clinic for the doctor's full Turkish name, diploma registration number (diploma tescil numarası), and provincial chamber affiliation, then confirm membership via the relevant [TTB Provincial Medical Chamber directory](https://www.ttb.org.tr/tabipodalari.php)."
+      "text": "The [Turkish Medical Association (TTB)](https://www.ttb.org.tr/) is Türkiye's statutory medical association, organized through regional provincial medical chambers (Tabip Odaları) across the country. Because there is no open public English lookup by passport number, ask the clinic for the doctor's full Turkish name, diploma registration number (diploma tescil numarası), and provincial chamber affiliation, then contact the relevant chamber from the [TTB Provincial Medical Chamber directory](https://www.ttb.org.tr/tabipodalari.php) and ask it to confirm the registration. The directory lists the chambers, not individual doctors."
     },
     {
       "type": "p",
-      "text": "In parallel, Turkish physicians are registered in the Ministry of Health's official [Doktor Bilgi Bankası (Doctor Information Bank)](https://www.saglik.gov.tr/TR-99594/doktor-bilgi--bankasi.html), accessible to practitioners via [e-Devlet](https://www.turkiye.gov.tr/saglik-bakanligi-doktor-bilgi-bankasi). A transparent physician or hospital international patient desk can share a current verification printout or specialty diploma copy showing the Ministry of Health registration stamp and exact specialty branch."
+      "text": "In parallel, Turkish physicians are registered in the Ministry of Health's [Doktor Bilgi Bankası (Doctor Information Bank)](https://www.saglik.gov.tr/TR-99594/doktor-bilgi--bankasi.html). The [e-Devlet service](https://www.turkiye.gov.tr/saglik-bakanligi-doktor-bilgi-bankasi) is described as one that doctors themselves use to view their registered personal, education and certificate records, so a patient cannot search it. Ask the physician, or the hospital's international patient desk, for a current copy of that record or of the specialty diploma showing the exact specialty branch."
     },
     {
       "type": "h2",
@@ -95,6 +95,22 @@
     },
     {
       "type": "h2",
+      "text": "Which part can you check yourself, without asking the clinic?"
+    },
+    {
+      "type": "p",
+      "text": "The hospital and the agency. Since the doctor's own record is not open to patients, the one check you can run alone is whether the facility and any intermediary are authorised for international patients. The Ministry of Health's Health Tourism Department publishes two lists, one of authorised health facilities and one of authorised intermediary agencies, and [announced an update to both on 25 November 2026](https://shgmturizmdb.saglik.gov.tr/TR-128707/yetki-belgesi-listeleri-guncellenmistir.html)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Search the facility list for the legal name on your quote or invoice, which can differ from the brand name in the adverts.",
+        "If an agency or \"patient coordinator\" is selling the package, look for that company in the intermediary list as well.",
+        "A name on the list shows authorisation to serve international patients. It does not confirm who will operate on you, so the doctor checks above still apply."
+      ]
+    },
+    {
+      "type": "h2",
       "text": "What credentials should be verified before your consultation?"
     },
     {
@@ -114,9 +130,9 @@
       "items": [
         "Obtain the lead physician's exact Turkish full name and diploma tescil numarası (registration number).",
         "Confirm their official Ministry of Health specialty branch matches your planned procedure.",
-        "Verify active membership in the local [TTB Provincial Medical Chamber](https://www.ttb.org.tr/tabipodalari.php) (such as the Istanbul Medical Chamber).",
+        "Ask the local chamber listed in the [TTB Provincial Medical Chamber directory](https://www.ttb.org.tr/tabipodalari.php) (such as the Istanbul Medical Chamber) to confirm the doctor's registration.",
         "Ask in writing which steps the named specialist performs personally versus assistants or nurses.",
-        "Confirm the operating hospital holds an active Ministry of Health Health Tourism Authorization Certificate."
+        "Look up the operating hospital, and any agency involved, in the Ministry of Health's [lists of authorised facilities and intermediaries](https://shgmturizmdb.saglik.gov.tr/TR-128707/yetki-belgesi-listeleri-guncellenmistir.html)."
       ]
     },
     {
@@ -139,7 +155,7 @@
     },
     {
       "q": "How can a foreign patient verify a doctor if Doktor Bilgi Bankası requires e-Devlet?",
-      "a": "Ask the hospital's international patient department for a dated copy of the physician's Ministry of Health specialty registration (uzmanlık tescil belgesi) and cross-check membership with the relevant provincial TTB chamber."
+      "a": "The e-Devlet service is for doctors to view their own record, so ask the physician or the hospital's international patient department for a dated copy of it or of the specialty registration (uzmanlık tescil belgesi), and ask the relevant provincial chamber to confirm the registration. What you can check alone is the hospital, in the Ministry of Health's list of facilities authorised for international patients."
     },
     {
       "q": "Should I also check the anesthesiologist's credentials?",
@@ -174,7 +190,12 @@
     {
       "title": "Turkish Society of Plastic, Reconstructive and Aesthetic Surgeons patient checklist",
       "url": "https://turkplasticsurgery.org/?p=checklist"
+    },
+    {
+      "title": "Ministry of Health, Health Tourism Department: lists of authorised facilities and intermediaries (updated 25 November 2026)",
+      "url": "https://shgmturizmdb.saglik.gov.tr/TR-128707/yetki-belgesi-listeleri-guncellenmistir.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-26"
 }
