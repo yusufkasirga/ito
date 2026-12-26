@@ -41,23 +41,30 @@ function languageHref(pathname: string, target: Locale) {
   return localePrefix(target) || '/';
 }
 
+// One small line drawing per menu group, shown in the head of its panel.
+const groupIcons: Record<GroupId, React.ReactNode> = {
+  first: <path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.800 12 21 12 21Zm0-9a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5Z" />,
+  private: <path d="M4 18c3-9 5-9 8-4s5 3 8-8M4 6h4M6 4v4" />,
+  health: <path d="M12 20s-7.500-4.300-7.500-10A4.300 4.300 0 0 1 12 7.400 4.300 4.300 0 0 1 19.500 10c0 5.700-7.500 10-7.500 10ZM9 12h6M12 9v6" />,
+  destinations: <path d="M9 4 3.500 6.500v13.500L9 17.500l6 2.500 5.500-2.500V4L15 6.500 9 4Zm0 0v13.500M15 6.500V20" />,
+  guides: <path d="M5 4.500h10.500a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3V4.500ZM9 9h6M9 13h4" />,
+  about: <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-10v6m0-9.500v.500" />,
+};
+
 export default function SiteHeaderClient({
   locale = 'en',
   messages = englishHeader,
-  overlay = false,
   planningLink,
 }: {
   locale?: Locale;
   /** Menu text of the language; the server passes it for every language but English. */
   messages?: HeaderMessages;
-  overlay?: boolean;
   planningLink?: { href: string; label: string };
 }) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileGroup, setMobileGroup] = useState<GroupId | null>(null);
   const [openGroup, setOpenGroup] = useState<GroupId | null>(null);
-  const [scrolled, setScrolled] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const desktopButtons = useRef<Partial<Record<GroupId, HTMLButtonElement | null>>>({});
@@ -73,14 +80,6 @@ export default function SiteHeaderClient({
   const groups = t.groups;
   const guideSearch = t.searchHref ?? `${localePrefix(locale)}/blog#guide-search`;
   const isEnglishLink = (href: string) => locale !== DEFAULT_LOCALE && href !== home && !href.startsWith(`${home}/`) && !href.startsWith(`${home}#`);
-
-  useEffect(() => {
-    if (!overlay) return;
-    const onScroll = () => setScrolled(window.scrollY > 40);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, [overlay]);
 
   useEffect(() => {
     const onPointerDown = (event: PointerEvent) => {
@@ -146,10 +145,25 @@ export default function SiteHeaderClient({
     </Link>
   );
 
+  // The right half also holds the language and the main button, so it takes fewer groups.
+  const split = Math.ceil(groups.length / 2) + (groups.length > 5 ? 1 : 0);
+  const groupButton = (group: (typeof groups)[number]) => (
+    <button
+      key={group.id} type="button"
+      ref={(node) => { desktopButtons.current[group.id] = node; }}
+      className={styles.navButton}
+      aria-expanded={openGroup === group.id} aria-controls={`${id}-desktop-${group.id}`}
+      onClick={() => {
+        setOpenGroup(openGroup === group.id ? null : group.id);
+        if (languageRef.current) languageRef.current.open = false;
+      }}
+    >{group.label}<span className={styles.expander} aria-hidden="true" /></button>
+  );
+
   return (
     <header
       ref={headerRef}
-      className={`ito-hdr ${styles.header} ${overlay ? styles.overlay : ''} ${!overlay || scrolled || openGroup ? styles.solid : ''}`}
+      className={`ito-hdr ${styles.header} ${openGroup ? styles.open : ''}`}
       onKeyDown={(event) => {
         if (event.key === 'Escape' && openGroup) {
           event.preventDefault();
@@ -161,79 +175,87 @@ export default function SiteHeaderClient({
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpenGroup(null);
       }}
     >
-      <div className={styles.bar}>
-        <Link className={styles.brand} href={home} aria-label="ITO. Itinerary of Türkiye" onClick={closeNavigation}>
-          <span className={styles.brandMark} dir="ltr" aria-hidden="true">ito.</span>
-          <span className={styles.brandDescriptor} lang="en" aria-hidden="true">Itinerary of<br />Türkiye</span>
-        </Link>
-        <nav className={styles.desktopNav} aria-label={t.navigation}>
-          {groups.map((group) => (
-            <div key={group.id} className={group.id === 'guides' ? styles.blogGroup : undefined}>
-              {group.id === 'guides' && navigationLink({ label: group.label, href: group.href }, `${styles.navButton} ${styles.blogLink}`)}
-              <button
-                type="button"
-                ref={(node) => { desktopButtons.current[group.id] = node; }}
-                className={group.id === 'guides' ? `${styles.navButton} ${styles.blogDisclosure}` : styles.navButton}
-                aria-label={group.id === 'guides' ? t.guideTopics : undefined}
-                aria-expanded={openGroup === group.id} aria-controls={`${id}-desktop-${group.id}`}
-                onClick={() => {
-                  setOpenGroup(openGroup === group.id ? null : group.id);
-                  if (languageRef.current) languageRef.current.open = false;
-                }}
-              >{group.id !== 'guides' && group.label}<span className={styles.expander} aria-hidden="true" /></button>
-              <section id={`${id}-desktop-${group.id}`} className={styles.panel} hidden={openGroup !== group.id} aria-label={group.label}>
-                <div className={`${styles.panelInner} ${group.feature ? styles.panelWithFeature : ''}`}>
-                  <div className={styles.panelIntro}>
-                    <h2>{group.label}</h2>
-                    <p className={styles.description}>{group.description}</p>
-                    {navigationLink({ label: group.overview, href: group.href }, styles.overview)}
-                  </div>
-                  <ul className={styles.panelLinks}>
-                    {group.links.map((link) => <li key={link.href}>{navigationLink(link, styles.panelLink)}</li>)}
-                  </ul>
-                  {group.feature && (
-                    <Link href={group.feature.href} prefetch={false} onClick={closeNavigation}
-                      className={`${styles.feature} ${group.feature.image ? styles.featureWithImage : ''}`}>
-                      {group.feature.image && openGroup === group.id && <Image src={group.feature.image} alt="" fill sizes="(min-width: 1500px) 290px, 235px" />}
-                      <span className={styles.featureText}>
-                        <strong>{group.feature.label}</strong>
-                        {group.feature.description && <span>{group.feature.description}</span>}
-                      </span>
-                      <span className={styles.featureArrow} aria-hidden="true">↗</span>
-                    </Link>
-                  )}
+      <div className={styles.shell}>
+        <div className={styles.bar}>
+          <nav className={`${styles.desktopNav} ${styles.navStart}`} aria-label={t.navigation}>
+            {groups.slice(0, split).map(groupButton)}
+          </nav>
+          <Link className={styles.brand} href={home} aria-label="ITO. Itinerary of Türkiye" onClick={closeNavigation}>
+            <span className={styles.brandMark} dir="ltr" aria-hidden="true">ito.</span>
+            <span className={styles.brandDescriptor} lang="en" aria-hidden="true">Itinerary of<br />Türkiye</span>
+          </Link>
+          <div className={styles.end}>
+            <nav className={styles.desktopNav} aria-label={`${t.navigation} 2`}>
+              {groups.slice(split).map(groupButton)}
+            </nav>
+            <div className={styles.actions}>
+              <details className={styles.language} ref={languageRef} onToggle={(event) => {
+                if (event.currentTarget.open) setOpenGroup(null);
+              }} onKeyDown={(event) => {
+                if (event.key === 'Escape') {
+                  event.preventDefault();
+                  event.currentTarget.open = false;
+                  event.currentTarget.querySelector('summary')?.focus();
+                }
+              }}>
+                <summary>
+                  <Icon name="globe" size={17} />
+                  {locale.toUpperCase()}
+                  <span className={styles.visuallyHidden}>{t.language}: {languages.find((language) => language.locale === locale)?.label}</span>
+                </summary>
+                <div className={styles.languageOptions}>
+                  {languages.map((language) => <Link key={language.locale} href={languageHref(pathname, language.locale)} lang={language.locale} hrefLang={language.locale} aria-current={locale === language.locale ? 'true' : undefined} onClick={closeNavigation}>{language.label}</Link>)}
                 </div>
-              </section>
+              </details>
+              <Link className={styles.contact} href={contact.href} onClick={closeNavigation}>{contact.label}{englishLabel(contact.href)}<span className={styles.contactArrow} aria-hidden="true">→</span></Link>
+              <button type="button" ref={toggleRef} className={styles.toggle} onClick={() => {
+                setOpenGroup(null);
+                if (languageRef.current) languageRef.current.open = false;
+                setMobileOpen(true);
+              }} aria-label={t.open} aria-expanded={mobileOpen} aria-controls={`${id}-mobile`} aria-haspopup="dialog"><Icon name="menu" size={22} /></button>
             </div>
-          ))}
-        </nav>
-        <div className={styles.actions}>
-          <Link className={styles.desktopHelp} href="/urgent-help" prefetch={false} onClick={closeNavigation}>{t.help}{englishLabel('/urgent-help')}</Link>
-          <Link className={styles.contact} href={contact.href} onClick={closeNavigation}>{contact.label}{englishLabel(contact.href)}</Link>
-          <details className={styles.language} ref={languageRef} onToggle={(event) => {
-            if (event.currentTarget.open) setOpenGroup(null);
-          }} onKeyDown={(event) => {
-            if (event.key === 'Escape') {
-              event.preventDefault();
-              event.currentTarget.open = false;
-              event.currentTarget.querySelector('summary')?.focus();
-            }
-          }}>
-            <summary>
-              <Icon name="globe" size={17} />
-              {locale.toUpperCase()}
-              <span className={styles.visuallyHidden}>{t.language}: {languages.find((language) => language.locale === locale)?.label}</span>
-            </summary>
-            <div className={styles.languageOptions}>
-              {languages.map((language) => <Link key={language.locale} href={languageHref(pathname, language.locale)} lang={language.locale} hrefLang={language.locale} aria-current={locale === language.locale ? 'true' : undefined} onClick={closeNavigation}>{language.label}</Link>)}
-            </div>
-          </details>
-          <button type="button" ref={toggleRef} className={styles.toggle} onClick={() => {
-            setOpenGroup(null);
-            if (languageRef.current) languageRef.current.open = false;
-            setMobileOpen(true);
-          }} aria-label={t.open} aria-expanded={mobileOpen} aria-controls={`${id}-mobile`} aria-haspopup="dialog"><Icon name="menu" size={23} /></button>
+          </div>
         </div>
+        {groups.map((group) => (
+          <section key={group.id} id={`${id}-desktop-${group.id}`} className={styles.panel} hidden={openGroup !== group.id} aria-label={group.label}>
+            <div className={styles.panelGrid}>
+              <div className={styles.column}>
+                <div className={styles.columnHead}>
+                  <span className={styles.chip} aria-hidden="true"><svg viewBox="0 0 24 24">{groupIcons[group.id]}</svg></span>
+                  <h2>{group.label}</h2>
+                  {navigationLink({ label: group.overview, href: group.href }, styles.overview)}
+                </div>
+                <p className={styles.description}>{group.description}</p>
+                <ul className={styles.panelLinks}>
+                  {group.links.map((link) => <li key={link.href}>{navigationLink(link, styles.panelLink)}</li>)}
+                </ul>
+              </div>
+              <div className={styles.side}>
+                {group.feature && (
+                  <Link href={group.feature.href} prefetch={false} onClick={closeNavigation}
+                    className={`${styles.feature} ${group.feature.image ? styles.featureWithImage : ''}`}>
+                    {group.feature.image && openGroup === group.id && <Image src={group.feature.image} alt="" fill sizes="340px" />}
+                    <span className={styles.featureText}>
+                      <strong>{group.feature.label}</strong>
+                      {group.feature.description && <span>{group.feature.description}</span>}
+                    </span>
+                  </Link>
+                )}
+                <div className={styles.card}>
+                  <strong>{contact.label}</strong>
+                  {t.cardText && <p>{t.cardText}</p>}
+                  <Link className={styles.cardButton} href={contact.href} onClick={closeNavigation}>{contact.label}{englishLabel(contact.href)}<span aria-hidden="true">→</span></Link>
+                </div>
+              </div>
+            </div>
+            <div className={styles.strip}>
+              {t.points?.map((point) => <span key={point}><i aria-hidden="true" />{point}</span>)}
+              {navigationLink({ label: t.search, href: guideSearch }, styles.stripLink)}
+              {navigationLink({ label: t.help, href: '/urgent-help' }, styles.stripLink)}
+              {whatsapp.startsWith('https:') && <a className={styles.stripWhatsapp} href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={closeNavigation}><Icon name="whatsapp" size={19} />WhatsApp</a>}
+            </div>
+          </section>
+        ))}
       </div>
 
       <dialog className={styles.mobile} id={`${id}-mobile`} ref={dialogRef} aria-labelledby={`${id}-mobile-title`} onCancel={closeNavigation}>

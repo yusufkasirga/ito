@@ -1,5 +1,4 @@
 import { Instrument_Sans, Instrument_Serif } from 'next/font/google';
-import Link from 'next/link';
 import HomeFooter from '@/app/(en)/components/home/HomeFooter';
 import SiteHeader from '@/app/(en)/components/SiteHeader';
 import { whatsAppUrl } from '@/lib/config';
@@ -8,23 +7,6 @@ import styles from './Preview.module.css';
 
 const display = Instrument_Sans({ subsets: ['latin'], display: 'swap', variable: '--font-display' });
 const accent = Instrument_Serif({ subsets: ['latin'], weight: '400', style: 'italic', display: 'swap', variable: '--font-accent' });
-
-const previewLinks = [
-  { label: 'The ITO List', href: '/preview#selection' },
-  { label: 'How we choose', href: '/preview#method' },
-  { label: 'Cities', href: '/preview#cities' },
-  { label: 'Plan a trip', href: '/preview/plan' },
-  { label: 'Guides', href: '/blog' },
-];
-
-const liveLinks = [
-  { label: 'The ITO List', href: '/the-ito-list' },
-  { label: 'Destinations', href: '/all-turkiye-destinations' },
-  { label: 'Guides', href: '/blog' },
-  { label: 'Services', href: '/services' },
-  { label: 'About', href: '/about' },
-  { label: 'Contact', href: '/contact' },
-];
 
 /**
  * Shared frame of the new structure: header, page, footer. On the public site
@@ -41,30 +23,13 @@ export default function Shell({ children, enquiryHref = '#advisor', live = false
   className?: string; lang?: string; mainId?: string; mainClassName?: string; skip?: React.ReactNode; footer?: React.ReactNode;
 }) {
   const translated = locale !== 'en';
-  const links = live ? liveLinks : previewLinks;
-  const home = live ? '/' : '/preview';
   const advisor = live ? '#advisor' : '/preview#advisor';
   return (
     <div className={`${styles.page} ${display.variable} ${accent.variable} ${className}`} lang={lang} data-motion-root>
       {skip}
       <Motion />
       {!live && <p className={styles.notice}><strong>Önizleme.</strong> Bu sayfa yayında değil ve arama motorlarına kapalı. Klinik, otel ve restoran adları örnek veridir.</p>}
-      {translated ? <SiteHeader locale={locale} overlay /> : <header className={styles.header}>
-        <div className={styles.headerRow}>
-          <Link className={styles.brand} href={home}><span className={styles.brandMark}>ITO</span><span className={styles.brandName}>Itinerary of Türkiye</span></Link>
-          <nav className={styles.nav} aria-label="Main navigation">
-            {links.map((link) => <Link key={link.href} href={link.href} prefetch={false}>{link.label}</Link>)}
-          </nav>
-          <Link className={styles.headerCta} href={advisor}>Talk to an advisor<span aria-hidden="true">→</span></Link>
-          <details className={styles.menu}>
-            <summary>Menu</summary>
-            <nav className={styles.menuPanel} aria-label="Main navigation">
-              {links.map((link) => <Link key={link.href} href={link.href} prefetch={false}>{link.label}</Link>)}
-              <Link href={advisor}>Talk to an advisor</Link>
-            </nav>
-          </details>
-        </div>
-      </header>}
+      <SiteHeader locale={locale} planningLink={translated ? undefined : { href: advisor, label: 'Talk to an advisor' }} />
       <main id={mainId} className={mainClassName} tabIndex={mainId ? -1 : undefined}>{children}</main>
       {dock && <nav className={styles.dock} aria-label="Quick contact">
         <a href={whatsAppUrl('Hello, I am planning a trip to Türkiye.')} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
