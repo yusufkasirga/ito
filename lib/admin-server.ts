@@ -1,6 +1,6 @@
 import 'server-only';
 
-import { createHash, createHmac } from 'node:crypto';
+import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 import { cookies } from 'next/headers';
 import { ADMIN_COOKIE, verifySession } from './admin-auth.mjs';
 import { gateway, storeConfigured } from './admin-store.mjs';
@@ -13,6 +13,18 @@ export function adminConfigured() {
 export async function isAdmin() {
   if (!adminConfigured()) return false;
   return verifySession((await cookies()).get(ADMIN_COOKIE)?.value, process.env.ITO_ADMIN_SESSION_SECRET);
+}
+
+/**
+ * The weekly counts can also be read with a separate key, so a scheduled
+ * report needs no admin password. The key opens the counts and nothing else.
+ */
+export function reportKeyAccepted(request: Request) {
+  const expected = process.env.ITO_REPORT_TOKEN ?? '';
+  if (!/^[A-Za-z\d_-]{32,128}$/.test(expected) || !storeConfigured()) return false;
+  const bearer = /^Bearer (.+)$/.exec(request.headers.get('authorization') ?? '')?.[1];
+  const offered = bearer ?? new URL(request.url).searchParams.get('key') ?? '';
+  return timingSafeEqual(createHash('sha256').update(offered).digest(), createHash('sha256').update(expected).digest());
 }
 
 export function privateJson(payload: unknown, status = 200) {

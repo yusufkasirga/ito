@@ -6,6 +6,7 @@ import vm from 'node:vm';
 import ts from 'typescript';
 import * as auth from '../../lib/admin-auth.mjs';
 import * as lead from '../../lib/lead-form.mjs';
+import * as report from '../../lib/lead-report.mjs';
 import * as locales from '../../lib/i18n/locales.mjs';
 
 // Execute the saved route handlers and their actual server/auth helpers. Only
@@ -64,6 +65,7 @@ function harness({ authorized = false, configured = true, env: extraEnv = {}, ga
     './admin-auth.mjs': auth, '@/lib/admin-auth.mjs': auth,
     './admin-store.mjs': store, '@/lib/admin-store.mjs': store,
     '@/lib/lead-form.mjs': lead,
+    '@/lib/lead-report.mjs': report,
     '@/lib/i18n/locales.mjs': locales,
     '@/lib/config': { SITE_URL: origin, WEB3FORMS_ACCESS_KEY: 'test-only-public-form-key' },
   };
@@ -72,7 +74,7 @@ function harness({ authorized = false, configured = true, env: extraEnv = {}, ga
     vm.runInNewContext(compile(path), {
       exports: evaluated.exports,
       require: name => { assert.ok(name in modules, `Unexpected dependency: ${name}`); return modules[name]; },
-      process: { env }, Buffer, Response, AbortSignal,
+      process: { env }, Buffer, Response, AbortSignal, URL,
       fetch: async (url, init) => {
         emails.push({ url, init });
         assert.equal(url, 'https://api.web3forms.com/submit');
@@ -116,6 +118,44 @@ test('GET enquiries returns stored rows only with a valid session and disables c
   assert.deepEqual(await response.json(), { leads: [savedLead] });
   assert.deepEqual(host.calls.map(call => call.operation), ['list']);
   privateResponse(response);
+});
+
+test('weekly counts need a session or the report key and never carry visitor details', async () => {
+  const reportKey = 'test-only-report-key-with-32-characters';
+  const recent = { created_at: new Date(Date.now() - 1000).toISOString(), page: '/#quote', locale: 'en',
+    interest: 'Tourism', tripNote: 'Quote review request', name: 'Sample Visitor', email: 'visitor@mail.example.org' };
+  const gateway = operation => operation === 'report' ? { leads: [recent, { ...recent, name: 'ITO form test' }] } : { allowed: true };
+  const url = `${origin}/api/admin/report`;
+  for (const [options, request] of [
+    [{}, new Request(url)],
+    [{ env: { ITO_REPORT_TOKEN: reportKey } }, new Request(url)],
+    [{ env: { ITO_REPORT_TOKEN: reportKey } }, new Request(`${url}?key=wrong`)],
+    [{ env: { ITO_REPORT_TOKEN: 'short' } }, new Request(`${url}?key=short`)],
+    [{ env: { ITO_REPORT_TOKEN: reportKey }, configured: false }, new Request(`${url}?key=${reportKey}`)],
+  ]) {
+    const host = harness({ gateway, ...options });
+    const response = await host.load('app/api/admin/report/route.ts').GET(request);
+    assert.equal(response.status, 401);
+    assert.equal(host.calls.length, 0);
+    privateResponse(response);
+  }
+  for (const [options, request] of [
+    [{ authorized: true }, new Request(url)],
+    [{ env: { ITO_REPORT_TOKEN: reportKey } }, new Request(`${url}?key=${reportKey}`)],
+    [{ env: { ITO_REPORT_TOKEN: reportKey } }, new Request(url, { headers: { Authorization: `Bearer ${reportKey}` } })],
+  ]) {
+    const host = harness({ gateway, ...options });
+    const response = await host.load('app/api/admin/report/route.ts').GET(request);
+    assert.equal(response.status, 200);
+    privateResponse(response);
+    const text = await response.text();
+    assert.doesNotMatch(text, /Sample Visitor|mail\.example\.org|Quote review request/);
+    const { weeks } = JSON.parse(text);
+    assert.equal(weeks.length, 5);
+    assert.deepEqual([weeks[0].total, weeks[0].tests, weeks[0].gates], [1, 1, [{ key: 'quote', count: 1 }]]);
+    assert.deepEqual(host.calls.map(call => call.operation), ['report']);
+    assert.equal(Number.isSafeInteger(host.calls[0].data.since), true);
+  }
 });
 
 test('PATCH enquiries refuses missing CSRF, missing authentication and invalid updates before storage', async () => {

@@ -4,7 +4,7 @@ export type StoreEnvironment = {
   VERCEL?: string;
   VERCEL_OIDC_TOKEN?: string;
 };
-export type GatewayAction = 'rate' | 'create' | 'notify' | 'list' | 'update';
+export type GatewayAction = 'rate' | 'create' | 'notify' | 'list' | 'update' | 'report';
 export function storeConfigured(env?: StoreEnvironment): boolean;
 export function gateway<T = Record<string, unknown>>(
   action: GatewayAction,
