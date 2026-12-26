@@ -1,3 +1,4 @@
+import Shell from '@/app/(en)/preview/Shell';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
@@ -5,7 +6,6 @@ import { getBlogEntries } from '@/app/(en)/blog/blogCatalog';
 import { articleIllustration } from '@/app/(en)/blog/articlePresentation';
 import BlogLanguageLinks from '@/app/(en)/blog/BlogLanguageLinks';
 import { contentIndexMetadata } from '@/app/(en)/blog/contentPresentation';
-import SiteHeader from '@/app/(en)/components/SiteHeader';
 import EditorialPhoto from '@/app/(en)/components/EditorialPhoto';
 import photoStyles from '@/app/(en)/components/EditorialPhoto.module.css';
 import styles from '@/app/(en)/blog/GuideIndex.module.css';
@@ -93,9 +93,8 @@ export default async function BlogPage({ searchParams }: GermanGuideProps) {
   const showCover = !query && !category;
 
   return (
-    <div className={`${styles.page} ${styles.filtered}`} lang="de">
-      <SiteHeader locale="de" />
-      <main className={styles.wrap}>
+    <Shell live locale="de"><div className={`${styles.page} ${styles.filtered}`} lang="de">
+      <div className={styles.wrap}>
         <section className={`${styles.intro} ${showCover ? styles.introWithPhoto : ''}`} aria-labelledby="guides-title">
           <div className={styles.introCopy}>
             <p className={styles.eyebrow}>Itinerary of Türkiye</p>
@@ -174,7 +173,7 @@ export default async function BlogPage({ searchParams }: GermanGuideProps) {
           <Link href="/de" className={styles.footerBrand}>Itinerary of Türkiye</Link>
           <BlogLanguageLinks locale="de" />
         </footer>
-      </main>
-    </div>
+      </div>
+    </div></Shell>
   );
 }

@@ -1,7 +1,7 @@
+import Shell from '@/app/(en)/preview/Shell';
 import Link from 'next/link';
 import EditorialPhoto from '../components/EditorialPhoto';
 import photoStyles from '../components/EditorialPhoto.module.css';
-import SiteHeader from '../components/SiteHeader';
 import { articleIllustration } from './articlePresentation';
 import { blogPath, getBlogEntries, type BlogEntry, type BlogLocale } from './blogCatalog';
 import BlogLanguageLinks from './BlogLanguageLinks';
@@ -32,14 +32,14 @@ export default function LocalizedBlogIndex({
   const search = searchCopy[locale];
   const indexPath = blogPath(locale);
   const menuLocale = MENU_LOCALES[locale];
-  return <>
-    {menuLocale && <SiteHeader locale={menuLocale} />}
-    <main className="localized-blog" lang={locale}>
+  return <Shell live locale={menuLocale ?? locale}>
+    <div className="localized-blog" lang={locale}>
       <style>{`
-        .localized-blog { background: #071726; min-height: 100vh; color: #fffaf1; font-family: var(--font-inter), system-ui, sans-serif; padding: 46px 24px 80px; }
+        .localized-blog { background: #071726; min-height: 100vh; color: #fffaf1; font-family: var(--font-inter), system-ui, sans-serif; padding: 150px 24px 96px; }
         .localized-blog-wrap { max-width: 1120px; margin: 0 auto; }
         .localized-blog-intro { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 26px 46px; }
-        .localized-blog h1 { font-family: var(--font-playfair), serif; font-size: clamp(34px,5vw,56px); margin: 30px 0 14px; }
+        .localized-blog h1 { font-family: var(--display); font-weight: 600; letter-spacing: -.05em; line-height: .96; font-size: clamp(42px,6.4vw,96px); margin: 30px 0 18px; }
+        .localized-blog h2, .localized-blog h3 { font-family: var(--display); letter-spacing: -.02em; }
         .localized-blog-lede { color: #cad1d5; line-height: 1.8; }
         .localized-blog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,300px),1fr)); gap: 24px; margin-top: 40px; }
         .localized-blog-card { display: block; border: 1px solid #34414d; border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; background: #0d2136; }
@@ -96,6 +96,6 @@ export default function LocalizedBlogIndex({
           <Link href={`${indexPath}#guide-search`}>{search.reset}</Link>
         </div>}
       </div>
-    </main>
-  </>;
+    </div>
+  </Shell>;
 }

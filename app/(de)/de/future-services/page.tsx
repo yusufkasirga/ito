@@ -1,7 +1,7 @@
+import Shell from '@/app/(en)/preview/Shell';
 import JsonLd from '@/app/(en)/components/JsonLd';
 import { breadcrumbSchema } from '@/lib/seo/schema';
 import Link from 'next/link';
-import Image from 'next/image';
 import type { Metadata } from 'next';
 import EditorialPhoto from '@/app/(en)/components/EditorialPhoto';
 import photoStyles from '@/app/(en)/components/EditorialPhoto.module.css';
@@ -33,7 +33,7 @@ const breadcrumbJsonLd = breadcrumbSchema([
 
 export default function FutureServicesPage() {
   return (
-    <main lang="de" style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
+    <Shell live locale="de"><div lang="de" style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
       <JsonLd data={breadcrumbJsonLd} />
       <style>{`
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -51,8 +51,8 @@ export default function FutureServicesPage() {
         .nav-links a { color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 600; transition: color 0.2s; }
         .nav-links a:hover { color: var(--gold); }
 
-        .page { max-width: 760px; margin: 0 auto; padding: 72px 32px 96px; }
-        h1 { font-family: var(--font-playfair), serif; font-size: clamp(32px, 5vw, 54px); color: var(--navy); line-height: 1.05; margin-bottom: 18px; }
+        .page { max-width: 760px; margin: 0 auto; padding: 150px 32px 96px; }
+        h1 { font-family: var(--display); font-weight: 600; letter-spacing: -.045em; font-size: clamp(38px, 6vw, 72px); color: var(--navy); line-height: 1.05; margin-bottom: 18px; }
         .lede { color: var(--muted); font-size: 16px; line-height: 1.8; }
         .lede a { color: var(--gold); font-weight: 700; text-decoration: none; }
         .lede a:hover { text-decoration: underline; }
@@ -80,18 +80,6 @@ export default function FutureServicesPage() {
           .page { padding: 48px 20px 72px; }
         }
       `}</style>
-
-      <header className="nav">
-        <div className="nav-inner">
-          <Link className="brand" href="/de"><Image src="/logo.png" alt="Itinerary of Türkiye" width={96} height={96} /></Link>
-          <nav className="nav-links" aria-label="Primary">
-            <Link href="/de/about">Über uns</Link>
-            <Link href="/de/services">Leistungen</Link>
-            <Link href="/de#contact">Kontakt</Link>
-                      <Link href="/future-services" style={{fontWeight:800, opacity:.85}} aria-label="English version">EN</Link>
-          </nav>
-        </div>
-      </header>
 
       <div className="page">
         <h1>Weitere Themen für Ihren Türkei-Aufenthalt</h1>
@@ -125,6 +113,6 @@ export default function FutureServicesPage() {
       <footer className="footer">
         <p>© {new Date().getFullYear()} Itinerary of Türkiye. All rights reserved. · <Link href="/de/privacy" style={{color:'inherit'}}>Datenschutz</Link> · <Link href="/de/terms" style={{color:'inherit'}}>AGB</Link> · <Link href="/de/impressum" style={{color:'inherit'}}>Impressum</Link> · <Link href="/de/blog" style={{color:'inherit'}}>Ratgeber</Link> · <Link href="/de">Startseite</Link></p>
       </footer>
-    </main>
+    </div></Shell>
   );
 }

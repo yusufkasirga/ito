@@ -1,6 +1,6 @@
+import Shell from '@/app/(en)/preview/Shell';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import SiteHeader from '@/app/(en)/components/SiteHeader';
 import EditorialPhoto from '@/app/(en)/components/EditorialPhoto';
 import { destFocus } from '@/lib/imageFocus';
 import styles from '@/app/(en)/TravelTools.module.css';
@@ -57,9 +57,8 @@ export default async function CompareDestinations({ searchParams }: {
   const selected = [first, second];
 
   return (
-    <div className={styles.page}>
-      <SiteHeader />
-      <main className={styles.content}>
+    <Shell live><div className={styles.page}>
+      <div className={styles.content}>
         <Link className={styles.back} href="/all-turkiye-destinations">All destinations</Link>
         <h1>Which place fits your trip?</h1>
         <p className={styles.lede}>Choose two places to compare the experience, where you might stay and what to plan around.</p>
@@ -105,7 +104,7 @@ export default async function CompareDestinations({ searchParams }: {
           </table>
         )}
         <p className={styles.context}>Use these editorial notes to shortlist a base. The destination guides go deeper into neighbourhoods and practical planning.</p>
-      </main>
-    </div>
+      </div>
+    </div></Shell>
   );
 }
