@@ -39,7 +39,7 @@ that the form works.
 
 ### Second ten
 
-Korean (open, already published), Italian (0.77 m), Romanian (1.06 m),
+Korean (open: core pages and guides), Italian (open: core pages, 0.77 m), Romanian (1.06 m),
 Ukrainian (1.03 m), Bulgarian (2.46 m), Greek (0.54 m), Swedish (0.40 m),
 Czech (0.38 m), Georgian (1.23 m) and Azerbaijani (0.87 m).
 

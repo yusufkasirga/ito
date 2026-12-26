@@ -19,7 +19,7 @@ const languages = coreLocales().map((language) => ({ locale: language.code, labe
 const prefixed = liveLocales().map((language) => language.code).filter((code) => code !== DEFAULT_LOCALE);
 
 // Guide indexes are not fixed pages, so they are not in LANGUAGE_GROUPS.
-const guideIndexes = ['en', 'de', 'ru', 'es', 'zh-cn'];
+const guideIndexes = ['en', 'de', 'ru', 'es', 'zh-cn', 'ko'];
 
 /** The language a path is written in: a core language, or null for a language that only has guides. */
 function pathLocale(pathname: string): Locale | null {
