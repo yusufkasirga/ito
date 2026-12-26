@@ -14,13 +14,16 @@ type Props = {
   context?: string;
   page: string;
   submitLabel?: string;
+  /** A shorter form for the card beside a page's hero. */
+  compact?: boolean;
+  title?: string;
 };
 
 /**
  * One-screen enquiry. It records through the site's existing intake, so the
  * team receives the same email and panel record as for the full form.
  */
-export default function AdvisorForm({ context = '', page, submitLabel = 'Send to an advisor' }: Props) {
+export default function AdvisorForm({ context = '', page, submitLabel = 'Send to an advisor', compact = false, title }: Props) {
   const id = useId();
   const [need, setNeed] = useState<string>(needs[0]);
   const [level, setLevel] = useState<string>(levels[3]);
@@ -72,18 +75,21 @@ export default function AdvisorForm({ context = '', page, submitLabel = 'Send to
 
   return (
     <form className={styles.form} onSubmit={submit} noValidate>
+      {title && <><p className={styles.formTitle}>{title}</p><p className={styles.formSub}>Free first reply from a person in Istanbul, within one working day.</p></>}
       <fieldset className={styles.field}>
         <legend>What are you planning?</legend>
         <div className={styles.chips}>
           {needs.map((item) => <button key={item} type="button" className={styles.chip} aria-pressed={need === item} onClick={() => setNeed(item)}>{item}</button>)}
         </div>
       </fieldset>
-      <fieldset className={styles.field}>
-        <legend>How much should we take care of?</legend>
-        <div className={styles.chips}>
-          {levels.map((item) => <button key={item} type="button" className={styles.chip} aria-pressed={level === item} onClick={() => setLevel(item)}>{item}</button>)}
-        </div>
-      </fieldset>
+      {!compact && (
+        <fieldset className={styles.field}>
+          <legend>How much should we take care of?</legend>
+          <div className={styles.chips}>
+            {levels.map((item) => <button key={item} type="button" className={styles.chip} aria-pressed={level === item} onClick={() => setLevel(item)}>{item}</button>)}
+          </div>
+        </fieldset>
+      )}
       <div className={styles.formRow}>
         <p className={styles.field}>
           <label className={styles.fieldLabel} htmlFor={`${id}-name`}>Your name</label>
@@ -102,14 +108,16 @@ export default function AdvisorForm({ context = '', page, submitLabel = 'Send to
           <label className={styles.fieldLabel} htmlFor={`${id}-email`}>Email</label>
           <input className={styles.input} id={`${id}-email`} type="email" value={email} onChange={(event) => setEmail(event.target.value)} autoComplete="email" maxLength={254} required />
         </p>
+        {!compact && (
         <p className={styles.field}>
           <label className={styles.fieldLabel} htmlFor={`${id}-phone`}>WhatsApp (optional)</label>
           <input className={styles.input} id={`${id}-phone`} type="tel" value={phone} onChange={(event) => setPhone(event.target.value)} autoComplete="tel" maxLength={40} placeholder="+44 …" />
         </p>
+        )}
       </div>
       <p className={styles.field}>
         <label className={styles.fieldLabel} htmlFor={`${id}-note`}>Anything we should know</label>
-        <textarea className={styles.textarea} id={`${id}-note`} value={note} onChange={(event) => setNote(event.target.value)} maxLength={500} />
+        <textarea className={styles.textarea} rows={compact ? 2 : 4} id={`${id}-note`} value={note} onChange={(event) => setNote(event.target.value)} maxLength={500} />
       </p>
       <input className={styles.hp} tabIndex={-1} autoComplete="off" aria-hidden="true" value={website} onChange={(event) => setWebsite(event.target.value)} name="website" />
       {state === 'invalid' && <p className={styles.formError} role="alert">Please add your name, a valid email and when you would travel.</p>}

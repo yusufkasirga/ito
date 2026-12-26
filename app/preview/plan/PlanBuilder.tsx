@@ -116,7 +116,7 @@ export default function PlanBuilder({ initial }: { initial: Initial }) {
         <section className={styles.adds} aria-labelledby="adds-title">
           <h3 id="adds-title">What an advisor adds to this draft</h3>
           <ul>
-            <li>The right hotel from the Selection for these days</li>
+            <li>The right hotel from the ITO List for these days</li>
             <li>Tables booked where residents eat, at the right hour</li>
             <li>Drivers, boats and guides we have used ourselves</li>
             <li>Clinic appointments checked against the plan</li>

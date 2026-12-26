@@ -1,7 +1,7 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import AdvisorForm from '../AdvisorForm';
 import CompareTool from '../CompareTool';
+import HeroLoop from '../HeroLoop';
 import Shell from '../Shell';
 import styles from '../Preview.module.css';
 
@@ -14,7 +14,7 @@ const facts = [
 
 const jumps = [
   { label: 'Why you are coming', href: '#reasons' },
-  { label: 'The Selection', href: '#selection' },
+  { label: 'The ITO List', href: '#selection' },
   { label: 'Where to stay', href: '#areas' },
   { label: 'Ready plans', href: '#plans' },
   { label: 'All guides', href: '#guides' },
@@ -86,17 +86,21 @@ const faq = [
 export default function IstanbulPreview() {
   return (
     <Shell>
-      <section className={styles.cityHero} aria-labelledby="city-title">
-        <Image className={styles.heroImage} src="/images/istanbul/golden-horn-rooftops.jpg" alt="" fill priority sizes="100vw" />
-        <div className={styles.heroShade} />
-        <div className={`${styles.wrap} ${styles.heroInner}`}>
-          <p className={styles.crumbs}><Link href="/preview">ITO</Link> / <Link href="/preview#cities">Cities</Link> / Istanbul</p>
-          <h1 id="city-title">Istanbul</h1>
-          <p className={styles.heroLede}>Where to stay, eat and be treated, what to see in which order, and someone in the city to arrange it.</p>
-          <p style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginTop: 28 }}>
-            <Link className={`${styles.button} ${styles.buttonLight}`} href="/preview/plan?city=istanbul">Build my Istanbul plan<span aria-hidden="true">→</span></Link>
-            <a className={`${styles.button} ${styles.buttonGhost}`} href="#advisor">Talk to an advisor</a>
-          </p>
+      <section className={styles.mediaHero} aria-labelledby="city-title">
+        <HeroLoop name="galata" />
+        <div className={styles.mediaShade} />
+        <div className={`${styles.wrap} ${styles.mediaGrid}`}>
+          <div>
+            <p className={styles.crumbs}><Link href="/preview">ITO</Link> / <Link href="/preview#cities">Cities</Link> / Istanbul</p>
+            <h1 id="city-title">Istanbul</h1>
+            <p className={styles.heroLede}>Where to stay, eat and be treated, what to see in which order, and someone in the city to arrange it.</p>
+            <p className={styles.heroActions}>
+              <Link className={`${styles.button} ${styles.buttonLight}`} href="/preview/plan?city=istanbul">Build my Istanbul plan<span aria-hidden="true">→</span></Link>
+            </p>
+          </div>
+          <div className={styles.sideForm} id="advisor">
+            <AdvisorForm compact title="Planning Istanbul?" page="/preview/istanbul" context="City page: Istanbul." />
+          </div>
         </div>
       </section>
 
@@ -128,7 +132,7 @@ export default function IstanbulPreview() {
       <section className={`${styles.section} ${styles.sectionSand}`} id="selection" aria-labelledby="selection-title">
         <div className={styles.wrap}>
           <header className={styles.head}>
-            <div><p className={styles.label}>The Selection in Istanbul</p><h2 id="selection-title">Clinics, hotels and tables that pass our checks.</h2></div>
+            <div><p className={styles.label}>The ITO List in Istanbul</p><h2 id="selection-title">Clinics, hotels and tables that pass our checks.</h2></div>
             <p>Compare two or three on the same criteria. <Link className={styles.textLink} href="/preview#method">How we choose</Link></p>
           </header>
           <CompareTool />
@@ -193,21 +197,6 @@ export default function IstanbulPreview() {
         </div>
       </section>
 
-      <section className={`${styles.section} ${styles.sectionDark}`} id="advisor" aria-labelledby="advisor-title">
-        <div className={`${styles.wrap} ${styles.advisor}`}>
-          <div>
-            <p className={styles.label}>Talk to an advisor</p>
-            <h2 id="advisor-title">Planning Istanbul? Ask someone who lives here.</h2>
-            <p style={{ color: 'rgb(255 255 255 / 0.8)' }}>Tell us your dates and what matters most. The first reply is free and comes from a person.</p>
-            <ul className={styles.advisorPoints}>
-              <li>A reply within one working day</li>
-              <li>Hotels and clinics matched to each other by distance</li>
-              <li>A clear written fee before anything is booked</li>
-            </ul>
-          </div>
-          <AdvisorForm page="/preview/istanbul" context="City page: Istanbul." />
-        </div>
-      </section>
     </Shell>
   );
 }

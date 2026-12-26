@@ -33,7 +33,7 @@ export default function CompareTool({ advisorHref = '#advisor' }: { advisorHref?
 
   return (
     <div>
-      <div className={styles.tabs} role="tablist" aria-label="Selection categories">
+      <div className={styles.tabs} role="tablist" aria-label="List categories">
         {categories.map((item) => (
           <button key={item.id} type="button" role="tab" className={styles.tab} aria-selected={item.id === category} onClick={() => setCategory(item.id)}>{item.label}</button>
         ))}

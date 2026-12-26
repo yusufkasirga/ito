@@ -45,11 +45,11 @@ export default async function ProfilePage({ params }: { params: Promise<{ id: st
   const nearby = entries.filter((item) => item.category !== entry.category && item.category !== 'transfers').slice(0, 3);
 
   return (
-    <Shell>
+    <Shell floatCta="mobile">
       <section className={styles.profileTop}>
         <div className={`${styles.wrap} ${styles.profileGrid}`}>
           <div>
-            <p className={styles.crumbsDark}><Link href="/preview">ITO</Link> / <Link href="/preview#selection">The Selection</Link> / <Link href="/preview/istanbul#selection">{entry.city}</Link> / {category.label}</p>
+            <p className={styles.crumbsDark}><Link href="/preview">ITO</Link> / <Link href="/preview#selection">The ITO List</Link> / <Link href="/preview/istanbul#selection">{entry.city}</Link> / {category.label}</p>
             <p className={styles.markInline}><i>{entry.mark === 'Distinguished' ? '◆◆' : '◆'}</i>ITO {entry.mark} <span className={styles.sampleFlag}>Sample data</span></p>
             <h1>{entry.name}</h1>
             <p className={styles.profileMeta}>{entry.kind} · {entry.district}, {entry.city}</p>
@@ -114,44 +114,34 @@ export default async function ProfilePage({ params }: { params: Promise<{ id: st
           </div>
 
           <aside className={styles.profileAside}>
-            <div className={styles.asideBox}>
-              <h3>Plan around {entry.name}</h3>
-              <ul>
-                {nearby.map((item) => <li key={item.id}><Link href={`/preview/selection/${item.id}`} prefetch={false}><b>{item.name}</b><span>{item.kind} · {item.district}</span></Link></li>)}
-              </ul>
-              <Link className={styles.textLink} href={`/preview/plan?city=istanbul${entry.category === 'clinics' ? '&days=7&purpose=treatment' : ''}`}>Build a plan →</Link>
-            </div>
-            <div className={styles.asideBox}>
-              <h3>Other {category.label.toLowerCase()} in the Selection</h3>
-              <ul>
-                {peers.map((item) => <li key={item.id}><Link href={`/preview/selection/${item.id}`} prefetch={false}><b>{item.name}</b><span>{item.kind} · {item.district}</span></Link></li>)}
-              </ul>
-            </div>
-            <div className={styles.asideBox}>
-              <h3>Read before you decide</h3>
-              <ul>
-                {guides[entry.category].map((guide) => <li key={guide.href}><Link href={guide.href} prefetch={false}><b>{guide.label}</b></Link></li>)}
-              </ul>
+            <div className={styles.sideForm} id="advisor">
+              <AdvisorForm compact title={`Considering ${entry.name}?`} page={`/preview/selection/${entry.id}`} context={`Profile viewed: ${entry.name} (${entry.kind}, ${entry.district}).`} />
             </div>
           </aside>
         </div>
-      </section>
-
-      <section className={`${styles.section} ${styles.sectionDark}`} id="advisor" aria-labelledby="advisor-title">
-        <div className={`${styles.wrap} ${styles.advisor}`}>
-          <div>
-            <p className={styles.label}>Talk to an advisor</p>
-            <h2 id="advisor-title">Considering {entry.name}?</h2>
-            <p style={{ color: 'rgb(255 255 255 / 0.8)' }}>We work for you, not for them. Tell us your dates and we will check the open questions, compare the alternatives and plan the stay around it.</p>
-            <ul className={styles.advisorPoints}>
-              <li>We accompany you from the first quote to the follow-up</li>
-              <li>No payment from any {category.singular}, ever</li>
-              <li>A clear written fee before anything is booked</li>
+        <div className={`${styles.wrap} ${styles.related}`}>
+            <div className={styles.asideBox}>
+            <h3>Plan around {entry.name}</h3>
+            <ul>
+              {nearby.map((item) => <li key={item.id}><Link href={`/preview/selection/${item.id}`} prefetch={false}><b>{item.name}</b><span>{item.kind} · {item.district}</span></Link></li>)}
+            </ul>
+            <Link className={styles.textLink} href={`/preview/plan?city=istanbul${entry.category === 'clinics' ? '&days=7&purpose=treatment' : ''}`}>Build a plan →</Link>
+          </div>
+          <div className={styles.asideBox}>
+            <h3>Other {category.label.toLowerCase()} in the ITO List</h3>
+            <ul>
+              {peers.map((item) => <li key={item.id}><Link href={`/preview/selection/${item.id}`} prefetch={false}><b>{item.name}</b><span>{item.kind} · {item.district}</span></Link></li>)}
             </ul>
           </div>
-          <AdvisorForm page={`/preview/selection/${entry.id}`} context={`Profile viewed: ${entry.name} (${entry.kind}, ${entry.district}).`} />
+          <div className={styles.asideBox}>
+            <h3>Read before you decide</h3>
+            <ul>
+              {guides[entry.category].map((guide) => <li key={guide.href}><Link href={guide.href} prefetch={false}><b>{guide.label}</b></Link></li>)}
+            </ul>
+          </div>
         </div>
       </section>
+
     </Shell>
   );
 }
