@@ -43,6 +43,7 @@ function languageHref(pathname: string, target: Locale) {
 
 // One small line drawing per menu group, shown in the head of its panel.
 const groupIcons: Record<GroupId, React.ReactNode> = {
+  list: <path d="M12 3.500l2.500 5.200 5.700.800-4.100 4 1 5.700L12 16.500l-5.100 2.700 1-5.700-4.100-4 5.700-.800L12 3.500Z" />,
   first: <path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.800 12 21 12 21Zm0-9a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5Z" />,
   private: <path d="M4 18c3-9 5-9 8-4s5 3 8-8M4 6h4M6 4v4" />,
   health: <path d="M12 20s-7.500-4.300-7.500-10A4.300 4.300 0 0 1 12 7.400 4.300 4.300 0 0 1 19.500 10c0 5.700-7.500 10-7.500 10ZM9 12h6M12 9v6" />,
@@ -74,10 +75,14 @@ export default function SiteHeaderClient({
   const languageRef = useRef<HTMLDetailsElement>(null);
   const id = useId();
   const t = messages;
-  const contact = planningLink ?? { href: t.contactHref ?? '/contact', label: t.contact };
   const home = localePrefix(locale) || '/';
+  const contact = planningLink ?? { href: (LANGUAGE_GROUPS as readonly Record<string, string>[]).find((pages) => pages.en === (t.contactHref ?? '/contact'))?.[locale] ?? t.contactHref ?? '/contact', label: t.contact };
+  const card = { title: t.cardTitle ?? contact.label, action: t.cardAction ?? contact.label, href: t.cardHref ?? contact.href };
   const whatsapp = whatsAppUrl();
-  const groups = t.groups;
+  // A link to an English page goes to the same page in this language when one exists.
+  const localHref = (href: string) => (LANGUAGE_GROUPS as readonly Record<string, string>[]).find((pages) => pages.en === href)?.[locale] ?? href;
+  const localLink = <T extends NavigationLink>(link: T): T => ({ ...link, href: localHref(link.href) });
+  const groups = locale === DEFAULT_LOCALE ? t.groups : t.groups.map((group) => ({ ...localLink(group), links: group.links.map(localLink), feature: group.feature && localLink(group.feature) }));
   const guideSearch = t.searchHref ?? `${localePrefix(locale)}/blog#guide-search`;
   const isEnglishLink = (href: string) => locale !== DEFAULT_LOCALE && href !== home && !href.startsWith(`${home}/`) && !href.startsWith(`${home}#`);
 
@@ -130,7 +135,7 @@ export default function SiteHeaderClient({
   };
 
   const englishLabel = (href: string) => isEnglishLink(href) ? <span className={styles.english} lang="en">English</span> : null;
-  const navigationLink = (link: NavigationLink, className: string) => (
+  const navigationLink = (link: NavigationLink, className: string, tag = true) => (
     <Link className={className} href={link.href} prefetch={false} onNavigate={() => {
       if (mobileOpen && pathname === '/' && link.href === '/#first-visit') {
         focusAfterClose.current = document.getElementById('first-visit');
@@ -141,12 +146,12 @@ export default function SiteHeaderClient({
         <span>{link.label}</span>
         {link.description && <span className={styles.linkDescription}>{link.description}</span>}
       </span>
-      {englishLabel(link.href)}
+      {tag && englishLabel(link.href)}
     </Link>
   );
 
   // The right half also holds the language and the main button, so it takes fewer groups.
-  const split = Math.ceil(groups.length / 2) + (groups.length > 5 ? 1 : 0);
+  const split = Math.ceil(groups.length / 2) + (groups.length === 6 ? 1 : 0);
   const groupButton = (group: (typeof groups)[number]) => (
     <button
       key={group.id} type="button"
@@ -227,7 +232,7 @@ export default function SiteHeaderClient({
                 </div>
                 <p className={styles.description}>{group.description}</p>
                 <ul className={styles.panelLinks}>
-                  {group.links.map((link) => <li key={link.href}>{navigationLink(link, styles.panelLink)}</li>)}
+                  {group.links.map((link) => <li key={link.href}>{navigationLink(link, styles.panelLink, !group.links.every((item) => isEnglishLink(item.href)))}</li>)}
                 </ul>
               </div>
               <div className={styles.side}>
@@ -242,16 +247,15 @@ export default function SiteHeaderClient({
                   </Link>
                 )}
                 <div className={styles.card}>
-                  <strong>{contact.label}</strong>
+                  <strong>{card.title}</strong>
                   {t.cardText && <p>{t.cardText}</p>}
-                  <Link className={styles.cardButton} href={contact.href} onClick={closeNavigation}>{contact.label}{englishLabel(contact.href)}<span aria-hidden="true">→</span></Link>
+                  <Link className={styles.cardButton} href={card.href} onClick={closeNavigation}>{card.action}{englishLabel(card.href)}<span aria-hidden="true">→</span></Link>
                 </div>
               </div>
             </div>
             <div className={styles.strip}>
               {t.points?.map((point) => <span key={point}><i aria-hidden="true" />{point}</span>)}
               {navigationLink({ label: t.search, href: guideSearch }, styles.stripLink)}
-              {navigationLink({ label: t.help, href: '/urgent-help' }, styles.stripLink)}
               {whatsapp.startsWith('https:') && <a className={styles.stripWhatsapp} href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={closeNavigation}><Icon name="whatsapp" size={19} />WhatsApp</a>}
             </div>
           </section>
