@@ -6,7 +6,7 @@
 // line by line. Guides are still English, so their links carry `english: true`.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Préparer votre séjour', language: 'Langue', navigation: 'Navigation principale', open: 'Ouvrir le menu', close: 'Fermer le menu', menu: 'Votre chemin vers la Turquie', search: 'Chercher dans les guides', guideTopics: 'Thèmes du blog et des guides', help: 'Aide urgente',
@@ -175,7 +175,7 @@ export const home: HomeMessages = {
 export const footer: FooterMessages = {
   home: '/fr', homeLabel: 'ITO. Itinerary of Türkiye, accueil', navLabel: 'Pied de page', legalLabel: 'Mentions légales',
   groups: [
-    { title: 'Découvrir la Turquie', links: [{ label: 'Guides et articles (en anglais)', href: '/blog' }, { label: 'Toutes les destinations (en anglais)', href: '/all-turkiye-destinations' }] },
+    { title: 'Découvrir la Turquie', links: [{ label: 'The ITO List', href: '/fr/the-ito-list' }, { label: 'Guides et articles (en anglais)', href: '/blog' }, { label: 'Toutes les destinations (en anglais)', href: '/all-turkiye-destinations' }] },
     { title: 'Préparer avec ITO', links: [{ label: 'Services', href: '/fr/services' }, { label: 'Contact', href: '/fr#contact' }] },
     { title: 'À propos d’ITO', links: [{ label: 'Qui sommes-nous (en anglais)', href: '/about' }] },
   ],
@@ -223,4 +223,27 @@ export const services: ServicesMessages = {
     },
   ],
   cta: { title: ['Parlez-nous', 'de votre voyage.'], text: 'Décrivez le voyage privé que vous envisagez et l’aide dont vous avez besoin pour le préparer.', href: '/fr#contact', action: 'Envoyer une demande' },
+};
+
+export const itoList: ListMessages = {
+  meta: { title: 'The ITO List : cliniques, hôtels, restaurants et transferts en Turquie', description: 'Cliniques de greffe de cheveux et dentaires, hôtels, restaurants et sociétés de transfert en Turquie, vérifiés à partir de questions publiées. Chaque information indique qui l’affirme.' },
+  eyebrow: 'Un guide établi à partir d’informations publiques',
+  lede: 'Des adresses en Turquie que nous avons vérifiées à partir des mêmes questions publiées. Nous ne recevons aucun paiement de leur part. Chaque fiche montre ce que dit une source indépendante, ce que l’établissement dit de lui-même et ce que nous ne savons pas encore.',
+  stats: { examined: 'Adresses examinées', published: 'Fiches publiées', leftOut: 'Non retenues' },
+  note: 'Dernière mise à jour : {date}. L’ordre est alphabétique. Ce n’est pas un classement, et rien ici ne constitue un avis médical.',
+  tiers: {
+    list: { label: 'Dans The ITO List', meaning: 'Chaque question d’entrée a été confirmée par une source que nous pouvons citer.' },
+    reviewed: { label: 'Examiné', meaning: 'Nous avons lu les informations publiques. Au moins une question d’entrée reste ouverte.' },
+  },
+  categories: {
+    hair: { label: 'Greffe de cheveux', lede: 'Chirurgiens et cliniques d’Istanbul, vérifiés à partir de cinq questions.' },
+    dental: { label: 'Soins dentaires', lede: 'Cliniques dentaires, vérifiées à partir des mêmes cinq questions.' },
+    hotel: { label: 'Hôtels', lede: 'Des hébergements déjà distingués par une sélection indépendante.' },
+    restaurant: { label: 'Restaurants', lede: 'Des tables présentes dans un guide indépendant, en vérifiant aussi si les habitants y mangent.' },
+    transfer: { label: 'Transferts VIP', lede: 'Sociétés de transfert, vérifiées sur leurs autorisations et sur un prix fixe écrit.' },
+  },
+  profiles: 'Les fiches sont rédigées en anglais.',
+  leftOut: { title: 'Qui nous n’avons pas retenu', text: 'Nous ne nommons pas les adresses que nous écartons. Nous publions le motif et le nombre sur la page en anglais.' },
+  cta: { title: ['Vous souhaitez que nous vérifiions', 'une adresse pour vous\u00a0?'], text: 'Dites-nous quelle clinique, quel hôtel ou quelle société vous envisagez et ce que vous voulez savoir.', href: '/fr#contact', action: 'Envoyer la demande' },
+  byline: 'Recherches menées par l’équipe éditoriale d’ITO. ITO ne reçoit aucun paiement des adresses de cette page.',
 };

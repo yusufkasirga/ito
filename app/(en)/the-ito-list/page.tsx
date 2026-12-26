@@ -5,6 +5,7 @@ import AdvisorForm from '@/app/(en)/preview/AdvisorForm';
 import styles from '@/app/(en)/preview/Preview.module.css';
 import { SITE_URL } from '@/lib/config';
 import { formatChecked, getListEntries, getScan, listCategories, tierLabel, tierMeaning } from '@/lib/ito-list';
+import { getStaticPageAlternates } from '@/lib/site-seo';
 import local from './List.module.css';
 
 const url = `${SITE_URL}/the-ito-list`;
@@ -12,7 +13,7 @@ const url = `${SITE_URL}/the-ito-list`;
 export const metadata: Metadata = {
   title: 'The ITO List: clinics, hotels, restaurants and transfers in Türkiye, checked in the open',
   description: 'Hair transplant and dental clinics, hotels, restaurants and transfer companies in Türkiye, each checked against published questions. Every statement shows who made it and when we read it.',
-  alternates: { canonical: url },
+  alternates: getStaticPageAlternates('/the-ito-list'),
   openGraph: { title: 'The ITO List', description: 'Places in Türkiye checked against published questions, with sources.', url, type: 'website' },
 };
 

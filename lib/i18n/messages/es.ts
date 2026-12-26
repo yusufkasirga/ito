@@ -6,7 +6,7 @@
 // to pages that exist only in English carry `english: true`.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Planifica tu visita', language: 'Idioma', navigation: 'Navegación principal', open: 'Abrir el menú', close: 'Cerrar el menú', menu: 'Tu camino a Turquía', search: 'Buscar en las guías', guideTopics: 'Temas del blog y las guías', help: 'Ayuda urgente',
@@ -175,7 +175,7 @@ export const home: HomeMessages = {
 export const footer: FooterMessages = {
   home: '/es', homeLabel: 'ITO. Itinerary of Türkiye, inicio', navLabel: 'Pie de página', legalLabel: 'Información legal',
   groups: [
-    { title: 'Descubre Turquía', links: [{ label: 'Guías en español', href: '/es/blog' }, { label: 'Todos los destinos (en inglés)', href: '/all-turkiye-destinations' }] },
+    { title: 'Descubre Turquía', links: [{ label: 'The ITO List', href: '/es/the-ito-list' }, { label: 'Guías en español', href: '/es/blog' }, { label: 'Todos los destinos (en inglés)', href: '/all-turkiye-destinations' }] },
     { title: 'Planifica con ITO', links: [{ label: 'Servicios', href: '/es/services' }, { label: 'Contacto', href: '/es#contact' }] },
     { title: 'Sobre ITO', links: [{ label: 'Quiénes somos (en inglés)', href: '/about' }] },
   ],
@@ -223,4 +223,27 @@ export const services: ServicesMessages = {
     },
   ],
   cta: { title: ['Cuéntanos', 'tu viaje.'], text: 'Cuéntanos qué viaje privado tienes en mente y qué ayuda necesitas para planificarlo.', href: '/es#contact', action: 'Enviar solicitud' },
+};
+
+export const itoList: ListMessages = {
+  meta: { title: 'The ITO List: clínicas, hoteles, restaurantes y traslados en Turquía', description: 'Clínicas de trasplante capilar y dentales, hoteles, restaurantes y empresas de traslados en Turquía, comprobados con preguntas publicadas. Cada dato indica quién lo afirma.' },
+  eyebrow: 'Una guía elaborada con información pública',
+  lede: 'Lugares de Turquía que hemos comprobado con las mismas preguntas publicadas. No cobramos a ninguno de ellos. Cada perfil muestra lo que dice una fuente independiente, lo que el lugar dice de sí mismo y lo que todavía no sabemos.',
+  stats: { examined: 'Lugares examinados', published: 'Perfiles publicados', leftOut: 'No incluidos' },
+  note: 'Última actualización: {date}. El orden es alfabético. No es una clasificación, y nada de lo que aparece aquí es un consejo médico.',
+  tiers: {
+    list: { label: 'En The ITO List', meaning: 'Cada pregunta de entrada está confirmada por una fuente que podemos citar.' },
+    reviewed: { label: 'Revisado', meaning: 'Hemos leído la información pública. Al menos una pregunta de entrada sigue abierta.' },
+  },
+  categories: {
+    hair: { label: 'Trasplante capilar', lede: 'Cirujanos y clínicas de Estambul, comprobados con cinco preguntas.' },
+    dental: { label: 'Odontología', lede: 'Clínicas dentales, comprobadas con las mismas cinco preguntas.' },
+    hotel: { label: 'Hoteles', lede: 'Alojamientos que una selección independiente ya ha destacado.' },
+    restaurant: { label: 'Restaurantes', lede: 'Mesas que figuran en una guía independiente, comprobando además si la gente del lugar come allí.' },
+    transfer: { label: 'Traslados VIP', lede: 'Empresas de traslados, comprobadas en cuanto a permisos y precio fijo por escrito.' },
+  },
+  profiles: 'Los perfiles están escritos en inglés.',
+  leftOut: { title: 'A quién no incluimos', text: 'No nombramos los lugares que dejamos fuera. Publicamos el motivo y el número en la página en inglés.' },
+  cta: { title: ['¿Quieres que comprobemos', 'un lugar por ti?'], text: 'Cuéntanos qué clínica, hotel o empresa estás valorando y qué quieres saber.', href: '/es#contact', action: 'Enviar solicitud' },
+  byline: 'Investigación del equipo editorial de ITO. ITO no recibe ningún pago de los lugares de esta página.',
 };

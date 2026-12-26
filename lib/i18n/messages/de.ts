@@ -2,7 +2,7 @@
 // Shape and field notes: lib/i18n/messages/types.ts
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Aufenthalt planen', language: 'Sprache', navigation: 'Hauptnavigation', open: 'Menü öffnen', close: 'Menü schließen', menu: 'Ihr Weg in die Türkei', search: 'Ratgeber suchen', guideTopics: 'Themen in Blog und Ratgebern', help: 'Hilfe im Notfall',
@@ -165,9 +165,32 @@ export const home: HomeMessages = {
 export const footer: FooterMessages = {
   home: '/de', homeLabel: 'ITO. Itinerary of Türkiye, Startseite', navLabel: 'Fußzeile', legalLabel: 'Rechtliches',
   groups: [
-    { title: 'Türkei entdecken', links: [{ label: 'Deutschsprachige Ratgeber', href: '/de/blog' }, { label: 'Weitere Reisethemen', href: '/de/future-services' }] },
+    { title: 'Türkei entdecken', links: [{ label: 'The ITO List', href: '/de/the-ito-list' }, { label: 'Deutschsprachige Ratgeber', href: '/de/blog' }, { label: 'Weitere Reisethemen', href: '/de/future-services' }] },
     { title: 'Mit ITO planen', links: [{ label: 'Leistungen', href: '/de/services' }, { label: 'Kontakt', href: '/de#contact' }] },
     { title: 'Über ITO', links: [{ label: 'Über uns', href: '/de/about' }] },
   ],
   legal: [{ label: 'Datenschutz', href: '/de/privacy' }, { label: 'AGB', href: '/de/terms' }, { label: 'Impressum', href: '/de/impressum' }],
+};
+
+export const itoList: ListMessages = {
+  meta: { title: 'The ITO List: Kliniken, Hotels, Restaurants und Transfers in der Türkei', description: 'Haartransplantations- und Zahnkliniken, Hotels, Restaurants und Transferfirmen in der Türkei, jeweils anhand veröffentlichter Fragen geprüft. Jede Angabe zeigt, von wem sie stammt.' },
+  eyebrow: 'Ein Leitfaden auf Grundlage öffentlich zugänglicher Informationen',
+  lede: 'Orte in der Türkei, die wir anhand derselben veröffentlichten Fragen geprüft haben. Wir nehmen von keinem dieser Orte Geld. Jedes Profil zeigt, was eine unabhängige Quelle sagt, was der Ort über sich selbst sagt und was wir noch nicht wissen.',
+  stats: { examined: 'Geprüfte Orte', published: 'Veröffentlichte Profile', leftOut: 'Nicht aufgenommen' },
+  note: 'Zuletzt aktualisiert am {date}. Die Reihenfolge ist alphabetisch. Sie ist keine Rangliste, und nichts auf dieser Seite ist eine medizinische Beratung.',
+  tiers: {
+    list: { label: 'Auf der ITO List', meaning: 'Jede Aufnahmefrage wurde durch eine Quelle bestätigt, die wir nennen können.' },
+    reviewed: { label: 'Geprüft', meaning: 'Wir haben die öffentlich zugänglichen Unterlagen gelesen. Mindestens eine Aufnahmefrage ist noch offen.' },
+  },
+  categories: {
+    hair: { label: 'Haartransplantation', lede: 'Chirurgen und Kliniken in Istanbul, anhand von fünf Fragen geprüft.' },
+    dental: { label: 'Zahnbehandlung', lede: 'Zahnkliniken, anhand derselben fünf Fragen geprüft.' },
+    hotel: { label: 'Hotels', lede: 'Unterkünfte, die bereits von einer unabhängigen Auswahl hervorgehoben wurden.' },
+    restaurant: { label: 'Restaurants', lede: 'Restaurants aus einem unabhängigen Führer, mit der Prüfung, ob auch Einheimische dort essen.' },
+    transfer: { label: 'VIP-Transfers', lede: 'Transferfirmen, geprüft auf Genehmigungen und einen festen schriftlichen Preis.' },
+  },
+  profiles: 'Die Profile sind auf Englisch verfasst.',
+  leftOut: { title: 'Wen wir nicht aufgenommen haben', text: 'Orte, die wir nicht aufnehmen, nennen wir nicht beim Namen. Grund und Anzahl veröffentlichen wir auf der englischen Seite.' },
+  cta: { title: ['Sollen wir einen Ort', 'für Sie prüfen?'], text: 'Schreiben Sie uns, welche Klinik, welches Hotel oder welche Firma Sie in Betracht ziehen und was Sie wissen möchten.', href: '/de#contact', action: 'Anfrage senden' },
+  byline: 'Recherchiert vom ITO-Redaktionsteam. ITO erhält von keinem Ort auf dieser Seite Geld.',
 };

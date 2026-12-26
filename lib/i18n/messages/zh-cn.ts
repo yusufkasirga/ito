@@ -6,7 +6,7 @@
 // exist only in English carry `english: true`.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: '规划行程', language: '语言', navigation: '主导航', open: '打开菜单', close: '关闭菜单', menu: '您的土耳其之路', search: '搜索指南', guideTopics: '博客与指南主题', help: '紧急求助',
@@ -175,7 +175,7 @@ export const home: HomeMessages = {
 export const footer: FooterMessages = {
   home: '/zh-cn', homeLabel: 'ITO. Itinerary of Türkiye，首页', navLabel: '页脚链接', legalLabel: '法律信息',
   groups: [
-    { title: '探索土耳其', links: [{ label: '中文指南', href: '/zh-cn/blog' }, { label: '全部目的地（英文）', href: '/all-turkiye-destinations' }] },
+    { title: '探索土耳其', links: [{ label: 'The ITO List', href: '/zh-cn/the-ito-list' }, { label: '中文指南', href: '/zh-cn/blog' }, { label: '全部目的地（英文）', href: '/all-turkiye-destinations' }] },
     { title: '与 ITO 一起规划', links: [{ label: '服务', href: '/zh-cn/services' }, { label: '联系我们', href: '/zh-cn#contact' }] },
     { title: '关于 ITO', links: [{ label: '关于我们（英文）', href: '/about' }] },
   ],
@@ -223,4 +223,27 @@ export const services: ServicesMessages = {
     },
   ],
   cta: { title: ['', '告诉我们您的行程。'], text: '告诉我们您想要怎样的私人旅行，以及在规划上需要哪些帮助。', href: '/zh-cn#contact', action: '提交申请' },
+};
+
+export const itoList: ListMessages = {
+  meta: { title: 'The ITO List：公开核查的土耳其诊所、酒店、餐厅与接送服务', description: '土耳其的植发与牙科诊所、酒店、餐厅和接送公司，均按已公布的问题逐一核查。每条信息都注明出处。' },
+  eyebrow: '根据公开信息编写的指南',
+  lede: '这些土耳其的机构和场所，我们都用同一套已公布的问题核查过。我们不向其中任何一家收取费用。每份资料都会列出独立来源的说法、对方自己的说法，以及我们目前还不清楚的事项。',
+  stats: { examined: '已核查的地点', published: '已发布的资料', leftOut: '未收录' },
+  note: '最近更新：{date}。排列顺序按字母排列，并非排名；本页内容不构成医疗建议。',
+  tiers: {
+    list: { label: '已列入 ITO List', meaning: '每一个准入问题都已由我们可以引用的来源证实。' },
+    reviewed: { label: '已审阅', meaning: '我们已阅读公开资料，但至少还有一个准入问题尚未得到证实。' },
+  },
+  categories: {
+    hair: { label: '植发', lede: '伊斯坦布尔的医生与诊所，按五个问题核查。' },
+    dental: { label: '牙科', lede: '牙科诊所，按同样的五个问题核查。' },
+    hotel: { label: '酒店', lede: '已被独立评选收录的住宿。' },
+    restaurant: { label: '餐厅', lede: '独立指南收录的餐厅，并核实当地人是否也在那里用餐。' },
+    transfer: { label: 'VIP 接送', lede: '接送公司，核查其许可以及是否提供书面固定价格。' },
+  },
+  profiles: '各份资料以英文撰写。',
+  leftOut: { title: '哪些没有收录', text: '未收录的地点，我们不公开名称。原因和数量公布在英文页面上。' },
+  cta: { title: ['', '想让我们为您核查某个地点？'], text: '告诉我们您在考虑哪家诊所、酒店或公司，以及您想了解什么。', href: '/zh-cn#contact', action: '提交申请' },
+  byline: '由 ITO 编辑团队调查整理。ITO 不向本页任何一家收取费用。',
 };
