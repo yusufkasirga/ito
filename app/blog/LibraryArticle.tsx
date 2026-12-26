@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import type { LibraryArticle as Article } from '@/lib/library-content.mjs';
 import { librarySection } from '@/lib/library-content.mjs';
 import { SITE_URL } from '@/lib/config';
-import { getBlogEntries } from './blogCatalog';
-import ArticleLayout, { relatedEntries, type ArticleBlock } from './ArticleLayout';
+import ArticleLayout, { type ArticleBlock } from './ArticleLayout';
+import { relatedGuides } from './relatedGuides';
 import { articleIllustration } from './articlePresentation';
 
 const SECTION_CRUMB = {
@@ -89,7 +89,7 @@ export default function LibraryArticle({ article }: { article: Article }) {
       excerpt: article.metaDescription, section: crumb,
       quickAnswer: article.quickAnswer, coverCredit: article.coverCredit,
       blocks, faq: article.faq, sources: article.sources,
-      related: relatedEntries(getBlogEntries('en'), article.slug, article.category),
+      related: relatedGuides(article.plannedPath),
       jsonLd,
     }} />
   );

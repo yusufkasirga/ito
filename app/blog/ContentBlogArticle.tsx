@@ -3,6 +3,7 @@ import { SITE_URL } from '@/lib/config';
 import { blogPath, getBlogEntries } from './blogCatalog';
 import { blogCopy } from './contentPresentation';
 import ArticleLayout, { relatedEntries } from './ArticleLayout';
+import { relatedGuides } from './relatedGuides';
 
 export default function ContentBlogArticle({ article }: { article: ContentArticle }) {
   const locale = article.locale;
@@ -31,7 +32,7 @@ export default function ContentBlogArticle({ article }: { article: ContentArticl
       dateISO: article.dateISO, updatedISO: article.updatedISO, readTime: article.readTime,
       author: { name: author.name, url: author.url },
       excerpt: article.excerpt, blocks: article.body, sources: article.sources,
-      related: relatedEntries(getBlogEntries(locale), article.slug, article.category),
+      related: locale === 'en' ? relatedGuides(`/blog/${article.slug}`) : relatedEntries(getBlogEntries(locale), article.slug, article.category),
       jsonLd: [jsonLd, breadcrumbs],
     }} />
   );

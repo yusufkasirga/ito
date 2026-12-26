@@ -4,6 +4,7 @@ import type { ContentLocale } from '@/lib/blog-content.mjs';
 import { getPostBySlug, type BlogPost } from '../blogs/blogData';
 import { blogPath, getBlogEntries } from './blogCatalog';
 import ArticleLayout, { blocksFromStrings, relatedEntries } from './ArticleLayout';
+import { relatedGuides } from './relatedGuides';
 
 /** Guide-format articles (English `blogData` and German `blogDataDe`) rendered in the shared Journal layout. */
 export function GuideArticle({ post, locale }: { post: BlogPost; locale: ContentLocale }) {
@@ -34,7 +35,7 @@ export function GuideArticle({ post, locale }: { post: BlogPost; locale: Content
       dateISO: post.dateISO, updatedISO: post.updatedISO, readTime: post.readTime,
       author: { name: 'Itinerary of Türkiye', url: '/about' },
       excerpt: post.excerpt, blocks: blocksFromStrings(post.content), faq: post.faq,
-      related: relatedEntries(getBlogEntries(locale), post.slug, post.category),
+      related: locale === 'en' ? relatedGuides(`/blog/${post.slug}`) : relatedEntries(getBlogEntries(locale), post.slug, post.category),
       jsonLd: faqJsonLd ? [articleJsonLd, faqJsonLd] : [articleJsonLd],
     }} />
   );

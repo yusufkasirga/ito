@@ -166,7 +166,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
         <p className={styles.category}>{category}</p>
         <h1>{view.title}</h1>
         <div className={styles.metadata}>
-          <span>{copy.by} <a href={view.author.url}>{view.author.name}</a></span>
+          <span>{copy.by} <a href={view.author.url}>{copy.team}</a></span>
           {published && <span>{copy.published} <time dateTime={view.dateISO}>{published}</time></span>}
           {updated && <span>{copy.updated} <time dateTime={view.updatedISO}>{updated}</time></span>}
           {view.readTime && <span>{view.readTime}</span>}
@@ -189,7 +189,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
             <p className={styles.eyebrow}>{ui.readingGuide}</p><h2 id="article-sources">{ui.references}</h2><p className={styles.sourceIntro}>{ui.sourceIntro}</p>
             <ol>{sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>{source.publisher && <span>{source.publisher}</span>}{source.accessedISO && date(source.accessedISO) && <small>{ui.accessed} <time dateTime={source.accessedISO}>{date(source.accessedISO)}</time></small>}</li>)}</ol>
           </section>}
-          <section className={styles.editorial} aria-labelledby="article-editorial-title"><div><h2 id="article-editorial-title">{ui.editorial}</h2><p>{copy.by} <a href={view.author.url}>{view.author.name}</a></p><Link href="/editorial-policy">{copy.policy}</Link></div><div><h3>{ui.correction}</h3><p>{ui.correctionText}</p><a href={correctionHref}>{ui.report}</a></div></section>
+          <section className={styles.editorial} aria-labelledby="article-editorial-title"><div><h2 id="article-editorial-title">{ui.editorial}</h2><p>{copy.by} <a href={view.author.url}>{copy.team}</a></p><Link href="/editorial-policy">{copy.policy}</Link></div><div><h3>{ui.correction}</h3><p>{ui.correctionText}</p><a href={correctionHref}>{ui.report}</a></div></section>
         </article>
         <aside className={styles.sidebar}>
           <div className={styles.sidebarInner}>
@@ -200,7 +200,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
       </div>
       {view.related.length > 0 && <section className={styles.related} aria-labelledby="article-related-title"><div className={styles.relatedHeading}><div><p className={styles.eyebrow}>{copy.moreKicker}</p><h2 id="article-related-title">{ui.related}</h2></div><Link href={guideIndex}>{ui.guides}</Link></div><div className={styles.relatedGrid}>{view.related.map((entry) => {
         const image = view.textOnly || entry.textOnly ? undefined : articleIllustration({ slug: entry.slug, title: entry.title, category: entry.category, heroPrimary: entry.primaryImage, heroFallback: entry.cover });
-        return <Link key={entry.slug} href={blogPath(locale, entry.slug)} className={styles.relatedCard} prefetch={false}>{image && <EditorialPhoto src={image.src} alt="" position={image.position} sizes="(max-width: 640px) calc(100vw - 38px), 31vw" className={styles.relatedPhoto} />}<p className={styles.category}>{locale === 'en' ? getGuideTopic(entry).label : entry.category}</p><h3>{entry.title}</h3><span>{ui.readGuide}</span></Link>;
+        return <Link key={entry.href ?? entry.slug} href={entry.href ?? blogPath(locale, entry.slug)} className={styles.relatedCard} prefetch={false}>{image && <EditorialPhoto src={image.src} alt="" position={image.position} sizes="(max-width: 640px) calc(100vw - 38px), 31vw" className={styles.relatedPhoto} />}<p className={styles.category}>{locale === 'en' ? getGuideTopic(entry).label : entry.category}</p><h3>{entry.title}</h3><span>{ui.readGuide}</span></Link>;
       })}</div></section>}
       {locale !== 'en' && <footer className={styles.footer}>
         <Link href={home ?? guideIndex}><span lang="en">Itinerary of Türkiye</span>{!home && <> · {ui.guides}</>}</Link>

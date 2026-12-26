@@ -31,6 +31,8 @@ export type BlogEntry = {
   readTime: string;
   author?: BlogAuthor;
   locale?: BlogLocale;
+  /** Set when the guide lives outside /blog (library guides under /services and /destinations). */
+  href?: string;
 };
 
 const legacyEnglishEntries: BlogEntry[] = [
