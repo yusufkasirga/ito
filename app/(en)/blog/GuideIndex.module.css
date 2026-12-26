@@ -105,7 +105,7 @@
 .footerBrand { color: var(--navy); font-size: 24px; font-weight: 500; letter-spacing: -.05em; text-decoration: none; }
 .languages { font-size: 14px; }
 .languages > span { color: #65716d; }
-.languages nav { margin: 10px 0 0 !important; }
+.languages nav { margin: 4px 0 0 -6px !important; }
 .filtered .intro { grid-template-columns: 1fr; padding: 38px 0 29px; }
 .filtered .intro.introWithPhoto { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); }
 .filtered .intro h1 { max-width: 1000px; margin: 16px 0 20px; font-size: clamp(40px, 4.2vw, 62px); line-height: 1.03; }

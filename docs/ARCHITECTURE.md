@@ -139,7 +139,7 @@ The password-protected panel at `/admin` lists stored enquiries
 
 `app/(en)/components/SiteAnalytics.tsx` starts Vercel Web Analytics only after a
 human signal, to keep bots out of the numbers (`lib/bot-signals.mjs`).
-Google Tag Manager loads on the live site only (`lib/gtm.ts`).
+Google Tag Manager loads on the live site only (`lib/gtm.ts`). Its script is not fetched while the page loads: it starts on the visitor's first touch, pointer move, key press or wheel, or after 20 seconds, and is remembered for the tab. This keeps the mobile load light; consent defaults and `dataLayer` are set at once, so early events wait in the queue.
 
 ## 8. Configuration
 
