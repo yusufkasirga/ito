@@ -55,7 +55,7 @@
           "IST → Bosphorus (Çırağan / Maslak)",
           "7–15 minutes",
           "75–95 minutes (peak traffic)",
-          "Requires Istanbul airspace slot ([VIPSTAR](https://vipstar.com.tr/en/helicopter-charter/istanbul/istanbul-airport-helicopter-transfer/))"
+          "Requires Istanbul airspace slot (VIPSTAR)"
         ],
         [
           "BJV → Bodrum / Yalıkavak / Kaplankaya",
@@ -184,10 +184,6 @@
     {
       "title": "Universal Aviation Antalya",
       "url": "https://www.universalaviation.aero/locations/turkiye/antalya-ltai/"
-    },
-    {
-      "title": "VIPSTAR",
-      "url": "https://vipstar.com.tr/en/helicopter-charter/istanbul/istanbul-airport-helicopter-transfer/"
     },
     {
       "title": "Mega Aviation",
