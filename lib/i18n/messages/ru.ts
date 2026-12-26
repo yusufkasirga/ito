@@ -5,7 +5,7 @@ import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
 import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages } from './types';
 
 export const header: HeaderMessages = {
-  contact: 'Спланировать визит', language: 'Язык', navigation: 'Основная навигация', open: 'Открыть меню', close: 'Закрыть меню', menu: 'Ваш путь в Турцию', search: 'Поиск путеводителей', guideTopics: 'Темы блога и путеводителей', help: 'Экстренная помощь',
+  contact: 'Спланировать визит', contactHref: '/ru#contact', language: 'Язык', navigation: 'Основная навигация', open: 'Открыть меню', close: 'Закрыть меню', menu: 'Ваш путь в Турцию', search: 'Поиск путеводителей', guideTopics: 'Темы блога и путеводителей', help: 'Экстренная помощь',
   groups: [
     {
       id: 'private', label: 'Частные поездки', href: '/services/tourism',

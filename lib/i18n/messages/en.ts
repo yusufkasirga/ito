@@ -6,9 +6,23 @@ import type { EnquiryMessages, HeaderMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Plan your visit', language: 'Language', navigation: 'Main navigation', open: 'Open menu', close: 'Close menu', menu: 'Explore ITO', search: 'Search guides', guideTopics: 'Blog and guide topics', help: 'Urgent help',
-  cardText: 'Tell us your dates and what you have in mind. A person replies within one working day.',
+  cardTitle: 'Already have an offer from a clinic?', cardText: 'Send it to us. A person reads it and writes back within one working day. Free.', cardAction: 'Send your offer', cardHref: '/#quote',
   points: ['Paid only by the traveller', 'A person reads every enquiry'],
   groups: [
+    {
+      id: 'list', label: 'The ITO List', href: '/the-ito-list',
+      description: 'Clinics, hotels, restaurants and transfer companies read against the same entry questions. No scores and no paid places.',
+      overview: 'See the whole list',
+      links: [
+        { label: 'Hair transplant', description: 'Surgeons and clinics in Istanbul.', href: '/the-ito-list#hair' },
+        { label: 'Dental', description: 'Dental clinics, same five questions.', href: '/the-ito-list#dental' },
+        { label: 'Hotels', description: 'Stays an independent selection singled out.', href: '/the-ito-list#hotel' },
+        { label: 'Restaurants', description: 'In an independent guide, checked with locals.', href: '/the-ito-list#restaurant' },
+        { label: 'VIP transfers', description: 'Permits and a fixed written price.', href: '/the-ito-list#transfer' },
+        { label: 'Who we left out', description: 'The reasons a place did not make it.', href: '/the-ito-list#left-out' },
+      ],
+      feature: { label: 'Compare places side by side', description: 'The same questions for two or three places.', href: '/the-ito-list/compare', image: '/images/home/galata-tower.jpg' },
+    },
     {
       id: 'first', label: 'First visit', href: '/#first-visit',
       description: 'Start with the decisions that make your arrival and first few days easier.',
@@ -26,6 +40,7 @@ export const header: HeaderMessages = {
       description: 'Shape a route around your interests, your dates and the pace you enjoy.',
       overview: 'Explore private planning',
       links: [
+        { label: 'Service levels & fees', description: 'Guidance, Planned or Private, at a fixed fee.', href: '/#service' },
         { label: 'Service fee & scope', description: 'See how ITO charges for planning.', href: '/how-we-work' },
         { label: 'Where to stay', description: 'Compare the main bases in Cappadocia.', href: '/blog/cappadocia-where-to-stay-base-town' },
         { label: 'When to visit', description: 'Find a season that fits your trip.', href: '/blog?topic=seasons' },
@@ -38,13 +53,12 @@ export const header: HeaderMessages = {
       description: 'Use independent guides to prepare questions, find official registers and read a quote.',
       overview: 'Browse health tourism guides',
       links: [
-        { label: 'The ITO List', description: 'Clinics, hotels and restaurants we have checked.', href: '/the-ito-list' },
         { label: 'Check a clinic', description: 'Know which provider details to verify.', href: '/blog/verify-clinic-in-turkey' },
         { label: 'Read a written quote', description: 'Review the costs and what they include.', href: '/services/reading-medical-quote-turkey' },
         { label: 'Plan for follow-up at home', description: 'Know what to discuss before you travel.', href: '/blog/medical-aftercare-abroad-turkey' },
         { label: 'Patient rights & privacy', description: 'Find guides on rights and records.', href: '/blog?topic=health&focus=rights' },
       ],
-      feature: { label: 'Prepare for a health journey', description: 'Use the pre-travel planning checklist.', href: '/blog/medical-travel-turkey-planning-checklist', image: '/images/home/galata-tower.jpg' },
+      feature: { label: 'Prepare for a health journey', description: 'Use the pre-travel planning checklist.', href: '/blog/medical-travel-turkey-planning-checklist', image: '/images/dest/istanbul.jpg' },
     },
     {
       id: 'destinations', label: 'Destinations', href: '/all-turkiye-destinations',
@@ -60,7 +74,7 @@ export const header: HeaderMessages = {
       feature: { label: 'Compare destinations', description: 'Weigh two places side by side.', href: '/destinations/compare', image: '/images/dest/cappadocia.jpg' },
     },
     {
-      id: 'guides', label: 'Blog & guides', href: '/blog',
+      id: 'guides', label: 'Guides', href: '/blog',
       description: 'Find a practical answer or browse the complete collection by topic.',
       overview: 'Browse all articles',
       links: [
@@ -76,7 +90,7 @@ export const header: HeaderMessages = {
       feature: { label: 'Accessible travel in Türkiye', description: 'Plan around mobility and access needs.', href: '/blog/accessible-travel-turkey', image: '/images/hero-tram-1000x1250.jpg' },
     },
     {
-      id: 'about', label: 'About ITO', href: '/about',
+      id: 'about', label: 'About', href: '/about',
       description: 'See how we plan private trips and publish our guides.',
       overview: 'Meet ITO',
       links: [
