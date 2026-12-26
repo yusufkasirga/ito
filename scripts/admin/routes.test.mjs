@@ -262,7 +262,7 @@ test('new enquiries outside private trips and general interest are declined with
   }
 });
 
-test('private trip enquiries trigger an alert without forwarding enquiry details', async () => {
+test('private trip enquiries are emailed to the team with their details and a reply address', async () => {
   const host = harness();
   const trip = { groupSize: '3–5', tripStyles: 'coast,family', tripSample: 'kas-3-days', tripNote: 'Leave mornings flexible.' };
   const form = { ...validLead, interest: 'Tourism', country: '', timeline: '2–4 weeks', page: '/', ...trip };
@@ -278,10 +278,14 @@ test('private trip enquiries trigger an alert without forwarding enquiry details
   assert.equal(host.emails.length, 1);
   assert.deepEqual(JSON.parse(host.emails[0].init.body), {
     access_key: 'test-only-public-form-key',
-    subject: 'New enquiry in the ITO inbox',
     from_name: 'Itinerary of Türkiye',
-    message: `An enquiry was saved. Sign in to the ITO inbox to review it: ${origin}/admin`,
+    subject: `Yeni başvuru: ${form.name} · ${[form.interest, trip.destination, form.timeline].filter(Boolean).join(' · ')}`,
+    message: JSON.parse(host.emails[0].init.body).message,
+    replyto: form.email,
   });
+  const message = JSON.parse(host.emails[0].init.body).message;
+  for (const value of [form.name, form.email, form.timeline, ...Object.values(trip)]) assert.ok(message.includes(value), value);
+  assert.ok(message.includes(`${origin}/admin`));
   assert.equal(host.calls.at(-1).data.status, 'sent');
 });
 

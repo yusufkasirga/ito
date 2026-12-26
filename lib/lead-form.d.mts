@@ -37,3 +37,4 @@ export function sendLead(data: LeadData, options?: {
   fetchImpl?: typeof fetch;
   timeoutMs?: number;
 }): Promise<void>;
+export function leadEmail(data: LeadInput, options?: { locale?: string; page?: string; adminUrl?: string }): { subject: string; message: string; replyto?: string };

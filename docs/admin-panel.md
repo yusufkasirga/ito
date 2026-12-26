@@ -23,7 +23,7 @@ Güncelleme 30 Kasım 2026. Panel adresi `/admin`. Kullanıcı adı yoktur ve gi
 - Şifreyle girişten sonra son oluşturulan veya güncellenen **200** kayıt yüklenir ve başvuru tarihine göre yeniden eskiye gösterilir. Arama, durum filtreleri ve sayaçlar yalnızca yüklenen bu kayıtları kapsar; tüm zamanlara ait analitik değildir.
 - Durumlar: **Yeni**, **İletişime geçildi**, **Tamamlandı**. Ekip notu en fazla **5.000 karakterdir**; ödeme bilgisi, pasaport veya tıbbi belge eklemeyin.
 - E-posta ve WhatsApp bağlantıları görüşmeyi başlatmak üzere ilgili uygulamayı açar; panel kendiliğinden mesaj göndermez.
-- Yeni formlarda önce kalıcı başvuru kaydı oluşturulur. Ziyaretçinin seçtiği gezi ayrıntıları veya ilettiği genel soru yetkili panelde başvuruyla birlikte gösterilir. Yapılandırılmışsa Web3Forms ekibe kişisel başvuru ayrıntısı içermeyen genel bir e-posta bildirimi gönderir. E-posta hatasında kaydedilmiş başvuru panelde kalır. Kayıt başarısızsa form başarılı sayılmaz.
+- Yeni formlarda önce kalıcı başvuru kaydı oluşturulur. Ziyaretçinin seçtiği gezi ayrıntıları veya ilettiği genel soru yetkili panelde başvuruyla birlikte gösterilir. Web3Forms başvurunun tüm ayrıntılarını ekibin e-posta kutusuna (itineraryofturkiye@gmail.com) gönderir; e-postayı yanıtlamak doğrudan ziyaretçiye yazar (26 Aralık 2026'dan beri). E-posta hatasında kaydedilmiş başvuru panelde kalır. Kayıt başarısızsa form başarılı sayılmaz.
 - Eski, yalnızca e-postaya iletilmiş formlar otomatik içe aktarılmaz. Test, yanlışlıkla gerçek müşteriye veya ekibe e-posta göndermeyecek şekilde yapılmalıdır.
 
 Oturum HttpOnly cookie ile en fazla **8 saat** sürer. Çıkış mevcut tarayıcıdaki cookie'yi kaldırır. Tüm açık oturumları geçersiz kılmak için **hem şifre hash'ini hem session secret'ı değiştirin ve yeniden dağıtın**; yalnız şifre değişimi mevcut imzalı cookie'leri geçersiz kılmaz. Form kötüye kullanımına karşı uygulama ham IP'yi başvuru kaydına yazmaz; oran sınırlama için anahtarlı bir hash kullanır. Vercel'in altyapı logları ayrı bir veri işlemidir.
@@ -40,7 +40,7 @@ Bir silme talebi alındığında yetkili ekip kimlik ve kayıt kapsamını doğr
 
 1. İzole Preview store, yetkili test paneli ve test gelen kutusunu doğrulayın. Sentetik başvuruda gerçek kişi bilgisi ve gerçek müşteri e-posta adresi kullanmayın.
 2. Test başvurusunu gönderin. Form makbuzunu ve başvuru kaydını ayrı ayrı doğrulayın. Aynı istek kimliğinde tek kaydın oluştuğunu kaydedin.
-3. E-posta bildirimi yapılandırılmışsa test gelen kutusundaki teslimi ve paneldeki bildirim durumunu karşılaştırın. Bildirimin kişisel başvuru alanı içermediğini kontrol edin. Bildirim başarısız olduğunda kayıt panelde durmalı ve operatör bu durumu görebilmelidir.
+3. E-posta bildirimi yapılandırılmışsa test gelen kutusundaki teslimi ve paneldeki bildirim durumunu karşılaştırın. E-postanın başvuru alanlarını ve doğru yanıt adresini içerdiğini kontrol edin. Bildirim başarısız olduğunda kayıt panelde durmalı ve operatör bu durumu görebilmelidir.
 4. Yalnızca yetkilendirilen test kaydında saklama ve silme adımlarını uygulayın. Sonucu store, panel ve varsa eski bildirim kopyası, sağlayıcı ve yedekler için ayrı kaydedin. Test kanıtına kişisel veri veya erişim sırrı eklemeyin.
 
 [Vercel Blob bağlantı ve ortam değişkenleri](https://vercel.com/docs/vercel-blob/using-blob-sdk) · [Web3Forms FAQ](https://docs.web3forms.com/getting-started/faq)
