@@ -99,6 +99,11 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
   ];
 
 
+  const districts = d.districts ?? [];
+  const sources = d.sources ?? [];
+  const reviewedLabel = d.reviewed
+    ? new Date(`${d.reviewed}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+    : undefined;
   const comparable = ['istanbul', 'cappadocia', 'antalya', 'bodrum'].includes(d.slug);
   const comparisonTarget = d.slug === 'cappadocia' ? 'istanbul' : 'cappadocia';
   const curatedGuides = planningGuides[d.slug] ?? [];
@@ -126,7 +131,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         />}
       </section>
 
-      <nav className={styles.jumpNav} aria-label="On this page"><a href="#visit-planning">Plan your visit</a><a href="#overview">The place</a><a href="#what-to-see">What to see</a><a href="#common-questions">Questions</a>{pairs.length > 0 && <a href="#nearby-places">Connect your route</a>}</nav>
+      <nav className={styles.jumpNav} aria-label="On this page"><a href="#visit-planning">Plan your visit</a><a href="#overview">The place</a><a href="#what-to-see">What to see</a>{districts.length > 0 && <a href="#districts">Districts</a>}<a href="#common-questions">Questions</a>{pairs.length > 0 && <a href="#nearby-places">Connect your route</a>}</nav>
 
       <section id="visit-planning" className={styles.practical} aria-labelledby="planning-title"><h2 id="planning-title">Plan the practical side.</h2><dl>
         <div><dt>When to go</dt><dd>{d.practical.bestTime}</dd></div>
@@ -148,9 +153,19 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         <ul className={styles.attractions}>{d.attractions.map(attraction => <li key={attraction.name}><h3>{attraction.name}</h3><p>{attraction.desc}</p></li>)}</ul>
       </section>
 
+      {districts.length > 0 && <section id="districts" className={styles.section} aria-labelledby="districts-title"><div className={styles.sectionHeading}><div><p className={styles.eyebrow}>Beyond the centre</p><h2 id="districts-title">Districts and routes around {d.name}</h2></div><p>Where the main sights are, district by district, so you can group them into days.</p></div>
+        <ul className={styles.attractions}>{districts.map(district => <li key={district.name}><h3>{district.name}</h3><p>{district.desc}</p></li>)}</ul>
+      </section>}
+
       {pairs.length > 0 && <section id="nearby-places" className={styles.connections} aria-labelledby="connections-title"><div><p className={styles.eyebrow}>Connect the places</p><h2 id="connections-title">Where next?</h2><p>Explore these guides as you consider a wider route.</p></div><nav aria-label={`Places to pair with ${d.name}`}>{pairs.map(place => <Link key={place.slug} href={`/destinations/${place.slug}`}>{place.name}</Link>)}</nav></section>}
 
       <section id="common-questions" className={`${styles.section} ${styles.faq}`} aria-labelledby="faq-title"><div><p className={styles.eyebrow}>Before you go</p><h2 id="faq-title">Your questions<br />about {d.name}.</h2></div><div>{d.faq.map(faq => <details key={faq.q}><summary>{faq.q}<span aria-hidden="true">+</span></summary><p>{faq.a}</p></details>)}</div></section>
+
+      {sources.length > 0 && <section className={styles.sources} aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources and review</h2>
+        <p>Written by the ITO Editorial Team{reviewedLabel && <> and checked against the sources below on <time dateTime={d.reviewed}>{reviewedLabel}</time></>}. Opening hours and closures change, so confirm them before you travel.</p>
+        <ul>{sources.map(source => <li key={source.url}><a href={source.url} rel="noopener noreferrer" target="_blank">{source.label}</a></li>)}</ul>
+      </section>}
 
       <section className={styles.nextSteps} aria-labelledby="next-title"><div className={styles.sectionHeading}><div><p className={styles.eyebrow}>Choose your next step</p><h2 id="next-title">Make the guide useful.</h2></div></div><div className={styles.nextGrid}>
         <Link href="/all-turkiye-destinations"><span>Keep exploring</span><h3>Find another place.</h3><p>Browse the destination guides and see what else fits your visit.</p><strong>Explore all destinations</strong></Link>

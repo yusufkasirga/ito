@@ -1,0 +1,9 @@
+import type { Destination } from '../destinationData';
+import { kayseri } from './kayseri';
+import { mersin } from './mersin';
+
+/**
+ * Province and district guides added one file at a time (see docs/destination-pages.md).
+ * Each entry carries its own source list and review date.
+ */
+export const destinationEntries: Destination[] = [kayseri, mersin];
