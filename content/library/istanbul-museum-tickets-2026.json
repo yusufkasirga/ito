@@ -7,15 +7,15 @@
   "status": "published",
   "title": "Hagia Sophia, Topkapı Palace & Basilica Cistern: 2027 Ticket Strategy",
   "seoTitle": "Istanbul Museum Tickets 2027: Fees, Passes & Crowd Order",
-  "metaDescription": "Istanbul museum prices for Hagia Sophia (€25), Topkapı Palace (2,750 TL), Basilica Cistern (1,950 TL), and MuseumPass (€105), plus crowd strategy.",
+  "metaDescription": "Istanbul museum prices for Hagia Sophia (€25), Topkapı Palace (2,750 TL), Basilica Cistern (2,250 TL), and MuseumPass (€105), plus crowd strategy.",
   "imageIdeas": [],
-  "quickAnswer": "Foreign visitors pay €25 for Hagia Sophia's upper gallery, 2,750 TL (roughly €55) for Topkapı Palace's combined ticket, and 1,950 TL daytime (3,000 TL Night Shift) for Basilica Cistern. The €105 MuseumPass Istanbul excludes Hagia Sophia and Basilica Cistern, so buy it only if you add Galata Tower and Archaeological Museums.",
+  "quickAnswer": "Foreign visitors pay €25 for Hagia Sophia's upper gallery, 2,750 TL (roughly €55) for Topkapı Palace's combined ticket, and 2,250 TL for the Basilica Cistern e-ticket (checked 26 December 2026). The €105 MuseumPass Istanbul excludes Hagia Sophia and Basilica Cistern, so buy it only if you add Galata Tower and Archaeological Museums.",
   "category": "Istanbul Deep-Dive & Neighborhood Guides",
   "focusKeyword": "istanbul museum tickets 2027",
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "updatedISO": "2026-12-16",
+  "updatedISO": "2026-12-26",
   "readTime": "4 min read",
   "medical": false,
   "body": [
@@ -60,18 +60,11 @@
           "Tuesday"
         ],
         [
-          "Basilica Cistern (Daytime)",
-          "İBB Kültür A.Ş.",
-          "1,950 TL ([TÜRSAB 2026](https://www.tursab.org.tr/announcements/announcement-on-current-ticket-prices-for-the-basilica-cistern))",
-          "No",
-          "Daily"
-        ],
-        [
-          "Basilica Cistern (Night Shift)",
-          "İBB Kültür A.Ş.",
-          "3,000 TL ([TÜRSAB 2026](https://www.tursab.org.tr/announcements/announcement-on-current-ticket-prices-for-the-basilica-cistern))",
-          "No",
-          "Daily (19:30–22:00)"
+          "Basilica Cistern",
+          "Ministry of Culture and Tourism / General Directorate of Foundations",
+          "2,250 TL e-ticket ([official site](https://www.yerebatansarnici.gov.tr/en/buy-ticket/), checked 26 Dec 2026)",
+          "Not listed",
+          "Daily (09:00–18:00)"
         ],
         [
           "MuseumPass Istanbul (5-Day)",
@@ -120,7 +113,7 @@
     },
     {
       "type": "p",
-      "text": "Start at Topkapı Palace at 08:45, fifteen minutes before gates open, then visit Hagia Sophia around 12:30 or after 15:30, and save Basilica Cistern for late afternoon (17:00) or the quieter Night Shift. Cruise groups from Galataport flood Sultanahmet Square between 09:45 and 14:30."
+      "text": "Start at Topkapı Palace at 08:45, fifteen minutes before gates open, then visit Hagia Sophia around 12:30 or after 15:30, and save Basilica Cistern for late afternoon, entering by about 17:00 because it closes at 18:00. Cruise groups from Galataport flood Sultanahmet Square between 09:45 and 14:30."
     },
     {
       "type": "p",
@@ -141,12 +134,12 @@
       "a": "Yes. Since Milli Saraylar switched to a single combined foreign ticket (2,750 TL), admission covers the main courtyards, Treasury, Harem apartments, and Hagia Irene church. You no longer need to queue for a separate Harem add-on ticket inside."
     },
     {
-      "q": "Is the Basilica Cistern Night Shift worth 3,000 TL?",
-      "a": "The 19:30–22:00 Night Shift costs 1,050 TL more than daytime admission, yet crowd density drops sharply and the lighting looks dramatic. If you dislike shoulder-to-shoulder walkways or have a packed daytime itinerary, the evening slot is a worthwhile upgrade."
+      "q": "Does the Basilica Cistern still sell a Night Shift ticket?",
+      "a": "Its official site no longer lists one. It shows a single e-ticket (2,250 TL when checked on 26 December 2026) and opening hours of 09:00 to 18:00 every day. For thinner crowds, go at opening or in the last hour."
     },
     {
       "q": "Do children get free entry to Istanbul museums?",
-      "a": "Rules differ by operator. Children under 8 enter Hagia Sophia free with passport proof, children under 7 enter Basilica Cistern free, and Milli Saraylar sites generally grant free admission to children under 6. Always carry a physical or clear photo copy of passports for age verification."
+      "a": "Rules differ by operator. Children under 8 enter Hagia Sophia free with passport proof, Basilica Cistern has no discounted tickets and grants free entry only to the groups listed on its official site, and Milli Saraylar sites generally grant free admission to children under 6. Always carry a physical or clear photo copy of passports for age verification."
     },
     {
       "q": "Is the Blue Mosque free to enter in 2027?",
@@ -185,6 +178,10 @@
     {
       "title": "TÜRSAB 2026",
       "url": "https://www.tursab.org.tr/announcements/announcement-on-current-ticket-prices-for-the-basilica-cistern"
+    },
+    {
+      "title": "Basilica Cistern official site: tickets and hours",
+      "url": "https://www.yerebatansarnici.gov.tr/en/buy-ticket/"
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."

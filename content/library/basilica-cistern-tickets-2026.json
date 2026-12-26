@@ -5,11 +5,11 @@
   "slug": "basilica-cistern-tickets-2026",
   "plannedPath": "/destinations/basilica-cistern-tickets-2026",
   "status": "published",
-  "title": "Basilica Cistern (Yerebatan) 2027: Day vs Night Visit Guide",
-  "seoTitle": "Basilica Cistern Tickets 2027: Day vs Night Shift Guide",
-  "metaDescription": "Basilica Cistern guide: daytime vs 3,000 TL Night Shift tickets, Medusa heads location, why MuseumPass is excluded, and visit duration.",
+  "title": "Basilica Cistern (Yerebatan) 2027: Tickets, Hours and Visitor Rules",
+  "seoTitle": "Basilica Cistern Tickets 2027: Price, Hours and Rules",
+  "metaDescription": "Basilica Cistern guide: the 2,250 TL e-ticket, daily 09:00 to 18:00 hours, what you cannot bring in, Medusa heads location and visit duration.",
   "imageIdeas": [],
-  "quickAnswer": "The Basilica Cistern (Yerebatan Sarnıcı) runs two daily sessions: Daytime (09:00–18:30, 1,950–2,250 TL for foreign visitors) and Night Shift (19:30–22:00, 3,000 TL), separated by a one-hour changeover. Operated by Istanbul's municipal Kültür AŞ rather than the Ministry of Culture, it is excluded from MuseumPass Istanbul and takes 30 to 45 minutes to explore.",
+  "quickAnswer": "The Basilica Cistern (Yerebatan Sarnıcı) is open every day from 09:00 to 18:00 and sells a single e-ticket, 2,250 TL when we checked the official site on 26 December 2026. The separate evening Night Shift ticket is no longer listed. Payment is by card only, an online ticket is valid for 30 days, and a visit takes 30 to 45 minutes.",
   "category": "Inner Pages — 20 Istanbul Micro-Districts & Landmark Guides",
   "focusKeyword": "basilica cistern tickets 2027",
   "cover": "/images/library/basilica-cistern-tickets-2026.jpg",
@@ -21,48 +21,56 @@
   },
   "images": [],
   "dateISO": "2026-11-21",
-  "updatedISO": "2026-12-16",
+  "updatedISO": "2026-12-26",
   "readTime": "5 min read",
   "medical": false,
   "body": [
     {
       "type": "h2",
-      "text": "How do daytime tickets differ from evening Night Shift admission?"
+      "text": "What does a Basilica Cistern ticket cost and when is it open?"
     },
     {
       "type": "p",
-      "text": "Daytime admission (09:00–18:30) costs 1,950 to 2,250 TL for foreign visitors and covers standard self-guided access along the elevated walkways, while [Night Shift admission](https://yerebatan.com/night-shift-en/) (19:30–22:00) costs 3,000 TL for quieter galleries, specialized lighting, and occasional evening concerts or multimedia programming. The cistern closes between 18:30 and 19:30 to clear daytime crowds."
+      "text": "The [official Basilica Cistern site](https://www.yerebatansarnici.gov.tr/en/buy-ticket/) lists one e-ticket at 2,250 TL and opening hours of 09:00 to 18:00 every day of the year (checked 26 December 2026). There are no discounted tickets. Turkish and Northern Cyprus citizens, Mavi Kart holders and foreign residents whose Turkish ID number starts with 99 or 98 can enter with a MüzeKart instead of a ticket, and 17 groups named in a Ministry directive enter free with proof."
     },
     {
       "type": "p",
-      "text": "Official online tickets are sold through [Passo](https://www.passo.com.tr/en/event-group/yerebatan-sarnici-the-basilica-cistern-istanbul-muze-biletleri/247613), the municipal ticketing partner, which lets you bypass the sidewalk cash queue on Yerebatan Caddesi. Because [2026 ticket prices](https://istanbul-tourist-information.com/basilica-cistern-updated-info/) have adjusted during the year and Night Shift sessions occasionally pause for private corporate rentals, verify active evening availability before building your dinner plan around a 19:30 entry. For most first-time visitors, an early 09:00 daytime slot offers the best balance of cost and breathing room; Night Shift pays off mainly if you want low-crowd photography or a confirmed acoustic performance."
+      "text": "The cistern used to run a separate evening Night Shift at a higher price. The official site, now published under the Ministry of Culture and Tourism and the General Directorate of Foundations, no longer lists it, so do not plan a dinner around an evening entry. Buy from the ticket office, from the official online shop or from an authorised travel agency; the site says tickets from other sellers are not guaranteed. For most first-time visitors the 09:00 opening gives the most breathing room."
     },
     {
       "type": "table",
       "head": [
-        "Session Type",
-        "Hours",
-        "Foreign Visitor Price",
-        "Atmosphere & Trade-Off"
+        "Rule",
+        "What the official site says"
       ],
       "rows": [
         [
-          "Daytime Standard",
-          "09:00–18:30 (daily)",
-          "1,950–2,250 TL",
-          "Best value; arrive at 09:00 or 17:15 to avoid tour groups"
+          "Opening hours",
+          "09:00–18:00, every day"
         ],
         [
-          "Changeover Window",
-          "18:30–19:30",
-          "Closed to entry",
-          "Staff clear cistern before evening lighting setup"
+          "Ticket",
+          "One e-ticket, 2,250 TL (checked 26 Dec 2026); no discounted tickets"
         ],
         [
-          "Night Shift",
-          "19:30–22:00",
-          "3,000 TL",
-          "Quieter walkways, dramatic lighting, select live events"
+          "Payment",
+          "Credit or debit card only, no cash"
+        ],
+        [
+          "Validity",
+          "Online tickets 30 days from purchase; ticket-office tickets on the day only"
+        ],
+        [
+          "Entry",
+          "One person, one entry; no re-entry"
+        ],
+        [
+          "Refund",
+          "Unused online tickets within 30 days, to the original card"
+        ],
+        [
+          "Not admitted",
+          "Backpacks, suitcases, strollers, tripods, selfie sticks, food and drink except sealed water and baby food"
         ]
       ]
     },
@@ -80,15 +88,15 @@
     },
     {
       "type": "h2",
-      "text": "Why is Basilica Cistern NOT included in MuseumPass?"
+      "text": "Can you use a museum pass at the Basilica Cistern?"
     },
     {
       "type": "p",
-      "text": "The Basilica Cistern is excluded from [MuseumPass İstanbul](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-05-009) because it is operated by Kültür AŞ, a cultural company owned by the Istanbul Metropolitan Municipality (İBB), rather than the national Ministry of Culture and Tourism. Municipal museums use a completely separate ticketing system and revenue stream from national Ministry sites."
+      "text": "For Turkish and Northern Cyprus citizens, yes: the [official Basilica Cistern site](https://www.yerebatansarnici.gov.tr/en/buy-ticket/) accepts MüzeKart with no ticket needed. For foreign visitors the page lists only its own e-ticket and does not mention MuseumPass İstanbul or MuseumPass Türkiye, so budget the cistern as a separate ticket unless the pass seller confirms otherwise in writing."
     },
     {
       "type": "p",
-      "text": "This administrative split surprises travelers who assume one pass covers all of Sultanahmet. Just steps away, Hagia Sophia, Topkapı Palace (Milli Saraylar), and the Basilica Cistern (İBB Kültür AŞ) are each run by three different institutions with three separate tickets. Always budget the cistern as a standalone line item and purchase only from the on-site booth or [Passo](https://www.passo.com.tr/en/event-group/yerebatan-sarnici-the-basilica-cistern-istanbul-muze-biletleri/247613): skip street resellers offering marked-up \"skip-the-line\" bundles outside the gate."
+      "text": "Hagia Sophia, Topkapı Palace and the Basilica Cistern still sell three separate tickets, which surprises travelers who assume one pass covers all of Sultanahmet. Skip street resellers offering marked-up \"skip-the-line\" bundles outside the gate."
     },
     {
       "type": "h2",
@@ -109,9 +117,9 @@
     {
       "type": "ul",
       "items": [
-        "Book directly via [Passo](https://www.passo.com.tr/en/event-group/yerebatan-sarnici-the-basilica-cistern-istanbul-muze-biletleri/247613) or arrive at 09:00 sharp to skip midday sidewalk queues.",
-        "Do not rely on MuseumPass Istanbul: it is not accepted at the turnstiles.",
-        "Confirm Night Shift is running on your date if targeting the 19:30–22:00 session.",
+        "Buy the e-ticket on the official site or arrive at 09:00 sharp to skip midday sidewalk queues.",
+        "Do not count on a foreign-visitor MuseumPass; carry a bank card, because cash is not accepted.",
+        "Leave backpacks, suitcases and strollers at the hotel: they are not admitted. A baby can be carried in a sling.",
         "Wear rubber-soled shoes for damp walkways and turn off camera flash before descending.",
         "Pair this 45-minute stop with Hagia Sophia or the Blue Mosque on the same Sultanahmet morning."
       ]
@@ -120,15 +128,15 @@
   "faq": [
     {
       "q": "How much are Basilica Cistern tickets?",
-      "a": "Foreign-visitor daytime entry is 1,950–2,250 TL (verify current door pricing on Passo), while the evening Night Shift ticket is 3,000 TL; audio guides cost roughly 300 TL extra."
+      "a": "The official site lists a single e-ticket at 2,250 TL (checked 26 December 2026) and no discounted tickets. Prices change, so confirm on the official ticket page before you go."
     },
     {
       "q": "Is the Basilica Cistern open on Mondays and Tuesdays?",
-      "a": "Yes. The cistern opens seven days a week from 09:00 to 18:30 for daytime visits and 19:30 to 22:00 for Night Shift, making it easy to slot into Monday or Tuesday itineraries."
+      "a": "Yes. The official site lists opening hours of 09:00 to 18:00 every day of the year, with no closed days."
     },
     {
       "q": "Can you use MuseumPass Istanbul at the Basilica Cistern?",
-      "a": "No. Because it is managed by Istanbul Metropolitan Municipality's Kültür AŞ rather than the Ministry of Culture and Tourism, MuseumPass is never accepted."
+      "a": "The official ticket page accepts MüzeKart for Turkish and Northern Cyprus citizens and does not mention the MuseumPass sold to foreign visitors, so plan to buy the cistern ticket separately."
     },
     {
       "q": "Where is the entrance to the Basilica Cistern?",
@@ -136,18 +144,14 @@
     },
     {
       "q": "Are strollers or wheelchairs able to enter the cistern?",
-      "a": "Access down into the cistern involves a steep 52-step staircase, so strollers must be folded and carried; contact [info@yerebatan.com](mailto:info@yerebatan.com) in advance for current accessibility arrangements."
+      "a": "Strollers are not admitted; the official visitor rules suggest a sling or carrier for babies. Medical aids are exempt from the bag rule. For wheelchair access, ask the cistern before your visit at destek@yerebatansarnici.gov.tr."
     },
     {
-      "q": "Is the Night Shift worth the extra cost?",
-      "a": "It is worthwhile if you want uncrowded reflection photos or a scheduled evening concert. If you simply want to see the columns and Medusa heads, a 09:00 daytime entry saves up to 1,050 TL per person."
+      "q": "Is there still a Night Shift at the Basilica Cistern?",
+      "a": "The official site no longer lists one. It shows daytime hours of 09:00 to 18:00 and a single ticket. If an evening visit matters to you, ask the cistern directly before booking."
     }
   ],
   "sources": [
-    {
-      "title": "Night Shift admission",
-      "url": "https://yerebatan.com/night-shift-en/"
-    },
     {
       "title": "Passo",
       "url": "https://www.passo.com.tr/en/event-group/yerebatan-sarnici-the-basilica-cistern-istanbul-muze-biletleri/247613"
@@ -163,6 +167,10 @@
     {
       "title": "MuseumPass İstanbul",
       "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-05-009"
+    },
+    {
+      "title": "Basilica Cistern official site: tickets, hours and visitor rules",
+      "url": "https://www.yerebatansarnici.gov.tr/en/buy-ticket/"
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
