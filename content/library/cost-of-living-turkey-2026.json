@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "updatedISO": "2026-12-16",
+  "updatedISO": "2026-12-26",
   "readTime": "4 min read",
   "medical": false,
   "body": [
@@ -141,6 +141,23 @@
     {
       "type": "p",
       "text": "We organize neighborhood reconnaissance visits across Istanbul, Antalya, and İzmir and connect you with independent professionals, while legal, tax, visa, and lease due diligence remain strictly with licensed Turkish attorneys, CPAs, and official authorities."
+    },
+    {
+      "type": "h2",
+      "text": "Which budget lines do newcomers get wrong?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Budgeting from a holiday visit. Prices in tourist districts overstate everyday costs, while a resident’s need for imported goods is easy to underestimate.",
+        "Ignoring currency movement. Income in a foreign currency stretches further, but local inflation moves local prices, so revisit the budget every quarter.",
+        "Fuel and imported cars. Both are heavily taxed and stay among the dearer lines.",
+        "Services. Haircuts, cleaning, tailoring and taxis are where the gap with Western Europe shows most."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Inland cities cost less than Istanbul or the coast across the board, at the price of fewer international amenities."
     }
   ],
   "faq": [

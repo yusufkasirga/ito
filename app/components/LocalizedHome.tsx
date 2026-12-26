@@ -59,8 +59,8 @@ const copy: Record<Locale, Copy> = {
     browse: 'Читать путеводители на русском', browseHref: '/ru/blog', searchLabel: 'Поиск по русскоязычным путеводителям',
     searchHelp: 'Введите город или тему. Больше справочных материалов доступно на английском.', searchButton: 'Найти',
     essentialsTitle: 'Что проверить перед поездкой', essentials: [
-      { label: 'Виза и въезд', description: 'Документы и подготовка к въезду', href: '/blog/turkey-visa-travel-requirements-2026', english: true },
-      { label: 'Транспорт в Стамбуле', description: 'Метро, трамваи и паромы', href: '/blog/istanbul-public-transport-tourist-guide', english: true },
+      { label: 'Виза и въезд', description: 'Документы и подготовка к въезду', href: '/blog/turkey-visa-requirements-2026', english: true },
+      { label: 'Транспорт в Стамбуле', description: 'Метро, трамваи и паромы', href: '/blog/istanbul-public-transport-guide', english: true },
       { label: 'Бюджет поездки', description: 'Материалы о расходах и бюджете', href: '/blog?q=budget', english: true },
       { label: 'Где остановиться', description: 'Выбор места проживания', href: '/blog?q=where+to+stay', english: true },
       { label: 'SIM и интернет', description: 'Связь после прибытия', href: '/blog/turkiye-mobile-data-sim-esim-visitors', english: true },

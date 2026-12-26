@@ -5,6 +5,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import ts from 'typescript';
 import * as aliases from '../../lib/blog-aliases.mjs';
+import * as merges from '../../lib/guide-merges.mjs';
 import * as content from '../../lib/blog-content.mjs';
 import * as library from '../../lib/library-content.mjs';
 import { discoverInventory } from './pipeline.mjs';
@@ -23,6 +24,7 @@ function loadTs(relative) {
   const exports = {};
   cache.set(filename, exports);
   const require = (specifier) => {
+    if (specifier.endsWith('/guide-merges.mjs')) return merges;
     if (specifier.endsWith('/blog-aliases.mjs') || specifier === './lib/blog-aliases.mjs') return aliases;
     if (specifier === '@/lib/blog-content.mjs') return content;
     if (specifier === '@/lib/library-content.mjs') return library;
@@ -69,10 +71,12 @@ test('every original and JSON record has exactly one public entry or an explicit
     const libraryEntries = catalog.getBlogEntries(locale).filter((entry) => entry.source === 'library');
     assert.equal(libraryEntries.length, locale === 'en' ? library.getLibraryArticles('blog').length : 0);
     const hiddenAliases = aliases.BLOG_SLUG_ALIASES.filter((alias) => alias.locale === locale);
-    assert.equal(publicEntries.length + hiddenAliases.length, original.length);
+    // Journal and guide records folded into another guide stay in the source data but are not public.
+    const merged = original.filter((entry) => locale === 'en' && merges.mergedInto(`/blog/${entry.slug}`));
+    assert.equal(publicEntries.length + hiddenAliases.length + merged.length, original.length);
     assert.equal(new Set(publicEntries.map((entry) => entry.slug)).size, publicEntries.length);
     for (const entry of original) {
-      assert.ok(canonical(entry.slug, locale) || hiddenAliases.some((alias) => alias.slug === entry.slug));
+      assert.ok(canonical(entry.slug, locale) || hiddenAliases.some((alias) => alias.slug === entry.slug) || merged.includes(entry));
     }
     for (const alias of hiddenAliases) assert.equal(canonical(alias.slug, locale), undefined);
   }
@@ -159,4 +163,18 @@ test('distinct procedure, cost, recovery, property and dated news intents remain
     assert.ok(canonical(slug), slug);
     assert.equal(aliases.getCanonicalBlogSlug(slug), slug);
   }
+});
+
+test('merged guides redirect once to a published guide and are no longer public', () => {
+  const published = new Set([
+    ...catalog.getBlogEntries('en').map((entry) => `/blog/${entry.slug}`),
+    ...library.getLibraryArticles().map((article) => article.plannedPath),
+  ]);
+  for (const { from, to } of merges.GUIDE_MERGES) {
+    assert.ok(!published.has(from), `Merged guide is still public: ${from}`);
+    assert.ok(published.has(to), `Merge target is not published: ${to}`);
+    assert.equal(merges.mergedInto(to), undefined, `Merge chains are not allowed: ${from}`);
+  }
+  const sources = merges.getGuideMergeRedirects().map((redirect) => redirect.source);
+  assert.equal(new Set(sources).size, sources.length);
 });

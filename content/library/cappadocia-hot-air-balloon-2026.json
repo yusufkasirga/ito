@@ -109,6 +109,22 @@
     },
     {
       "type": "h2",
+      "text": "How does the flight morning run?"
+    },
+    {
+      "type": "p",
+      "text": "Hotel pickup comes before dawn, roughly 04:30 to 05:30 depending on the season. Flight approval is issued early each morning from the wind reading. If it is granted, you watch the balloon inflate, drift above the valleys for about 45 to 75 minutes, then land to the traditional toast."
+    },
+    {
+      "type": "h2",
+      "text": "Set an airport pickup deadline before booking a flight home"
+    },
+    {
+      "type": "p",
+      "text": "Work back from the airline’s required arrival at Kayseri or Nevşehir. Include checkout, bag collection and the drive when choosing the latest time to meet a vehicle. Ask the balloon operator when you can realistically be back at the hotel after landing and the ground ride. If delays could use up the airport buffer, put the balloon on an earlier day. [Turkish Airlines check-in guide](https://www.turkishairlines.com/en-int/any-questions/check-in/)"
+    },
+    {
+      "type": "h2",
       "text": "Check the operator name against the payment request"
     },
     {
@@ -117,7 +133,7 @@
     },
     {
       "type": "p",
-      "text": "Planning Cappadocia flights, transfers, and hotels together? Read our [Cappadocia towns comparison](https://itineraryofturkiye.com/blog/where-to-stay-in-cappadocia) or work directly with [Itinerary of Türkiye](https://itineraryofturkiye.com/)."
+      "text": "Planning Cappadocia flights, transfers, and hotels together? Read our [Cappadocia towns comparison](https://itineraryofturkiye.com/blog/cappadocia-where-to-stay-base-town) or work directly with [Itinerary of Türkiye](https://itineraryofturkiye.com/)."
     }
   ],
   "faq": [
@@ -143,7 +159,11 @@
     },
     {
       "q": "Are sunrise views from hotel terraces worth it if my flight cancels?",
-      "a": "If balloons are grounded by SHGM, no balloons will be in the sky at all, so check our [where to stay in Cappadocia guide](https://itineraryofturkiye.com/blog/where-to-stay-in-cappadocia) to pick a town with rewarding valley walks as a backup."
+      "a": "If balloons are grounded by SHGM, no balloons will be in the sky at all, so check our [where to stay in Cappadocia guide](https://itineraryofturkiye.com/blog/cappadocia-where-to-stay-base-town) to pick a town with rewarding valley walks as a backup."
+    },
+    {
+      "q": "What time do Cappadocia balloon flights start?",
+      "a": "Hotel pickup is before dawn, roughly 04:30 to 05:30 depending on the season. Balloons launch around sunrise and stay up for about 45 to 75 minutes."
     }
   ],
   "sources": [
@@ -182,8 +202,12 @@
     {
       "title": "SHGM slot overview",
       "url": "https://epicturkeytravel.com/cappadocia-balloon-safety/"
+    },
+    {
+      "title": "Turkish Airlines check-in guide",
+      "url": "https://www.turkishairlines.com/en-int/any-questions/check-in/"
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-16"
+  "updatedISO": "2026-12-26"
 }

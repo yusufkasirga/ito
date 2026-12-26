@@ -15,11 +15,11 @@ export default function ServicesPage() {
         action: 'О планировании частной поездки',
         linksLabel: 'Статьи по теме (на английском)',
         links: [
-          { label: 'Маршрут на семь дней', href: '/blog/7-day-turkey-itinerary-istanbul-cappadocia', hrefLang: 'en' },
-          { label: 'Каппадокия и шары', href: '/blog/cappadocia-hot-air-balloon-guide', hrefLang: 'en' },
+          { label: 'Маршрут на семь дней', href: '/blog/7-day-turkey-itinerary', hrefLang: 'en' },
+          { label: 'Каппадокия и шары', href: '/blog/cappadocia-hot-air-balloon-2026', hrefLang: 'en' },
           { label: 'Турецкая Ривьера', href: '/blog/turkish-riviera-antalya-bodrum-fethiye-guide', hrefLang: 'en' },
           { label: 'Гид по Стамбулу', href: '/blog/best-things-to-do-istanbul-first-time', hrefLang: 'en' },
-          { label: 'Виза и въезд', href: '/blog/turkey-visa-travel-requirements-2026', hrefLang: 'en' },
+          { label: 'Виза и въезд', href: '/blog/turkey-visa-requirements-2026', hrefLang: 'en' },
         ],
       },
       {

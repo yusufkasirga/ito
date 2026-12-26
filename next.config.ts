@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { getBlogAliasRedirects } from "./lib/blog-aliases.mjs";
+import { getGuideMergeRedirects } from "./lib/guide-merges.mjs";
 
 const nextConfig: NextConfig = {
   async headers() {
@@ -14,6 +15,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       ...getBlogAliasRedirects(),
+      ...getGuideMergeRedirects(),
       { source: "/blogs/:path*", destination: "/blog/:path*", permanent: true },
       { source: "/de/blogs/:path*", destination: "/de/blog/:path*", permanent: true },
       // Rusça hukuk sayfası yok; Google'ın bildiği eski adresler İngilizce sürüme gider.

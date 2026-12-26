@@ -111,6 +111,18 @@
     },
     {
       "type": "h2",
+      "text": "How do you verify emergency hospital backup before surgery?"
+    },
+    {
+      "type": "p",
+      "text": "Before booking an outpatient clinic, confirm in writing which full-service, accredited hospital provides 24/7 emergency and intensive care backup, how transfers are handled, and who pays if admission is required. Standalone clinics without a formal transfer agreement can leave patients scrambling during an emergency."
+    },
+    {
+      "type": "p",
+      "text": "Check two independent markers: first, verify the facility on the [Republic of Türkiye Ministry of Health](https://shgmturizmdb.saglik.gov.tr/EN-69289/healthcare-providers-with-international-health-tourism-authorization-certificates.html) authorization list; second, check whether the backup hospital holds international quality accreditation such as [Joint Commission International (JCI)](https://acibademinternational.com/patient-guides/what-jci-accreditation-means-for-patients-in-turkey/), held by major Turkish hospital groups like [Memorial Şişli Hospital](https://www.memorial.com.tr/en/corporate/qualit-management-system). Keep Türkiye's emergency ambulance number, 112, as listed by the [UK FCDO](https://www.gov.uk/foreign-travel-advice/turkey/health), saved on both your and your companion's phones."
+    },
+    {
+      "type": "h2",
       "text": "Identify who issues and settles each bill"
     },
     {
@@ -162,6 +174,10 @@
     {
       "q": "Does Itinerary of Türkiye act as an insurance broker or earn commissions from insurers?",
       "a": "No. Itinerary of Türkiye is paid solely by our clients on a flat-fee basis, takes zero commissions from clinics or insurers, and coordinates your visit while your licensed medical team makes clinical decisions."
+    },
+    {
+      "q": "Is my European EHIC or UK GHIC valid in Türkiye?",
+      "a": "No. According to [UK FCDO travel advice](https://www.gov.uk/foreign-travel-advice/turkey/health), EHIC and GHIC cards are not valid in Türkiye, so international visitors must rely on private travel insurance or out-of-pocket funds."
     }
   ],
   "sources": [
@@ -200,8 +216,20 @@
     {
       "title": "NHS — Going Abroad for Medical Treatment",
       "url": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/going-abroad-for-medical-treatment/"
+    },
+    {
+      "title": "UK FCDO Turkey health advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey/health"
+    },
+    {
+      "title": "Joint Commission International (JCI)",
+      "url": "https://acibademinternational.com/patient-guides/what-jci-accreditation-means-for-patients-in-turkey/"
+    },
+    {
+      "title": "Memorial Şişli Hospital",
+      "url": "https://www.memorial.com.tr/en/corporate/qualit-management-system"
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-01"
+  "updatedISO": "2026-12-26"
 }
