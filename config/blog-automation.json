@@ -11,6 +11,15 @@
       "reason": "Owner-approved 10-day content sprint (2026-10-24, extended the same evening to start that day). Same quality, review and sensitive-content gates; fewer than 10 is expected when candidates do not qualify. Base limit applies again automatically from 2026-11-04."
     }
   ],
+  "ownerApprovedSeries": [
+    {
+      "id": "people-own-words",
+      "topicKeyPrefix": "own-words-",
+      "approvedBy": "site owner",
+      "approvedISO": "2026-12-26",
+      "basis": "Owner reviewed the Akon sample and approved the series on 2026-12-26: only people who announced the procedure themselves, each claim tied to that statement, no clinic named unless the person named it, no speculation, no photos without permission, no medical advice."
+    }
+  ],
   "locales": [
     "en",
     "de",

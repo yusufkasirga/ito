@@ -246,3 +246,27 @@ test('daily topic limit uses a bounded, dated override and falls back to the bas
   const unsafe = { ...config, dailyLimitOverrides: [{ from: '2026-10-25', to: '2026-11-03', maxTopicsPerDay: 50 }, { from: '2026-11-03', to: '2026-10-25', maxTopicsPerDay: 5 }, { from: 'bad', to: '2026-11-03', maxTopicsPerDay: 5 }] };
   assert.equal(dailyTopicLimit(unsafe, '2026-10-30'), 3);
 });
+
+test('an owner-approved series may publish sensitive subjects only with the explicit claim, the sensitive label and an own-statement source', () => {
+  const series = [{ id: 'people-own-words', topicKeyPrefix: 'own-words-', approvedBy: 'site owner', approvedISO: date, basis: 'Owner approved the sample.' }];
+  const seriesConfig = { ...config, ownerApprovedSeries: series };
+  const make = () => bundle('own-words-example').map((record) => ({
+    ...record, title: `What a singer said about a hair transplant ${record.locale}`,
+    sources: [{ ...sourceSet[0], url: 'https://example.com/interview', ownStatement: true }, { ...sourceSet[1], url: 'https://example.org/report' }],
+    quality: { ...record.quality, risk: 'sensitive', ownerApproval: { series: 'people-own-words' } },
+  }));
+  const review = evidence(['own-words-example']);
+  review.decisions[0].sourceUrls = ['https://example.com/interview', 'https://example.org/report'];
+  assert.deepEqual(validate(make(), { config: seriesConfig, review }).errors, []);
+  // Without the series in config the same records are blocked by the sensitive gate.
+  assert.match(validate(make(), { review }).errors.join('\n'), /sensitive clinical/);
+  // A topicKey outside the approved prefix does not inherit the approval.
+  const outside = make().map((record) => ({ ...record, seo: { ...record.seo, topicKey: 'clinic-ranking' } }));
+  const outsideReview = structuredClone(review); outsideReview.decisions[0].topicKey = 'clinic-ranking';
+  assert.match(validate(outside, { config: seriesConfig, review: outsideReview }).errors.join('\n'), /sensitive clinical/);
+  // Relabelling as low risk or dropping the own-statement source is rejected.
+  const relabelled = make().map((record) => ({ ...record, quality: { ...record.quality, risk: 'low' } }));
+  assert.match(validate(relabelled, { config: seriesConfig, review }).errors.join('\n'), /must keep risk "sensitive"/);
+  const unsourced = make().map((record) => ({ ...record, sources: record.sources.map((source) => ({ title: source.title, url: source.url, accessedISO: source.accessedISO })) }));
+  assert.match(validate(unsourced, { config: seriesConfig, review }).errors.join('\n'), /ownStatement/);
+});

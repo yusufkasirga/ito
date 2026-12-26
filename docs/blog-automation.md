@@ -36,6 +36,12 @@ Have an independent agent review the EN factual claims, source support and all l
 
 Medical recommendations, diagnosis, treatment results, clinical comparisons, legal advice and investment/financial advice remain in `review` until the human explicitly approves the relevant content. Never lower the risk label to meet the quota. General museum access planning is travel logistics; it must not guarantee accessibility or discount eligibility. Low confidence, insufficient evidence, close semantic overlap, missing translations or failed checks also prevent publication. Publishing fewer than three topics is preferable to padding.
 
+### Owner-approved series
+
+`config/blog-automation.json` may list an `ownerApprovedSeries` entry when the owner has read a sample and approved a series whose subject trips the sensitive gate. The only entry today is `people-own-words` (approved 2026-12-26): what a public figure said about their own procedure, compared with a second public figure's own account. An article joins the series only when its `seo.topicKey` starts with the series prefix (`own-words-`) and its `quality.ownerApproval.series` names the series. The record keeps `risk: "sensitive"`, and at least one source must be marked `"ownStatement": true`: the person's own interview, post or book, or a report that quotes it directly. That source replaces the approved-primary-domain requirement; every other gate still applies.
+
+Editorial rules for `people-own-words`, as agreed with the owner: only people who announced the procedure themselves; state when, where and in which outlet they said it; no inference from photographs and no "expert" speculation; no clinic, surgeon, method or figure unless the person gave it; no photographs of the person unless licensed, and no edited photographs; describe the gaps as gaps; no medical advice and no recommendation of a clinic or procedure; link to the general guides instead. People from any country qualify, whether or not the procedure was in Türkiye. Anything outside these rules is ordinary sensitive content and stays in `review`.
+
 The daily record uses this shape:
 
 ```json

@@ -13,10 +13,10 @@ export type ContentArticle = {
   updatedISO?: string;
   readTime: string;
   body: ({ type: 'h2' | 'p'; text: string } | { type: 'ul'; items: string[] })[];
-  sources: { title: string; url: string; publisher?: string; accessedISO?: string }[];
+  sources: { title: string; url: string; publisher?: string; accessedISO?: string; ownStatement?: boolean }[];
   author?: { name: string; url: string; type?: 'Person' | 'Organization' };
   seo: { intent: string; keywords: string[]; topicKey: string; uniqueValue: string; title?: string; description?: string };
-  quality: { score: number; factChecked: boolean; semanticReviewed: boolean; localizationReviewed: boolean; risk: 'low' | 'sensitive'; reviewNotes: string };
+  quality: { score: number; factChecked: boolean; semanticReviewed: boolean; localizationReviewed: boolean; risk: 'low' | 'sensitive'; reviewNotes: string; ownerApproval?: { series: string } };
 };
 export const CONTENT_LOCALES: ContentLocale[];
 export const CONTENT_LOCALE_PATHS: Record<ContentLocale, string>;
