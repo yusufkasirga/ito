@@ -241,7 +241,7 @@ export default async function BlogIndex({ searchParams }: GuideIndexProps) {
               <h3>Let’s find another way in.</h3>
               <p>We couldn’t find a close match to your search. Try the place and subject that matter most, choose another topic, or remove a filter.</p>
               <Link href={`${browseHref}#guide-search`} className={styles.primaryLink}>{referenceMode ? 'See all references' : 'See all guides'}</Link>
-              <a href="mailto:info@itineraryofturkiye.com?subject=Guide%20topic%20suggestion" className={styles.suggestTopic}>Suggest a guide topic by email</a>
+              <a href="mailto:itineraryofturkiye@gmail.com?subject=Guide%20topic%20suggestion" className={styles.suggestTopic}>Suggest a guide topic by email</a>
             </div>
           )}
           {listing.pageCount > 1 && (

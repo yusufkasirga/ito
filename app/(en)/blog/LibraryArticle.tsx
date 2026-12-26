@@ -1,4 +1,4 @@
-import { DEFAULT_SHARE_IMAGE } from '@/lib/seo/identity';
+import { DEFAULT_SHARE_IMAGE, EDITORIAL_TEAM } from '@/lib/seo/identity';
 import type { Metadata } from 'next';
 import type { LibraryArticle as Article } from '@/lib/library-content.mjs';
 import { librarySection } from '@/lib/library-content.mjs';
@@ -30,7 +30,7 @@ export function libraryMetadata(article: Article): Metadata {
     title: { absolute: article.seoTitle },
     description: article.metaDescription,
     keywords: [article.focusKeyword],
-    authors: [{ name: 'Itinerary of Türkiye', url: `${SITE_URL}/about` }],
+    authors: [{ name: EDITORIAL_TEAM, url: `${SITE_URL}/about` }],
     alternates: { canonical: url },
     openGraph: {
       title: article.title, description: article.metaDescription, url, siteName: 'Itinerary of Türkiye', type: 'article', locale: 'en_US',
@@ -47,12 +47,13 @@ export default function LibraryArticle({ article }: { article: Article }) {
   const photo = libraryPhoto(article);
   const image = photo && new URL(photo.src, SITE_URL).toString();
   const organization = { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'Itinerary of Türkiye', url: SITE_URL };
+  const author = { '@type': 'Organization', name: EDITORIAL_TEAM, url: `${SITE_URL}/about`, parentOrganization: { '@id': organization['@id'] } };
   const jsonLd = [
     {
       '@context': 'https://schema.org', '@type': 'Article', headline: article.title, description: article.metaDescription,
       ...(image ? { image } : {}), datePublished: article.dateISO, dateModified: article.updatedISO ?? article.dateISO,
       inLanguage: 'en', articleSection: article.category, keywords: article.focusKeyword,
-      abstract: plain(article.quickAnswer), author: organization, publisher: organization,
+      abstract: plain(article.quickAnswer), author, publisher: organization,
       citation: article.sources.map((s) => s.url), mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     },
     {
@@ -88,7 +89,7 @@ export default function LibraryArticle({ article }: { article: Article }) {
       locale: 'en', slug: article.slug, title: article.title, category: article.category, accent: '#10243a',
       heroPrimary: '', heroFallback: photo?.src ?? '', coverAlt: photo?.alt, coverPosition: article.coverPosition, textOnly: article.textOnly,
       dateISO: article.dateISO, updatedISO: article.updatedISO, readTime: article.readTime,
-      author: { name: 'Itinerary of Türkiye', url: '/about' },
+      author: { name: EDITORIAL_TEAM, url: '/about' },
       excerpt: article.metaDescription, section: crumb,
       quickAnswer: article.quickAnswer, coverCredit: article.coverCredit,
       blocks, faq: article.faq, sources: article.sources,

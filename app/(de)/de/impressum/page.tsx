@@ -59,7 +59,7 @@ export default function ImpressumPage() {
 
         <h2 style={S.h2}>Kontakt</h2>
         <div style={S.dl}>
-          E-Mail: <a href="mailto:info@itineraryofturkiye.com" style={S.a}>info@itineraryofturkiye.com</a><br />
+          E-Mail: <a href="mailto:itineraryofturkiye@gmail.com" style={S.a}>itineraryofturkiye@gmail.com</a><br />
           Telefon / WhatsApp: <a href={`tel:${tel}`} style={S.a}>{phone}</a>
         </div>
         <p style={S.p}>

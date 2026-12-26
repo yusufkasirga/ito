@@ -32,7 +32,7 @@ export default function EditorialPolicyPage() {
         <p>ITO offers independent private trip planning. Health travel articles are published as general information. Where our own services are relevant, we identify that relationship clearly rather than presenting promotional claims as independent facts.</p>
 
         <h2>Corrections</h2>
-        <p>If you find an error or outdated detail, email <a href="mailto:info@itineraryofturkiye.com">info@itineraryofturkiye.com</a>. We review correction requests against primary sources and update material errors as quickly as practical.</p>
+        <p>If you find an error or outdated detail, email <a href="mailto:itineraryofturkiye@gmail.com">itineraryofturkiye@gmail.com</a>. We review correction requests against primary sources and update material errors as quickly as practical.</p>
 
         <p className={s.footnote}>Last updated 28 November 2026</p>
       </article>
