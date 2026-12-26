@@ -2,7 +2,7 @@ import type { BlogLocale } from './blogCatalog';
 
 /** UI strings for the shared Journal article layout and the closing infographic panel. */
 export const articleCopy: Record<BlogLocale, {
-  back: string; by: string; published: string; updated: string; guides: string; faq: string;
+  back: string; by: string; team: string; published: string; updated: string; guides: string; faq: string;
   sources: string; sourcesNote: string; policy: string;
   asideKicker: string; asideTitle: string; asideText: string; message: string; whatsApp: (title: string) => string;
   topic: string; readTime: string; approach: string; howWeWork: string;
@@ -16,7 +16,7 @@ export const articleCopy: Record<BlogLocale, {
   };
 }> = {
   en: {
-    back: '← The Journal', by: 'By', published: 'Published', updated: 'Updated', guides: 'Destination guides', faq: 'Frequently asked questions',
+    back: '← The Journal', by: 'By', team: 'ITO Editorial Team', published: 'Published', updated: 'Updated', guides: 'Destination guides', faq: 'Frequently asked questions',
     sources: 'Sources and further reading', sourcesNote: 'Access conditions, schedules and prices can change. Check the linked official source before travelling.', policy: 'Read our editorial and review policy',
     asideKicker: 'Work with us', asideTitle: 'Make this effortless.', asideText: 'We plan it privately, verify every provider, and stay by your side — paid by you, never by commission.', message: 'Message us',
     whatsApp: (title) => `Hello, I read your article "${title}" and would like to talk.`,
@@ -35,7 +35,7 @@ export const articleCopy: Record<BlogLocale, {
     },
   },
   de: {
-    back: '← Reiseratgeber', by: 'Von', published: 'Veröffentlicht', updated: 'Aktualisiert', guides: 'Reiseziele', faq: 'Häufig gestellte Fragen',
+    back: '← Reiseratgeber', by: 'Von', team: 'ITO-Redaktionsteam', published: 'Veröffentlicht', updated: 'Aktualisiert', guides: 'Reiseziele', faq: 'Häufig gestellte Fragen',
     sources: 'Quellen und weiterführende Informationen', sourcesNote: 'Zugangsbedingungen, Fahrpläne und Preise können sich ändern. Prüfen Sie vor der Reise die verlinkte offizielle Quelle.', policy: 'Unsere Redaktions- und Prüfrichtlinie (Englisch)',
     asideKicker: 'Mit uns planen', asideTitle: 'Machen Sie es sich leicht.', asideText: 'Wir planen privat, prüfen jeden Anbieter und sind an Ihrer Seite — bezahlt von Ihnen, nie über Provisionen.', message: 'Nachricht senden',
     whatsApp: (title) => `Hallo, ich habe Ihren Artikel „${title}“ gelesen und möchte gern sprechen.`,
@@ -54,7 +54,7 @@ export const articleCopy: Record<BlogLocale, {
     },
   },
   'zh-CN': {
-    back: '← 土耳其旅行指南', by: '作者', published: '发布', updated: '更新', guides: '目的地指南', faq: '常见问题',
+    back: '← 土耳其旅行指南', by: '作者', team: 'ITO 编辑团队', published: '发布', updated: '更新', guides: '目的地指南', faq: '常见问题',
     sources: '资料来源与延伸阅读', sourcesNote: '开放条件、时刻表和价格可能变化，出行前请查看所链接的官方来源。', policy: '阅读我们的编辑与审核政策（英文）',
     asideKicker: '与我们合作', asideTitle: '让一切更轻松。', asideText: '我们私人定制行程、核实每一家服务商，并全程陪伴——由您付费，绝不收取佣金。', message: '给我们留言',
     whatsApp: (title) => `您好，我读了你们的文章《${title}》，想咨询一下。`,
@@ -73,7 +73,7 @@ export const articleCopy: Record<BlogLocale, {
     },
   },
   ko: {
-    back: '← 튀르키예 여행 가이드', by: '작성', published: '게시', updated: '업데이트', guides: '여행지 가이드', faq: '자주 묻는 질문',
+    back: '← 튀르키예 여행 가이드', by: '작성', team: 'ITO 편집팀', published: '게시', updated: '업데이트', guides: '여행지 가이드', faq: '자주 묻는 질문',
     sources: '출처 및 참고 자료', sourcesNote: '이용 조건, 시간표, 가격은 바뀔 수 있습니다. 여행 전에 연결된 공식 출처를 확인하세요.', policy: '편집 및 검토 정책 읽기(영문)',
     asideKicker: '함께 계획하기', asideTitle: '더 쉽게 준비하세요.', asideText: '개인 맞춤으로 계획하고, 모든 업체를 확인하며, 끝까지 함께합니다. 비용은 고객이 직접 지불하며 수수료는 받지 않습니다.', message: '메시지 보내기',
     whatsApp: (title) => `안녕하세요, "${title}" 글을 읽고 상담하고 싶습니다.`,
@@ -92,7 +92,7 @@ export const articleCopy: Record<BlogLocale, {
     },
   },
   es: {
-    back: '← Guías de viaje', by: 'Por', published: 'Publicado', updated: 'Actualizado', guides: 'Guías de destinos', faq: 'Preguntas frecuentes',
+    back: '← Guías de viaje', by: 'Por', team: 'Equipo editorial de ITO', published: 'Publicado', updated: 'Actualizado', guides: 'Guías de destinos', faq: 'Preguntas frecuentes',
     sources: 'Fuentes y lecturas adicionales', sourcesNote: 'Las condiciones de acceso, los horarios y los precios pueden cambiar. Consulta la fuente oficial enlazada antes de viajar.', policy: 'Lee nuestra política editorial y de revisión (en inglés)',
     asideKicker: 'Trabaja con nosotros', asideTitle: 'Hazlo sin esfuerzo.', asideText: 'Lo planificamos en privado, verificamos a cada proveedor y te acompañamos: lo pagas tú, nunca con comisiones.', message: 'Escríbenos',
     whatsApp: (title) => `Hola, he leído vuestro artículo «${title}» y me gustaría hablar.`,
@@ -111,7 +111,7 @@ export const articleCopy: Record<BlogLocale, {
     },
   },
   ru: {
-    back: '← Путеводители', by: 'Автор', published: 'Опубликовано', updated: 'Обновлено', guides: 'Путеводители по направлениям', faq: 'Частые вопросы',
+    back: '← Путеводители', by: 'Автор', team: 'Редакция ITO', published: 'Опубликовано', updated: 'Обновлено', guides: 'Путеводители по направлениям', faq: 'Частые вопросы',
     sources: 'Источники и дополнительные материалы', sourcesNote: 'Условия посещения, расписание и цены могут меняться. Перед поездкой проверьте сведения по ссылке на официальный источник.', policy: 'Редакционная политика и правила проверки (на английском)',
     asideKicker: 'Планирование с ITO', asideTitle: 'Поможем подготовить поездку', asideText: 'Составим маршрут с учётом ваших интересов и поможем сравнить варианты проживания и транспорта. За планирование платит клиент.', message: 'Написать нам',
     whatsApp: (title) => `Здравствуйте! Я прочитал(а) материал «${title}» и хочу задать вопрос.`,
