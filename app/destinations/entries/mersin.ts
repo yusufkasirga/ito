@@ -54,8 +54,58 @@ export const mersin: Destination = {
     { label: 'Ministry of Culture and Tourism: Alahan Monastery', url: 'https://www.turkishmuseums.com/museum/detail/2157-mersin-silifke-alahan-manastiri/2157/1' },
     { label: 'Ministry of Culture and Tourism: Türkiye’s UNESCO Tentative List', url: 'https://kvmgm.ktb.gov.tr/TR-44395/dunya-miras-gecici-listesi.html' },
     { label: 'Çukurova International Airport', url: 'https://www.cukurovaairport.aero/' },
+    { label: 'Turkish Patent and Trademark Office: Tarsus Humusu geographical indication', url: 'https://ci.turkpatent.gov.tr/Files/GeographicalSigns/226.pdf' },
   ],
   reviewed: '2026-12-26',
+  plans: [
+    {
+      days: 1,
+      title: 'One day from the airport: Tarsus and Mersin city',
+      summary: 'For an arrival or departure day, staying east of the long coast road.',
+      todo: [
+        'Start in Tarsus at St Paul’s Well and the St Paul Memorial Museum, a short walk apart in the old centre.',
+        'Drive to Mersin city for the archaeology museum.',
+        'End the day on the seafront.',
+      ],
+      eat: [
+        'Tarsus humus, served warm with butter, a registered geographical indication since 2017.',
+        'Tantuni in Mersin city, the dish the city is known for.',
+        'Şalgam, the fermented purple carrot drink, alongside either.',
+      ],
+    },
+    {
+      days: 3,
+      title: 'Three days: the coast to Silifke',
+      summary: 'The core of the province, with two nights around Kızkalesi or Narlıkuyu.',
+      todo: [
+        'Day 1: Tarsus and Mersin city, as in the one-day plan, then west to Kızkalesi.',
+        'Day 2: Kanlıdivane in the morning, then the two castles of Kızkalesi and Korykos and a swim.',
+        'Day 3: The Cennet and Cehennem sinkholes early, before the 450 steps get hot, the Astım cave beside them, and the Narlıkuyu mosaic.',
+      ],
+      eat: [
+        'Fish in the bay at Narlıkuyu.',
+        'Cezerye, the spiced carrot sweet, and kerebiç, a filled semolina pastry with white foam. Mersin kerebici was registered as a geographical indication in 2019.',
+      ],
+    },
+    {
+      days: 7,
+      title: 'A week: the whole coast, Tarsus to Anamur',
+      summary: 'A slow road trip with three bases. It can also finish in Alanya or begin in Adana.',
+      todo: [
+        'Days 1 and 2: Tarsus, Mersin city, Kanlıdivane and Kızkalesi.',
+        'Day 3: The sinkholes and Narlıkuyu, sleeping near Silifke.',
+        'Day 4: Ayatekla and Uzuncaburç in the hills above Silifke.',
+        'Day 5: Inland to Alahan Monastery above Mut and back to the coast.',
+        'Day 6: The long drive west to Anamur, with Mamure Castle in the late afternoon.',
+        'Day 7: Anemurium in the morning, then on to Gazipaşa–Alanya Airport or back east.',
+      ],
+      eat: [
+        'Tantuni, humus and şalgam at the eastern end.',
+        'Fish and meze in the small bays between Erdemli and Silifke.',
+        'Cezerye and kerebiç to take home.',
+      ],
+    },
+  ],
   gallery: [
     { src: '/images/dest/mersin/01-kizkalesi.jpg', alt: 'The sea castle at Kızkalesi, Mersin', subject: 'Kızkalesi', credit: { name: 'Berfin Bilkay', url: 'https://www.pexels.com/photo/a-view-of-the-maiden-s-castle-in-turkey-13434044/' } },
     { src: '/images/dest/mersin/02-kizkalesi-shore.jpg', alt: 'Kızkalesi sea castle seen from the rocky shore', subject: 'Kızkalesi and Korykos', credit: { name: 'Umut Dağlı', url: 'https://www.pexels.com/photo/view-of-the-maidens-castle-on-an-island-in-mersin-province-of-turkey-17373585/' } },
