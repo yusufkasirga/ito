@@ -2,7 +2,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import AdvisorForm from './AdvisorForm';
 import Checks from './Checks';
-import CompareDuel from './CompareDuel';
+import ListDuel, { type DuelGroup } from './ListDuel';
+import { formatChecked, getListEntries, getScan, listCategories, statusLabel, tierLabel } from '@/lib/ito-list';
 import FitQuiz from './FitQuiz';
 import HeroLooks from './HeroLooks';
 import HeroLoop from './HeroLoop';
@@ -13,7 +14,7 @@ import { cities } from './data';
 import styles from './Preview.module.css';
 
 const paths = [
-  { title: 'A treatment', image: '/images/home/dental-veneers.jpg', text: 'Compare clinics on the same six checks, then plan the stay around your appointments.', next: ['Tell us the procedure and your dates', 'Read two or three places side by side', 'Travel with the open questions answered'], href: '#selection', cta: 'Compare clinics' },
+  { title: 'A treatment', image: '/images/home/dental-veneers.jpg', text: 'Compare clinics on the same entry questions, then plan the stay around your appointments.', next: ['Tell us the procedure and your dates', 'Read two or three places side by side', 'Travel with the open questions answered'], href: '#selection', cta: 'Compare clinics' },
   { title: 'A journey', image: '/images/home/uchisar-guide.webp', text: 'Build a day-by-day plan in two minutes and see where an advisor would improve it.', next: ['Pick cities, days and pace', 'Get a plan you can edit', 'Have an advisor reserve it'], href: '/preview/plan', cta: 'Build a plan' },
   { title: 'Both', image: '/images/home/antalya-konyaalti.webp', text: 'Recover somewhere worth staying. Tell us the dates and we design the whole visit.', next: ['Appointments first', 'Quiet days placed after them', 'The holiday around the rest'], href: '#advisor', cta: 'Talk to an advisor' },
 ];
@@ -37,9 +38,8 @@ const assurances = [
   { title: 'Someone answers after you fly home', text: 'The same contact stays reachable in your time zone, when the questions that matter usually begin.' },
 ];
 
-const proof = [
+const proofBase = [
   { count: 0, suffix: '', label: 'Paid listings', text: 'No clinic, hotel or restaurant can buy a place or a higher position.' },
-  { count: 6, suffix: '', label: 'Checks per entry', text: 'The same six for every name, each with the source and the date we looked.' },
   { count: 560, suffix: '+', label: 'Guides in our library', text: 'Written by the ITO Editorial Team, with official sources linked.' },
   { count: 1, suffix: ' day', label: 'To a first reply', text: 'From a person, on working days. If we cannot help, we say so.' },
 ];
@@ -66,6 +66,41 @@ const leftOut = [
 const after = ['Your note reaches an advisor in Istanbul', 'A person replies within one working day', 'You decide whether to go further. No charge until then'];
 
 export default function PreviewHome() {
+  const all = getListEntries();
+  const scan = getScan();
+  const sum = (key: 'examined' | 'onList' | 'reviewed' | 'pending') => scan.categories.reduce((total, item) => total + item[key], 0);
+  const outReasons = scan.categories.flatMap((item) => item.eliminated);
+  const totals = { examined: sum('examined'), onList: sum('onList'), reviewed: sum('reviewed'), pending: sum('pending'), out: outReasons.reduce((total, item) => total + item.count, 0) };
+  const byCategory = listCategories.map((category) => ({ category, entries: all.filter((entry) => entry.category === category.id) }));
+  const duelGroups: DuelGroup[] = byCategory.filter((item) => item.entries.length >= 2).map(({ category, entries }) => ({
+    id: category.id,
+    label: category.label,
+    entries: entries.map((entry) => ({
+      id: entry.id,
+      name: entry.name,
+      kind: entry.kind,
+      place: `${entry.district}, ${entry.city}`,
+      tier: tierLabel[entry.tier],
+      checked: formatChecked(entry.checkedISO),
+      price: entry.facts.find(([label]) => label === 'Price')?.[1] ?? null,
+      ask: entry.ask[0] ?? null,
+      checks: entry.checks.map((check) => ({ ...check, statusLabel: statusLabel[check.status] })),
+    })),
+  }));
+  const checkGroups = byCategory.filter((item) => item.entries.length > 0).map(({ category, entries }) => ({
+    id: category.id,
+    label: category.label,
+    total: entries.length,
+    rows: entries[0].checks.map((check) => {
+      const statuses = entries.map((entry) => entry.checks.find((item) => item.id === check.id)?.status);
+      return { id: check.id, label: check.label, question: check.question, verified: statuses.filter((status) => status === 'verified').length, stated: statuses.filter((status) => status === 'stated').length };
+    }),
+  }));
+  const proof = [
+    proofBase[0],
+    { count: totals.examined, suffix: '', label: 'Places examined so far', text: `${totals.onList} on the ITO List, ${totals.reviewed} reviewed with open questions, ${totals.out} left out. Every statement carries its source.` },
+    ...proofBase.slice(1),
+  ];
   return (
     <Shell>
       <HeroLooks />
@@ -147,14 +182,15 @@ export default function PreviewHome() {
       </section>
 
       <section className={styles.checksSection} id="method" aria-labelledby="method-title">
-        <Checks />
+        <Checks groups={checkGroups} />
         <div className={styles.out} id="left-out">
           <div className={`${styles.wrap} ${styles.outGrid}`}>
             <header data-reveal>
               <p className={styles.label}>Not on the list</p>
               <h3>A list is defined by <em>what it leaves out.</em></h3>
               <p>We do not name the places we pass over. We do publish why. These are the reasons a clinic does not reach the ITO List, however well it advertises.</p>
-              <p className={styles.outCount}>The number of places reviewed and left out will be shown here once the first review round is complete.</p>
+              <p className={styles.outCount}><b>So far: {totals.examined} places examined.</b> {totals.onList} on the ITO List, {totals.reviewed} shown as Reviewed with their open questions, {totals.pending} still being read, {totals.out} left out. Updated {formatChecked(scan.updatedISO)}.</p>
+            {outReasons.length ? <p className={styles.outReal}>Left out so far: {outReasons.map((item) => `${item.reason} (${item.count})`).join('; ')}.</p> : null}
             </header>
             <ol className={styles.outList}>
               {leftOut.map((item, index) => (
@@ -175,9 +211,9 @@ export default function PreviewHome() {
               <p className={styles.label}>The ITO List</p>
               <h2 id="selection-title">Compare before <em>you commit.</em></h2>
             </div>
-            <p>Pick two places and read how each answers the same six questions, including what is still unanswered.</p>
+            <p>Pick two places and read how each answers the same entry questions, including what is still unanswered.</p>
           </header>
-          <div data-reveal><CompareDuel /></div>
+          <div data-reveal><ListDuel groups={duelGroups} /></div>
         </div>
       </section>
 

@@ -1145,3 +1145,19 @@
   .oneProof div:nth-child(even) { border-left: 1px solid rgb(255 255 255 / 0.18); padding: 0 0 0 16px; }
   .oneProof dt { font-size: 50px; }
 }
+
+/* ---------- Real list entries in the comparison ---------- */
+.duelLive { border: 1px solid rgb(127 227 208 / 0.5); border-radius: 99px; color: var(--ito-mint); font-size: 12px; font-weight: 600; padding: 3px 12px; }
+.duelAvatar { align-items: center; background: rgb(255 255 255 / 0.12); border-radius: 50%; display: inline-flex; flex: none; font-family: var(--display); font-size: 14px; font-style: normal; font-weight: 600; height: 44px; justify-content: center; width: 44px; }
+.duelPicks button[aria-pressed='true'] .duelAvatar { background: var(--night); color: #fff; }
+.duelHead.duelHeadPlain { background: linear-gradient(150deg, #1d3144 0%, #14222f 100%); border: 1px solid rgb(255 255 255 / 0.14); min-height: 170px; }
+.duelHead.duelHeadPlain::after { content: none; }
+.duelHeadPlain .duelMark { color: var(--ito-mint); }
+.duelHead .duelDate { color: rgb(255 255 255 / 0.7); font-size: 12.5px; margin-top: 10px; }
+.duelCells > .duelCell { align-content: start; align-items: start; display: block; }
+.duelStatus { border: 1px solid rgb(255 255 255 / 0.3); border-radius: 99px; color: rgb(255 255 255 / 0.86); display: inline-block; font-size: 12px; font-weight: 600; margin-bottom: 8px; padding: 3px 11px; }
+.duelStatus[data-s='verified'] { background: var(--ito-mint); border-color: var(--ito-mint); color: var(--night); }
+.duelStatus[data-s='stated'], .duelStatus[data-s='partial'] { border-color: var(--dawn); color: var(--dawn); }
+.out header .outCount b { color: #fff; display: block; font-family: var(--display); font-size: 22px; letter-spacing: -0.02em; margin-bottom: 6px; }
+.out header .outReal { color: var(--dawn); font-size: 14px; margin-top: 12px; }
+@media (max-width: 640px) { .duelHead.duelHeadPlain { min-height: 150px; } }

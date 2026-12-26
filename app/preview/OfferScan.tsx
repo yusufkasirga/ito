@@ -66,7 +66,7 @@ export default function OfferScan() {
             <p className={styles.scanCta}>Reserve now</p>
           </div>
           <div className={styles.scanBack}>
-            <p className={styles.scanTag}>The same offer after six checks · illustrative</p>
+            <p className={styles.scanTag}>The same offer after our checks · illustrative</p>
             <p className={styles.scanKind}>What we could verify</p>
             <dl>
               {reading.map((row) => (

@@ -195,7 +195,7 @@ export default function HeroLooks() {
         </ul>
 
         <div className={styles.looksNote}>
-          <p><b>Pick what brings you.</b> The place changes. The six checks behind it stay the same.</p>
+          <p><b>Pick what brings you.</b> The place changes. The questions we ask stay the same.</p>
           <a className={styles.button} href="#advisor">Talk to an advisor<span aria-hidden="true">→</span></a>
         </div>
 
