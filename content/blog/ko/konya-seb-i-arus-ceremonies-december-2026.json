@@ -13,6 +13,10 @@
   "body": [
     {
       "type": "p",
+      "text": "2026년 12월 26일 업데이트: 753주년 추모 의식은 2026년 12월 17일에 끝났습니다. 셰비 아루스는 매년 12월 17일까지 이어지는 기간에 열리므로 다음 754주년 행사는 2027년 12월에 열립니다. 문화관광부는 아직 일정과 티켓 판매를 발표하지 않았으며, 발표되면 이 글을 업데이트하겠습니다. 그때까지 아래의 회차 구성, 예약 순서, 교통 안내는 2027년 프로그램이 아니라 행사가 진행되는 방식을 이해하는 참고 자료로 읽어 주세요."
+    },
+    {
+      "type": "p",
       "text": "매년 12월, 튀르키예 중부 도시 콘야는 수피 시인 메블라나 잘랄루딘 루미를 기립니다. 그는 1273년 12월 17일 콘야에서 세상을 떠났습니다. 그를 따르는 이들은 이를 죽음이 아니라 사랑하는 존재(신)와의 재회로 여기며, 그래서 이 추모 행사를 ‘결혼식 날 밤’이라는 뜻의 셰비 아루스(Şeb-i Arus)라고 부릅니다. 행사의 중심은 메블레비 교단의 세마(sema), 흔히 ‘회전하는 데르비시’ 의식으로 알려진 의례입니다. 2026년에는 튀르키예 문화관광부가 12월 7일부터 17일까지 서거 753주년 국제 추모 의식을 열며, 티켓은 10월 9일부터 판매되고 있습니다. 이 글은 공식적으로 확인된 정보와 언론 보도로만 나온 정보를 나누어 설명하고, 회차 선택 기준과 예약 순서, 체크리스트를 제시합니다."
     },
     {
@@ -159,5 +163,6 @@
     "localizationReviewed": true,
     "risk": "low",
     "reviewNotes": "Independent review 2026-10-27: all six sources opened. sebiarus.ktb.gov.tr (primary) verified 753rd anniversary, 7–17 Dec 2026, Mevlana Cultural Center Sema Hall, Biletinial, sales from 9 Oct 2026 10:00, free events in other halls, booklet pending. Session times, 'from 300 TL', per-session sales, 17 Dec 1273 date and 48-h refund rule come only from Doğayı Dinle and are labelled reported/may change. Biletinial 751 page (no date shown; 751 = 2024 by count) used only for past rules framed as 'check whether 2026 is the same'. UNESCO: 2008 inscription, musicians, left-foot whirling, simplified tourist semas, order founded 1273 in Konya. GoTürkiye: reunion meaning, opening praise of the Prophet, sheikh's red post = sunset, centre ~1 km from museum. Seat61: 4h40 Söğütlüçeşme–Konya, 1h44 Ankara–Konya, Selçuklu station ~4 km from old station, booking ~60 days ahead. No museum fees/hours, flights or fares given. Independent reviewer fixes applied 2026-10-27 (UNESCO whirling wording, red post wording, removed sell-out speculation, attributed per-session/refund claims to Doğayı Dinle) in all locales."
-  }
+  },
+  "updatedISO": "2026-12-26"
 }
