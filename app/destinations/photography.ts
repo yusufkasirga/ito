@@ -36,6 +36,8 @@ const scenes: Record<string, string> = {
   rize: 'Ayder Plateau in the Rize highlands',
   bergama: 'The ancient ruins of Pergamon in Bergama',
   olympos: 'Olympos Beach and Tahtalı Mountain',
+  kayseri: 'Mount Erciyes and the ski lifts above Kayseri',
+  mersin: 'The sea castle at Kızkalesi, Mersin',
 };
 
 // These photos give regional context while a local image is sourced.

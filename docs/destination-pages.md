@@ -22,7 +22,7 @@ One file per place in `app/destinations/entries/<slug>.ts`, exported as a `Desti
 - Report closures and restorations that the source shows.
 - No prices. No invented first-hand visits. No em dashes, no stock phrases, no promotional paragraph about ITO.
 - Byline is "ITO Editorial Team" (rendered by the template).
-- A photo is used only if it shows the place itself. Without one the page uses the typographic hero.
+- Every page ships with a photo of the place itself: `public/images/dest/<slug>.jpg` (about 2560 px wide), the slug added to `lib/destinationPhotos.ts`, an alt text in `app/destinations/photography.ts` and in `destinationDescriptions` in `app/blog/articlePresentation.ts`, a focus point in `lib/imageFocus.ts` when the subject is off-centre, and the credit in `docs/launch/image-credits.md`. Source is Pexels: find the photo page by web search (`pexels.com <place>`), download from `images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&cs=tinysrgb&w=2560`, then look at the file and confirm it shows the place named. No recognisable faces. If no verifiable photo exists, the page waits and the next place in the order is taken instead.
 - A district gets its own page only if it has enough of its own to fill the template. Otherwise it stays a `districts` item on the province page.
 - Before writing, search `content/library/` and `content/blog/en/` for existing guides to the place and make sure the page links to them and does not repeat them.
 

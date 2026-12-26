@@ -159,6 +159,8 @@ const destinationDescriptions: Record<DestinationPhoto, [place: string, alt: str
   side: ['Side', 'The columns of the Temple of Apollo in Side'],
   kas: ['Kaş', 'The bay and coastal town of Kaş from above'],
   van: ['Akdamar, Van', 'Akdamar Island and its Armenian church in Lake Van'],
+  kayseri: ['Erciyes, Kayseri', 'Mount Erciyes and the ski lifts above Kayseri'],
+  mersin: ['Kızkalesi, Mersin', 'The sea castle at Kızkalesi off the Mersin coast'],
 };
 
 // Existing stock is documented in docs/launch/image-credits.md.
