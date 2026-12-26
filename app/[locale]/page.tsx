@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import LocalizedHome from '@/app/(en)/components/LocalizedHome';
+import HomeView from '@/app/(en)/components/HomeView';
 import { SITE_URL } from '@/lib/config';
 import { coreLocales, getLocale } from '@/lib/i18n/locales.mjs';
 import { getMessages } from '@/lib/i18n/messages';
@@ -39,5 +39,5 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function LocaleHome({ params }: Props) {
   const { locale } = await params;
   if (!homeOf(locale)) notFound();
-  return <LocalizedHome locale={locale} />;
+  return <HomeView locale={locale} />;
 }
