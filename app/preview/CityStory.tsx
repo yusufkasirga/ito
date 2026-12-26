@@ -4,7 +4,7 @@ import { getDestination, type Destination } from '@/app/destinations/destination
 import { destinationPhoto } from '@/app/destinations/photography';
 import AdvisorForm from './AdvisorForm';
 import CityChapters from './CityChapters';
-import CityPlans, { type Plan } from './CityPlans';
+import CityPlans from './CityPlans';
 import Shell from './Shell';
 import styles from './Preview.module.css';
 
