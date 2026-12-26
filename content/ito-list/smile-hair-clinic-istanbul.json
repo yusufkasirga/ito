@@ -1,0 +1,109 @@
+{
+  "id": "smile-hair-clinic-istanbul",
+  "category": "hair",
+  "name": "Smile Hair Clinic",
+  "kind": "Hair transplant clinic",
+  "city": "Istanbul",
+  "district": "Ümraniye",
+  "tier": "reviewed",
+  "officialUrl": "https://www.smilehairclinic.com/en/",
+  "summary": "A large clinic that publishes its package prices and names five doctors. Which steps a doctor performs depends on the package you buy, so read that part closely.",
+  "independent": [
+    {
+      "text": "TEMOS International announced on 4 September 2025 that Private Smile Hair Clinic in Istanbul received its accreditation for quality in outpatient and ambulatory care.",
+      "source": {
+        "label": "TEMOS news item",
+        "url": "https://temos-worldwide.com/news/private-smile-hair-clinic-becomes-the-first-hair-transplant-clinic-to-receive-temos-accreditation/"
+      }
+    }
+  ],
+  "own": [
+    {
+      "text": "Founded by Dr. Mehmet Erdoğan and Dr. Gökay Bilgin. Dr. Firdavs Ahmedov, Dr. Ali Osman Soluk and Dr. M. Reşat Arpacı are also named."
+    },
+    {
+      "text": "All-inclusive packages: Gold €2,390, Platinum €3,290, Diamond €5,790, covering surgery, accommodation, transfers and aftercare."
+    },
+    {
+      "text": "In the Platinum and Diamond packages a named doctor designs the hairline and opens every incision."
+    },
+    {
+      "text": "Twelve months of follow-up with remote photo check-ins. A touch-up session is described as the usual remedy if density falls short."
+    },
+    {
+      "text": "The TEMOS rating is described as an A rating valid until July 2027."
+    }
+  ],
+  "ownSource": {
+    "label": "Clinic's own website",
+    "url": "https://www.smilehairclinic.com/en/"
+  },
+  "unknowns": [
+    "The health tourism authorisation record.",
+    "Who extracts and who places the grafts in each package.",
+    "How many patients are treated on the same day.",
+    "ISHRS status: a 2022 press release from the clinic calls three of its doctors associate members. We have not found their ISHRS profiles."
+  ],
+  "ask": [
+    "In the package you are offered, who extracts and who places the grafts?",
+    "Will the touch-up policy be confirmed in writing? The clinic itself advises asking for this."
+  ],
+  "facts": [
+    [
+      "Price",
+      "€2,390 to €5,790, all-inclusive packages (clinic statement, read 26 December 2026)"
+    ],
+    [
+      "Follow-up",
+      "12 months (clinic statement)"
+    ],
+    [
+      "Accreditation",
+      "TEMOS, outpatient and ambulatory care"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "open",
+      "note": "Not yet confirmed against a Ministry of Health record. Ask the clinic for its facility licence and its international health tourism authorisation number."
+    },
+    {
+      "id": "E2",
+      "label": "Named doctor and their role",
+      "question": "Does the clinic say in writing which steps the named doctor performs?",
+      "status": "stated",
+      "note": "Doctors are named. The doctor’s role is stated for the two higher packages only."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "stated",
+      "note": "Package prices and inclusions are published. An itemised personal quote has not been requested yet."
+    },
+    {
+      "id": "E4",
+      "label": "Follow-up and complications",
+      "question": "Is there a written follow-up plan and a remedy if something goes wrong?",
+      "status": "stated",
+      "note": "Twelve months of follow-up is stated. The touch-up remedy is not a formal guarantee."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [
+    {
+      "platform": "Trustpilot",
+      "url": "https://www.trustpilot.com/review/www.smilehairclinic.com"
+    }
+  ],
+  "checkedISO": "2026-12-26"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "dr-ozlem-bicer-hair-transplant-istanbul",
+  "category": "hair",
+  "name": "Dr. Özlem Biçer",
+  "kind": "Hair transplant surgeon",
+  "city": "Istanbul",
+  "district": "Ataşehir",
+  "tier": "reviewed",
+  "officialUrl": "https://www.ozlembicer.com",
+  "summary": "A solo practice on the Asian side of Istanbul. The surgeon is a Fellow of the International Society of Hair Restoration Surgery and says she operates on one patient a day herself.",
+  "independent": [
+    {
+      "text": "Listed by the ISHRS as a Fellow member (FISHRS), member since 2018, practising in Ataşehir, Istanbul.",
+      "source": {
+        "label": "ISHRS profile",
+        "url": "https://ishrs.org/doctor/ozlem-bicer/"
+      }
+    }
+  ],
+  "own": [
+    {
+      "text": "Dr. Biçer performs every hair transplant herself."
+    },
+    {
+      "text": "One patient a day."
+    },
+    {
+      "text": "Follow-up for at least one year after the procedure."
+    },
+    {
+      "text": "Consultations in English, Italian, French and German."
+    }
+  ],
+  "ownSource": {
+    "label": "Clinic's own website",
+    "url": "https://www.ozlembicer.com"
+  },
+  "unknowns": [
+    "The health tourism authorisation record.",
+    "A sample written quote and what it includes.",
+    "The terms of any touch-up procedure.",
+    "Her website gives her years of experience in two different ways (28 years, and more than 25 years)."
+  ],
+  "ask": [
+    "Which items does the quote include, and which does it leave out?",
+    "How is the 12-month check done once you are home?"
+  ],
+  "facts": [
+    [
+      "Price",
+      "Not published on the clinic website"
+    ],
+    [
+      "Patients per day",
+      "One (clinic statement)"
+    ],
+    [
+      "Languages",
+      "English, Italian, French, German (clinic statement)"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "open",
+      "note": "Not yet confirmed against a Ministry of Health record. Ask the clinic for its facility licence and its international health tourism authorisation number."
+    },
+    {
+      "id": "E2",
+      "label": "Named doctor and their role",
+      "question": "Does the clinic say in writing which steps the named doctor performs?",
+      "status": "stated",
+      "note": "The clinic states that the surgeon performs all transplants herself. ISHRS Fellow membership is confirmed independently."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "open",
+      "note": "No price is published. We have not yet seen a written quote."
+    },
+    {
+      "id": "E4",
+      "label": "Follow-up and complications",
+      "question": "Is there a written follow-up plan and a remedy if something goes wrong?",
+      "status": "stated",
+      "note": "At least one year of follow-up is stated. Complication and touch-up terms are not published."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}

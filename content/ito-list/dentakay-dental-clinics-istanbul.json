@@ -1,0 +1,102 @@
+{
+  "id": "dentakay-dental-clinics-istanbul",
+  "category": "dental",
+  "name": "Dentakay Dental Clinics",
+  "kind": "Dental clinic group",
+  "city": "Istanbul",
+  "district": "Şişli",
+  "tier": "reviewed",
+  "officialUrl": null,
+  "summary": "A dental group with clinics in Istanbul, Antalya and Ankara. It appears in the JCI directory from 2026 and names its dentists and implant brands. Prices and warranty terms are not published.",
+  "independent": [
+    {
+      "text": "Listed in the JCI directory as Dentakay Dental Clinics, Istanbul, under the ambulatory care programme, accredited from 2026.",
+      "source": {
+        "label": "JCI directory of accredited organisations, Türkiye filter",
+        "url": "https://www.jointcommission.org/en/about-us/recognizing-excellence/find-accredited-international-organizations"
+      }
+    }
+  ],
+  "own": [
+    {
+      "text": "Founded in 2009. Clinics in Nish, Şişli and Bağcılar in Istanbul, two in Antalya and one in Ankara."
+    },
+    {
+      "text": "Seven dentists are named on the site, among them an oral surgeon and a prosthodontist."
+    },
+    {
+      "text": "Implant brands are Straumann and Nobel Biocare."
+    },
+    {
+      "text": "Support in English, French, German and Arabic. Follow-up for up to two years."
+    }
+  ],
+  "ownSource": {
+    "label": "Clinic's own website",
+    "url": null
+  },
+  "unknowns": [
+    "Which branches the JCI record covers: the directory shows a single line.",
+    "Which dentist will treat you.",
+    "The warranty text: the site speaks of a manufacturer-backed warranty without a period or conditions.",
+    "Prices: no figures are published.",
+    "The health tourism authorisation record."
+  ],
+  "ask": [
+    "Is the warranty written, and how does it work once you are back home?",
+    "Which dentist plans the case and which places the implants?"
+  ],
+  "facts": [
+    [
+      "Implant brands",
+      "Straumann, Nobel Biocare (clinic statement)"
+    ],
+    [
+      "Price",
+      "Not published"
+    ],
+    [
+      "Languages",
+      "English, French, German, Arabic (clinic statement)"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "open",
+      "note": "Not yet confirmed against a Ministry of Health record. Ask the clinic for its facility licence and its international health tourism authorisation number."
+    },
+    {
+      "id": "E2",
+      "label": "Named dentist for each stage",
+      "question": "Does the clinic say which dentist or specialist treats you at each stage?",
+      "status": "stated",
+      "note": "Dentists are named on the site. Who treats a given patient is not stated."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "open",
+      "note": "No price is published. We have not yet seen a written quote."
+    },
+    {
+      "id": "E4",
+      "label": "Warranty and follow-up",
+      "question": "Is the warranty written, and does it work after you fly home?",
+      "status": "stated",
+      "note": "A manufacturer-backed warranty and follow-up of up to two years are stated, without terms."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}

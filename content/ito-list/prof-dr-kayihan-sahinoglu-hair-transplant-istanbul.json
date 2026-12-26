@@ -1,0 +1,98 @@
+{
+  "id": "prof-dr-kayihan-sahinoglu-hair-transplant-istanbul",
+  "category": "hair",
+  "name": "Prof. Dr. Kayıhan Şahinoğlu",
+  "kind": "Hair transplant surgeon",
+  "city": "Istanbul",
+  "district": "Ataşehir",
+  "tier": "reviewed",
+  "officialUrl": "https://www.getnewhair.com",
+  "summary": "One of the longest-standing ISHRS members in Türkiye, with board certification from the American Board of Hair Restoration Surgery. His site says he treats one patient a day.",
+  "independent": [
+    {
+      "text": "Listed by the ISHRS as a Fellow member (FISHRS), member since 1997, and an ABHRS diplomate. Practice address in Ataşehir, Istanbul.",
+      "source": {
+        "label": "ISHRS profile",
+        "url": "https://ishrs.org/doctor/kayihan-sahinoglu/"
+      }
+    }
+  ],
+  "own": [
+    {
+      "text": "Graft extraction is done by the surgeon."
+    },
+    {
+      "text": "Only one patient a day, with 2,500 to 3,000 grafts in a single daily session."
+    },
+    {
+      "text": "The first online consultation is free."
+    }
+  ],
+  "ownSource": {
+    "label": "Clinic's own website",
+    "url": "https://www.getnewhair.com"
+  },
+  "unknowns": [
+    "The health tourism authorisation record.",
+    "Who opens the channels and places the grafts: the home page names the surgeon for extraction only.",
+    "Prices: the site has a costs page, but we found no figure on the home page.",
+    "Written follow-up and touch-up terms."
+  ],
+  "ask": [
+    "Who opens the channels and who places the grafts?",
+    "What follow-up do you get at 6 and 12 months?"
+  ],
+  "facts": [
+    [
+      "Price",
+      "No figure on the home page"
+    ],
+    [
+      "Patients per day",
+      "One (clinic statement)"
+    ],
+    [
+      "Board certification",
+      "ABHRS diplomate (ISHRS profile)"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "open",
+      "note": "Not yet confirmed against a Ministry of Health record. Ask the clinic for its facility licence and its international health tourism authorisation number."
+    },
+    {
+      "id": "E2",
+      "label": "Named doctor and their role",
+      "question": "Does the clinic say in writing which steps the named doctor performs?",
+      "status": "stated",
+      "note": "The site states that the surgeon extracts the grafts. It does not say who performs the other steps."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "open",
+      "note": "No price seen. We have not yet seen a written quote."
+    },
+    {
+      "id": "E4",
+      "label": "Follow-up and complications",
+      "question": "Is there a written follow-up plan and a remedy if something goes wrong?",
+      "status": "open",
+      "note": "No follow-up or guarantee terms are stated on the home page."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}

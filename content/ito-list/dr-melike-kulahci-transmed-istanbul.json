@@ -1,0 +1,80 @@
+{
+  "id": "dr-melike-kulahci-transmed-istanbul",
+  "category": "hair",
+  "name": "Dr. Melike Külahçı (Transmed)",
+  "kind": "Hair transplant clinic",
+  "city": "Istanbul",
+  "district": "Beşiktaş",
+  "tier": "reviewed",
+  "officialUrl": "https://www.transmedclinic.com",
+  "summary": "Transmed has been run by the same medical director since 1994, and she has been an ISHRS member since 1995. The clinic website could not be read yet.",
+  "independent": [
+    {
+      "text": "Listed by the ISHRS as a full member since 1995, medical director of the Transmed hair surgery clinic since 1994. Address: Fulyalı Sokak No. 7, İç Levent, Beşiktaş.",
+      "source": {
+        "label": "ISHRS profile",
+        "url": "https://ishrs.org/doctor/37381"
+      }
+    }
+  ],
+  "own": [],
+  "ownSource": null,
+  "unknowns": [
+    "What the clinic says about who performs each step: its website did not load on 26 December 2026.",
+    "The health tourism authorisation record.",
+    "Prices, patients per day and follow-up terms."
+  ],
+  "ask": [
+    "Does the medical director operate on your case, or another doctor?",
+    "What is included in the quote?"
+  ],
+  "facts": [
+    [
+      "Address",
+      "Fulyalı Sokak No. 7, İç Levent, Beşiktaş (ISHRS profile)"
+    ],
+    [
+      "Price",
+      "Not yet read"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "open",
+      "note": "Not yet confirmed against a Ministry of Health record. Ask the clinic for its facility licence and its international health tourism authorisation number."
+    },
+    {
+      "id": "E2",
+      "label": "Named doctor and their role",
+      "question": "Does the clinic say in writing which steps the named doctor performs?",
+      "status": "open",
+      "note": "The ISHRS profile names the medical director but does not say who performs the procedure."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "open",
+      "note": "Not yet read."
+    },
+    {
+      "id": "E4",
+      "label": "Follow-up and complications",
+      "question": "Is there a written follow-up plan and a remedy if something goes wrong?",
+      "status": "open",
+      "note": "Not yet read."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}

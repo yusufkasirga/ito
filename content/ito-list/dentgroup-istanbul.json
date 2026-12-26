@@ -1,0 +1,87 @@
+{
+  "id": "dentgroup-istanbul",
+  "category": "dental",
+  "name": "Dentgroup",
+  "kind": "Dental clinic group",
+  "city": "Istanbul",
+  "district": "Several districts",
+  "tier": "reviewed",
+  "officialUrl": "https://www.dentgroup.com.tr/en",
+  "summary": "One of the largest dental chains in Türkiye, with eleven Istanbul locations. Its English home page names no dentists, prices or warranty terms, so most questions are still open.",
+  "independent": [],
+  "own": [
+    {
+      "text": "Istanbul locations in Acarkent, Ataşehir, Bağdat Caddesi, Bahçelievler, Çekmeköy, Göztepe, Koşuyolu, Maslak and Yenibosna, plus a children’s clinic."
+    },
+    {
+      "text": "Clinics in Adana, Antalya, Aydın, Gaziantep, İzmir, Kocaeli, Bodrum and Sakarya."
+    },
+    {
+      "text": "The website is available in English, Turkish, German and Russian."
+    }
+  ],
+  "ownSource": {
+    "label": "Clinic's own website",
+    "url": "https://www.dentgroup.com.tr/en"
+  },
+  "unknowns": [
+    "An independent record: the group is not in the JCI directory we read on 26 December 2026.",
+    "Named dentists and their specialties.",
+    "Implant and material brands.",
+    "Prices and warranty terms.",
+    "The health tourism authorisation record."
+  ],
+  "ask": [
+    "Which branch and which dentist would treat you?",
+    "Which implant brand is quoted, and what does the warranty cover?"
+  ],
+  "facts": [
+    [
+      "Branches in Istanbul",
+      "Eleven (clinic statement)"
+    ],
+    [
+      "Price",
+      "Not published"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "open",
+      "note": "Not yet confirmed against a Ministry of Health record. Ask the clinic for its facility licence and its international health tourism authorisation number."
+    },
+    {
+      "id": "E2",
+      "label": "Named dentist for each stage",
+      "question": "Does the clinic say which dentist or specialist treats you at each stage?",
+      "status": "open",
+      "note": "No dentist is named on the English home page."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "open",
+      "note": "No price is published."
+    },
+    {
+      "id": "E4",
+      "label": "Warranty and follow-up",
+      "question": "Is the warranty written, and does it work after you fly home?",
+      "status": "open",
+      "note": "Not stated."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}

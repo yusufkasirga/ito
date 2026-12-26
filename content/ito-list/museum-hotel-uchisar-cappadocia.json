@@ -1,0 +1,68 @@
+{
+  "id": "museum-hotel-uchisar-cappadocia",
+  "category": "hotel",
+  "name": "Museum Hotel",
+  "kind": "Cave hotel",
+  "city": "Cappadocia",
+  "district": "Uçhisar",
+  "tier": "reviewed",
+  "officialUrl": null,
+  "summary": "A cave hotel in Uçhisar with two MICHELIN Keys in the 2026 selection. It is a historic building with steps and uneven ground, so we do not suggest it for a stay after surgery.",
+  "independent": [
+    {
+      "text": "Two MICHELIN Keys in the 2026 selection.",
+      "source": {
+        "label": "Time Out Istanbul on the MICHELIN Key 2026 selection",
+        "url": "https://www.timeout.com/istanbul/tr/haberler/michelin-guidein-2026-michelin-key-seckisi-aciklandi-turkiyeden-23-otel-101026"
+      }
+    },
+    {
+      "text": "Michelin describes it as the only Relais & Châteaux hotel in Cappadocia.",
+      "source": {
+        "label": "MICHELIN Guide",
+        "url": "https://guide.michelin.com/en/hotels-stays"
+      }
+    }
+  ],
+  "own": [],
+  "ownSource": null,
+  "unknowns": [
+    "The room count: most Michelin pages say 34, one regional page says 30.",
+    "Nightly rates for your dates."
+  ],
+  "ask": [
+    "Ask which rooms have the fewest steps."
+  ],
+  "facts": [
+    [
+      "Getting there",
+      "About 30 minutes from Nevşehir Kapadokya Airport"
+    ],
+    [
+      "Accessibility",
+      "A historic structure, not suited to wheelchairs"
+    ],
+    [
+      "Best for",
+      "A holiday before treatment or well after it"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "H1",
+      "label": "Ministry operating licence",
+      "question": "Does the hotel hold a Ministry of Culture and Tourism operating licence?",
+      "status": "open",
+      "note": "Not yet confirmed against the ministry’s list of licensed facilities."
+    },
+    {
+      "id": "H2",
+      "label": "Independent selection",
+      "question": "Is the hotel in a selection it does not pay to be in?",
+      "status": "verified",
+      "note": "Two MICHELIN Keys, 2026 selection."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}
