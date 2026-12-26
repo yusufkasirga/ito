@@ -25,6 +25,10 @@ foreign visitors), grouped by the language those visitors read.
 | Spanish | open | Spain 0.42 m, plus Latin America | Already published; wide reach beyond Spain |
 | Chinese (Simplified) | open | China 0.54 m, up 38.7% on 2025 | Already published; fastest growing market |
 
+All ten have a home page, menu, enquiry form and services page. German,
+Russian, Spanish and Chinese also have guides in their own language; the Spanish
+and Chinese menus point at those guides, the other languages at the English ones.
+
 ### Second ten
 
 Korean (open, already published), Italian (0.77 m), Romanian (1.06 m),

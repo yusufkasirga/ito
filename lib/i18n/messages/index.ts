@@ -5,13 +5,15 @@ import * as ar from './ar';
 import * as de from './de';
 import * as en from './en';
 import * as fa from './fa';
+import * as es from './es';
 import * as fr from './fr';
 import * as nl from './nl';
 import * as pl from './pl';
 import * as ru from './ru';
+import * as zhCn from './zh-cn';
 import type { Messages } from './types';
 
-const MESSAGES: Record<string, Messages> = { en, de, ru, ar, fa, pl, nl, fr };
+const MESSAGES: Record<string, Messages> = { en, de, ru, es, 'zh-cn': zhCn, ar, fa, pl, nl, fr };
 
 /** The text of a language, or undefined when the language has no core pages yet. */
 export function getMessages(code: string): Messages | undefined {
