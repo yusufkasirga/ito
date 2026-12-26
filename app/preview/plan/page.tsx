@@ -8,7 +8,7 @@ type Search = Promise<{ city?: string; days?: string; purpose?: string }>;
 export default async function PlanPage({ searchParams }: { searchParams: Search }) {
   const initial = await searchParams;
   return (
-    <Shell floatCta={false}>
+    <Shell enquiryHref="/preview#advisor">
       <section className={styles.mediaHero} aria-labelledby="plan-title">
         <HeroLoop name="balloons" />
         <div className={styles.mediaShade} />

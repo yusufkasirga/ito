@@ -45,7 +45,7 @@ export default async function ProfilePage({ params }: { params: Promise<{ id: st
   const nearby = entries.filter((item) => item.category !== entry.category && item.category !== 'transfers').slice(0, 3);
 
   return (
-    <Shell floatCta="mobile">
+    <Shell>
       <section className={styles.profileTop}>
         <div className={`${styles.wrap} ${styles.profileGrid}`}>
           <div>

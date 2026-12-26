@@ -288,10 +288,12 @@
 .sideForm .form { box-shadow: 0 30px 80px rgb(7 21 33 / 0.35); }
 .formTitle { font-family: var(--display); font-size: 24px; font-weight: 600; letter-spacing: -0.03em; }
 .formSub { color: var(--muted); font-size: 14px; margin: 4px 0 18px; }
-.floatCta { align-items: center; background: var(--ink); border-radius: 99px; bottom: 44px; box-shadow: 0 14px 40px rgb(7 21 33 / 0.35); color: #fff; display: inline-flex; font-size: 14.5px; font-weight: 600; gap: 10px; height: 52px; padding: 0 22px; position: fixed; right: 22px; text-decoration: none; z-index: 35; }
-.floatCta:hover { background: var(--petrol); }
-.floatMobile { display: none; }
-.floatCta i { background: var(--ito-mint); border-radius: 50%; height: 8px; width: 8px; }
+.dock { backdrop-filter: blur(16px) saturate(1.4); background: rgb(7 21 33 / 0.82); border: 1px solid rgb(255 255 255 / 0.14); border-radius: 99px; bottom: 46px; box-shadow: 0 16px 44px rgb(7 21 33 / 0.38); display: flex; gap: 4px; left: 50%; padding: 6px; position: fixed; transform: translateX(-50%); z-index: 35; }
+.dock a { align-items: center; border-radius: 99px; color: #fff; display: inline-flex; font-size: 14px; font-weight: 600; gap: 8px; height: 44px; padding: 0 16px; text-decoration: none; white-space: nowrap; }
+.dock a:hover { background: rgb(255 255 255 / 0.12); }
+.dock svg { flex: none; height: 20px; width: 20px; }
+.dock .dockMain { background: var(--ito-mint, #bfe3d6); color: var(--ink); }
+.dock .dockMain:hover { background: #fff; }
 .facts { background: #fff; border-bottom: 1px solid var(--line); }
 .factsGrid { display: grid; grid-template-columns: repeat(4, 1fr); }
 .factsGrid div { border-left: 1px solid var(--line); padding: 20px 24px; }
@@ -429,7 +431,6 @@
   .storySteps { padding: 72px 0; }
   .storyStep { min-height: 0; opacity: 1; padding: 28px 0; }
   .mediaGrid { grid-template-columns: 1fr; padding-top: 120px; }
-  .floatMobile { display: inline-flex; }
   .scrollHint { display: none; }
 }
 @media (max-width: 640px) {
@@ -438,5 +439,7 @@
   .promise { grid-template-columns: 1fr; gap: 14px; }
   .brandName { display: none; }
   .rail { padding-left: 18px; scroll-padding-left: 18px; }
-  .floatCta { bottom: 40px; right: 14px; }
+  .dock { bottom: 62px; }
+  .dock a { padding: 0 13px; }
+  .dock a:not(.dockMain) span { display: none; }
 }

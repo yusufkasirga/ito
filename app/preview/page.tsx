@@ -16,7 +16,7 @@ const asks = [
 
 export default function PreviewHome() {
   return (
-    <Shell floatCta={false}>
+    <Shell>
       <section className={styles.hero} aria-labelledby="hero-title">
         <HeroScene />
         <div className={styles.heroVeil} />
