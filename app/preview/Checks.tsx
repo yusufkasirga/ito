@@ -42,8 +42,8 @@ export default function Checks() {
             ))}
             <li className={styles.checksEnd}>
               <span className={styles.checksNo}>◆</span>
-              <h3>Two marks. Nothing for sale.</h3>
-              <p>ITO Selected for a place that passes all six. ITO Distinguished for the few that lead on most of them.</p>
+              <h3>Two layers. Nothing for sale.</h3>
+              <p>On the ITO List: a place that passes all six. Reviewed: a place we have looked at that has not passed yet, with the reason shown.</p>
               <p className={styles.checksProof}><b>Re-checked on a schedule</b>Each entry shows the date it was last verified. A serious complaint triggers a review at once.</p>
             </li>
           </ol>
