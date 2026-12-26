@@ -56,4 +56,10 @@ export const mersin: Destination = {
     { label: 'Çukurova International Airport', url: 'https://www.cukurovaairport.aero/' },
   ],
   reviewed: '2026-12-26',
+  gallery: [
+    { src: '/images/dest/mersin/01-kizkalesi.jpg', alt: 'The sea castle at Kızkalesi, Mersin', subject: 'Kızkalesi', credit: { name: 'Berfin Bilkay', url: 'https://www.pexels.com/photo/a-view-of-the-maiden-s-castle-in-turkey-13434044/' } },
+    { src: '/images/dest/mersin/02-kizkalesi-shore.jpg', alt: 'Kızkalesi sea castle seen from the rocky shore', subject: 'Kızkalesi and Korykos', credit: { name: 'Umut Dağlı', url: 'https://www.pexels.com/photo/view-of-the-maidens-castle-on-an-island-in-mersin-province-of-turkey-17373585/' } },
+    { src: '/images/dest/mersin/03-mersin-harbour.jpg', alt: 'Fishing boats moored in Mersin harbour', subject: 'Mersin city', credit: { name: 'mustaf4ucar', url: 'https://www.pexels.com/photo/boats-moored-at-a-sea-harbor-mersin-turkey-13081252/' } },
+    { src: '/images/dest/mersin/04-mersin-coast.jpg', alt: 'The Mersin coastline and skyline across the water', subject: 'Mersin coast', credit: { name: 'Fatih Uslu', url: 'https://www.pexels.com/photo/vibrant-coastal-skyline-of-mersin-turkiye-30312932/' } },
+  ],
 };

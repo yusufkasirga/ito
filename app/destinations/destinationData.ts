@@ -21,6 +21,13 @@ export interface DestinationFaq {
   a: string;
 }
 
+export interface DestinationImage {
+  src: string;
+  alt: string;
+  subject: string;
+  credit: { name: string; url: string };
+}
+
 export interface Destination {
   slug: string;
   name: string;
@@ -45,6 +52,8 @@ export interface Destination {
   sources?: { label: string; url: string }[];
   // Son doğrulama tarihi (YYYY-MM-DD)
   reviewed?: string;
+  // Bölüm bölüm anlatım için doğrulanmış, o yere ait fotoğraflar (ilk kare kapak)
+  gallery?: DestinationImage[];
 }
 
 // Denetlenmiş, destinasyona uygun görseller (bkz. D-63):

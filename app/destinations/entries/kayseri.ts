@@ -53,4 +53,10 @@ export const kayseri: Destination = {
     { label: 'DHMİ: Kayseri Airport', url: 'https://www.dhmi.gov.tr/Sayfalar/Havalimani/Kayseri/AnaSayfa.aspx' },
   ],
   reviewed: '2026-12-26',
+  gallery: [
+    { src: '/images/dest/kayseri/01-erciyes.jpg', alt: 'Mount Erciyes and the ski lifts above Kayseri', subject: 'Mount Erciyes', credit: { name: 'Ahmed', url: 'https://www.pexels.com/photo/welcome-billboard-of-mount-erciyes-kayseri-turkey-19271759/' } },
+    { src: '/images/dest/kayseri/02-castle-square-night.jpg', alt: 'Bürüngüz Mosque and the walls of Kayseri Castle at night', subject: 'City centre and castle', credit: { name: 'Yusuf Eray Sayıcı', url: 'https://www.pexels.com/photo/people-on-the-street-near-burunguz-camii-mosque-and-kayseri-castle-in-kayseri-turkey-during-nighttime-10860991/' } },
+    { src: '/images/dest/kayseri/03-hunat-hatun.jpg', alt: 'The tomb and minaret of the Hunat Hatun Complex in Kayseri', subject: 'Hunat Hatun Complex', credit: { name: 'Mehmet Turgut Kirkgoz', url: 'https://www.pexels.com/photo/hunat-hatun-complex-buildings-in-kayseri-turkey-19185826/' } },
+    { src: '/images/dest/kayseri/04-talas-houses.jpg', alt: 'Old stone houses on the hillside at Talas, Kayseri', subject: 'Talas', credit: { name: 'Ahmed', url: 'https://www.pexels.com/photo/cityscape-of-kayseri-19299645/' } },
+  ],
 };

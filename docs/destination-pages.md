@@ -16,6 +16,10 @@ One file per place in `app/destinations/entries/<slug>.ts`, exported as a `Desti
 - `sources`: the pages the facts were checked against, and `reviewed` with the check date.
 - `pairWith`: existing slugs only. Add the new slug to one or two neighbouring pages so links run both ways.
 
+## Gallery
+
+The image-led template tells the place section by section, so each entry also carries `gallery`: five or six verified photos (`public/images/dest/<slug>/<nn>-<subject>.jpg`, 1920 px wide), the first being the establishing shot. Each has `alt`, the `subject` it illustrates and a `credit`. Checked and rejected so far: photos titled Uzuncaburç or "Roman columns, Mersin" on Pexels that actually show the Temple of Apollo at Side, and ski photos with fir forest (Erciyes has no trees). Still missing: Kültepe, Soğanlı and food for Kayseri; the sinkholes, Tarsus, Kanlıdivane and Anamur for Mersin.
+
 ## Rules
 
 - Every date, distance, height and status comes from a source opened on the day. Prefer the Ministry of Culture and Tourism (`turkishmuseums.com/museums?s=<province>`, `kvmgm.ktb.gov.tr` for the UNESCO lists), the airport operator and the municipality. If a fact cannot be confirmed, leave it out.
