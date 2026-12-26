@@ -107,6 +107,7 @@ Pexels License. İstanbul konulu rehberlerin çoğunda aynı gün batımı kares
 Pexels License. Her kare o ile ait olduğu görsel olarak kontrol edilerek seçildi (bkz. docs/destination-pages.md).
 - `public/images/dest/kayseri.jpg`: https://www.pexels.com/photo/welcome-billboard-of-mount-erciyes-kayseri-turkey-19271759/ (Ahmed)
 - `public/images/dest/mersin.jpg`: https://www.pexels.com/photo/a-view-of-the-maiden-s-castle-in-turkey-13434044/ (Berfin Bilkay)
+- `public/images/dest/sivas.jpg`: https://www.pexels.com/photo/aerial-view-of-gok-medrese-in-sivas-turkey-36884065/ (Yunuscan Zeybek)
 
 ## İl sayfaları galeri kareleri (26 Ara 2026, Pexels)
 Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
@@ -116,3 +117,9 @@ Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
 - `public/images/dest/mersin/02-kizkalesi-shore.jpg`: https://www.pexels.com/photo/view-of-the-maidens-castle-on-an-island-in-mersin-province-of-turkey-17373585/ (Umut Dağlı)
 - `public/images/dest/mersin/03-mersin-harbour.jpg`: https://www.pexels.com/photo/boats-moored-at-a-sea-harbor-mersin-turkey-13081252/ (mustaf4ucar)
 - `public/images/dest/mersin/04-mersin-coast.jpg`: https://www.pexels.com/photo/vibrant-coastal-skyline-of-mersin-turkiye-30312932/ (Fatih Uslu)
+- `public/images/dest/sivas/01-city-square-night.jpg`: https://www.pexels.com/photo/aerial-view-of-sivas-city-center-at-night-36884059/ (Yunuscan Zeybek)
+- `public/images/dest/sivas/02-gok-medrese.jpg`: https://www.pexels.com/photo/aerial-view-of-gok-medrese-in-sivas-turkey-36884065/ (Yunuscan Zeybek)
+- `public/images/dest/sivas/03-cifte-minareli.jpg`: https://www.pexels.com/photo/the-double-minaret-madrasah-in-sivas-turkey-11780365/ (abdülaziz yeşilbaş)
+- `public/images/dest/sivas/04-city-square-sifaiye.jpg`: https://www.pexels.com/photo/aerial-view-of-sivas-city-center-turkey-36884058/ (Yunuscan Zeybek)
+- `public/images/dest/sivas/05-divrigi-great-mosque.jpg`: https://www.pexels.com/photo/aerial-view-of-ancient-mosque-in-turkey-39551089/ (Murat Köse)
+- `public/images/dest/sivas/06-railway-station.jpg`: https://www.pexels.com/photo/historic-steam-locomotive-at-sivas-railway-station-36884062/ (Yunuscan Zeybek)

@@ -1085,7 +1085,7 @@ const coreDestinations: Destination[] = [
       howLong: '1–2 days.',
       gettingThere: 'Amasya Merzifon Airport (MZH) is about 45 minutes away; Samsun is about two hours by road.',
     },
-    pairWith: ['safranbolu', 'sinop', 'ankara'],
+    pairWith: ['safranbolu', 'sinop', 'ankara', 'sivas'],
     faq: [
       { q: 'Is Amasya worth visiting?', a: 'Yes, for its setting: the riverside houses under the rock tombs are one of the most memorable townscapes in Türkiye.' },
       { q: 'How long do you need in Amasya?', a: 'One full day covers the main sights; an overnight stay lets you see the houses lit up at night.' },

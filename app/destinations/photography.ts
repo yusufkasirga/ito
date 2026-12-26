@@ -38,6 +38,7 @@ const scenes: Record<string, string> = {
   olympos: 'Olympos Beach and Tahtalı Mountain',
   kayseri: 'Mount Erciyes and the ski lifts above Kayseri',
   mersin: 'The sea castle at Kızkalesi, Mersin',
+  sivas: 'Gök Medrese and its twin minarets in Sivas',
 };
 
 // These photos give regional context while a local image is sourced.
