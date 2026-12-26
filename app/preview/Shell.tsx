@@ -38,11 +38,11 @@ export default function Shell({ children, enquiryHref = '#advisor' }: { children
       </header>
       <main>{children}</main>
       <nav className={styles.dock} aria-label="Quick contact">
-        <a href={whatsAppUrl('Hello, I am planning a trip to Türkiye.')} target="_blank" rel="noopener noreferrer">
+        <a href={whatsAppUrl('Hello, I am planning a trip to Türkiye.')} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.100-.200 0-.300 0-.500l-.800-1.900c-.200-.500-.400-.400-.600-.400h-.500c-.200 0-.500.100-.700.300-.900.900-1.100 2.100-.300 3.600 1.500 2.600 3.200 4.200 6.100 5.200.900.300 1.800.200 2.400-.300.500-.400.800-1 .900-1.500 0-.300 0-.500-.300-.600Z" /></svg>
           <span>WhatsApp</span>
         </a>
-        <a href="mailto:info@itineraryofturkiye.com">
+        <a href="mailto:info@itineraryofturkiye.com" aria-label="Email">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" d="M3.500 6.500h17v11h-17zM4 7l8 6.500L20 7" /></svg>
           <span>Email</span>
         </a>

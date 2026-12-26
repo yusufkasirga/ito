@@ -476,3 +476,105 @@
 @media (prefers-reduced-motion: reduce) {
   .sliderMedia, .sliderText, .sliderMedia img { transition: none; transform: none; }
 }
+
+/* City story: picture-led chapters */
+.csOpen { color: #fff; display: flex; min-height: max(100svh, 640px); overflow: clip; position: relative; }
+.csOpen > img { object-fit: cover; }
+.csOpenShade { background: linear-gradient(90deg, rgb(7 21 33 / 0.62) 0%, rgb(7 21 33 / 0.3) 45%, transparent 75%), linear-gradient(180deg, rgb(7 21 33 / 0.55) 0%, rgb(7 21 33 / 0.08) 34%, rgb(7 21 33 / 0.3) 58%, rgb(7 21 33 / 0.9) 100%); inset: 0; position: absolute; }
+.csOpenInner { align-self: flex-end; padding-block: 140px 124px; position: relative; width: 100%; }
+.csRegion { color: var(--ito-mint); font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+.csOpen h1 { font-size: clamp(72px, 17vw, 260px); letter-spacing: -0.065em; line-height: 0.82; margin: 14px 0 0 -0.04em; }
+.csTagline { font-family: var(--accent-serif); font-size: clamp(22px, 2.6vw, 38px); font-style: italic; line-height: 1.2; margin-top: 26px; max-width: 26ch; }
+.csIndex { border-top: 1px solid rgb(255 255 255 / 0.3); display: flex; flex-wrap: wrap; gap: 8px 36px; margin-top: 40px; padding-top: 18px; }
+.csIndex a { color: rgb(255 255 255 / 0.82); font-size: 14px; font-weight: 600; text-decoration: none; }
+.csIndex a:hover { color: #fff; }
+.csIndex b { color: var(--dawn); font-family: var(--display); font-size: 12px; letter-spacing: 0.1em; margin-right: 8px; }
+
+.csPlace { background: var(--paper); padding: clamp(80px, 12vw, 170px) 0; }
+.csPlaceGrid { align-items: start; display: grid; gap: clamp(32px, 6vw, 96px); grid-template-columns: 0.9fr 1fr; }
+.csPlacePhoto { aspect-ratio: 4 / 5; border-radius: 28px; margin: 0; max-height: 82vh; overflow: hidden; position: sticky; top: 110px; width: 100%; }
+.csPlacePhoto img { object-fit: cover; }
+.csPlaceText p { color: var(--muted); font-size: 18px; line-height: 1.65; margin-top: 22px; max-width: 54ch; }
+.csPlaceText .label { color: var(--petrol); font-size: 13px; margin-top: 0; }
+.csPlaceText .csLead { color: var(--ink); font-family: var(--display); font-size: clamp(26px, 2.9vw, 44px); letter-spacing: -0.03em; line-height: 1.16; margin-top: 20px; max-width: 22ch; }
+
+.csSights { background: var(--night); color: #fff; }
+.csSightsHead { padding-block: clamp(80px, 10vw, 140px) 40px; }
+.csSightsHead .label, .csAround .label, .csPlan .label { color: var(--ito-mint); }
+.csSights h2, .csAround h2, .csPlan h2, .csFaq h2 { font-size: clamp(38px, 5.2vw, 84px); letter-spacing: -0.045em; line-height: 1; margin-top: 16px; max-width: 14ch; }
+.csSights h2 em, .csAround h2 em, .csPlan h2 em { color: var(--dawn); }
+.csChapters { position: relative; }
+.csStage { height: 100svh; overflow: clip; position: sticky; top: 0; }
+.csShot { inset: 0; opacity: 0; position: absolute; transform: scale(1.06); transition: opacity 0.9s ease, transform 6s ease-out; }
+.csShot[data-active='true'] { opacity: 1; transform: none; }
+.csShot img { object-fit: cover; }
+.csStageShade { background: linear-gradient(90deg, rgb(7 21 33 / 0.86) 0%, rgb(7 21 33 / 0.5) 44%, rgb(7 21 33 / 0.08) 100%); inset: 0; position: absolute; }
+.csCount { bottom: 118px; color: rgb(255 255 255 / 0.7); font-family: var(--display); font-size: 15px; letter-spacing: 0.08em; position: absolute; right: clamp(20px, 5vw, 72px); }
+.csCaption { bottom: 118px; color: rgb(255 255 255 / 0.72); font-size: 12.5px; left: auto; letter-spacing: 0.04em; position: absolute; right: clamp(20px, 5vw, 72px); transform: translateY(34px); }
+.csCount b { color: #fff; font-size: clamp(54px, 7vw, 110px); letter-spacing: -0.05em; }
+.csSteps { margin-top: -100svh; padding-bottom: 20svh; position: relative; }
+.csSteps li { display: flex; flex-direction: column; justify-content: center; max-width: 520px; min-height: 86svh; opacity: 0.62; transition: opacity 0.5s; }
+.csSteps li[data-active='true'] { opacity: 1; }
+.csSteps li:first-child { padding-top: 14svh; }
+.csSteps span { color: var(--dawn); font-family: var(--display); font-size: 14px; font-weight: 600; letter-spacing: 0.12em; }
+.csSteps h3 { font-size: clamp(34px, 4.4vw, 68px); letter-spacing: -0.04em; line-height: 1; margin-top: 14px; }
+.csSteps p { color: rgb(255 255 255 / 0.84); font-size: 18px; line-height: 1.6; margin-top: 20px; }
+
+.csAround { background: #0a1c2b; color: #fff; overflow: clip; padding: clamp(80px, 10vw, 150px) 0; }
+.csRail { display: flex; gap: 18px; margin-top: 48px; overflow-x: auto; padding: 0 max(24px, calc((100vw - 1240px) / 2)) 18px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.csRail li { border-radius: 26px; flex: 0 0 min(80vw, 380px); min-height: 480px; overflow: hidden; position: relative; scroll-snap-align: start; }
+.csRail li img { object-fit: cover; transition: transform 0.8s ease; }
+.csRail li:hover img { transform: scale(1.05); }
+.csRail li > div { background: linear-gradient(180deg, rgb(7 21 33 / 0.1) 0%, rgb(7 21 33 / 0.55) 40%, rgb(7 21 33 / 0.94) 100%); display: flex; flex-direction: column; inset: 0; justify-content: flex-end; padding: 26px; position: absolute; }
+.csRail span { color: var(--dawn); font-family: var(--display); font-size: 13px; letter-spacing: 0.12em; }
+.csRail h3 { font-size: 28px; letter-spacing: -0.03em; margin-top: 8px; }
+.csRail p { color: rgb(255 255 255 / 0.82); font-size: 14.5px; line-height: 1.55; margin-top: 10px; }
+
+.csPlan { background: var(--night); color: #fff; padding: clamp(80px, 10vw, 150px) 0; }
+.csPlanGrid { align-items: start; display: grid; gap: clamp(32px, 6vw, 88px); grid-template-columns: 1fr minmax(320px, 420px); }
+.csFacts { margin-top: 44px; }
+.csFacts div { border-top: 1px solid rgb(255 255 255 / 0.2); display: grid; gap: 8px 32px; grid-template-columns: 170px 1fr; padding: 24px 0; }
+.csFacts dt { color: var(--ito-mint); font-family: var(--display); font-size: 20px; letter-spacing: -0.02em; }
+.csFacts dd { color: rgb(255 255 255 / 0.84); font-size: 16.5px; line-height: 1.6; margin: 0; }
+.csPairs { align-items: center; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.csPairs p { color: rgb(255 255 255 / 0.7); font-size: 14px; margin-right: 6px; }
+.csPairs a { border: 1px solid rgb(255 255 255 / 0.32); border-radius: 99px; color: #fff; font-size: 14.5px; font-weight: 600; padding: 9px 16px; text-decoration: none; }
+.csPairs a:hover { background: #fff; color: var(--ink); }
+.csPairs a span { margin-left: 6px; opacity: 0.7; }
+.csPlan .sideForm { position: sticky; top: 110px; }
+
+.csFaq { background: var(--paper); padding: clamp(72px, 9vw, 130px) 0 150px; }
+.csFaqGrid { display: grid; gap: clamp(28px, 6vw, 88px); grid-template-columns: 0.8fr 1fr; }
+.csFaq h2 em { color: var(--petrol); }
+.csFaq details { border-top: 1px solid var(--line); }
+.csFaqGrid details:last-child { border-bottom: 1px solid var(--line); }
+.csFaq summary { cursor: pointer; font-family: var(--display); font-size: 20px; letter-spacing: -0.02em; list-style: none; padding: 22px 36px 22px 0; position: relative; }
+.csFaq summary::after { content: '+'; font-size: 24px; position: absolute; right: 4px; top: 16px; }
+.csFaq details[open] summary::after { content: '–'; }
+.csFaq details p { color: var(--muted); font-size: 16.5px; line-height: 1.65; max-width: 62ch; padding-bottom: 24px; }
+.csFoot { color: var(--muted); font-size: 14px; margin-top: 56px; }
+.csFoot details { border: 0; margin-top: 10px; }
+.csFoot summary { font-family: inherit; font-size: 14px; font-weight: 600; padding: 6px 0; }
+.csFoot summary::after { content: none; }
+.csFoot ul { display: grid; gap: 6px; padding: 6px 0 10px; }
+.csFoot a { color: var(--petrol); }
+.csCredits { font-size: 13px; margin-top: 12px; }
+
+@media (max-width: 980px) {
+  .csPlaceGrid, .csPlanGrid, .csFaqGrid { grid-template-columns: 1fr; }
+  .csPlacePhoto { aspect-ratio: 4 / 3; position: relative; top: 0; }
+  .csPlan .sideForm { position: static; }
+  .csStageShade { background: linear-gradient(180deg, rgb(7 21 33 / 0.45) 0%, rgb(7 21 33 / 0.6) 40%, rgb(7 21 33 / 0.9) 100%); }
+  .csCount { bottom: auto; top: 96px; }
+  .csCaption { bottom: auto; top: 176px; transform: none; }
+  .csFacts div { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .csOpenInner { padding-block: 120px 132px; }
+  .csIndex { gap: 8px 22px; }
+  .csSteps li { justify-content: flex-end; padding-bottom: 20svh; }
+  .csRail { padding-inline: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .csShot, .csSteps li, .csRail li img { transition: none; transform: none; }
+}
