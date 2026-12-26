@@ -31,7 +31,7 @@ export function contactRequirements(contact: string): { email: boolean; phone: b
 export function validateLeadStep(data: LeadInput, step: number, options?: { requireQuestion?: boolean }): Partial<Record<keyof LeadData, LeadErrorCode>>;
 export function sendLead(data: LeadData, options?: {
   requestId?: string;
-  locale?: 'en' | 'de' | 'ru';
+  locale?: string;
   page?: string;
   website?: string;
   fetchImpl?: typeof fetch;

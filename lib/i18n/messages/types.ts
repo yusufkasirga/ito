@@ -1,0 +1,56 @@
+// The text of the shared parts of the site, one file per language in this folder.
+//
+// A language file exports `header`, `leadForm`, `enquiry` and, for every language
+// but English, `home`. English is the fallback: client components import en.ts
+// directly, every other language reaches them as props from the server, so a
+// visitor never downloads a language they are not reading.
+//
+// To add a language: copy the file of a language you read well, rewrite the text
+// for that audience (do not translate word by word), register it in index.ts and
+// follow docs/LANGUAGES.md.
+
+export type GroupId = 'first' | 'private' | 'health' | 'destinations' | 'guides' | 'about';
+export type NavigationLink = { label: string; href: string; description?: string };
+export type NavigationGroup = NavigationLink & {
+  id: GroupId;
+  description: string;
+  overview: string;
+  links: NavigationLink[];
+  feature?: NavigationLink & { image?: string };
+};
+
+export type HeaderMessages = {
+  contact: string; language: string; navigation: string; open: string; close: string;
+  menu: string; search: string; guideTopics: string; help: string;
+  /** Where the main button goes. Default: /contact (English). */
+  contactHref?: string;
+  /** Where "search guides" goes. Default: the guide index of the language. */
+  searchHref?: string;
+  /** Links outside the language's own prefix are marked "English" automatically. */
+  groups: NavigationGroup[];
+};
+
+/** `step` takes {step} and {total}. The order of every list is fixed by lib/lead-form.mjs. */
+export type LeadFormMessages = typeof import('./en').leadForm;
+
+export type EnquiryMessages = { eyebrow: string; title: string; lede: string; points: string[]; trip: string; other: string };
+
+/** `english: true` marks a link that leads to an English page. */
+export type HomeLink = { label: string; description: string; href: string; english?: boolean };
+export type HomeMessages = {
+  /** Page title and description for search results. German and Russian keep theirs in their page files. */
+  meta?: { title: string; description: string };
+  skip: string; eyebrow: string; title: string; intro: string; photoAlt: string; caption: string;
+  browse: string; browseHref: string;
+  /** Guide search. Leave the four fields out until the language has its own guides. */
+  searchLabel?: string; searchHelp?: string; searchButton?: string; searchPlaceholder?: string;
+  moreGuides: string;
+  essentialsTitle: string; essentials: HomeLink[]; planningTitle: string; planningIntro: string;
+  tourismTitle: string; tourismCopy: string; tourismAction: string; healthTitle: string; healthCopy: string; healthAction: string;
+  healthGuide: HomeLink; placesTitle: string; places: HomeLink[]; processTitle: string; steps: { title: string; copy: string }[];
+  processLink: string; aboutTitle: string; aboutCopy: string; aboutLink: string; aboutHref: string; aboutEnglish?: boolean;
+  contactTitle: string; contactCopy: string; contactNote: string;
+  privateInterest: string; otherInterest: string; footerLabel: string; footerLinks: Omit<HomeLink, 'description'>[];
+};
+
+export type Messages = { header: HeaderMessages; leadForm: LeadFormMessages; enquiry: EnquiryMessages; home?: HomeMessages };

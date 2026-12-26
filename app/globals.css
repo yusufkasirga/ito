@@ -16,3 +16,11 @@
 
 html { scroll-behavior: smooth; scroll-padding-top: 100px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Right-to-left languages (Arabic, Persian).
+   Arabic letters join into words, so any letter-spacing tears them apart; the
+   script also needs taller lines than Latin headings are set with. Layout
+   follows the direction through logical properties (margin-inline-start and
+   the like): do not write left/right in new CSS. */
+[dir="rtl"] *:not([dir="ltr"], [lang="en"]) { letter-spacing: 0 !important; }
+[dir="rtl"] :is(h1, h2, h3) { line-height: 1.4 !important; }
