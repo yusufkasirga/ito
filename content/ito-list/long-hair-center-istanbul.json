@@ -1,0 +1,101 @@
+{
+  "id": "long-hair-center-istanbul",
+  "category": "hair",
+  "name": "Long Hair Center",
+  "kind": "Hair transplant clinic",
+  "city": "Istanbul",
+  "district": "Bahçelievler",
+  "tier": "reviewed",
+  "officialUrl": "https://www.longhaircenter.com",
+  "summary": "A clinic in Bahçelievler with its own premises and a website in eight languages. The home page names no doctor and gives no price, so most of the entry questions are still open on the public record.",
+  "independent": [],
+  "own": [
+    {
+      "text": "The clinic says it works in its own premises at Çobançeşme, Sanayi Caddesi No:60."
+    },
+    {
+      "text": "The consultation is described as being with the clinic’s doctor or expert. Implantation is described as typically done by at least two people, and a technician is said to load the grafts into the implanter pen."
+    },
+    {
+      "text": "A medical consultant assistant follows the process with the patient after the procedure."
+    },
+    {
+      "text": "The website is offered in English, German, French, Italian, Turkish, Russian, Arabic and Korean."
+    }
+  ],
+  "ownSource": {
+    "label": "Clinic's own website",
+    "url": "https://www.longhaircenter.com"
+  },
+  "unknowns": [
+    "The name and specialty of the doctor: the home page does not give them. A patient forum thread names a doctor, which we have not confirmed.",
+    "Who performs the extraction and who opens the channels.",
+    "Prices: none are published.",
+    "The health tourism authorisation number: the page shows certificate logos without a number in the text.",
+    "How many patients are treated on the same day, and any guarantee terms.",
+    "An independent record: we have not found the clinic in the ISHRS or JCI listings we read."
+  ],
+  "ask": [
+    "Who is the doctor, and which steps does the doctor perform?",
+    "What is the health tourism authorisation number?",
+    "Can you have the price and what it includes in writing?"
+  ],
+  "facts": [
+    [
+      "Address",
+      "Çobançeşme, Sanayi Cd. No:60, Bahçelievler (clinic statement)"
+    ],
+    [
+      "Price",
+      "Not published"
+    ],
+    [
+      "Website languages",
+      "Eight (clinic statement)"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "open",
+      "note": "Certificate logos are shown without a number in the text. Ask the clinic for its facility licence and its health tourism authorisation number."
+    },
+    {
+      "id": "E2",
+      "label": "Named doctor and their role",
+      "question": "Does the clinic say in writing which steps the named doctor performs?",
+      "status": "open",
+      "note": "No doctor is named on the home page."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "open",
+      "note": "No price is published. We have not yet seen a written quote."
+    },
+    {
+      "id": "E4",
+      "label": "Follow-up and complications",
+      "question": "Is there a written follow-up plan and a remedy if something goes wrong?",
+      "status": "open",
+      "note": "An assistant is said to follow the process. No follow-up schedule or remedy terms are published."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [
+    {
+      "platform": "Trustpilot",
+      "url": "https://www.trustpilot.com/review/longhaircenter.com"
+    }
+  ],
+  "checkedISO": "2026-12-26"
+}
