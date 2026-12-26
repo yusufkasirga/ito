@@ -88,7 +88,7 @@ export default function OfferScan() {
             <h3>{step.title}</h3>
             <p>{step.text}</p>
             {step.ours ? <p className={styles.scanOurs}><b>What we do</b>{step.ours}</p> : null}
-            {index === steps.length - 1 ? <a className={styles.button} href="#selection">See a comparison<span aria-hidden="true">→</span></a> : null}
+            {index === steps.length - 1 ? <a className={styles.button} href="#quote">Send us your offer<span aria-hidden="true">→</span></a> : null}
           </li>
         ))}
       </ol>
