@@ -1120,16 +1120,6 @@
 .weekFrom { margin-top: clamp(60px, 8vw, 110px); }
 .weekFrom h3 { font-size: clamp(32px, 4.4vw, 62px); letter-spacing: -0.045em; margin-bottom: 32px; }
 .weekFrom h3 em { color: var(--petrol); }
-.call { background: #f1ebde; padding: clamp(80px, 10vw, 140px) 0; }
-.callGrid { align-items: center; display: grid; gap: clamp(32px, 6vw, 96px); grid-template-columns: 1fr minmax(320px, 460px); }
-.call h2 { font-size: clamp(38px, 5.4vw, 84px); letter-spacing: -0.05em; margin-top: 14px; }
-.call h2 em { color: var(--petrol); }
-.callGrid > div:first-child > p:not(.label) { color: var(--muted); font-size: 19px; margin-top: 22px; max-width: 46ch; }
-.callPoints { margin-top: 28px; }
-.callPoints li { border-top: 1px solid var(--line); font-size: 16px; font-weight: 600; padding: 14px 0 14px 30px; position: relative; }
-.callPoints li::before { background: var(--petrol); border-radius: 50%; content: ''; height: 8px; left: 4px; position: absolute; top: 22px; width: 8px; }
-.call .form { border: 1px solid var(--line); box-shadow: 0 40px 90px -50px rgb(16 36 58 / 0.45); }
-@media (max-width: 980px) { .callGrid { grid-template-columns: 1fr; } }
 
 /* ---------- Review fixes ---------- */
 @media (min-width: 641px) { .weekRail { scroll-padding-inline: max(28px, calc((100vw - 1240px) / 2 + 28px)); } }
@@ -1208,3 +1198,76 @@
 }
 .guides .head > * { min-width: 0; }
 @media (max-width: 420px) { .guideSearch > div { flex-wrap: wrap; } .guideSearch input { flex-basis: 100%; } }
+
+/* ---------- Opening on navy ---------- */
+.looks { background: radial-gradient(120% 90% at 50% 26%, #1a3556 0%, #0d2038 52%, #071321 100%); color: #fff; }
+.looksTitle em { color: var(--ito-mint); }
+.looksWindow { box-shadow: 0 60px 110px -40px rgb(0 0 0 / 0.75), 0 0 0 10px rgb(255 255 255 / 0.1), 0 0 120px 10px rgb(127 227 208 / 0.08); }
+.looksArc button { color: #fff; }
+.looksBubble { background: rgb(255 255 255 / 0.12); border-color: rgb(255 255 255 / 0.4); box-shadow: 0 14px 28px -12px rgb(0 0 0 / 0.7), inset 0 2px 6px rgb(255 255 255 / 0.25); }
+.looksArc button:hover .looksBubble { box-shadow: 0 18px 34px -12px rgb(0 0 0 / 0.7), 0 0 0 3px rgb(127 227 208 / 0.6); }
+.looksArc li[data-active='true'] .looksBubble { box-shadow: 0 18px 34px -12px rgb(0 0 0 / 0.7), 0 0 0 3px rgb(255 255 255 / 0.14); }
+.looksRing circle { stroke: var(--ito-mint); }
+.looksNote p { color: rgb(255 255 255 / 0.72); }
+.looksNote b { color: #fff; }
+.looksCaption p { color: rgb(255 255 255 / 0.78); }
+.looksCaption a { color: var(--ito-mint); }
+@media (max-width: 980px) { .looksArc li[data-active='true'] .looksBubble { box-shadow: 0 0 0 3px rgb(255 255 255 / 0.14); } }
+
+/* ---------- Comparison: short on the home page, full on its own page ---------- */
+.duelMore { align-items: center; border-top: 1px solid rgb(255 255 255 / 0.13); display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; margin-top: 4px; padding-top: 22px; position: relative; }
+.duelMore::before { background: linear-gradient(180deg, rgb(11 26 38 / 0), var(--night)); bottom: 100%; content: ''; height: 90px; left: 0; pointer-events: none; position: absolute; right: 0; }
+.duelMore p { color: rgb(255 255 255 / 0.78); font-size: 14.5px; max-width: 52ch; }
+.duelMore b { color: #fff; }
+.duel[data-n='3'] .duelHeads, .duel[data-n='3'] .duelCells { grid-template-columns: repeat(3, 1fr); }
+.duelWho { display: none; }
+.compareTitle em { color: var(--petrol); }
+.compareLead { color: var(--muted); font-size: 18px; margin-top: 18px; max-width: 62ch; }
+.compareBody { background: linear-gradient(180deg, #fff 0%, #efe9dc 100%); padding: 48px 0 110px; }
+.compareAsk { align-items: center; display: grid; gap: clamp(28px, 5vw, 80px); grid-template-columns: 1fr minmax(320px, 460px); }
+.compareAsk h2 { font-size: clamp(30px, 3.6vw, 52px); margin-top: 12px; }
+.compareAsk h2 em { color: var(--petrol); }
+.compareAsk > div > p:not(.label) { color: var(--muted); font-size: 17px; margin-top: 16px; max-width: 44ch; }
+@media (max-width: 980px) { .compareAsk { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .duel[data-n='3'] .duelHeads, .duel[data-n='3'] .duelCells { grid-template-columns: 1fr; }
+  .duel[data-n='3'] .duelHead.duelHeadPlain { min-height: 0; }
+  .duel[data-n='3'] .duelWho { color: var(--ito-mint); display: block; font-size: 12px; font-weight: 600; margin-bottom: 6px; }
+}
+
+/* ---------- The call: dark, centred, with a fan of tilted cards ---------- */
+.call { background: radial-gradient(90% 70% at 50% 0%, #12263d 0%, #060d16 62%, #04080e 100%); color: #fff; overflow: clip; padding: clamp(90px, 11vw, 150px) 0 clamp(80px, 9vw, 130px); }
+.callHead { margin-inline: auto; max-width: 860px; text-align: center; }
+.call .label { color: var(--ito-mint); }
+.call h2 { font-size: clamp(38px, 5.6vw, 88px); letter-spacing: -0.05em; line-height: 0.98; margin-top: 14px; }
+.call h2 em { color: var(--ito-mint); display: block; }
+.callHead > p:not(.label) { color: rgb(255 255 255 / 0.76); font-size: 19px; margin: 22px auto 0; max-width: 44ch; }
+.callActions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 30px; }
+.callActions .buttonGhost:hover { background: rgb(255 255 255 / 0.1); }
+.callFan { align-items: center; display: flex; gap: 0; justify-content: center; margin-top: clamp(48px, 6vw, 84px); }
+.callCard { animation: callFloat 7s ease-in-out infinite alternate; background: linear-gradient(160deg, #1b3047 0%, #0d1a28 100%); border: 1px solid rgb(255 255 255 / 0.14); border-radius: 30px; box-shadow: 0 50px 90px -40px rgb(0 0 0 / 0.9); display: flex; flex: none; flex-direction: column; height: 330px; justify-content: flex-end; padding: 26px; rotate: -9deg; translate: 34px 36px; width: 270px; }
+.callCard:last-child { animation-delay: -3.5s; rotate: 9deg; translate: -34px 36px; }
+.callCard > span { color: var(--ito-mint); font-family: var(--display); font-size: 13px; font-weight: 600; letter-spacing: 0.14em; margin-bottom: auto; }
+.callCard > b { font-family: var(--display); font-size: 24px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
+.callCard > i { color: rgb(255 255 255 / 0.72); font-size: 14px; font-style: normal; margin-top: 10px; }
+.callCard.callScreen { animation-delay: -1.8s; aspect-ratio: 16 / 10; height: auto; overflow: hidden; padding: 0; position: relative; rotate: -2deg; translate: 0 0; width: min(520px, 44vw); z-index: 1; }
+.callScreen video { height: 100%; inset: 0; object-fit: cover; position: absolute; width: 100%; }
+.callLive, .callPip { align-items: center; backdrop-filter: blur(12px); background: rgb(7 21 33 / 0.62); border: 1px solid rgb(255 255 255 / 0.18); border-radius: 99px; display: inline-flex; font-size: 12.5px; font-weight: 600; gap: 8px; padding: 7px 14px; position: absolute; }
+.callLive { left: 16px; top: 16px; }
+.callLive i { animation: callPulse 1.6s ease-in-out infinite; background: var(--ito-mint); border-radius: 50%; height: 8px; width: 8px; }
+.callPip { bottom: 16px; padding: 6px 14px 6px 6px; right: 16px; }
+.callPip b { align-items: center; background: #fff; border-radius: 50%; color: var(--night); display: inline-flex; font-family: var(--display); font-size: 10.5px; height: 30px; justify-content: center; width: 30px; }
+@keyframes callFloat { from { transform: translateY(-7px); } to { transform: translateY(9px); } }
+@keyframes callPulse { 50% { opacity: 0.35; } }
+.callPoints { clip-path: inset(50%); height: 1px; overflow: hidden; position: absolute; white-space: nowrap; width: 1px; }
+.callForm { margin: clamp(64px, 8vw, 110px) auto 0; max-width: 640px; scroll-margin-top: 110px; }
+.call .form { border: 1px solid rgb(255 255 255 / 0.16); box-shadow: 0 60px 120px -50px rgb(0 0 0 / 0.9); color: var(--ink); }
+@media (max-width: 980px) {
+  .callFan { margin-top: 40px; }
+  .callFan .callCard:not(.callScreen) { display: none; }
+  .callCard.callScreen { width: min(100%, 520px); }
+  .callPoints { clip-path: none; display: grid; gap: 0; height: auto; margin: 34px auto 0; max-width: 520px; overflow: visible; position: static; white-space: normal; width: auto; }
+  .callPoints li { border-top: 1px solid rgb(255 255 255 / 0.14); font-size: 16px; font-weight: 600; padding: 14px 0 14px 28px; position: relative; }
+  .callPoints li::before { background: var(--ito-mint); border-radius: 50%; content: ''; height: 8px; left: 4px; position: absolute; top: 22px; width: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .callCard, .callLive i { animation: none; } }

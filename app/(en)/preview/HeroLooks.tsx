@@ -9,12 +9,12 @@ type Look = { key: string; name: string; line: string; image: string; href: stri
 
 const looks: Look[] = [
   { key: 'istanbul', name: 'Istanbul', line: 'Four days between two continents, planned hour by hour.', image: '/videos/loops/galata.jpg', film: '/videos/loops/galata.mp4', href: '/destinations/istanbul', open: 'Open the Istanbul page' },
-  { key: 'hair', name: 'Hair restoration', line: 'Clinics compared on who operates, what is quoted and what follows.', image: '/images/home/hair-restoration.jpg', href: '#selection', open: 'Compare clinics' },
+  { key: 'hair', name: 'Hair restoration', line: 'Clinics compared on who operates, what is quoted and what follows.', image: '/images/home/hair-restoration.jpg', film: '/videos/loops/hair.mp4', href: '#selection', open: 'Compare clinics' },
   { key: 'cappadocia', name: 'Cappadocia', line: 'Balloons at dawn, valleys on foot, a cave room that is worth it.', image: '/videos/loops/balloons.jpg', film: '/videos/loops/balloons.mp4', href: '/destinations/cappadocia', open: 'Open Cappadocia' },
-  { key: 'smile', name: 'A new smile', line: 'Dental work planned around healing days, not around a sales call.', image: '/images/home/dental-veneers.jpg', href: '#selection', open: 'Compare clinics' },
-  { key: 'bodrum', name: 'The Aegean', line: 'Bodrum and the coast, for recovery or for no reason at all.', image: '/images/dest/bodrum.jpg', href: '/destinations/bodrum', open: 'Open Bodrum' },
-  { key: 'table', name: 'A table', line: 'Restaurants that locals book twice, with honest price bands.', image: '/images/home/turkish-breakfast.jpg', href: '#selection', open: 'See the tables' },
-  { key: 'antalya', name: 'Antalya', line: 'Old town mornings and a sea you can swim in until November.', image: '/images/dest/antalya.jpg', href: '/destinations/antalya', open: 'Open Antalya' },
+  { key: 'smile', name: 'A new smile', line: 'Dental work planned around healing days, not around a sales call.', image: '/videos/loops/smile.jpg', film: '/videos/loops/smile.mp4', href: '#selection', open: 'Compare clinics' },
+  { key: 'bodrum', name: 'The Aegean', line: 'Bodrum and the coast, for recovery or for no reason at all.', image: '/videos/loops/bodrum.jpg', film: '/videos/loops/bodrum.mp4', href: '/destinations/bodrum', open: 'Open Bodrum' },
+  { key: 'table', name: 'A table', line: 'Restaurants that locals book twice, with honest price bands.', image: '/videos/loops/table.jpg', film: '/videos/loops/table.mp4', href: '#selection', open: 'See the tables' },
+  { key: 'antalya', name: 'Antalya', line: 'Old town mornings and a sea you can swim in until November.', image: '/videos/loops/antalya.jpg', film: '/videos/loops/antalya.mp4', href: '/destinations/antalya', open: 'Open Antalya' },
   { key: 'stay', name: 'A stay', line: 'Hotels judged on quiet, access and what happens when plans change.', image: '/videos/loops/golden-horn.jpg', film: '/videos/loops/golden-horn.mp4', href: '#selection', open: 'See the hotels' },
 ];
 
@@ -206,7 +206,7 @@ export default function HeroLooks() {
 
         <div className={styles.looksNote}>
           <p><b>Pick what brings you.</b> The place changes. The questions we ask stay the same.</p>
-          <a className={styles.button} href="#advisor">Talk to an advisor<span aria-hidden="true">→</span></a>
+          <a className={`${styles.button} ${styles.buttonLight}`} href="#advisor">Talk to an advisor<span aria-hidden="true">→</span></a>
         </div>
 
         <div className={styles.looksCaption} aria-live="polite">

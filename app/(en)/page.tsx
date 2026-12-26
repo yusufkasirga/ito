@@ -3,8 +3,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import AdvisorForm from './preview/AdvisorForm';
 import Checks from './preview/Checks';
-import ListDuel, { type DuelGroup } from './preview/ListDuel';
-import { formatChecked, getListEntries, getScan, listCategories, statusLabel, tierLabel } from '@/lib/ito-list';
+import ListDuel from './preview/ListDuel';
+import { getDuelGroups } from './preview/duelGroups';
+import { formatChecked, getListEntries, getScan, listCategories } from '@/lib/ito-list';
 import FitQuiz from './preview/FitQuiz';
 import HeroLooks from './preview/HeroLooks';
 import HeroLoop from './preview/HeroLoop';
@@ -50,9 +51,9 @@ const essentials = [
 
 
 const paths = [
-  { title: 'A treatment', image: '/images/home/dental-veneers.jpg', text: 'Compare clinics on the same entry questions, then plan the stay around your appointments.', next: ['Tell us the procedure and your dates', 'Read two or three places side by side', 'Travel with the open questions answered'], href: '#selection', cta: 'Compare clinics' },
-  { title: 'A journey', image: '/images/home/uchisar-guide.webp', text: 'Tell us the cities, the days and the pace. An advisor shapes a day-by-day plan you can still change.', next: ['Pick cities, days and pace', 'Get a plan you can edit', 'Have an advisor reserve it'], href: '/services/tourism', cta: 'How private planning works' },
-  { title: 'Both', image: '/images/home/antalya-konyaalti.webp', text: 'Recover somewhere worth staying. Tell us the dates and we design the whole visit.', next: ['Appointments first', 'Quiet days placed after them', 'The holiday around the rest'], href: '#advisor', cta: 'Talk to an advisor' },
+  { title: 'A treatment', image: '/images/home/aesthetic-clinic.jpg', text: 'Compare clinics on the same entry questions, then plan the stay around your appointments.', next: ['Tell us the procedure and your dates', 'Read two or three places side by side', 'Travel with the open questions answered'], href: '#selection', cta: 'Compare clinics' },
+  { title: 'A journey', image: '/images/dest/cappadocia.jpg', text: 'Tell us the cities, the days and the pace. An advisor shapes a day-by-day plan you can still change.', next: ['Pick cities, days and pace', 'Get a plan you can edit', 'Have an advisor reserve it'], href: '/services/tourism', cta: 'How private planning works' },
+  { title: 'Both', image: '/images/dest/datca.jpg', text: 'Recover somewhere worth staying. Tell us the dates and we design the whole visit.', next: ['Appointments first', 'Quiet days placed after them', 'The holiday around the rest'], href: '#advisor', cta: 'Talk to an advisor' },
 ];
 
 const steps = [
@@ -108,21 +109,7 @@ export default function Home() {
   const outReasons = scan.categories.flatMap((item) => item.eliminated);
   const totals = { examined: sum('examined'), onList: sum('onList'), reviewed: sum('reviewed'), pending: sum('pending'), out: outReasons.reduce((total, item) => total + item.count, 0) };
   const byCategory = listCategories.map((category) => ({ category, entries: all.filter((entry) => entry.category === category.id) }));
-  const duelGroups: DuelGroup[] = byCategory.filter((item) => item.entries.length >= 2).map(({ category, entries }) => ({
-    id: category.id,
-    label: category.label,
-    entries: entries.map((entry) => ({
-      id: entry.id,
-      name: entry.name,
-      kind: entry.kind,
-      place: `${entry.district}, ${entry.city}`,
-      tier: tierLabel[entry.tier],
-      checked: formatChecked(entry.checkedISO),
-      price: entry.facts.find(([label]) => label === 'Price')?.[1] ?? null,
-      ask: entry.ask[0] ?? null,
-      checks: entry.checks.map((check) => ({ ...check, statusLabel: statusLabel[check.status] })),
-    })),
-  }));
+  const duelGroups = getDuelGroups();
   const checkGroups = byCategory.filter((item) => item.entries.length > 0).map(({ category, entries }) => ({
     id: category.id,
     label: category.label,
@@ -147,7 +134,7 @@ export default function Home() {
           <div className={styles.pathsRow}>
             {paths.map((path, index) => (
               <Link key={path.title} className={styles.path} href={path.href} data-reveal style={{ '--d': `${index * 90}ms` } as React.CSSProperties}>
-                <Image src={path.image} alt="" fill sizes="(max-width: 980px) 100vw, 50vw" />
+                <Image src={path.image} alt="" fill sizes="(max-width: 980px) 100vw, 60vw" quality={85} />
                 <span className={styles.pathNo}>0{index + 1}</span>
                 <span className={styles.pathText}>
                   <strong>{path.title}</strong>
@@ -247,25 +234,49 @@ export default function Home() {
               <p className={styles.label}>The ITO List</p>
               <h2 id="selection-title">Compare before <em>you commit.</em></h2>
             </div>
-            <p>Pick two places and read how each answers the same entry questions, including what is still unanswered.</p>
+            <p>Pick two places and read how each answers the same entry questions. The full comparison opens on its own page.</p>
           </header>
-          <div data-reveal><ListDuel groups={duelGroups} /></div>
+          <div data-reveal><ListDuel groups={duelGroups} brief /></div>
         </div>
       </section>
 
       <section className={styles.call} id="call" aria-labelledby="call-title">
-        <div className={`${styles.wrap} ${styles.callGrid}`}>
-          <div data-reveal>
+        <div className={styles.wrap}>
+          <header className={styles.callHead} data-reveal>
             <p className={styles.label}>Prefer to talk first?</p>
             <h2 id="call-title">Fifteen minutes. <em>A person, on video.</em></h2>
-            <p>Tell us what you are weighing up and when you are free. An advisor in Istanbul calls you at a time that works where you live. It is free, and it is not a sales call.</p>
-            <ul className={styles.callPoints}>
-              <li>You speak to an advisor, in English</li>
-              <li>We answer what we can and say what we cannot</li>
-              <li>Nothing to pay and nothing to sign</li>
-            </ul>
+            <p>An advisor in Istanbul calls you at a time that works where you live. Free, and not a sales call.</p>
+            <div className={styles.callActions}>
+              <a className={`${styles.button} ${styles.buttonLight}`} href="#call-form">Request a call<span aria-hidden="true">→</span></a>
+              <a className={`${styles.button} ${styles.buttonGhost}`} href="#steps">See what happens after</a>
+            </div>
+          </header>
+
+          <div className={styles.callFan} aria-hidden="true" data-reveal>
+            <div className={styles.callCard}>
+              <span>01</span>
+              <b>You speak to an advisor, in English</b>
+              <i>Not a form, not a bot. A person who knows the places.</i>
+            </div>
+            <div className={`${styles.callCard} ${styles.callScreen}`}>
+              <HeroLoop name="call" />
+              <span className={styles.callLive}><i />On the call · 15 min</span>
+              <span className={styles.callPip}><b>ITO</b>Advisor, Istanbul</span>
+            </div>
+            <div className={styles.callCard}>
+              <span>03</span>
+              <b>Nothing to pay and nothing to sign</b>
+              <i>We answer what we can and say what we cannot.</i>
+            </div>
           </div>
-          <div data-reveal style={{ '--d': '120ms' } as React.CSSProperties}>
+
+          <ul className={styles.callPoints}>
+            <li>You speak to an advisor, in English</li>
+            <li>We answer what we can and say what we cannot</li>
+            <li>Nothing to pay and nothing to sign</li>
+          </ul>
+
+          <div className={styles.callForm} id="call-form" data-reveal>
             <AdvisorForm compact listen={false} page="/#call" context="15-minute video call request" title="Ask for a 15-minute call" sub="Free. We reply within one working day with a time." noteLabel="Good days and times for you, and your time zone" noteRows={3} submitLabel="Request a call" />
           </div>
         </div>
