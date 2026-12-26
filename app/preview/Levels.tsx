@@ -21,7 +21,7 @@ const levels: Level[] = [
     name: 'Guidance', cabin: 'You fly the same route', price: '$390', who: 'You book everything yourself and want an expert to check it first.',
     image: '/images/home/galata-tower.jpg',
     days: [
-      'A one-hour call with an advisor. Your plan or quotes are read against our six checks.',
+      'A one-hour call with an advisor. Your plan or quotes are read against our entry questions.',
       'A written shortlist from the ITO List, with our notes on each name.',
       null,
       null,
