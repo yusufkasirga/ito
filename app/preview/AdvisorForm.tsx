@@ -17,13 +17,20 @@ type Props = {
   /** A shorter form for the card beside a page's hero. */
   compact?: boolean;
   title?: string;
+  /** The line under the title. */
+  sub?: string;
+  noteLabel?: string;
+  noteRows?: number;
+  noteMax?: number;
+  /** Whether a shortlist or quiz result picked elsewhere on the page is added to the note. */
+  listen?: boolean;
 };
 
 /**
  * One-screen enquiry. It records through the site's existing intake, so the
  * team receives the same email and panel record as for the full form.
  */
-export default function AdvisorForm({ context = '', page, submitLabel = 'Send to an advisor', compact = false, title }: Props) {
+export default function AdvisorForm({ context = '', page, submitLabel = 'Send to an advisor', compact = false, title, sub = 'Free first reply from a person in Istanbul, within one working day.', noteLabel = 'Anything we should know', noteRows, noteMax = 500, listen = true }: Props) {
   const id = useId();
   const [need, setNeed] = useState<string>(needs[0]);
   const [level, setLevel] = useState<string>(levels[3]);
@@ -37,6 +44,7 @@ export default function AdvisorForm({ context = '', page, submitLabel = 'Send to
   const requestId = useRef<string | null>(null);
 
   useEffect(() => {
+    if (!listen) return;
     const onShortlist = (event: Event) => {
       const text = (event as CustomEvent<string>).detail;
       setNote((current) => (current.includes(text) ? current : `${text}${current ? `\n${current}` : ''}`));
@@ -44,7 +52,7 @@ export default function AdvisorForm({ context = '', page, submitLabel = 'Send to
     };
     window.addEventListener(SHORTLIST_EVENT, onShortlist);
     return () => window.removeEventListener(SHORTLIST_EVENT, onShortlist);
-  }, []);
+  }, [listen]);
 
   async function submit(event: React.FormEvent) {
     event.preventDefault();
@@ -75,7 +83,7 @@ export default function AdvisorForm({ context = '', page, submitLabel = 'Send to
 
   return (
     <form className={styles.form} onSubmit={submit} noValidate>
-      {title && <><p className={styles.formTitle}>{title}</p><p className={styles.formSub}>Free first reply from a person in Istanbul, within one working day.</p></>}
+      {title && <><p className={styles.formTitle}>{title}</p><p className={styles.formSub}>{sub}</p></>}
       <fieldset className={styles.field}>
         <legend>What are you planning?</legend>
         <div className={styles.chips}>
@@ -116,8 +124,8 @@ export default function AdvisorForm({ context = '', page, submitLabel = 'Send to
         )}
       </div>
       <p className={styles.field}>
-        <label className={styles.fieldLabel} htmlFor={`${id}-note`}>Anything we should know</label>
-        <textarea className={styles.textarea} rows={compact ? 2 : 4} id={`${id}-note`} value={note} onChange={(event) => setNote(event.target.value)} maxLength={500} />
+        <label className={styles.fieldLabel} htmlFor={`${id}-note`}>{noteLabel}</label>
+        <textarea className={styles.textarea} rows={noteRows ?? (compact ? 2 : 4)} id={`${id}-note`} value={note} onChange={(event) => setNote(event.target.value)} maxLength={noteMax} />
       </p>
       <input className={styles.hp} tabIndex={-1} autoComplete="off" aria-hidden="true" value={website} onChange={(event) => setWebsite(event.target.value)} name="website" />
       {state === 'invalid' && <p className={styles.formError} role="alert">Please add your name, a valid email and when you would travel.</p>}

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import AdvisorForm from './AdvisorForm';
 import Checks from './Checks';
 import CompareDuel from './CompareDuel';
+import FitQuiz from './FitQuiz';
 import HeroLooks from './HeroLooks';
 import HeroLoop from './HeroLoop';
 import Levels from './Levels';
@@ -44,6 +45,25 @@ const proof = [
   { count: 1, suffix: ' day', label: 'To a first reply', text: 'From a person, on working days. If we cannot help, we say so.' },
 ];
 
+const week = [
+  { day: 'Day 1', title: 'Landing', text: 'Your name on a card at arrivals. Twenty minutes later you are watching the city from the back seat.', image: '/images/home/kadikoy-ferry-pier.webp' },
+  { day: 'Day 2', title: 'The consultation', text: 'Your interpreter sits beside you. Every question from your list gets a written answer.', image: '/images/istanbul/balat-houses.jpg' },
+  { day: 'Day 3', title: 'The day itself', text: 'Nothing else is planned. Your advisor waits, and drives back to the hotel with you.', image: '/images/home/hair-restoration.jpg' },
+  { day: 'Day 4', title: 'Rest', text: 'A quiet room on the water, meals that suit recovery, and a phone that someone answers.', image: '/images/istanbul/ortakoy-mosque.jpg' },
+  { day: 'Day 5', title: 'Check-up, then the Bosphorus', text: 'A short visit in the morning. In the afternoon the ferry, slowly, with tea.', image: '/images/istanbul/bosphorus-ferry.jpg' },
+  { day: 'Day 6', title: 'The city, at your pace', text: 'The bazaar before the crowds and a table locals book for themselves.', image: '/images/home/grand-bazaar-lamps.jpg' },
+  { day: 'Day 7', title: 'Home', text: 'A driver to the airport, your documents in one folder, and a date for the first follow-up.', image: '/images/istanbul/maidens-tower.jpg' },
+];
+
+const leftOut = [
+  { reason: 'Would not name the operating doctor in writing', note: 'If we cannot learn who performs the procedure, neither can you.' },
+  { reason: 'No itemised quote after two requests', note: 'A single package price hides what is counted and what is extra.' },
+  { reason: 'Authorisation we could not verify', note: 'We check the public registers ourselves. A certificate on a wall is not enough.' },
+  { reason: 'Reviews that lead nowhere', note: 'Praise that cannot be traced to a dated, independent source does not count.' },
+  { reason: 'A deposit asked for before answers', note: 'Countdowns and last places are sales tools. They tell you nothing about care.' },
+  { reason: 'No written plan for after you fly home', note: 'Follow-up that depends on one coordinator’s goodwill is not a plan.' },
+];
+
 const after = ['Your note reaches an advisor in Istanbul', 'A person replies within one working day', 'You decide whether to go further. No charge until then'];
 
 export default function PreviewHome() {
@@ -77,6 +97,25 @@ export default function PreviewHome() {
           <h2 id="why-title">The price is rarely the problem. <em>Choosing blind is.</em></h2>
         </header>
         <OfferScan />
+      </section>
+
+      <section className={styles.quote} id="quote" aria-labelledby="quote-title">
+        <div className={`${styles.wrap} ${styles.quoteGrid}`}>
+          <div data-reveal>
+            <p className={styles.label}>Already have an offer?</p>
+            <h2 id="quote-title">Send it to us. <em>We read it for free.</em></h2>
+            <p className={styles.quoteLede}>Paste the offer a clinic sent you. Within one working day a person writes back with three things.</p>
+            <ol className={styles.quoteGets}>
+              <li><b>What is missing</b><span>The lines a complete offer should have, and yours does not.</span></li>
+              <li><b>What is unclear</b><span>Words such as “all inclusive” and “guarantee”, turned into plain questions.</span></li>
+              <li><b>What to ask in writing</b><span>Three questions to send back before you pay any deposit.</span></li>
+            </ol>
+            <p className={styles.quoteSafe}>Please leave out medical reports, photos and ID numbers. The price and what it says is included are enough. We use the text only to answer you. This is a reading of an offer, not medical advice.</p>
+          </div>
+          <div data-reveal style={{ '--d': '120ms' } as React.CSSProperties}>
+            <AdvisorForm compact listen={false} page="/preview#quote" context="Quote review request" title="Send the offer you received" sub="Free. A written reading within one working day." noteLabel="Paste the offer: the price and what it says is included" noteRows={6} noteMax={700} submitLabel="Read my offer" />
+          </div>
+        </div>
       </section>
 
       <section className={styles.one} id="about" aria-labelledby="about-title">
@@ -116,6 +155,25 @@ export default function PreviewHome() {
         </div>
       </section>
 
+      <section className={styles.out} id="left-out" aria-labelledby="out-title">
+        <div className={`${styles.wrap} ${styles.outGrid}`}>
+          <header data-reveal>
+            <p className={styles.label}>Not on the list</p>
+            <h2 id="out-title">A list is defined by <em>what it leaves out.</em></h2>
+            <p>We do not name the places we pass over. We do publish why. These are the reasons a clinic does not reach the ITO List, however well it advertises.</p>
+            <p className={styles.outCount}>The number of places reviewed and left out will be shown here once the first review round is complete.</p>
+          </header>
+          <ol className={styles.outList}>
+            {leftOut.map((item, index) => (
+              <li key={item.reason} data-reveal style={{ '--d': `${index * 60}ms` } as React.CSSProperties}>
+                <strong>{item.reason}</strong>
+                <span>{item.note}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       <section className={styles.deckScene} id="steps" aria-labelledby="steps-title" data-scene>
         <div className={styles.deckPin}>
           <div className={`${styles.wrap} ${styles.deckGrid}`}>
@@ -151,6 +209,40 @@ export default function PreviewHome() {
           </header>
           <div data-reveal><Levels /></div>
         </div>
+      </section>
+
+      <section className={styles.fit} id="fit" aria-labelledby="fit-title">
+        <Image src="/images/istanbul/golden-horn-rooftops.jpg" alt="" fill sizes="100vw" />
+        <div className={`${styles.wrap} ${styles.fitGrid}`}>
+          <div data-reveal>
+            <p className={styles.label}>Not sure which level?</p>
+            <h2 id="fit-title">Sixty seconds. <em>Four questions.</em></h2>
+            <p>Answer them and we show the level that fits and the first step to take. Nothing is sent until you choose to send it.</p>
+          </div>
+          <div data-reveal style={{ '--d': '120ms' } as React.CSSProperties}><FitQuiz /></div>
+        </div>
+      </section>
+
+      <section className={styles.week} id="week" aria-labelledby="week-title">
+        <div className={styles.wrap}>
+          <header className={styles.head} data-reveal>
+            <div>
+              <p className={styles.label}>A week as our guest</p>
+              <h2 id="week-title">From the arrivals hall <em>to your own front door.</em></h2>
+            </div>
+            <p><span className={styles.sampleFlag}>Illustrative</span> A hair restoration week at the Private level, as we plan it. Real guest stories will replace this once our first guests have travelled.</p>
+          </header>
+        </div>
+        <ol className={styles.weekRail}>
+          {week.map((item) => (
+            <li key={item.day}>
+              <figure><Image src={item.image} alt="" fill sizes="(max-width: 640px) 72vw, 340px" /></figure>
+              <p className={styles.weekDay}>{item.day}</p>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className={styles.section} id="abroad" aria-labelledby="abroad-title">
