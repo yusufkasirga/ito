@@ -5,6 +5,7 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { BlobPreconditionFailedError } from '@vercel/blob';
 import { gateway, storeConfigured } from '../../lib/admin-store.mjs';
+import { coreLocales } from '../../lib/i18n/locales.mjs';
 
 const env = { BLOB_READ_WRITE_TOKEN: 'vercel_blob_rw_teststore_test_only_dummy_token' };
 const time = 1_800_000_000_000;
@@ -51,6 +52,15 @@ function fakeBlob() {
   };
   return { files, calls, seed, sdk, options: { env, blobImpl: sdk, now: () => time } };
 }
+
+test('an enquiry is saved in every language that has an enquiry form', async () => {
+  for (const { code } of coreLocales()) {
+    const mock = fakeBlob();
+    const lead = { ...valid, locale: code, page: code === 'en' ? '/' : `/${code}` };
+    assert.deepEqual(await gateway('create', lead, mock.options), { id, inserted: true, notification_status: 'pending' }, code);
+  }
+  await assert.rejects(gateway('create', { ...valid, locale: 'xx' }, fakeBlob().options), /^Error: admin-store-unavailable$/);
+});
 
 test('private immutable create and replay never expose storage details', async () => {
   const mock = fakeBlob();
