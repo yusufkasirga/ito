@@ -1,0 +1,173 @@
+// Polish text of the shared parts of the site: menu, enquiry form, enquiry block, home page.
+// Shape and field notes: lib/i18n/messages/types.ts
+//
+// Written for readers in Poland in the direct second person that Polish sites
+// use, without gendered forms, not translated line by line. Guides are still
+// English, so their links carry `english: true`.
+
+import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
+import type { EnquiryMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
+
+export const header: HeaderMessages = {
+  contact: 'Zaplanuj wizytę', language: 'Język', navigation: 'Menu główne', open: 'Otwórz menu', close: 'Zamknij menu', menu: 'Twoja droga do Turcji', search: 'Szukaj w poradnikach', guideTopics: 'Tematy bloga i poradników', help: 'Pilna pomoc',
+  contactHref: '/pl#contact',
+  searchHref: '/blog#guide-search',
+  groups: [
+    {
+      id: 'private', label: 'Podróże prywatne', href: '/services/tourism',
+      description: 'Trasa ułożona wokół Twoich zainteresowań, terminu i tempa, które lubisz.',
+      overview: 'Zobacz, jak planujemy podróże prywatne',
+      links: [
+        { label: 'Poznaj kierunki', href: '/all-turkiye-destinations' },
+        { label: 'Kultura, kuchnia i przeżycia', href: '/blog?topic=experiences' },
+        { label: 'Przed wyjazdem', href: '/blog?topic=planning' },
+        { label: 'Kiedy jechać', href: '/blog?topic=seasons' },
+      ],
+    },
+    {
+      id: 'health', label: 'Turystyka medyczna', href: '/services/medical-tourism',
+      description: 'Poznaj możliwości, przygotuj pytania i zaplanuj wyjazd wokół terminu zabiegu.',
+      overview: 'Czytaj poradniki',
+      links: [
+        { label: 'Jak sprawdzić klinikę i lekarza', href: '/blog?topic=health&focus=verification' },
+        { label: 'Koszty i pisemne wyceny', href: '/blog?topic=health&focus=costs' },
+        { label: 'Rekonwalescencja i plan podróży', href: '/blog?topic=health&focus=recovery' },
+        { label: 'Prawa pacjenta i prywatność', href: '/blog?topic=health&focus=rights' },
+      ],
+    },
+    {
+      id: 'destinations', label: 'Kierunki', href: '/all-turkiye-destinations',
+      description: 'Znajdź swoją Turcję: od kilku dni w mieście po spokojne wybrzeże.',
+      overview: 'Wszystkie kierunki',
+      links: [
+        { label: 'Stambuł', href: '/destinations/istanbul' },
+        { label: 'Kapadocja', href: '/destinations/cappadocia' },
+        { label: 'Efez', href: '/destinations/ephesus' },
+        { label: 'Antalya', href: '/destinations/antalya' },
+        { label: 'Bodrum', href: '/destinations/bodrum' },
+        { label: 'Porównaj kierunki', href: '/destinations/compare' },
+      ],
+    },
+    {
+      id: 'guides', label: 'Blog i poradniki', href: '/blog',
+      description: 'Praktyczne odpowiedzi na pytania, które pojawiają się przed wyjazdem.',
+      overview: 'Wszystkie artykuły',
+      links: [
+        { label: 'Szukaj w poradnikach', href: '/blog#guide-search' },
+        { label: 'Turystyka medyczna', href: '/blog?topic=health' },
+        { label: 'Kierunki i trasy', href: '/blog?topic=destinations' },
+        { label: 'Noclegi i przeżycia', href: '/blog?topic=experiences' },
+        { label: 'Przed wyjazdem', href: '/blog?topic=planning' },
+        { label: 'Pory roku i wydarzenia', href: '/blog?topic=seasons' },
+        { label: 'Biznes i życie w Turcji', href: '/blog?topic=business' },
+        { label: 'Pilna pomoc', href: '/urgent-help' },
+      ],
+    },
+    {
+      id: 'about', label: 'O ITO', href: '/about',
+      description: 'Poznaj ITO, nasz sposób pracy i zasady redakcyjne.',
+      overview: 'Poznaj nas',
+      links: [
+        { label: 'Jak pracujemy i ile to kosztuje', href: '/how-we-work' },
+        { label: 'Kryteria oceny usługodawców', href: '/standard' },
+        { label: 'Zasady redakcyjne', href: '/editorial-policy' },
+        { label: 'Dane firmy', href: '/legal-notice' },
+        { label: 'Kontakt z ITO', href: '/contact' },
+      ],
+    },
+  ],
+};
+
+export const leadForm: LeadFormMessages = {
+  titles: ['Co sprowadza Cię do Turcji?', 'Jaką podróż planujesz?', 'Jak możemy się z Tobą skontaktować?'],
+  interest: 'Czego dotyczy zapytanie', interestPlaceholder: 'Wybierz temat',
+  interests: ['Planowanie podróży prywatnej', 'Pytanie ogólne'],
+  unavailable: 'Dla tej usługi zapytania online są obecnie niedostępne.',
+  timeline: 'Kiedy chcesz jechać?', timelinePlaceholder: 'Wybierz przybliżony termin',
+  timelines: ['W ciągu 2 tygodni', 'Za 2–4 tygodnie', 'Za 1–2 miesiące', 'Za 2–3 miesiące', 'Za 3–6 miesięcy', 'Za ponad 6 miesięcy', 'Jeszcze nie wiem'],
+  optional: 'Opcjonalnie',
+  tripLabels: { groupSize: 'Liczba podróżnych', destination: 'Miejsca, które bierzesz pod uwagę', support: 'W czym mamy pomóc?' },
+  destinations: ['Stambuł', 'Kapadocja', 'Wybrzeże Egejskie', 'Wybrzeże Śródziemnomorskie', 'Kilka regionów', 'Inny region', 'Jeszcze nie wiem'],
+  support: ['Plan podróży', 'Wybór noclegów', 'Transport na miejscu', 'Zaplanowanie całego wyjazdu'],
+  styles: ['Kultura i życie miasta', 'Kuchnia i lokalne przeżycia', 'Wybrzeże i spokojne tempo', 'Wyjazd rodzinny'],
+  stylesLabel: 'Co chcesz odkryć?',
+  tripNote: 'Co jest dla Ciebie najważniejsze w tej podróży?',
+  samples: {
+    'istanbul-3-days': 'Na podstawie trzydniowego planu Stambułu',
+    'istanbul-food-days': 'Kulinarne dni w Stambule',
+    'kas-3-days': 'Trzy spokojne dni w Kaş',
+    'turkiye-5-days': 'Pięć dni w Stambule i Kapadocji',
+    'istanbul-car-free-family': 'Stambuł z dziećmi bez samochodu',
+  },
+  removeSample: 'Usuń przykład',
+  questionTitle: 'O co chcesz zapytać?',
+  question: 'Twoje pytanie',
+  questionHelp: `Do ${QUESTION_LIMIT} znaków. Nie podawaj informacji o zdrowiu, numerów dokumentów ani danych płatniczych.`,
+  name: 'Imię i nazwisko', namePlaceholder: 'Imię i nazwisko', country: 'Kraj', countryPlaceholder: 'Polska, Wielka Brytania, Niemcy…',
+  contact: 'Preferowany sposób kontaktu', contactPlaceholder: 'Wybierz sposób kontaktu',
+  contacts: ['E-mail', 'WhatsApp', 'Rozmowa telefoniczna', 'Rozmowa wideo'],
+  email: 'E-mail', phone: 'Numer telefonu', phoneHelp: 'Podaj numer z kierunkowym kraju, na przykład +48 601 234 567.',
+  back: 'Wstecz', next: 'Dalej →', send: 'Wyślij zapytanie', sending: 'Wysyłanie…', retry: 'Spróbuj ponownie',
+  errors: { select: 'Wybierz jedną z opcji.', required: 'To pole jest wymagane.', email: 'Podaj poprawny adres e-mail.', phone: 'Podaj poprawny numer telefonu ze znakiem + i kierunkowym kraju.', question: 'Napisz krótką wiadomość zwykłym tekstem.' },
+  failure: 'Nie udało się potwierdzić odbioru zapytania. Twoje dane zostały w formularzu. Spróbuj ponownie albo skontaktuj się z ITO bezpośrednio.',
+  successTitle: 'Dziękujemy. Zapytanie zostało zapisane.',
+  successTrip: 'Zespół ITO zapozna się z zapytaniem i omówi z Tobą trasę oraz zakres planowania.',
+  successQuestion: 'Zespół ITO zapozna się z Twoim pytaniem.',
+  successChannels: ['Odpowiemy e-mailem.', 'Napiszemy do Ciebie na WhatsAppie.', 'Zadzwonimy pod podany numer.', 'Napiszemy e-mail, żeby umówić rozmowę wideo.'],
+  whatsapp: 'Napisz do nas na WhatsAppie', directEmail: 'Napisz e-mail do ITO',
+  safety: 'W pierwszej wiadomości nie przesyłaj dokumentacji medycznej, zdjęć, dokumentów tożsamości ani danych płatniczych.',
+  privacy: 'Tych danych używamy, żeby odpowiedzieć na Twoje zapytanie.', privacyLink: 'Polityka prywatności',
+  step: 'Krok {step} z {total}',
+  privacyHref: '/privacy',
+};
+
+export const enquiry: EnquiryMessages = {
+  eyebrow: 'Zapytaj ITO',
+  title: 'Masz pytanie o swoją podróż?',
+  lede: 'Zostaw swoje dane, a ktoś z zespołu ITO odpowie Ci osobiście. Bez zobowiązań i bez automatycznych telefonów sprzedażowych.',
+  points: ['Każde zapytanie czyta człowiek', 'Odpowiadamy e-mailem, przez WhatsApp, telefonicznie lub na wideo', 'Niezależne planowanie: płacisz nam Ty, nie usługodawcy'],
+  trip: 'Planowanie podróży prywatnej', other: 'Pytanie ogólne',
+};
+
+export const home: HomeMessages = {
+  meta: {
+    title: 'Turcja: poradniki i planowanie podróży prywatnych | Itinerary of Türkiye',
+    description: 'Poznaj kierunki w Turcji, czytaj praktyczne poradniki o podróży i turystyce medycznej albo zaplanuj prywatny wyjazd z niezależnym zespołem ITO.',
+  },
+  skip: 'Przejdź do treści', eyebrow: 'Twój niezależny przewodnik po Turcji',
+  title: 'Odkryj Turcję. Z dobrym planem.',
+  intro: 'Porównaj kierunki, przeczytaj praktyczne poradniki albo zaplanuj prywatną podróż z ITO.',
+  photoAlt: 'Panorama Stambułu z minaretami meczetu na tle pomarańczowego nieba o zachodzie słońca', caption: 'Stambuł o zachodzie słońca',
+  browse: 'Opowiedz nam o swojej podróży', browseHref: '#contact',
+  moreGuides: 'Poradniki i artykuły',
+  essentialsTitle: 'Co warto wiedzieć przed wyjazdem',
+  essentials: [
+    { label: 'Wiza i wjazd', description: 'Czego wymaga Twój paszport', href: '/blog/turkey-visa-requirements-2026', english: true },
+    { label: 'Z lotniska do hotelu', description: 'Dojazd z lotnisk w Stambule', href: '/blog/istanbul-airport-transfer', english: true },
+    { label: 'Budżet podróży', description: 'Przykładowe koszty wyjazdu', href: '/blog/turkey-trip-cost-2026', english: true },
+    { label: 'Gdzie się zatrzymać', description: 'Wybór okolicy na nocleg', href: '/blog?q=where+to+stay', english: true },
+    { label: 'Karta SIM i internet', description: 'Łączność od razu po przylocie', href: '/blog/turkiye-mobile-data-sim-esim-visitors', english: true },
+    { label: 'Pilna pomoc', description: 'Numer alarmowy i oficjalne instytucje', href: '/urgent-help', english: true },
+  ],
+  planningTitle: 'Jaką podróż planujesz?', planningIntro: 'Przy planowaniu podróży prywatnej zakres pracy i opłatę za usługę ustalamy na piśmie, zanim zaczniemy. Koszty innych usługodawców podajemy osobno.',
+  tourismTitle: 'Podróże prywatne', tourismCopy: 'Trasa dopasowana do Twoich zainteresowań, czasu i tempa. Omówimy, jakiej pomocy potrzebujesz przy noclegach, przewodnikach i transferach.', tourismAction: 'Zobacz, jak planujemy podróże prywatne',
+  healthTitle: 'Poradniki o turystyce medycznej', healthCopy: 'Przeczytaj, jak sprawdzić informacje o klinice, porównać pisemne wyceny i przygotować pytania o opiekę po powrocie. Decyzje medyczne podejmuj ze swoim lekarzem.', healthAction: 'Przeczytaj stronę informacyjną',
+  healthGuide: { label: 'Wszystkie poradniki na ten temat', description: 'Ogólne informacje, które pomogą w przygotowaniach.', href: '/blog?topic=health', english: true },
+  placesTitle: 'Od czego zacząć?', places: [
+    { label: 'Stambuł', description: 'Dzielnice, muzea i spacery nad Bosforem.', href: '/destinations/istanbul', english: true },
+    { label: 'Kapadocja', description: 'Doliny, skalne miasta i wybór miejsca na nocleg.', href: '/destinations/cappadocia', english: true },
+    { label: 'Antalya', description: 'Stare miasto, wybrzeże i starożytne zabytki.', href: '/destinations/antalya', english: true },
+  ],
+  processTitle: 'Najpierw jasność. Potem decyzja.', steps: [
+    { title: 'Opowiedz o planach', copy: 'Napisz, po co jedziesz, jakie terminy wchodzą w grę i jakiej pomocy szukasz.' },
+    { title: 'Ustalamy zakres', copy: 'Wyjaśniamy, czym może zająć się ITO, a co zostaje po Twojej stronie lub u innego usługodawcy.' },
+    { title: 'Umowa na piśmie', copy: 'Zanim zacznie się płatna praca, sprawdzasz opłatę za usługę, jej zakres i osobne koszty usługodawców.' },
+  ], processLink: 'Jak pracujemy i ile to kosztuje', aboutTitle: 'O ITO', aboutCopy: 'Poradniki, dzięki którym przygotujesz się samodzielnie, i osobiste planowanie, gdy potrzebujesz wsparcia.', aboutLink: 'Poznaj ITO', aboutHref: '/about', aboutEnglish: true,
+  contactTitle: 'Co chcesz zaplanować?', contactCopy: 'Zapytaj o planowanie podróży prywatnej albo zadaj pytanie ogólne.', contactNote: 'W pierwszym zapytaniu nie przesyłaj informacji o zdrowiu, dokumentacji medycznej, dokumentów tożsamości ani danych płatniczych.',
+  privateInterest: 'Planowanie podróży prywatnej', otherInterest: 'Pytanie ogólne', footerLabel: 'Informacje o ITO',
+  footerLinks: [
+    { label: 'Prywatność', href: '/privacy', english: true },
+    { label: 'Regulamin', href: '/terms', english: true },
+    { label: 'Dane firmy', href: '/legal-notice', english: true },
+  ],
+};
