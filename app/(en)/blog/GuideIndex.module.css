@@ -220,3 +220,8 @@
 /* Page and section titles share the site display face (see --ito-display in globals.css). */
 .intro h1, .sectionHeading h2, .resultsHeading h2, .helpPanel h2, .emptyState h3 { font-family: var(--ito-display); letter-spacing: -.04em; }
 .footer { justify-content: flex-end; }
+/* Touch screens: links that stand on their own get a finger-sized height (44px). */
+@media (pointer: coarse) {
+  .quickQuestions > div { gap: 0 30px; }
+  .quickQuestions a { display: inline-flex; align-items: center; min-height: 44px; }
+}

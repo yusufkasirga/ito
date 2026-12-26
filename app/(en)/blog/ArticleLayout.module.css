@@ -194,3 +194,14 @@
 /* Page and section titles share the site display face (see --ito-display in globals.css). */
 .opening h1, .prose h2, .faq h2, .sources h2, .relatedHeading h2 { font-family: var(--ito-display); letter-spacing: -.035em; }
 .page:has(> footer:last-child) > main { padding-bottom: clamp(48px, 6vw, 80px); }
+/* Touch screens: links that stand on their own get a finger-sized height (44px). */
+@media (pointer: coarse) {
+  .breadcrumbs ol { gap: 0; align-items: center; }
+  .breadcrumbs li { align-items: center; }
+  .breadcrumbs a, .metadata a { display: inline-flex; align-items: center; min-height: 44px; }
+  .mobileToc { padding-block: 8px; }
+  .mobileToc summary { padding-block: 8px; }
+  .mobileToc a { padding: 11px 0; }
+  .sources li > a { display: inline-block; padding-block: 9px; }
+  .sources li { margin-top: 8px; }
+}
