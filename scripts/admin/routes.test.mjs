@@ -218,7 +218,7 @@ test('public intake remains unavailable until the private inbox is configured', 
 });
 
 test('every interest offered by the real public form is accepted by the intake route', async () => {
-  const source = ts.createSourceFile('LeadForm.tsx', readFileSync(new URL('../../app/components/LeadForm.tsx', import.meta.url), 'utf8'), ts.ScriptTarget.ES2022, true, ts.ScriptKind.TSX);
+  const source = ts.createSourceFile('LeadForm.tsx', readFileSync(new URL('../../app/(en)/components/LeadForm.tsx', import.meta.url), 'utf8'), ts.ScriptTarget.ES2022, true, ts.ScriptKind.TSX);
   let interests;
   function visit(node) {
     if (ts.isVariableDeclaration(node) && node.name.getText(source) === 'INTERESTS' && ts.isArrayLiteralExpression(node.initializer)) {

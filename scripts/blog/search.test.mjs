@@ -39,7 +39,7 @@ function loadTs(relative) {
   return exports;
 }
 
-const { blogEntries } = loadTs('app/blog/blogCatalog.ts');
+const { blogEntries } = loadTs('app/(en)/blog/blogCatalog.ts');
 const { GUIDE_TOPICS, getGuideListing, getGuideTopic, guideListingHref } = loadTs('lib/guide-topics.ts');
 const { getGuideReferenceEntries, getGuideSearchCatalog, guideIndexEntries } = loadTs('lib/guide-search-catalog.ts');
 const { rankGuideSearch } = loadTs('lib/guide-search.ts');
@@ -166,7 +166,7 @@ test('health facets, invalid parameters and search pagination preserve their URL
 });
 
 test('GET results describe relevance and provide a real, optional topic-suggestion route', () => {
-  const source = readFileSync(path.join(root, 'app/blog/page.tsx'), 'utf8');
+  const source = readFileSync(path.join(root, 'app/(en)/blog/page.tsx'), 'utf8');
   assert.ok(source.includes('Most relevant first'));
   assert.ok(source.includes('Search English guides, destinations and practical travel pages.'));
   assert.match(source, /href="mailto:info@itineraryofturkiye\.com\?subject=Guide%20topic%20suggestion"[^>]*>Suggest a guide topic by email<\/a>/);

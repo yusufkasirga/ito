@@ -28,7 +28,7 @@ Localizations must preserve substantive coverage while adapting search language,
 
 ### Page layout (all articles)
 
-Every article — Journal, legacy guide, German guide and the five-locale content records — renders through `app/blog/ArticleLayout.tsx`, the structure of `/blog/turkiye-tourism-2026`: full-bleed hero, two-column body with the sticky "Work with us" card, FAQ, sources, the closing `TurkiyeInfographic` panel ("Türkiye at a glance" cards plus the article's own published/updated/read-time/sources/languages figures), "More from the Journal" cards and the CTA band. New JSON records need no layout work. Infographic copy lives in `app/blog/articleCopy.ts`; keep it to verifiable facts — no unsourced statistics.
+Every article — Journal, legacy guide, German guide and the five-locale content records — renders through `app/(en)/blog/ArticleLayout.tsx`, the structure of `/blog/turkiye-tourism-2026`: full-bleed hero, two-column body with the sticky "Work with us" card, FAQ, sources, the closing `TurkiyeInfographic` panel ("Türkiye at a glance" cards plus the article's own published/updated/read-time/sources/languages figures), "More from the Journal" cards and the CTA band. New JSON records need no layout work. Infographic copy lives in `app/(en)/blog/articleCopy.ts`; keep it to verifiable facts — no unsourced statistics.
 
 ## 4. Review and publication gates
 

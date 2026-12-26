@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
-import { blogLocales, blogPath, getBlogEntries, getBlogLanguages } from './blog/blogCatalog';
-import { destinationSlugs } from './destinations/destinationData';
+import { blogLocales, blogPath, getBlogEntries, getBlogLanguages } from '@/app/(en)/blog/blogCatalog';
+import { destinationSlugs } from '@/app/(en)/destinations/destinationData';
 import { getLibraryArticles } from '@/lib/library-content.mjs';
 import { SITE_URL } from '@/lib/config';
 import { getStaticPageLanguages, isSearchPreview } from '@/lib/site-seo';

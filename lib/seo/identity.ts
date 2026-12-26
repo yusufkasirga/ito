@@ -1,4 +1,5 @@
 import { SITE_URL } from '../config';
+import { liveLocales } from '../i18n/locales.mjs';
 
 // Who the site is, stated once. Structured data, llms.txt checks and page
 // metadata read these values instead of repeating strings.
@@ -15,7 +16,7 @@ export const ORGANIZATION_EMAIL = 'itineraryofturkiye@gmail.com';
 export const SOCIAL_PROFILES = ['https://www.instagram.com/itineraryofturkiye'];
 
 /** Languages the site publishes in, as BCP 47 tags. */
-export const SITE_LANGUAGES = ['en', 'de', 'ru', 'zh-CN', 'ko', 'es'];
+export const SITE_LANGUAGES = liveLocales().map((language) => language.tag);
 
 /** Share image used when a page has no picture of its own. */
 export const DEFAULT_SHARE_IMAGE = {

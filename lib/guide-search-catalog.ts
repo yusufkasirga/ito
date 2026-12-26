@@ -1,7 +1,7 @@
-import type { BlogEntry } from '@/app/blog/blogCatalog';
-import { blogArticles } from '@/app/blog/blogPosts';
-import { blogPosts } from '@/app/blogs/blogData';
-import { destinations } from '@/app/destinations/destinationData';
+import type { BlogEntry } from '@/app/(en)/blog/blogCatalog';
+import { blogArticles } from '@/app/(en)/blog/blogPosts';
+import { blogPosts } from '@/app/(en)/blogs/blogData';
+import { destinations } from '@/app/(en)/destinations/destinationData';
 import { getContentArticles } from './blog-content.mjs';
 import { getLibraryArticles } from './library-content.mjs';
 import { getGuideTopic, type GuideTopicId } from './guide-topics';

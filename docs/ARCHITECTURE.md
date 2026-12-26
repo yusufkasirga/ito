@@ -7,10 +7,11 @@ breaking search visibility.
 ## 1. The parts
 
 ```
-app/            Pages and their components (Next.js App Router)
+app/            Pages and their components (Next.js App Router), one folder group per language
 content/        Articles as JSON files, one file per article and language
 lib/            Shared logic with no page of its own
   seo/          Everything search engines and AI crawlers are told
+  i18n/         The list of languages
 public/         Images, videos, llms.txt
 scripts/        Checks and tests that run before every build
 config/         Settings of the article pipeline
@@ -25,14 +26,33 @@ step, so anything a test must import is written this way.
 
 | Address | Source |
 | --- | --- |
-| `/`, `/about`, `/contact`, `/services`, legal pages | `app/<path>/page.tsx` |
-| `/de/...`, `/ru/...` | `app/de/`, `app/ru/` (hand-written translations of fixed pages) |
-| `/blog`, `/blog/<slug>` | `app/blog/` |
+| `/`, `/about`, `/contact`, `/services`, legal pages | `app/(en)/<path>/page.tsx` |
+| `/de/...`, `/ru/...` | `app/(de)/de/`, `app/(ru)/ru/` (hand-written translations of fixed pages) |
+| `/blog`, `/blog/<slug>` | `app/(en)/blog/` |
 | `/<language>/blog/...` for es, ko, zh-cn | `app/[locale]/blog/` |
-| `/destinations/<slug>` | `app/destinations/` |
-| `/services/<slug>` | `app/services/[slug]/` (library articles filed under services) |
+| `/destinations/<slug>` | `app/(en)/destinations/` |
+| `/services/<slug>` | `app/(en)/services/[slug]/` (library articles filed under services) |
 | `/admin`, `/api/...` | Private. Blocked in `robots.txt`, sent with `noindex` headers |
 | `/preview/...` | Design previews. `noindex`, not in the sitemap |
+
+### Languages and root layouts
+
+The site has no single `app/layout.tsx`. Each language owns a root layout so
+that `<html lang>` and the text direction are correct in the HTML itself:
+
+| Folder | Serves | Root layout |
+| --- | --- | --- |
+| `app/(en)/` | English, no URL prefix. Also holds the shared components | `app/(en)/layout.tsx` |
+| `app/(de)/de/`, `app/(ru)/ru/` | German and Russian fixed pages | `app/(de)/layout.tsx`, `app/(ru)/layout.tsx` |
+| `app/[locale]/` | Every other language, by URL prefix | `app/[locale]/layout.tsx` |
+
+All of them render one document, `app/_root/RootDocument.tsx`, and export the
+same defaults from `lib/seo/root-metadata.ts`. Folders in brackets like `(en)`
+do not appear in addresses. A new page file must sit inside one of these
+folders; a page placed directly under `app/` has no document and fails the
+build. `app/global-not-found.tsx` is the 404 page for addresses that match
+nothing. The list of languages is `lib/i18n/locales.mjs`; see
+`docs/LANGUAGES.md`.
 
 Fixed pages are listed once in `lib/seo/routes.mjs`. That register feeds the
 sitemap and the language links, and `scripts/seo/routes.test.mjs` fails the
@@ -40,7 +60,7 @@ build when the register and the `app/` folder disagree.
 
 ## 3. Content collections
 
-Every article address is produced by one catalog, `app/blog/blogCatalog.ts`,
+Every article address is produced by one catalog, `app/(en)/blog/blogCatalog.ts`,
 which merges these sources:
 
 | Source | Where | Notes |
@@ -48,13 +68,13 @@ which merges these sources:
 | `library` | `content/library/*.json` | The large guide library. Schema: `lib/library-content.d.mts`. Checked by `scripts/library/validate.mjs` |
 | `content` | `content/blog/<language>/*.json` | Dated articles in five languages. Schema: `lib/blog-content.d.mts`. Procedure: `docs/blog-automation.md` |
 | `translation` | `content/article-translations/published.json` | Approved translations of older articles |
-| `journal`, `guide` | `app/blog/blogPosts.ts`, `app/blogs/blogData*.ts` | The first hand-written articles, kept in code |
+| `journal`, `guide` | `app/(en)/blog/blogPosts.ts`, `app/(en)/blogs/blogData*.ts` | The first hand-written articles, kept in code |
 
-City pages are data, not articles: `app/destinations/destinationData.ts` holds
-the core cities and `app/destinations/entries/` holds one file per province
+City pages are data, not articles: `app/(en)/destinations/destinationData.ts` holds
+the core cities and `app/(en)/destinations/entries/` holds one file per province
 added later (`docs/destination-pages.md`).
 
-All articles render through one template, `app/blog/ArticleLayout.tsx`, so a
+All articles render through one template, `app/(en)/blog/ArticleLayout.tsx`, so a
 change to dates, bylines, sources or structured data is made once.
 
 Merged and renamed articles keep their old addresses alive through
@@ -68,8 +88,8 @@ into permanent redirects.
 | Site name, email, social profiles, default share image | `lib/seo/identity.ts` |
 | Which fixed pages exist, which are in the sitemap, which are translations of each other | `lib/seo/routes.mjs` |
 | Canonical and language links of fixed pages | `getStaticPageAlternates()` in `lib/site-seo.ts` |
-| Canonical and language links of articles | `getBlogAlternates()` in `app/blog/blogCatalog.ts` |
-| Structured data (schema.org) | Builders in `lib/seo/schema.ts`, rendered by `app/components/JsonLd.tsx` |
+| Canonical and language links of articles | `getBlogAlternates()` in `app/(en)/blog/blogCatalog.ts` |
+| Structured data (schema.org) | Builders in `lib/seo/schema.ts`, rendered by `app/(en)/components/JsonLd.tsx` |
 | `sitemap.xml` | `app/sitemap.ts` |
 | `robots.txt` | `app/robots.ts` |
 | Preview and development builds stay out of search | `isSearchPreview()` in `lib/site-seo.ts` |
@@ -78,13 +98,10 @@ Each page sets its own title and description through Next.js `metadata` or
 `generateMetadata`. Each page needs a canonical link to itself, exactly one
 `<h1>`, and a title no other page uses.
 
-`npm run seo:check` reads the built HTML and enforces these rules. It runs in
-CI after the build. Its warnings are a to-do list, not noise:
-
-- `<html lang>` is `en` in the raw HTML of every translated page and is only
-  corrected in the browser (`LocalizedDocumentLanguage`). Fixing it needs one
-  root layout per language (route groups), which moves most of `app/`.
-- Long titles and descriptions get cut in results.
+`npm run seo:check` reads the built HTML and enforces these rules, including
+the language and text direction stated in `<html>`. It runs in CI after the
+build. Its warnings (long titles and descriptions, pages without a share
+image) are a to-do list, not noise.
 
 ## 5. AI search and assistants (GEO)
 
@@ -109,7 +126,7 @@ prove. The checks in `scripts/` guard the format; they cannot judge substance.
 
 ## 6. Enquiries
 
-`app/components/LeadForm.tsx` validates with `lib/lead-form.mjs` and posts to
+`app/(en)/components/LeadForm.tsx` validates with `lib/lead-form.mjs` and posts to
 `app/api/leads/route.ts`, which stores the enquiry in private Vercel Blob
 storage. The browser then sends the notification email through Web3Forms.
 The password-protected panel at `/admin` lists stored enquiries
@@ -117,7 +134,7 @@ The password-protected panel at `/admin` lists stored enquiries
 
 ## 7. Analytics
 
-`app/components/SiteAnalytics.tsx` starts Vercel Web Analytics only after a
+`app/(en)/components/SiteAnalytics.tsx` starts Vercel Web Analytics only after a
 human signal, to keep bots out of the numbers (`lib/bot-signals.mjs`).
 Google Tag Manager loads on the live site only (`lib/gtm.ts`).
 
@@ -140,7 +157,7 @@ CI (`.github/workflows/ci.yml`) lints changed files, builds, then runs
 ## 10. Recipes
 
 **Add a fixed page**
-1. Create `app/<path>/page.tsx` with `metadata` that includes
+1. Create `app/(en)/<path>/page.tsx` with `metadata` that includes
    `alternates: getStaticPageAlternates('/<path>')`.
 2. Add the path to `STATIC_PAGES` in `lib/seo/routes.mjs`.
 3. If it is a translation of an existing page, add it to that page's entry in

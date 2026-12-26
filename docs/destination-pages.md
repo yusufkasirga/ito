@@ -4,7 +4,7 @@ Goal: a guide page under `/destinations/<slug>` for each of Türkiye's 81 provin
 
 ## Where a page lives
 
-One file per place in `app/destinations/entries/<slug>.ts`, exported as a `Destination` and added to the array in `app/destinations/entries/index.ts`. Add the place to `DESTINATIONS` in `app/all-turkiye-destinations/page.tsx`. Sitemap, FAQ and breadcrumb schema, related guides and the pairing links are generated from the entry. The entry is plain data, so it can move to a new page template without rewriting.
+One file per place in `app/(en)/destinations/entries/<slug>.ts`, exported as a `Destination` and added to the array in `app/(en)/destinations/entries/index.ts`. Add the place to `DESTINATIONS` in `app/all-turkiye-destinations/page.tsx`. Sitemap, FAQ and breadcrumb schema, related guides and the pairing links are generated from the entry. The entry is plain data, so it can move to a new page template without rewriting.
 
 ## What every page must carry
 
@@ -30,7 +30,7 @@ The image-led template tells the place section by section, so each entry also ca
 - Report closures and restorations that the source shows.
 - No prices. No invented first-hand visits. No em dashes, no stock phrases, no promotional paragraph about ITO.
 - Byline is "ITO Editorial Team" (rendered by the template).
-- Every page ships with a photo of the place itself: `public/images/dest/<slug>.jpg` (about 2560 px wide), the slug added to `lib/destinationPhotos.ts`, an alt text in `app/destinations/photography.ts` and in `destinationDescriptions` in `app/blog/articlePresentation.ts`, a focus point in `lib/imageFocus.ts` when the subject is off-centre, and the credit in `docs/launch/image-credits.md`. Source is Pexels: find the photo page by web search (`pexels.com <place>`), download from `images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&cs=tinysrgb&w=2560`, then look at the file and confirm it shows the place named. No recognisable faces. If no verifiable photo exists, the page waits and the next place in the order is taken instead.
+- Every page ships with a photo of the place itself: `public/images/dest/<slug>.jpg` (about 2560 px wide), the slug added to `lib/destinationPhotos.ts`, an alt text in `app/(en)/destinations/photography.ts` and in `destinationDescriptions` in `app/(en)/blog/articlePresentation.ts`, a focus point in `lib/imageFocus.ts` when the subject is off-centre, and the credit in `docs/launch/image-credits.md`. Source is Pexels: find the photo page by web search (`pexels.com <place>`), download from `images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&cs=tinysrgb&w=2560`, then look at the file and confirm it shows the place named. No recognisable faces. If no verifiable photo exists, the page waits and the next place in the order is taken instead.
 - A district gets its own page only if it has enough of its own to fill the template. Otherwise it stays a `districts` item on the province page.
 - Before writing, search `content/library/` and `content/blog/en/` for existing guides to the place and make sure the page links to them and does not repeat them.
 
