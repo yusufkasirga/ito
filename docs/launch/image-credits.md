@@ -107,3 +107,12 @@ Pexels License. İstanbul konulu rehberlerin çoğunda aynı gün batımı kares
 Pexels License. Her kare o ile ait olduğu görsel olarak kontrol edilerek seçildi (bkz. docs/destination-pages.md).
 - `public/images/dest/kayseri.jpg`: https://www.pexels.com/photo/welcome-billboard-of-mount-erciyes-kayseri-turkey-19271759/ (Ahmed)
 - `public/images/dest/mersin.jpg`: https://www.pexels.com/photo/a-view-of-the-maiden-s-castle-in-turkey-13434044/ (Berfin Bilkay)
+
+## İl sayfaları galeri kareleri (26 Ara 2026, Pexels)
+Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
+- `public/images/dest/kayseri/02-castle-square-night.jpg`: https://www.pexels.com/photo/people-on-the-street-near-burunguz-camii-mosque-and-kayseri-castle-in-kayseri-turkey-during-nighttime-10860991/ (Yusuf Eray Sayıcı)
+- `public/images/dest/kayseri/03-hunat-hatun.jpg`: https://www.pexels.com/photo/hunat-hatun-complex-buildings-in-kayseri-turkey-19185826/ (Mehmet Turgut Kirkgoz)
+- `public/images/dest/kayseri/04-talas-houses.jpg`: https://www.pexels.com/photo/cityscape-of-kayseri-19299645/ (Ahmed)
+- `public/images/dest/mersin/02-kizkalesi-shore.jpg`: https://www.pexels.com/photo/view-of-the-maidens-castle-on-an-island-in-mersin-province-of-turkey-17373585/ (Umut Dağlı)
+- `public/images/dest/mersin/03-mersin-harbour.jpg`: https://www.pexels.com/photo/boats-moored-at-a-sea-harbor-mersin-turkey-13081252/ (mustaf4ucar)
+- `public/images/dest/mersin/04-mersin-coast.jpg`: https://www.pexels.com/photo/vibrant-coastal-skyline-of-mersin-turkiye-30312932/ (Fatih Uslu)

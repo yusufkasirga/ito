@@ -16,6 +16,14 @@ One file per place in `app/destinations/entries/<slug>.ts`, exported as a `Desti
 - `sources`: the pages the facts were checked against, and `reviewed` with the check date.
 - `pairWith`: existing slugs only. Add the new slug to one or two neighbouring pages so links run both ways.
 
+## Plans
+
+Each entry ends with `plans`: short itineraries for 1, 3 and 7 days (`{ days, title, summary, todo[], eat[] }`). Every `todo` item uses sights and districts already on the page, in a drivable order. Where the place does not fill the time, say so in `summary` and widen the plan to the region (Kayseri's week includes Cappadocia), or use shorter lengths such as 1, 2 and 4 days. `eat` names local dishes and products only, never restaurants, and each must be checkable: prefer foods registered as geographical indications with the Turkish Patent and Trademark Office (search `ci.turkpatent.gov.tr` or news of the registration) and add the source to `sources`. No prices.
+
+## Gallery
+
+The image-led template tells the place section by section, so each entry also carries `gallery`: five or six verified photos (`public/images/dest/<slug>/<nn>-<subject>.jpg`, 1920 px wide), the first being the establishing shot. Each has `alt`, the `subject` it illustrates and a `credit`. Aim for six to eight landscape frames at least 1920 px wide; portrait frames only suit district cards. The first frame opens the page full-screen, so prefer one whose upper half is calm or dark (sky, sea, a plain wall), because the city name is set over it. The template matches a photo to a section when `subject` appears inside an attraction or district name, so write `subject` exactly as that name (for example `Mount Erciyes`, `Talas`). Checked and rejected so far: photos titled Uzuncaburç or "Roman columns, Mersin" on Pexels that actually show the Temple of Apollo at Side, and ski photos with fir forest (Erciyes has no trees). Still missing: Kültepe, Soğanlı and food for Kayseri; the sinkholes, Tarsus, Kanlıdivane and Anamur for Mersin.
+
 ## Rules
 
 - Every date, distance, height and status comes from a source opened on the day. Prefer the Ministry of Culture and Tourism (`turkishmuseums.com/museums?s=<province>`, `kvmgm.ktb.gov.tr` for the UNESCO lists), the airport operator and the municipality. If a fact cannot be confirmed, leave it out.

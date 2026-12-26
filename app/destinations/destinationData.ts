@@ -21,6 +21,25 @@ export interface DestinationFaq {
   a: string;
 }
 
+export interface DestinationImage {
+  src: string;
+  alt: string;
+  subject: string;
+  credit: { name: string; url: string };
+}
+
+export interface DestinationPlan {
+  // Planın süresi (gün). Küçük yerlerde 7 yerine o yere uyan süre kullanılır.
+  days: number;
+  title: string;
+  // Tek cümle: kime uygun, nereyi kapsıyor (bölgeyle birleşiyorsa burada söylenir)
+  summary: string;
+  // Sırasıyla yapılacaklar; her madde sayfadaki bir attraction ya da ilçeye dayanır
+  todo: string[];
+  // Ne yenir: yalnız doğrulanabilir yöresel yemek/ürün adları, mekân adı yok
+  eat: string[];
+}
+
 export interface Destination {
   slug: string;
   name: string;
@@ -45,6 +64,10 @@ export interface Destination {
   sources?: { label: string; url: string }[];
   // Son doğrulama tarihi (YYYY-MM-DD)
   reviewed?: string;
+  // Bölüm bölüm anlatım için doğrulanmış, o yere ait fotoğraflar (ilk kare kapak)
+  gallery?: DestinationImage[];
+  // Sayfa altındaki kısa planlar (genelde 1, 3 ve 7 gün)
+  plans?: DestinationPlan[];
 }
 
 // Denetlenmiş, destinasyona uygun görseller (bkz. D-63):

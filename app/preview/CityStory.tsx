@@ -4,28 +4,14 @@ import { getDestination, type Destination } from '@/app/destinations/destination
 import { destinationPhoto } from '@/app/destinations/photography';
 import AdvisorForm from './AdvisorForm';
 import CityChapters from './CityChapters';
-import CityPlans, { type Plan } from './CityPlans';
+import CityPlans from './CityPlans';
 import Shell from './Shell';
 import styles from './Preview.module.css';
-import { previewPlans } from './destinations/previewPlans';
 
 type Photo = { src: string; alt: string; subject: string; position?: string; credit?: { name: string; url: string } };
 
-// Until the city entries carry their own `gallery`, the preview reads the
-// photo sets the city-pages work has already verified.
-const previewGalleries: Record<string, Photo[]> = {
-  kayseri: [
-    { src: '/images/dest/kayseri/02-castle-square-night.jpg', alt: 'Bürüngüz Mosque and the walls of Kayseri Castle at night', subject: 'City centre and castle', credit: { name: 'Yusuf Eray Sayıcı', url: 'https://www.pexels.com/photo/people-on-the-street-near-burunguz-camii-mosque-and-kayseri-castle-in-kayseri-turkey-during-nighttime-10860991/' } },
-    { src: '/images/dest/kayseri/01-erciyes.jpg', alt: 'Mount Erciyes and the ski lifts above Kayseri', subject: 'Mount Erciyes', credit: { name: 'Ahmed', url: 'https://www.pexels.com/photo/welcome-billboard-of-mount-erciyes-kayseri-turkey-19271759/' } },
-    { src: '/images/dest/kayseri/03-hunat-hatun.jpg', alt: 'The tomb and minaret of the Hunat Hatun Complex in Kayseri', subject: 'Hunat Hatun Complex', credit: { name: 'Mehmet Turgut Kirkgoz', url: 'https://www.pexels.com/photo/hunat-hatun-complex-buildings-in-kayseri-turkey-19185826/' } },
-    { src: '/images/dest/kayseri/04-talas-houses.jpg', alt: 'Old stone houses on the hillside at Talas, Kayseri', subject: 'Talas', credit: { name: 'Ahmed', url: 'https://www.pexels.com/photo/cityscape-of-kayseri-19299645/' } },
-  ],
-};
-
 function photosFor(city: Destination): Photo[] {
-  const own = (city as Destination & { gallery?: Photo[] }).gallery;
-  if (own?.length) return own;
-  if (previewGalleries[city.slug]) return previewGalleries[city.slug];
+  if (city.gallery?.length) return city.gallery;
   const photo = destinationPhoto(city.slug);
   if (photo) return [{ src: photo.src, alt: photo.alt, subject: photo.regional ? photo.alt : city.name, position: photo.position }];
   return city.cover ? [{ src: city.cover, alt: city.name, subject: city.name }] : [];
@@ -56,7 +42,7 @@ export default function CityStory({ city, live = false, guides = [], compareHref
   });
   const [opening, ...rest] = city.intro;
   const pairs = city.pairWith.map((other) => getDestination(other)).filter((other): other is Destination => Boolean(other));
-  const plans = (city as Destination & { plans?: Plan[] }).plans ?? previewPlans[city.slug] ?? [];
+  const plans = city.plans ?? [];
   const facts = [
     { label: 'Best time', text: city.practical.bestTime },
     { label: 'How long', text: city.practical.howLong },
