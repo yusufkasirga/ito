@@ -7,17 +7,14 @@ import { WEB3FORMS_ACCESS_KEY, SITE_URL } from '@/lib/config';
 export const runtime = 'nodejs';
 export const maxDuration = 30;
 
-async function notify(lead: Record<string, unknown>) {
-  const response = await fetch('https://api.web3forms.com/submit', {
-    method: 'POST', cache: 'no-store', signal: AbortSignal.timeout(8000),
-    headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: SITE_URL },
-    body: JSON.stringify({
-      access_key: WEB3FORMS_ACCESS_KEY,
-      from_name: 'Itinerary of Türkiye',
-      ...leadEmail(lead, { locale: String(lead.locale), page: String(lead.page), adminUrl: `${SITE_URL}/admin` }),
-    }),
-  });
-  if (!response.ok || (await response.json())?.success !== true) throw new Error('notification-failed');
+// Web3Forms refuses submissions made from a server on its free plan (403), so
+// the route hands the ready email back and the visitor's browser delivers it.
+function teamEmail(lead: Record<string, unknown>) {
+  return {
+    access_key: WEB3FORMS_ACCESS_KEY,
+    from_name: 'Itinerary of Türkiye',
+    ...leadEmail(lead, { locale: String(lead.locale), page: String(lead.page), adminUrl: `${SITE_URL}/admin` }),
+  };
 }
 
 export async function POST(request: Request) {
@@ -37,14 +34,7 @@ export async function POST(request: Request) {
     const payload = { ...data, locale: body.locale, page: body.page, requestId: body.requestId };
     const saved = await gateway('create', { ...payload, request_hash: digest(JSON.stringify(payload)) }) as { id?: string; inserted?: boolean };
     if (!saved.id) throw new Error('not-saved');
-    if (saved.inserted) {
-      let status = 'sent';
-      try { await notify(payload); }
-      catch { status = 'failed'; }
-      try { await gateway('notify', { id: saved.id, status }); }
-      catch { console.error('ITO notification status could not be updated'); }
-    }
-    // A saved enquiry is accepted even if its secondary email notification fails.
-    return privateJson({ success: true });
+    // A repeated request identity is accepted without a second email.
+    return privateJson(saved.inserted ? { success: true, email: teamEmail(payload) } : { success: true });
   } catch { return privateJson({ error: 'unavailable' }, 503); }
 }

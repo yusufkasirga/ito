@@ -262,31 +262,32 @@ test('new enquiries outside private trips and general interest are declined with
   }
 });
 
-test('private trip enquiries are emailed to the team with their details and a reply address', async () => {
+test('private trip enquiries return the team email with their details and a reply address', async () => {
   const host = harness();
   const trip = { groupSize: '3–5', tripStyles: 'coast,family', tripSample: 'kas-3-days', tripNote: 'Leave mornings flexible.' };
   const form = { ...validLead, interest: 'Tourism', country: '', timeline: '2–4 weeks', page: '/', ...trip };
   const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', form));
   assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), { success: true });
+  const { email, ...result } = await response.json();
+  assert.deepEqual(result, { success: true });
   const create = host.calls.find(call => call.operation === 'create');
   assert.equal(create.data.interest, form.interest);
   assert.equal(create.data.email, form.email);
   assert.equal(create.data.timeline, form.timeline);
   assert.equal(create.data.country, '');
   for (const [key, value] of Object.entries(trip)) assert.equal(create.data[key], value);
-  assert.equal(host.emails.length, 1);
-  assert.deepEqual(JSON.parse(host.emails[0].init.body), {
+  // The email service rejects server submissions, so the route never calls it.
+  assert.equal(host.emails.length, 0);
+  assert.deepEqual(email, {
     access_key: 'test-only-public-form-key',
     from_name: 'Itinerary of Türkiye',
     subject: `Yeni başvuru: ${form.name} · ${[form.interest, trip.destination, form.timeline].filter(Boolean).join(' · ')}`,
-    message: JSON.parse(host.emails[0].init.body).message,
+    message: email.message,
     replyto: form.email,
   });
-  const message = JSON.parse(host.emails[0].init.body).message;
-  for (const value of [form.name, form.email, form.timeline, ...Object.values(trip)]) assert.ok(message.includes(value), value);
-  assert.ok(message.includes(`${origin}/admin`));
-  assert.equal(host.calls.at(-1).data.status, 'sent');
+  for (const value of [form.name, form.email, form.timeline, ...Object.values(trip)]) assert.ok(email.message.includes(value), value);
+  assert.ok(email.message.includes(`${origin}/admin`));
+  assert.deepEqual(host.calls.map(call => call.operation), ['rate', 'create']);
 });
 
 test('public intake validates trip details before storage or notification', async () => {
@@ -297,21 +298,6 @@ test('public intake validates trip details before storage or notification', asyn
     assert.equal(host.calls.length, 0);
     assert.equal(host.emails.length, 0);
   }
-});
-
-test('saved enquiries remain accepted when secondary email fails and record failed notification', async () => {
-  let host;
-  host = harness({ fetchImpl: async () => {
-    assert.equal(host.calls.at(-1).operation, 'create');
-    throw new Error('test-only-email-failure');
-  } });
-  const response = await host.load('app/api/leads/route.ts').POST(mutation('/api/leads', validLead));
-  assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), { success: true });
-  assert.equal(host.emails.length, 1);
-  assert.deepEqual(host.calls.map(call => call.operation), ['rate', 'create', 'notify']);
-  assert.deepEqual(JSON.parse(JSON.stringify(host.calls.at(-1).data)), { id: leadId, status: 'failed' });
-  privateResponse(response);
 });
 
 test('retries of saved request identities succeed without a second external email', async () => {
