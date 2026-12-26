@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import { SITE_URL } from '@/lib/config';
+import { EDITORIAL_TEAM } from '@/lib/seo/identity';
 import type { ContentLocale } from '@/lib/blog-content.mjs';
 import { getPostBySlug, type BlogPost } from '../blogs/blogData';
 import { blogPath, getBlogEntries } from './blogCatalog';
@@ -18,7 +19,7 @@ export function GuideArticle({ post, locale }: { post: BlogPost; locale: Content
     datePublished: post.dateISO,
     dateModified: post.updatedISO ?? post.dateISO,
     inLanguage: locale,
-    author: { '@type': 'Organization', name: 'Itinerary of Türkiye', url: SITE_URL },
+    author: { '@type': 'Organization', name: EDITORIAL_TEAM, url: `${SITE_URL}/about` },
     publisher: { '@type': 'Organization', name: 'Itinerary of Türkiye', url: SITE_URL },
     mainEntityOfPage: url,
   };
@@ -33,7 +34,7 @@ export function GuideArticle({ post, locale }: { post: BlogPost; locale: Content
       locale, slug: post.slug, title: post.title, category: post.category, accent: '#10243a',
       heroPrimary: post.coverImage, heroFallback: post.coverImage,
       dateISO: post.dateISO, updatedISO: post.updatedISO, readTime: post.readTime,
-      author: { name: 'Itinerary of Türkiye', url: '/about' },
+      author: { name: EDITORIAL_TEAM, url: '/about' },
       excerpt: post.excerpt, blocks: blocksFromStrings(post.content), faq: post.faq,
       related: locale === 'en' ? relatedGuides(`/blog/${post.slug}`) : relatedEntries(getBlogEntries(locale), post.slug, post.category),
       jsonLd: faqJsonLd ? [articleJsonLd, faqJsonLd] : [articleJsonLd],

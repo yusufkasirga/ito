@@ -31,9 +31,9 @@ export default function ContactPage() {
               </a>
             </li>
             <li>
-              <a href="mailto:info@itineraryofturkiye.com">
+              <a href="mailto:itineraryofturkiye@gmail.com">
                 <Icon name="message" size={22} />
-                <span><strong>Email</strong><span>info@itineraryofturkiye.com</span></span>
+                <span><strong>Email</strong><span>itineraryofturkiye@gmail.com</span></span>
                 <PageArrow />
               </a>
             </li>

@@ -56,7 +56,7 @@ export default function LegalNoticePage() {
 
         <h2 style={S.h2}>Contact</h2>
         <div style={S.dl}>
-          Email: <a href="mailto:info@itineraryofturkiye.com" style={S.a}>info@itineraryofturkiye.com</a><br />
+          Email: <a href="mailto:itineraryofturkiye@gmail.com" style={S.a}>itineraryofturkiye@gmail.com</a><br />
           Phone / WhatsApp: <a href={`tel:${tel}`} style={S.a}>{phone}</a>
         </div>
         <p style={S.p}>
