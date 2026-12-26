@@ -165,3 +165,19 @@ test('oversized intake fields are rejected before a request', async () => {
     }), /invalid-form/);
   }
 });
+
+test('a saved enquiry delivers its team email from the browser and survives an email failure', async () => {
+  const email = { access_key: 'test-only-public-form-key', subject: 'Yeni başvuru', message: 'Ad: Sample Visitor' };
+  const calls = [];
+  await sendLead(valid, {
+    ...options,
+    fetchImpl: async (url, init) => {
+      calls.push({ url, init });
+      if (url !== '/api/leads') throw new Error('test-only-email-failure');
+      return { ok: true, json: async () => ({ success: true, email }) };
+    },
+  });
+  assert.deepEqual(calls.map(call => call.url), ['/api/leads', 'https://api.web3forms.com/submit']);
+  assert.deepEqual(JSON.parse(calls[1].init.body), email);
+  assert.equal(calls[1].init.keepalive, true);
+});
