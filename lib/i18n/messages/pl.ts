@@ -6,7 +6,7 @@
 // English, so their links carry `english: true`.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Zaplanuj wizytę', language: 'Język', navigation: 'Menu główne', open: 'Otwórz menu', close: 'Zamknij menu', menu: 'Twoja droga do Turcji', search: 'Szukaj w poradnikach', guideTopics: 'Tematy bloga i poradników', help: 'Pilna pomoc',
@@ -175,7 +175,7 @@ export const home: HomeMessages = {
 export const footer: FooterMessages = {
   home: '/pl', homeLabel: 'ITO. Itinerary of Türkiye, strona główna', navLabel: 'Stopka', legalLabel: 'Informacje prawne',
   groups: [
-    { title: 'Poznaj Turcję', links: [{ label: 'Poradniki i artykuły (po angielsku)', href: '/blog' }, { label: 'Wszystkie kierunki (po angielsku)', href: '/all-turkiye-destinations' }] },
+    { title: 'Poznaj Turcję', links: [{ label: 'The ITO List', href: '/pl/the-ito-list' }, { label: 'Poradniki i artykuły (po angielsku)', href: '/blog' }, { label: 'Wszystkie kierunki (po angielsku)', href: '/all-turkiye-destinations' }] },
     { title: 'Planuj z ITO', links: [{ label: 'Usługi', href: '/pl/services' }, { label: 'Kontakt', href: '/pl#contact' }] },
     { title: 'O ITO', links: [{ label: 'O nas (po angielsku)', href: '/about' }] },
   ],
@@ -223,4 +223,27 @@ export const services: ServicesMessages = {
     },
   ],
   cta: { title: ['Opowiedz nam', 'o swojej podróży.'], text: 'Napisz, jaką prywatną podróż planujesz i jakiej pomocy potrzebujesz.', href: '/pl#contact', action: 'Wyślij zapytanie' },
+};
+
+export const itoList: ListMessages = {
+  meta: { title: 'The ITO List: kliniki, hotele, restauracje i transfery w Turcji', description: 'Kliniki przeszczepu włosów i stomatologiczne, hotele, restauracje i firmy transferowe w Turcji, sprawdzone według opublikowanych pytań. Przy każdej informacji podajemy, kto ją podaje.' },
+  eyebrow: 'Przewodnik przygotowany na podstawie informacji publicznych',
+  lede: 'Miejsca w Turcji, które sprawdziliśmy według tych samych opublikowanych pytań. Od żadnego z nich nie bierzemy pieniędzy. Każdy profil pokazuje, co mówi niezależne źródło, co miejsce mówi o sobie i czego jeszcze nie wiemy.',
+  stats: { examined: 'Sprawdzone miejsca', published: 'Opublikowane profile', leftOut: 'Pominięte' },
+  note: 'Ostatnia aktualizacja: {date}. Kolejność jest alfabetyczna. To nie jest ranking, a nic na tej stronie nie stanowi porady medycznej.',
+  tiers: {
+    list: { label: 'Na liście ITO', meaning: 'Każde pytanie wstępne zostało potwierdzone w źródle, które możemy wskazać.' },
+    reviewed: { label: 'Przejrzane', meaning: 'Przeczytaliśmy publicznie dostępne informacje. Co najmniej jedno pytanie wstępne pozostaje otwarte.' },
+  },
+  categories: {
+    hair: { label: 'Przeszczep włosów', lede: 'Chirurdzy i kliniki w Stambule, sprawdzeni według pięciu pytań.' },
+    dental: { label: 'Stomatologia', lede: 'Kliniki stomatologiczne, sprawdzone według tych samych pięciu pytań.' },
+    hotel: { label: 'Hotele', lede: 'Miejsca noclegowe, które wyróżniła już niezależna selekcja.' },
+    restaurant: { label: 'Restauracje', lede: 'Restauracje z niezależnego przewodnika, ze sprawdzeniem, czy jadają tam mieszkańcy.' },
+    transfer: { label: 'Transfery VIP', lede: 'Firmy transferowe, sprawdzone pod kątem zezwoleń i stałej ceny na piśmie.' },
+  },
+  profiles: 'Profile są napisane po angielsku.',
+  leftOut: { title: 'Kogo pominęliśmy', text: 'Nie podajemy nazw miejsc, które pomijamy. Powód i liczbę publikujemy na stronie angielskiej.' },
+  cta: { title: ['Chcesz, żebyśmy sprawdzili', 'miejsce dla Ciebie?'], text: 'Napisz, jaką klinikę, hotel lub firmę rozważasz i czego chcesz się dowiedzieć.', href: '/pl#contact', action: 'Wyślij zapytanie' },
+  byline: 'Opracowanie: zespół redakcyjny ITO. ITO nie otrzymuje żadnych płatności od miejsc na tej stronie.',
 };

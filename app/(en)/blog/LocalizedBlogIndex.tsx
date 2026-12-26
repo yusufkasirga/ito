@@ -16,6 +16,9 @@ const searchCopy: Record<BlogLocale, { label: string; button: string; empty: str
   ru: { label: 'Поиск по путеводителям', button: 'Найти', empty: 'По вашему запросу ничего не найдено.', reset: 'Показать все путеводители' },
 };
 
+// Languages whose guide index carries the site menu; the value is the URL code.
+const MENU_LOCALES: Partial<Record<BlogLocale, string>> = { ru: 'ru', es: 'es', 'zh-CN': 'zh-cn' };
+
 export default function LocalizedBlogIndex({
   locale,
   entries = getBlogEntries(locale),
@@ -28,8 +31,9 @@ export default function LocalizedBlogIndex({
   const copy = blogCopy[locale];
   const search = searchCopy[locale];
   const indexPath = blogPath(locale);
+  const menuLocale = MENU_LOCALES[locale];
   return <>
-    {locale === 'ru' && <SiteHeader locale="ru" />}
+    {menuLocale && <SiteHeader locale={menuLocale} />}
     <main className="localized-blog" lang={locale}>
       <style>{`
         .localized-blog { background: #071726; min-height: 100vh; color: #fffaf1; font-family: var(--font-inter), system-ui, sans-serif; padding: 46px 24px 80px; }
@@ -57,7 +61,7 @@ export default function LocalizedBlogIndex({
         @media (max-width: 760px) { .localized-blog-intro { grid-template-columns: 1fr; } }
       `}</style>
       <div className="localized-blog-wrap">
-        {locale !== 'ru' && <Link href={indexPath} style={{ color: '#e6c78b', textDecoration: 'none', fontWeight: 800, display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>Itinerary of Türkiye</Link>}
+        {!menuLocale && <Link href={indexPath} style={{ color: '#e6c78b', textDecoration: 'none', fontWeight: 800, display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>Itinerary of Türkiye</Link>}
         <div className="localized-blog-intro">
           <div>
             <h1>{copy.journal}</h1>

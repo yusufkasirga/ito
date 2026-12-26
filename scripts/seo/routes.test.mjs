@@ -31,8 +31,10 @@ function messagePages() {
     .flatMap((language) => {
       const file = path.join(appDir, `../lib/i18n/messages/${language.code}.ts`);
       if (!fs.existsSync(file)) return [];
-      const hasServices = /^export const services\b/m.test(fs.readFileSync(file, 'utf8'));
-      return [`/${language.code}`, ...(hasServices ? [`/${language.code}/services`] : [])];
+      const text = fs.readFileSync(file, 'utf8');
+      // One page per exported block: services -> /<code>/services, itoList -> /<code>/the-ito-list.
+      const pages = [['services', 'services'], ['itoList', 'the-ito-list']].filter(([name]) => new RegExp(`^export const ${name}\\b`, 'm').test(text));
+      return [`/${language.code}`, ...pages.map(([, segment]) => `/${language.code}/${segment}`)];
     });
 }
 

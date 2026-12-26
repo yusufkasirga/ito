@@ -74,5 +74,22 @@ export type ServicesMessages = {
 
 export type Messages = {
   header: HeaderMessages; leadForm: LeadFormMessages; enquiry: EnquiryMessages;
-  home?: HomeMessages; footer?: FooterMessages; services?: ServicesMessages;
+  home?: HomeMessages; footer?: FooterMessages; services?: ServicesMessages; itoList?: ListMessages;
+};
+
+/** Text of the localized The ITO List page. Profiles themselves stay English. */
+export type ListMessages = {
+  meta: { title: string; description: string };
+  eyebrow: string;
+  lede: string;
+  stats: { examined: string; published: string; leftOut: string };
+  /** `{date}` is replaced with the date of the last update. */
+  note: string;
+  /** The two tiers. "list" only when every entry question is confirmed from a source; "reviewed" when at least one is open. */
+  tiers: Record<'list' | 'reviewed', { label: string; meaning: string }>;
+  categories: Record<'hair' | 'dental' | 'hotel' | 'restaurant' | 'transfer', { label: string; lede: string }>;
+  profiles: string;
+  leftOut: { title: string; text: string };
+  cta: { title: [string, string]; text: string; href: string; action: string };
+  byline: string;
 };

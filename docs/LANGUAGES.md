@@ -25,6 +25,18 @@ foreign visitors), grouped by the language those visitors read.
 | Spanish | open | Spain 0.42 m, plus Latin America | Already published; wide reach beyond Spain |
 | Chinese (Simplified) | open | China 0.54 m, up 38.7% on 2025 | Already published; fastest growing market |
 
+All ten have a home page, menu, enquiry form and services page. German,
+Russian, Spanish and Chinese also have guides in their own language; the Spanish
+and Chinese menus point at those guides, the other languages at the English ones.
+
+The ITO List page in each language explains the list and its two tiers and
+names the places; the profiles themselves are English and are marked so. The
+records in `content/ito-list` are not translated.
+
+After a language goes live, send one enquiry from its form on the live site
+and check that it is saved in the panel. A page that renders is not proof
+that the form works.
+
 ### Second ten
 
 Korean (open, already published), Italian (0.77 m), Romanian (1.06 m),
@@ -51,10 +63,10 @@ served by Russian first.
    to `lib/i18n/messages/<code>.ts`, rewrite it for the new audience (their
    countries in the examples, their phone format, links to guides they can
    read), and add it to `lib/i18n/messages/index.ts`. That one file holds the
-   menu, the home page, the services page, the footer, the enquiry form and
-   the enquiry block.
+   menu, the home page, the services page, The ITO List page, the footer, the
+   enquiry form and the enquiry block.
 4. **Set the status to `live` and `core: true`** in `lib/i18n/locales.mjs`,
-   and add the home and services pages to `STATIC_PAGES` and to their groups in
+   and add the home, services and The ITO List pages to `STATIC_PAGES` and to their groups in
    `LANGUAGE_GROUPS` in `lib/seo/routes.mjs`. The home page is then served by
    `app/[locale]/page.tsx`, the language appears in the language menu, and
    the enquiry API accepts it. No new route or component is needed.

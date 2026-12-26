@@ -6,7 +6,7 @@
 // English, so their links carry `english: true`.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Plan je bezoek', language: 'Taal', navigation: 'Hoofdmenu', open: 'Menu openen', close: 'Menu sluiten', menu: 'Jouw weg naar Turkije', search: 'Zoek in de gidsen', guideTopics: 'Onderwerpen van blog en gidsen', help: 'Dringende hulp',
@@ -175,7 +175,7 @@ export const home: HomeMessages = {
 export const footer: FooterMessages = {
   home: '/nl', homeLabel: 'ITO. Itinerary of Türkiye, startpagina', navLabel: 'Voettekst', legalLabel: 'Juridisch',
   groups: [
-    { title: 'Ontdek Turkije', links: [{ label: 'Gidsen en artikelen (Engels)', href: '/blog' }, { label: 'Alle bestemmingen (Engels)', href: '/all-turkiye-destinations' }] },
+    { title: 'Ontdek Turkije', links: [{ label: 'The ITO List', href: '/nl/the-ito-list' }, { label: 'Gidsen en artikelen (Engels)', href: '/blog' }, { label: 'Alle bestemmingen (Engels)', href: '/all-turkiye-destinations' }] },
     { title: 'Plannen met ITO', links: [{ label: 'Diensten', href: '/nl/services' }, { label: 'Contact', href: '/nl#contact' }] },
     { title: 'Over ITO', links: [{ label: 'Over ons (Engels)', href: '/about' }] },
   ],
@@ -223,4 +223,27 @@ export const services: ServicesMessages = {
     },
   ],
   cta: { title: ['Vertel ons', 'over je reis.'], text: 'Vertel welke privéreis je voor ogen hebt en welke hulp je bij de planning wilt.', href: '/nl#contact', action: 'Aanvraag sturen' },
+};
+
+export const itoList: ListMessages = {
+  meta: { title: 'The ITO List: klinieken, hotels, restaurants en transfers in Turkije', description: 'Haartransplantatie- en tandartsklinieken, hotels, restaurants en transferbedrijven in Turkije, gecontroleerd aan de hand van gepubliceerde vragen. Bij elke bewering staat wie haar doet.' },
+  eyebrow: 'Een gids op basis van openbare informatie',
+  lede: 'Plekken in Turkije die we aan de hand van dezelfde gepubliceerde vragen hebben gecontroleerd. We krijgen van geen enkele plek geld. Elk profiel laat zien wat een onafhankelijke bron zegt, wat de plek over zichzelf zegt en wat we nog niet weten.',
+  stats: { examined: 'Plekken bekeken', published: 'Profielen gepubliceerd', leftOut: 'Niet opgenomen' },
+  note: 'Laatst bijgewerkt op {date}. De volgorde is alfabetisch. Het is geen ranglijst, en niets op deze pagina is medisch advies.',
+  tiers: {
+    list: { label: 'Op The ITO List', meaning: 'Elke toelatingsvraag is bevestigd door een bron die we kunnen noemen.' },
+    reviewed: { label: 'Beoordeeld', meaning: 'We hebben de openbare gegevens gelezen. Ten minste één toelatingsvraag staat nog open.' },
+  },
+  categories: {
+    hair: { label: 'Haartransplantatie', lede: 'Chirurgen en klinieken in Istanbul, gecontroleerd aan de hand van vijf vragen.' },
+    dental: { label: 'Tandheelkunde', lede: 'Tandartsklinieken, gecontroleerd aan de hand van dezelfde vijf vragen.' },
+    hotel: { label: 'Hotels', lede: 'Verblijven die al door een onafhankelijke selectie zijn uitgelicht.' },
+    restaurant: { label: 'Restaurants', lede: 'Restaurants uit een onafhankelijke gids, met de controle of de bewoners er zelf ook eten.' },
+    transfer: { label: 'VIP-transfers', lede: 'Transferbedrijven, gecontroleerd op vergunningen en een vaste schriftelijke prijs.' },
+  },
+  profiles: 'De profielen zijn in het Engels geschreven.',
+  leftOut: { title: 'Wie we niet hebben opgenomen', text: 'Plekken die we niet opnemen, noemen we niet bij naam. De reden en het aantal publiceren we op de Engelse pagina.' },
+  cta: { title: ['Wil je dat we een plek', 'voor je controleren?'], text: 'Laat ons weten welke kliniek, welk hotel of welk bedrijf je overweegt en wat je wilt weten.', href: '/nl#contact', action: 'Aanvraag versturen' },
+  byline: 'Onderzoek door de redactie van ITO. ITO ontvangt geen betaling van de plekken op deze pagina.',
 };
