@@ -44,8 +44,8 @@ page at 1100, 1280 and 1440 px and shorten the labels if the page scrolls sidewa
 
 Korean (open: core pages and guides), Italian (open, 0.77 m), Romanian (open,
 1.06 m), Ukrainian (open, 1.03 m), Bulgarian (open, 2.46 m), Greek (open,
-0.54 m), Swedish (0.40 m),
-Czech (0.38 m), Georgian (1.23 m) and Azerbaijani (0.87 m).
+0.54 m), Swedish (open, 0.40 m), Czech (open, 0.38 m), Georgian (open, 1.23 m)
+and Azerbaijani (open, 0.87 m). All twenty languages now have their core pages.
 
 Bulgaria and Georgia rank high by head count, but most of those crossings are
 short border and shopping visits, not the planned private trips the service is

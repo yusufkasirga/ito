@@ -17,9 +17,13 @@ import * as ro from './ro';
 import * as uk from './uk';
 import * as bg from './bg';
 import * as el from './el';
+import * as sv from './sv';
+import * as cs from './cs';
+import * as ka from './ka';
+import * as az from './az';
 import type { Messages } from './types';
 
-const MESSAGES: Record<string, Messages> = { en, de, ru, es, 'zh-cn': zhCn, ar, fa, pl, nl, fr, ko, it, ro, uk, bg, el };
+const MESSAGES: Record<string, Messages> = { en, de, ru, es, 'zh-cn': zhCn, ar, fa, pl, nl, fr, ko, it, ro, uk, bg, el, sv, cs, ka, az };
 
 /** The text of a language, or undefined when the language has no core pages yet. */
 export function getMessages(code: string): Messages | undefined {
