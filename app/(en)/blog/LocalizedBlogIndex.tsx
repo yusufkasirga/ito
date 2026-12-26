@@ -17,7 +17,7 @@ const searchCopy: Record<BlogLocale, { label: string; button: string; empty: str
 };
 
 // Languages whose guide index carries the site menu; the value is the URL code.
-const MENU_LOCALES: Partial<Record<BlogLocale, string>> = { ru: 'ru', es: 'es', 'zh-CN': 'zh-cn' };
+const MENU_LOCALES: Partial<Record<BlogLocale, string>> = { ru: 'ru', es: 'es', 'zh-CN': 'zh-cn', ko: 'ko' };
 
 export default function LocalizedBlogIndex({
   locale,
