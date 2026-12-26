@@ -20,6 +20,7 @@ const FOCUS: Record<string, string> = {
   izmir: '50% 60%',
   kayseri: '70% 45%', // Erciyes zirvesi ve teleferik sağda
   mersin: '55% 48%', // kale ufuk çizgisinde, ortanın hafif sağında
+  sivas: '45% 45%', // Gök Medrese minareleri ortanın hafif solunda
 };
 
 export function destFocus(slug: string): string {

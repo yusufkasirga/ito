@@ -161,6 +161,7 @@ const destinationDescriptions: Record<DestinationPhoto, [place: string, alt: str
   van: ['Akdamar, Van', 'Akdamar Island and its Armenian church in Lake Van'],
   kayseri: ['Erciyes, Kayseri', 'Mount Erciyes and the ski lifts above Kayseri'],
   mersin: ['Kızkalesi, Mersin', 'The sea castle at Kızkalesi off the Mersin coast'],
+  sivas: ['Gök Medrese, Sivas', 'Gök Medrese and its twin brick minarets in Sivas at dusk'],
 };
 
 // Existing stock is documented in docs/launch/image-credits.md.

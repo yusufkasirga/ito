@@ -15,7 +15,7 @@ export const kayseri: Destination = {
     howLong: 'One full day for the city and Kültepe. Add a day for Soğanlı and the south, and two more if you are skiing.',
     gettingThere: 'Kayseri Erkilet Airport (ASR) is about 5 km from the city centre, with daily flights from both Istanbul airports. Erciyes is roughly 30 to 35 minutes from the airport by road and Göreme about 65 to 70 minutes.',
   },
-  pairWith: ['cappadocia', 'konya', 'ankara'],
+  pairWith: ['cappadocia', 'konya', 'ankara', 'sivas'],
   faq: [
     { q: 'Is Kayseri worth visiting, or only a gateway to Cappadocia?', a: 'It is worth at least one full day. Kültepe, the archaeology museum inside the castle and the Seljuk buildings of the centre tell a part of Anatolian history that the Cappadocian valleys do not, and all of it is close to the airport you are probably already using.' },
     { q: 'How far is Erciyes ski resort from Kayseri and from Cappadocia?', a: 'The Tekir gate is about 30 to 35 minutes from Kayseri Airport. From Göreme allow 75 to 95 minutes on dry winter roads, and longer during snowfall. Skiers usually sleep at the mountain or in the city for the ski days and move to Cappadocia before or after.' },

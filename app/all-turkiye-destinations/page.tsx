@@ -43,6 +43,7 @@ const DESTINATIONS: { name: string; note?: string }[] = [
   { name: 'Eskişehir', note: 'Student city' }, { name: 'Hatay', note: 'Ancient Antioch' }, { name: 'Adana', note: 'Kebab capital' }, { name: 'Diyarbakır', note: 'Walls on the Tigris' },
   { name: 'Edirne', note: 'Home of Selimiye' }, { name: 'Bitlis', note: 'Ahlat & crater lake' },
   { name: 'Kayseri', note: 'Erciyes & Kültepe' }, { name: 'Mersin', note: 'Sea castles & sinkholes' },
+  { name: 'Sivas', note: 'Seljuk portals & Divriği' },
 ];
 
 export default function DestinationsPage() {
