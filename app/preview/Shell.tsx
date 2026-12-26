@@ -2,6 +2,7 @@ import { Instrument_Sans, Instrument_Serif } from 'next/font/google';
 import Link from 'next/link';
 import HomeFooter from '@/app/components/home/HomeFooter';
 import { whatsAppUrl } from '@/lib/config';
+import Motion from './Motion';
 import styles from './Preview.module.css';
 
 const display = Instrument_Sans({ subsets: ['latin'], display: 'swap', variable: '--font-display' });
@@ -18,7 +19,8 @@ const links = [
 /** Shared frame of the proposed structure: notice, header, page, footer. */
 export default function Shell({ children, enquiryHref = '#advisor' }: { children: React.ReactNode; enquiryHref?: string }) {
   return (
-    <div className={`${styles.page} ${display.variable} ${accent.variable}`}>
+    <div className={`${styles.page} ${display.variable} ${accent.variable}`} data-motion-root>
+      <Motion />
       <p className={styles.notice}><strong>Önizleme.</strong> Bu sayfa yayında değil ve arama motorlarına kapalı. Klinik, otel ve restoran adları örnek veridir.</p>
       <header className={styles.header}>
         <div className={styles.headerRow}>

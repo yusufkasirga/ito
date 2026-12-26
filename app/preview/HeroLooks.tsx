@@ -5,17 +5,17 @@ import Link from 'next/link';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import styles from './Preview.module.css';
 
-type Look = { key: string; name: string; line: string; image: string; href: string; open: string };
+type Look = { key: string; name: string; line: string; image: string; href: string; open: string; film?: string };
 
 const looks: Look[] = [
-  { key: 'istanbul', name: 'Istanbul', line: 'Four days between two continents, planned hour by hour.', image: '/images/istanbul/maidens-tower.jpg', href: '/preview/istanbul', open: 'Open the Istanbul page' },
+  { key: 'istanbul', name: 'Istanbul', line: 'Four days between two continents, planned hour by hour.', image: '/videos/loops/galata.jpg', film: '/videos/loops/galata.mp4', href: '/preview/istanbul', open: 'Open the Istanbul page' },
   { key: 'hair', name: 'Hair restoration', line: 'Clinics compared on who operates, what is quoted and what follows.', image: '/images/home/hair-restoration.jpg', href: '#selection', open: 'Compare clinics' },
-  { key: 'cappadocia', name: 'Cappadocia', line: 'Balloons at dawn, valleys on foot, a cave room that is worth it.', image: '/images/dest/cappadocia.jpg', href: '/destinations/cappadocia', open: 'Open Cappadocia' },
+  { key: 'cappadocia', name: 'Cappadocia', line: 'Balloons at dawn, valleys on foot, a cave room that is worth it.', image: '/videos/loops/balloons.jpg', film: '/videos/loops/balloons.mp4', href: '/destinations/cappadocia', open: 'Open Cappadocia' },
   { key: 'smile', name: 'A new smile', line: 'Dental work planned around healing days, not around a sales call.', image: '/images/home/dental-veneers.jpg', href: '#selection', open: 'Compare clinics' },
   { key: 'bodrum', name: 'The Aegean', line: 'Bodrum and the coast, for recovery or for no reason at all.', image: '/images/dest/bodrum.jpg', href: '/destinations/bodrum', open: 'Open Bodrum' },
   { key: 'table', name: 'A table', line: 'Restaurants that locals book twice, with honest price bands.', image: '/images/home/turkish-breakfast.jpg', href: '#selection', open: 'See the tables' },
   { key: 'antalya', name: 'Antalya', line: 'Old town mornings and a sea you can swim in until November.', image: '/images/dest/antalya.jpg', href: '/destinations/antalya', open: 'Open Antalya' },
-  { key: 'stay', name: 'A stay', line: 'Hotels judged on quiet, access and what happens when plans change.', image: '/images/istanbul/ortakoy-mosque.jpg', href: '#selection', open: 'See the hotels' },
+  { key: 'stay', name: 'A stay', line: 'Hotels judged on quiet, access and what happens when plans change.', image: '/videos/loops/golden-horn.jpg', film: '/videos/loops/golden-horn.mp4', href: '#selection', open: 'See the hotels' },
 ];
 
 const COLS = 20;
@@ -37,6 +37,9 @@ export default function HeroLooks() {
   const shown = useRef(0);
   const frame = useRef(0);
   const auto = useRef(true);
+  const idle = useRef(0);
+  const film = useRef<HTMLVideoElement>(null);
+  const [filmFor, setFilmFor] = useState(-1);
   const root = useRef<HTMLElement>(null);
 
   const load = useCallback((index: number) => new Promise<HTMLImageElement>((resolve, reject) => {
@@ -121,7 +124,24 @@ export default function HeroLooks() {
     load((active + 1) % looks.length).catch(() => {});
   }, [active, load, play]);
 
-  // Turn through the looks on its own until the visitor takes over.
+  // Where a look has a few seconds of film, it starts once the picture has assembled.
+  useEffect(() => {
+    const video = film.current;
+    const src = looks[active].film;
+    if (!video) return;
+    video.pause();
+    if (!src || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    if (connection?.saveData) return;
+    const start = window.setTimeout(() => {
+      if (video.getAttribute('src') !== src) video.src = src;
+      video.currentTime = 0;
+      video.play().then(() => setFilmFor(active)).catch(() => {});
+    }, active === 0 && shown.current === 0 ? 900 : DURATION);
+    return () => window.clearTimeout(start);
+  }, [active]);
+
+  // Turn through the looks on its own; a pick pauses it for a while.
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     let visible = true;
@@ -130,11 +150,16 @@ export default function HeroLooks() {
     const warm = window.setTimeout(() => load(1).catch(() => {}), 1500);
     const timer = window.setInterval(() => {
       if (auto.current && visible && !document.hidden) setActive((value) => (value + 1) % looks.length);
-    }, 4600);
-    return () => { watcher.disconnect(); window.clearTimeout(warm); window.clearInterval(timer); cancelAnimationFrame(frame.current); };
+    }, 5200);
+    return () => { watcher.disconnect(); window.clearTimeout(warm); window.clearInterval(timer); window.clearTimeout(idle.current); cancelAnimationFrame(frame.current); };
   }, [load]);
 
-  const pick = (index: number) => { auto.current = false; setActive(index); };
+  const pick = (index: number) => {
+    auto.current = false;
+    window.clearTimeout(idle.current);
+    idle.current = window.setTimeout(() => { auto.current = true; }, 14000);
+    setActive(index);
+  };
   const look = looks[active];
 
   return (
@@ -148,6 +173,7 @@ export default function HeroLooks() {
         <div className={styles.looksWindow}>
           <Image src={looks[0].image} alt="" fill priority sizes="(max-width: 640px) 70vw, 420px" />
           <canvas ref={canvas} aria-hidden="true" />
+          <video ref={film} data-on={filmFor === active} muted loop playsInline preload="none" aria-hidden="true" tabIndex={-1} />
         </div>
 
         <ul className={styles.looksArc} aria-label="What brings you to Türkiye">

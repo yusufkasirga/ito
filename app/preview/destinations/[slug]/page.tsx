@@ -4,8 +4,10 @@ import { notFound } from 'next/navigation';
 import { getDestination, type Destination } from '@/app/destinations/destinationData';
 import AdvisorForm from '../../AdvisorForm';
 import CityChapters from '../../CityChapters';
+import CityPlans, { type Plan } from '../../CityPlans';
 import Shell from '../../Shell';
 import styles from '../../Preview.module.css';
+import { previewPlans } from '../previewPlans';
 
 type Photo = { src: string; alt: string; subject: string; credit?: { name: string; url: string } };
 
@@ -51,6 +53,7 @@ export default async function CityStory({ params }: { params: Promise<{ slug: st
   });
   const [opening, ...rest] = city.intro;
   const pairs = city.pairWith.map((other) => getDestination(other)).filter((other): other is Destination => Boolean(other));
+  const plans = (city as Destination & { plans?: Plan[] }).plans ?? previewPlans[city.slug] ?? [];
   const facts = [
     { label: 'Best time', text: city.practical.bestTime },
     { label: 'How long', text: city.practical.howLong },
@@ -74,6 +77,7 @@ export default async function CityStory({ params }: { params: Promise<{ slug: st
               <a href="#sights"><b>02</b>What to see</a>
               <a href="#around"><b>03</b>Around the province</a>
               <a href="#plan"><b>04</b>Plan it</a>
+              {plans.length > 0 && <a href="#plans"><b>05</b>Ready-made plans</a>}
             </nav>
           </div>
         </div>
@@ -144,6 +148,16 @@ export default async function CityStory({ params }: { params: Promise<{ slug: st
           </div>
         </div>
       </section>
+
+      {plans.length > 0 && (
+        <section className={styles.csPlans} id="plans" aria-labelledby="plans-title">
+          <div className={styles.wrap}>
+            <p className={styles.label}>05 · Ready-made plans</p>
+            <h2 id="plans-title">{plans.map((plan) => plan.days).join(', ').replace(/, (\d+)$/, ' or $1')} days in <em>{city.name}.</em></h2>
+            <CityPlans city={city.name} plans={plans} />
+          </div>
+        </section>
+      )}
 
       <section className={styles.csFaq} aria-labelledby="faq-title">
         <div className={`${styles.wrap} ${styles.csFaqGrid}`}>
