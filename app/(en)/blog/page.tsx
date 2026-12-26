@@ -1,3 +1,4 @@
+import Shell from '@/app/(en)/preview/Shell';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
@@ -11,8 +12,6 @@ import {
   type GuideSearchParams,
   type GuideTopicId,
 } from '@/lib/guide-topics';
-import SiteFooter from '@/app/(en)/components/SiteFooter';
-import SiteHeader from '@/app/(en)/components/SiteHeader';
 import EditorialPhoto from '@/app/(en)/components/EditorialPhoto';
 import photoStyles from '@/app/(en)/components/EditorialPhoto.module.css';
 import { articleIllustration } from '@/app/(en)/blog/articlePresentation';
@@ -135,9 +134,8 @@ export default async function BlogIndex({ searchParams }: GuideIndexProps) {
   const pageHref = (page: number) => `${guideListingHref({ ...listing, collection, page })}#guide-results`;
 
   return (
-    <>
-    <main className={`${styles.page} ${!isUnfiltered ? styles.filtered : ''}`}>
-      <SiteHeader />
+    <Shell live>
+    <div className={`${styles.page} ${!isUnfiltered ? styles.filtered : ''}`}>
       <div className={styles.wrap}>
         <section className={styles.intro} aria-labelledby="guides-title">
           <div className={styles.introCopy}>
@@ -276,8 +274,7 @@ export default async function BlogIndex({ searchParams }: GuideIndexProps) {
           </div>
         </div>
       </div>
-    </main>
-    <SiteFooter />
-    </>
+    </div>
+    </Shell>
   );
 }

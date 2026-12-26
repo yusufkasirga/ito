@@ -1,3 +1,4 @@
+import Shell from '@/app/(en)/preview/Shell';
 import EditorialPhoto from '@/app/(en)/components/EditorialPhoto';
 import photoStyles from '@/app/(en)/components/EditorialPhoto.module.css';
 import Link from 'next/link';
@@ -11,18 +12,18 @@ export const metadata: Metadata = {
 };
 
 const S: Record<string, React.CSSProperties> = {
-  main: { fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh', color: '#3a4654' },
-  wrap: { maxWidth: '760px', margin: '0 auto', padding: '48px 32px 80px' },
-  h1: { fontFamily: "var(--font-playfair), serif", fontSize: 'clamp(30px,5vw,44px)', color: '#081f35', marginBottom: '10px' },
+  main: { fontFamily: "var(--font-inter), system-ui, sans-serif", background: 'var(--ito-paper)', minHeight: '100vh', color: '#3a4654' },
+  wrap: { maxWidth: '760px', margin: '0 auto', padding: '140px 32px 96px' },
+  h1: { fontFamily: 'var(--display)', fontWeight: 600, letterSpacing: '-0.045em', lineHeight: 1, fontSize: 'clamp(40px,6vw,76px)', color: '#081f35', marginBottom: '10px' },
   meta: { fontSize: '13px', color: '#455c64', marginBottom: '36px' },
-  h2: { fontFamily: "var(--font-playfair), serif", fontSize: '22px', color: '#081f35', margin: '34px 0 12px' },
+  h2: { fontFamily: 'var(--display)', fontWeight: 600, letterSpacing: '-0.02em', fontSize: '24px', color: '#081f35', margin: '34px 0 12px' },
   p: { fontSize: '15.5px', lineHeight: 1.85, marginBottom: '16px' },
   back: { display: 'inline-flex', alignItems: 'center', minHeight: '44px', color: '#8a6d33', fontWeight: 700, textDecoration: 'none', marginBottom: '15px', fontSize: '14px' },
 };
 
 export default function TermsPage() {
   return (
-    <main style={S.main}>
+    <Shell live><div style={S.main}>
       <div style={S.wrap}>
         <Link href="/" style={S.back}>← Back to home</Link>
         <h1 style={S.h1}>Terms of Service</h1>
@@ -54,6 +55,6 @@ export default function TermsPage() {
         <p style={S.p}>For any questions about these terms, contact us through the contact section of itineraryofturkiye.com.</p>
         <p style={{...S.p, marginTop:'34px', fontSize:'13px', color:'#455c64'}}>See also: <Link href="/privacy" style={{color:'#8a6d33',fontWeight:600}}>Privacy Policy</Link> · <Link href="/legal-notice" style={{color:'#8a6d33',fontWeight:600}}>Legal Notice</Link></p>
       </div>
-    </main>
+    </div></Shell>
   );
 }
