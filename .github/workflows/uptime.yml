@@ -1,0 +1,105 @@
+name: Uptime
+
+# Asks the live site for a few pages every ten minutes. When a page stays
+# unreachable through three tries, an issue titled "Site is down" is opened and
+# assigned to the owner, so GitHub emails them. The issue closes by itself once
+# the site answers again. Guide: docs/UPTIME.md.
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/uptime.yml
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: uptime
+  cancel-in-progress: false
+
+env:
+  SITE: https://itineraryofturkiye.com
+  OWNER_LOGIN: yusufkasirga
+  ISSUE_TITLE: Site is down
+  ISSUE_LABEL: uptime
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Ask the site for its key pages
+        id: probe
+        shell: bash
+        run: |
+          # path | expected status | text the answer must contain ('-' for none)
+          checks=(
+            "/|200|Itinerary of T"
+            "/contact|200|-"
+            "/blog|200|-"
+            "/de|200|-"
+            "/sitemap.xml|200|<urlset"
+            "/api/admin/leads|401|-"
+          )
+          failed=""
+          for check in "${checks[@]}"; do
+            IFS='|' read -r path want text <<< "$check"
+            result="no answer"
+            for attempt in 1 2 3; do
+              headers="$(mktemp)"; body="$(mktemp)"
+              status="$(curl -sS -m 20 -A 'ITO-uptime-check' -D "$headers" -o "$body" -w '%{http_code}' "$SITE$path" 2>/dev/null || true)"
+              if grep -qi '^x-vercel-mitigated:' "$headers"; then
+                # The firewall challenged this runner: the site is answering, the check just cannot see the page.
+                echo "::notice::$path was challenged by the firewall; not counted as down"
+                result="ok"; break
+              fi
+              if [ "$status" = "$want" ] && { [ "$text" = "-" ] || grep -q "$text" "$body"; }; then
+                result="ok"; break
+              fi
+              result="answered ${status:-nothing}, expected $want"
+              [ "$attempt" -lt 3 ] && sleep 30
+            done
+            echo "$path: $result"
+            [ "$result" = "ok" ] || failed="${failed}- \`$path\`: $result"$'\n'
+          done
+          {
+            echo "failed<<EOF_FAILED"
+            printf '%s' "$failed"
+            echo "EOF_FAILED"
+          } >> "$GITHUB_OUTPUT"
+          [ -z "$failed" ] && echo "state=up" >> "$GITHUB_OUTPUT" || echo "state=down" >> "$GITHUB_OUTPUT"
+
+      - name: Open an issue when the site is down
+        if: steps.probe.outputs.state == 'down' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FAILED: ${{ steps.probe.outputs.failed }}
+        shell: bash
+        run: |
+          gh label create "$ISSUE_LABEL" --repo "$GITHUB_REPOSITORY" --color B60205 --description "Opened by the uptime check" 2>/dev/null || true
+          open="$(gh issue list --repo "$GITHUB_REPOSITORY" --label "$ISSUE_LABEL" --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$open" ]; then
+            echo "Issue #$open is already open; not opening another."
+            exit 0
+          fi
+          body="$(printf 'The uptime check could not reach these pages of %s after three tries:\n\n%s\nChecked at %s.\n\nRun: %s/%s/actions/runs/%s\n\nThis issue closes by itself when the site answers again.' \
+            "$SITE" "$FAILED" "$(date -u '+%Y-%m-%d %H:%M UTC')" "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID")"
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$ISSUE_TITLE" --label "$ISSUE_LABEL" --assignee "$OWNER_LOGIN" --body "$body"
+
+      - name: Close the issue when the site is back
+        if: steps.probe.outputs.state == 'up' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          for number in $(gh issue list --repo "$GITHUB_REPOSITORY" --label "$ISSUE_LABEL" --state open --json number --jq '.[].number'); do
+            gh issue close "$number" --repo "$GITHUB_REPOSITORY" --comment "The site answers again as of $(date -u '+%Y-%m-%d %H:%M UTC')."
+          done
+
+      - name: Mark the run failed while the site is down
+        if: steps.probe.outputs.state == 'down'
+        run: exit 1

@@ -1,3 +1,4 @@
+import { DEFAULT_SHARE_IMAGE } from '@/lib/seo/identity';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Shell from '@/app/(en)/preview/Shell';
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   title: 'Compare places on the ITO List, side by side',
   description: 'Put two or three clinics, hotels, restaurants or transfer companies from the ITO List next to each other and read how each answers the same entry questions, with what is still unconfirmed.',
   alternates: getStaticPageAlternates('/the-ito-list/compare'),
-  openGraph: { title: 'Compare places on the ITO List', description: 'The same entry questions, read side by side. No scores.', url, type: 'website' },
+  openGraph: { title: 'Compare places on the ITO List', description: 'The same entry questions, read side by side. No scores.', url, type: 'website', images: [DEFAULT_SHARE_IMAGE] },
 };
 
 export default function ComparePage() {

@@ -1,3 +1,4 @@
+import { DEFAULT_SHARE_IMAGE } from '@/lib/seo/identity';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Shell from '@/app/(en)/preview/Shell';
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   title: 'The ITO List: clinics, hotels, restaurants and transfers in Türkiye, checked in the open',
   description: 'Hair transplant and dental clinics, hotels, restaurants and transfer companies in Türkiye, each checked against published questions. Every statement shows who made it and when we read it.',
   alternates: getStaticPageAlternates('/the-ito-list'),
-  openGraph: { title: 'The ITO List', description: 'Places in Türkiye checked against published questions, with sources.', url, type: 'website' },
+  openGraph: { title: 'The ITO List', description: 'Places in Türkiye checked against published questions, with sources.', url, type: 'website', images: [DEFAULT_SHARE_IMAGE] },
 };
 
 export default function ItoListPage() {

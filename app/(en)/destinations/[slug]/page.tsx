@@ -1,3 +1,4 @@
+import { DEFAULT_SHARE_IMAGE } from '@/lib/seo/identity';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SITE_URL } from '@/lib/config';
@@ -53,7 +54,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${d.name}, Türkiye — What to See & How We Plan It`,
     description: `${d.tagline} A private, honest guide to ${d.name} and the places worth your time — planned around you by Itinerary of Türkiye.`,
     alternates: { canonical: `${SITE_URL}/destinations/${d.slug}` },
-    openGraph: { title: `${d.name}, Türkiye`, description: d.tagline, url: `${SITE_URL}/destinations/${d.slug}`, type: 'article', ...(photo && !photo.regional ? { images: [photo.src] } : {}) },
+    openGraph: { title: `${d.name}, Türkiye`, description: d.tagline, url: `${SITE_URL}/destinations/${d.slug}`, type: 'article', images: [photo && !photo.regional ? photo.src : DEFAULT_SHARE_IMAGE] },
   };
 }
 

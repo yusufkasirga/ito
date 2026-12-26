@@ -1,3 +1,4 @@
+import { DEFAULT_SHARE_IMAGE } from '@/lib/seo/identity';
 import Shell from '@/app/(en)/preview/Shell';
 import JsonLd from '@/app/(en)/components/JsonLd';
 import { breadcrumbSchema } from '@/lib/seo/schema';
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     siteName: 'Itinerary of Türkiye',
     locale: 'ru_RU',
     alternateLocale: ['en_US', 'de_DE'],
-    type: 'website',
+    type: 'website', images: [DEFAULT_SHARE_IMAGE],
   },
 };
 

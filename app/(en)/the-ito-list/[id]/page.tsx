@@ -1,3 +1,4 @@
+import { DEFAULT_SHARE_IMAGE } from '@/lib/seo/identity';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -48,7 +49,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     title,
     description: entry.summary,
     alternates: { canonical: url },
-    openGraph: { title, description: entry.summary, url, type: 'article' },
+    openGraph: { title, description: entry.summary, url, type: 'article', images: [DEFAULT_SHARE_IMAGE] },
   };
 }
 

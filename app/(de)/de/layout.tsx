@@ -1,3 +1,4 @@
+import { DEFAULT_SHARE_IMAGE } from '@/lib/seo/identity';
 import type { Metadata } from 'next';
 
 const title = 'Itinerary of Türkiye — Private Reiseplanung und Türkei-Ratgeber';
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
     description,
     url: 'https://itineraryofturkiye.com/de',
     locale: 'de_DE',
-    type: 'website',
+    type: 'website', images: [DEFAULT_SHARE_IMAGE],
   },
   alternates: { canonical: 'https://itineraryofturkiye.com/de', languages: { en: 'https://itineraryofturkiye.com/', de: 'https://itineraryofturkiye.com/de', ru: 'https://itineraryofturkiye.com/ru', 'x-default': 'https://itineraryofturkiye.com/' } },
 };

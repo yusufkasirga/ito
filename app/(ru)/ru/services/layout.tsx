@@ -1,3 +1,4 @@
+import { DEFAULT_SHARE_IMAGE } from '@/lib/seo/identity';
 import type { Metadata } from 'next';
 import { getStaticPageAlternates } from '@/lib/site-seo';
 
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
     url: 'https://itineraryofturkiye.com/ru/services',
     siteName: 'Itinerary of Türkiye',
     locale: 'ru_RU',
-    type: 'website',
+    type: 'website', images: [DEFAULT_SHARE_IMAGE],
   },
 };
 
