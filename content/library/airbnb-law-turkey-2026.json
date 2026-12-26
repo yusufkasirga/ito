@@ -33,7 +33,7 @@
     },
     {
       "type": "p",
-      "text": "Tenants cannot sublet rented flats to tourists, and individual rooms inside owner-occupied homes are ineligible for permits. Contracts exceeding 100 days fall outside the permit regime, though signing more than four 101+ day contracts for the same unit in one year triggers an evasion penalty, per [2026 regulatory analyses](https://www.airroi.com/airbnb-data/turkey/regulations)."
+      "text": "Tenants cannot sublet rented flats to tourists, and individual rooms inside owner-occupied homes are ineligible for permits. Contracts exceeding 100 days fall outside the permit regime, though signing more than four 101+ day contracts for the same unit in one year triggers an evasion penalty, per 2026 regulatory analyses."
     },
     {
       "type": "h2",
@@ -60,7 +60,7 @@
     },
     {
       "type": "p",
-      "text": "Unlicensed short-term hosting carries tiered administrative fines originally set at 100,000 TRY, 500,000 TRY, and 1,000,000 TRY in Law No. 7464 and revalued annually. Penalties start at [180,617 TRY on first detection](https://www.cbhukuk.com/en/airbnb-short-term-home-rental-fines-turkey/), rising to [903,088 TRY and 1,806,177 TRY](https://www.airroi.com/airbnb-data/turkey/regulations) on repeat offenses, alongside 24-hour platform delisting orders."
+      "text": "Unlicensed short-term hosting carries tiered administrative fines originally set at 100,000 TRY, 500,000 TRY, and 1,000,000 TRY in Law No. 7464 and revalued annually. Penalties start at [180,617 TRY on first detection](https://www.cbhukuk.com/en/airbnb-short-term-home-rental-fines-turkey/), rising to 903,088 TRY and 1,806,177 TRY on repeat offenses, alongside 24-hour platform delisting orders."
     },
     {
       "type": "table",
@@ -143,7 +143,7 @@
     },
     {
       "q": "What is the fine for running an unlicensed Airbnb in Türkiye?",
-      "a": "Revalued current fines start around [180,617 TRY per property](https://www.airroi.com/airbnb-data/turkey/regulations) on first detection and escalate to 903,088 TRY and 1,806,177 TRY for continued violations."
+      "a": "Revalued current fines start around 180,617 TRY per property on first detection and escalate to 903,088 TRY and 1,806,177 TRY for continued violations."
     },
     {
       "q": "Can I bypass Law No. 7464 with 101-day contracts?",
@@ -166,10 +166,6 @@
     {
       "title": "e-Devlet",
       "url": "https://www.turkiye.gov.tr/ktb-turizm-amacli-kiralanan-konut-izni-7918"
-    },
-    {
-      "title": "2026 regulatory analyses",
-      "url": "https://www.airroi.com/airbnb-data/turkey/regulations"
     },
     {
       "title": "180,617 TRY on first detection",

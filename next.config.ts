@@ -26,6 +26,8 @@ const nextConfig: NextConfig = {
       ...getBlogAliasRedirects(),
       ...getGuideMergeRedirects(),
       { source: "/blogs/:path*", destination: "/blog/:path*", permanent: true },
+      // The destination index lives at /all-turkiye-destinations; the bare folder address had no page.
+      { source: "/destinations", destination: "/all-turkiye-destinations", permanent: true },
       { source: "/de/blogs/:path*", destination: "/de/blog/:path*", permanent: true },
       // Rusça hukuk sayfası yok; Google'ın bildiği eski adresler İngilizce sürüme gider.
       { source: "/ru/privacy", destination: "/privacy", permanent: true },

@@ -44,7 +44,7 @@
     },
     {
       "type": "p",
-      "text": "Based on cross-border benchmarks ([Turkey Dental Clinic Germany comparison](https://www.turkeydentalclinic.com/dental-costs-turkey-vs-germany-2026/), [Doctor Turka UK/EUR price list](https://www.doctorturka.com/dental-costs-turkey/)), here is how typical private fees compare before and after travel:"
+      "text": "Based on cross-border benchmarks ([Turkey Dental Clinic Germany comparison](https://www.turkeydentalclinic.com/dental-costs-turkey-vs-germany-2026/), [Doctor Turka UK/EUR price list](https://web.archive.org/web/20261030171057/https://www.doctorturka.com/dental-costs-turkey/)), here is how typical private fees compare before and after travel:"
     },
     {
       "type": "table",
@@ -174,7 +174,7 @@
     },
     {
       "title": "Doctor Turka UK/EUR price list",
-      "url": "https://www.doctorturka.com/dental-costs-turkey/"
+      "url": "https://web.archive.org/web/20261030171057/https://www.doctorturka.com/dental-costs-turkey/"
     },
     {
       "title": "British Dental Association (BDA) survey on dental tourism",
