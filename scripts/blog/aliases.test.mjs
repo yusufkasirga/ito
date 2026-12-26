@@ -9,6 +9,7 @@ import * as merges from '../../lib/guide-merges.mjs';
 import * as content from '../../lib/blog-content.mjs';
 import * as library from '../../lib/library-content.mjs';
 import * as seoRoutes from '../../lib/seo/routes.mjs';
+import * as locales from '../../lib/i18n/locales.mjs';
 import { discoverInventory } from './pipeline.mjs';
 
 // Load the production TypeScript catalog/config without relying on Next's build output.
@@ -30,6 +31,7 @@ function loadTs(relative) {
     if (specifier === '@/lib/blog-content.mjs') return content;
     if (specifier === '@/lib/library-content.mjs') return library;
     if (specifier.endsWith('/seo/routes.mjs')) return seoRoutes;
+    if (specifier.endsWith('/i18n/locales.mjs')) return locales;
     const target = specifier.startsWith('@/') ? path.join(root, specifier.slice(2)) : path.resolve(path.dirname(filename), specifier);
     const resolved = [target, `${target}.ts`, `${target}.tsx`].find(existsSync);
     if (!resolved) throw new Error(`Unexpected catalog dependency: ${specifier}`);

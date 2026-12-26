@@ -8,7 +8,7 @@
 // zero-width non-joiner Persian spelling needs.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'برنامه\u200cریزی سفر', language: 'زبان', navigation: 'منوی اصلی', open: 'باز کردن منو', close: 'بستن منو', menu: 'مسیر شما به ترکیه', search: 'جست\u200cوجو در راهنماها', guideTopics: 'موضوع\u200cهای وبلاگ و راهنماها', help: 'کمک فوری',
@@ -177,7 +177,7 @@ export const home: HomeMessages = {
 export const footer: FooterMessages = {
   home: '/fa', homeLabel: 'ITO. Itinerary of Türkiye، صفحه اصلی', navLabel: 'پیوندهای پایین صفحه', legalLabel: 'اطلاعات حقوقی',
   groups: [
-    { title: 'ترکیه را بشناسید', links: [{ label: 'راهنماها و مقاله\u200cها (به انگلیسی)', href: '/blog' }, { label: 'همه مقصدها (به انگلیسی)', href: '/all-turkiye-destinations' }] },
+    { title: 'ترکیه را بشناسید', links: [{ label: 'The ITO List', href: '/fa/the-ito-list' }, { label: 'راهنماها و مقاله\u200cها (به انگلیسی)', href: '/blog' }, { label: 'همه مقصدها (به انگلیسی)', href: '/all-turkiye-destinations' }] },
     { title: 'برنامه\u200cریزی با ITO', links: [{ label: 'خدمات', href: '/fa/services' }, { label: 'تماس', href: '/fa#contact' }] },
     { title: 'درباره ITO', links: [{ label: 'درباره ما (به انگلیسی)', href: '/about' }] },
   ],
@@ -225,4 +225,27 @@ export const services: ServicesMessages = {
     },
   ],
   cta: { title: ['از سفرتان', 'برایمان بگویید.'], text: 'از سفر خصوصی\u200cتان و کمکی که در برنامه\u200cریزی می\u200cخواهید بنویسید.', href: '/fa#contact', action: 'درخواست مشاوره' },
+};
+
+export const itoList: ListMessages = {
+  meta: { title: 'The ITO List: کلینیک‌ها، هتل‌ها، رستوران‌ها و ترانسفرها در ترکیه', description: 'کلینیک‌های کاشت مو و دندان‌پزشکی، هتل‌ها، رستوران‌ها و شرکت‌های ترانسفر در ترکیه که هر کدام بر اساس پرسش‌های منتشرشده بررسی شده‌اند. منبع هر گفته مشخص است.' },
+  eyebrow: 'راهنمایی که از اطلاعات عمومی تهیه شده است',
+  lede: 'مکان‌هایی در ترکیه که آن‌ها را با همان پرسش‌های منتشرشده بررسی کرده‌ایم. از هیچ‌کدام پولی نمی‌گیریم. هر پرونده نشان می‌دهد منبع مستقل چه می‌گوید، خود آن مکان درباره خودش چه می‌گوید و چه چیزی را هنوز نمی‌دانیم.',
+  stats: { examined: 'مکان‌های بررسی‌شده', published: 'پرونده‌های منتشرشده', leftOut: 'کنار گذاشته‌شده' },
+  note: 'آخرین به‌روزرسانی: {date}. ترتیب بر اساس حروف الفبا است و رتبه‌بندی نیست. هیچ‌چیز در این صفحه توصیه پزشکی به شمار نمی‌آید.',
+  tiers: {
+    list: { label: 'در فهرست ITO', meaning: 'پاسخ همه پرسش‌های ورود با منبعی که می‌توانیم نام ببریم تأیید شده است.' },
+    reviewed: { label: 'بازبینی‌شده', meaning: 'اطلاعات عمومی را خوانده‌ایم. دست‌کم یکی از پرسش‌های ورود هنوز تأیید نشده است.' },
+  },
+  categories: {
+    hair: { label: 'کاشت مو', lede: 'جراحان و کلینیک‌های استانبول که با پنج پرسش بررسی شده‌اند.' },
+    dental: { label: 'دندان‌پزشکی', lede: 'کلینیک‌های دندان‌پزشکی که با همان پنج پرسش بررسی شده‌اند.' },
+    hotel: { label: 'هتل‌ها', lede: 'اقامتگاه‌هایی که پیش‌تر یک گزینش مستقل آن‌ها را برگزیده است.' },
+    restaurant: { label: 'رستوران‌ها', lede: 'رستوران‌هایی که در یک راهنمای مستقل آمده‌اند، با بررسی اینکه مردم محلی هم آنجا غذا می‌خورند یا نه.' },
+    transfer: { label: 'ترانسفر VIP', lede: 'شرکت‌های ترانسفر که از نظر مجوز و قیمت ثابت کتبی بررسی شده‌اند.' },
+  },
+  profiles: 'پرونده‌ها به انگلیسی نوشته شده‌اند.',
+  leftOut: { title: 'چه کسانی را نیاوردیم', text: 'نام مکان‌هایی را که کنار می‌گذاریم نمی‌آوریم. دلیل و تعداد را در صفحه انگلیسی منتشر می‌کنیم.' },
+  cta: { title: ['می‌خواهید مکانی را', 'برایتان بررسی کنیم؟'], text: 'بنویسید کدام کلینیک، هتل یا شرکت را در نظر دارید و چه چیزی را می‌خواهید بدانید.', href: '/fa#contact', action: 'ارسال درخواست' },
+  byline: 'پژوهش از تیم تحریریه ITO. ‏ITO از هیچ‌یک از مکان‌های این صفحه پولی دریافت نمی‌کند.',
 };

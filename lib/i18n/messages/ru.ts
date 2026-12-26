@@ -2,7 +2,7 @@
 // Shape and field notes: lib/i18n/messages/types.ts
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Спланировать визит', language: 'Язык', navigation: 'Основная навигация', open: 'Открыть меню', close: 'Закрыть меню', menu: 'Ваш путь в Турцию', search: 'Поиск путеводителей', guideTopics: 'Темы блога и путеводителей', help: 'Экстренная помощь',
@@ -164,9 +164,32 @@ export const home: HomeMessages = {
 export const footer: FooterMessages = {
   home: '/ru', homeLabel: 'ITO. Itinerary of Türkiye, главная', navLabel: 'Нижнее меню', legalLabel: 'Правовая информация',
   groups: [
-    { title: 'О Турции', links: [{ label: 'Статьи', href: '/ru/blog' }, { label: 'Другие темы поездок', href: '/ru/future-services' }] },
+    { title: 'О Турции', links: [{ label: 'The ITO List', href: '/ru/the-ito-list' }, { label: 'Статьи', href: '/ru/blog' }, { label: 'Другие темы поездок', href: '/ru/future-services' }] },
     { title: 'Планирование с ITO', links: [{ label: 'Услуги', href: '/ru/services' }, { label: 'Контакты', href: '/ru#contact' }] },
     { title: 'Об ITO', links: [{ label: 'О нас', href: '/ru/about' }] },
   ],
   legal: [{ label: 'Конфиденциальность (на английском)', href: '/privacy', hrefLang: 'en' }, { label: 'Условия (на английском)', href: '/terms', hrefLang: 'en' }, { label: 'Информация о компании (на английском)', href: '/legal-notice', hrefLang: 'en' }],
+};
+
+export const itoList: ListMessages = {
+  meta: { title: 'The ITO List: клиники, отели, рестораны и трансферы в Турции', description: 'Клиники пересадки волос и стоматологии, отели, рестораны и трансферные компании в Турции, проверенные по опубликованным вопросам. У каждого утверждения указано, кто его сделал.' },
+  eyebrow: 'Справочник, составленный по открытым источникам',
+  lede: 'Места в Турции, которые мы проверили по одним и тем же опубликованным вопросам. Мы не берём денег ни с одного из них. В каждом профиле видно, что говорит независимый источник, что место сообщает о себе и чего мы пока не знаем.',
+  stats: { examined: 'Изучено мест', published: 'Опубликовано профилей', leftOut: 'Не включено' },
+  note: 'Обновлено {date}. Порядок алфавитный. Это не рейтинг, и ничто на этой странице не является медицинской рекомендацией.',
+  tiers: {
+    list: { label: 'В списке ITO', meaning: 'Ответ на каждый вопрос подтверждён источником, на который мы можем сослаться.' },
+    reviewed: { label: 'Изучено', meaning: 'Мы прочитали открытые сведения. Хотя бы один вопрос пока остаётся без подтверждения.' },
+  },
+  categories: {
+    hair: { label: 'Пересадка волос', lede: 'Хирурги и клиники Стамбула, проверенные по пяти вопросам.' },
+    dental: { label: 'Стоматология', lede: 'Стоматологические клиники, проверенные по тем же пяти вопросам.' },
+    hotel: { label: 'Отели', lede: 'Отели, которые уже отметил независимый справочник.' },
+    restaurant: { label: 'Рестораны', lede: 'Рестораны из независимого гида, с проверкой, едят ли там местные жители.' },
+    transfer: { label: 'VIP-трансферы', lede: 'Трансферные компании, проверенные на наличие разрешений и фиксированной письменной цены.' },
+  },
+  profiles: 'Профили написаны на английском языке.',
+  leftOut: { title: 'Кого мы не включили', text: 'Мы не называем места, которые не включили. Причину и число мы публикуем на английской странице.' },
+  cta: { title: ['Хотите, чтобы мы', 'проверили место для вас?'], text: 'Напишите, какую клинику, отель или компанию вы рассматриваете и что хотите узнать.', href: '/ru#contact', action: 'Отправить запрос' },
+  byline: 'Материал подготовлен редакцией ITO. ITO не получает оплаты ни от одного места на этой странице.',
 };

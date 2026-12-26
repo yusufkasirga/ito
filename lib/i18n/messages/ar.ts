@@ -7,7 +7,7 @@
 // digits keep their order inside right-to-left text.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'خطّط لزيارتك', language: 'اللغة', navigation: 'القائمة الرئيسية', open: 'فتح القائمة', close: 'إغلاق القائمة', menu: 'طريقك إلى تركيا', search: 'ابحث في الأدلة', guideTopics: 'مواضيع المدونة والأدلة', help: 'مساعدة عاجلة',
@@ -176,7 +176,7 @@ export const home: HomeMessages = {
 export const footer: FooterMessages = {
   home: '/ar', homeLabel: 'ITO. Itinerary of Türkiye، الصفحة الرئيسية', navLabel: 'روابط أسفل الصفحة', legalLabel: 'معلومات قانونية',
   groups: [
-    { title: 'اكتشف تركيا', links: [{ label: 'الأدلة والمقالات (بالإنجليزية)', href: '/blog' }, { label: 'كل الوجهات (بالإنجليزية)', href: '/all-turkiye-destinations' }] },
+    { title: 'اكتشف تركيا', links: [{ label: 'The ITO List', href: '/ar/the-ito-list' }, { label: 'الأدلة والمقالات (بالإنجليزية)', href: '/blog' }, { label: 'كل الوجهات (بالإنجليزية)', href: '/all-turkiye-destinations' }] },
     { title: 'خطّط مع ITO', links: [{ label: 'الخدمات', href: '/ar/services' }, { label: 'تواصل معنا', href: '/ar#contact' }] },
     { title: 'عن ITO', links: [{ label: 'من نحن (بالإنجليزية)', href: '/about' }] },
   ],
@@ -224,4 +224,27 @@ export const services: ServicesMessages = {
     },
   ],
   cta: { title: ['أخبرنا', 'عن رحلتك.'], text: 'حدّثنا عن رحلتك الخاصة وعن المساعدة التي تحتاجها في التخطيط.', href: '/ar#contact', action: 'اطلب استشارة' },
+};
+
+export const itoList: ListMessages = {
+  meta: { title: 'The ITO List: عيادات وفنادق ومطاعم وخدمات نقل في تركيا', description: 'عيادات زراعة الشعر والأسنان والفنادق والمطاعم وشركات النقل في تركيا، جرى التحقّق من كلٍّ منها وفق أسئلة منشورة. وكل معلومة تُذكر مع مصدرها.' },
+  eyebrow: 'دليل أُعدّ من معلومات متاحة للعموم',
+  lede: 'أماكن في تركيا تحقّقنا منها وفق الأسئلة المنشورة نفسها. لا نتقاضى أي مبلغ من أيٍّ منها. يعرض كل ملف ما يقوله مصدر مستقل، وما يقوله المكان عن نفسه، وما لا نعرفه بعد.',
+  stats: { examined: 'أماكن جرى فحصها', published: 'ملفات منشورة', leftOut: 'لم تُدرج' },
+  note: 'آخر تحديث: {date}. الترتيب أبجدي وليس تصنيفًا، ولا يُعدّ أي شيء هنا نصيحة طبية.',
+  tiers: {
+    list: { label: 'ضمن قائمة ITO', meaning: 'جرى تأكيد كل سؤال من أسئلة الإدراج من مصدر يمكننا ذكره.' },
+    reviewed: { label: 'تمّت مراجعته', meaning: 'قرأنا المعلومات المتاحة للعموم. وما زال سؤال واحد على الأقل من أسئلة الإدراج دون تأكيد.' },
+  },
+  categories: {
+    hair: { label: 'زراعة الشعر', lede: 'جرّاحون وعيادات في إسطنبول، جرى التحقّق منهم وفق خمسة أسئلة.' },
+    dental: { label: 'طب الأسنان', lede: 'عيادات أسنان، جرى التحقّق منها وفق الأسئلة الخمسة نفسها.' },
+    hotel: { label: 'الفنادق', lede: 'أماكن إقامة سبق أن اختارها دليل مستقل.' },
+    restaurant: { label: 'المطاعم', lede: 'مطاعم واردة في دليل مستقل، مع التحقّق من أن أهل المدينة يرتادونها.' },
+    transfer: { label: 'خدمات النقل الخاصة', lede: 'شركات نقل، جرى التحقّق من تراخيصها ومن تقديمها سعرًا ثابتًا مكتوبًا.' },
+  },
+  profiles: 'الملفات مكتوبة بالإنجليزية.',
+  leftOut: { title: 'مَن لم نُدرجه', text: 'لا نذكر أسماء الأماكن التي لم نُدرجها. ننشر السبب والعدد في الصفحة الإنجليزية.' },
+  cta: { title: ['هل تريد أن نتحقّق', 'من مكان لأجلك؟'], text: 'أخبرنا بالعيادة أو الفندق أو الشركة التي تفكّر فيها، وبما تودّ معرفته.', href: '/ar#contact', action: 'أرسل طلبك' },
+  byline: 'من إعداد فريق التحرير في ITO. لا تتقاضى ITO أي مبلغ من أي مكان في هذه الصفحة.',
 };
