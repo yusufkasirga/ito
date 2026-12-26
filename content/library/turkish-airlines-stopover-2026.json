@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "updatedISO": "2026-12-16",
+  "updatedISO": "2026-12-26",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -94,6 +94,27 @@
     },
     {
       "type": "h2",
+      "text": "Which conditions do most summaries leave out?"
+    },
+    {
+      "type": "p",
+      "text": "We re-read the airline’s terms on 26 December 2026. Beyond the headline of a free night, these are the conditions that decide whether a booking qualifies and how much of the room you can actually use:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Your first departure country must be on the airline’s list. The list covers about a hundred countries, among them the United States, the United Kingdom, Germany, Canada and Australia. To use the hotel on the way back, the country where your outbound journey started still has to be on it.",
+        "Apply online with your surname and ticket number through the Booker link on the Stopover page, or email the address for your departure country. Turkish Airlines advises applying as soon as the ticket is issued, because a later schedule change can affect the request.",
+        "Free nights must be taken back to back. Two or three nights cannot be split across separate dates.",
+        "On a mixed-cabin ticket the allowance follows the cabin of the flight on which you use the stopover, not the better cabin of the two.",
+        "Passengers under 18 travelling alone are not eligible.",
+        "The voucher is tied to the ticket number. If the ticket is reissued with a new number, ask for a new voucher. A ticket that only becomes eligible after a free change caused by a flight disruption does not qualify.",
+        "Bring the voucher and your boarding pass to hotel check-in. Check-in and check-out times are printed on the voucher and follow your flight times and the hotel’s location, so a late-night arrival can still mean a standard check-out the next day.",
+        "With a pet you can use the service only if a pet-friendly hotel is available, at your own cost. Accessibility needs must be added to the flight booking before you apply."
+      ]
+    },
+    {
+      "type": "h2",
       "text": "Why can you NOT combine Stopover Hotel and Touristanbul on the same layover?"
     },
     {
@@ -102,7 +123,7 @@
     },
     {
       "type": "p",
-      "text": "Note the single legitimate workaround for round-trip flyers: you can use the Stopover Hotel on one direction of your journey (outbound or inbound, since Stopover is limited to once per round-trip) and use Touristanbul on the opposite direction if that return layover falls between 6 and 24 hours."
+      "text": "Turkish Airlines’ wording is that Stopover passengers cannot use Touristanbul “on the same route”. Some round-trip flyers read that as leaving the opposite direction free for a Touristanbul tour when that layover falls between 6 and 24 hours. The published terms do not spell this out, so ask the airline to confirm it in writing before you plan around it."
     },
     {
       "type": "h2",
@@ -141,6 +162,10 @@
     {
       "q": "Do award tickets or Miles&Smiles bookings qualify for Stopover?",
       "a": "Eligibility depends on fare class: tickets issued in N and R fare classes are excluded, and all legs must be TK-operated on 235-ticket stock. Always check your PNR in the official Stopover portal before assuming coverage."
+    },
+    {
+      "q": "Does the country I fly from affect Stopover eligibility?",
+      "a": "Yes. The service is open only to journeys that start in a country on Turkish Airlines’ list, and the rules of your first departure country apply. Travellers starting in the United States, Japan, South Korea, Singapore, Malaysia, Indonesia, Taiwan or Mainland China get one extra night."
     }
   ],
   "sources": [

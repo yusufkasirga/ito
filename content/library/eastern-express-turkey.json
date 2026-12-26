@@ -28,7 +28,7 @@
     },
     {
       "type": "p",
-      "text": "Both trains cross the exact same snow-covered Anatolian gorges, including the dramatic Karasu River canyon near Erzincan. Your choice comes down to privacy, budget, and whether you want organised daylight halts in Erzincan, İliç, and Erzurum (eastbound) or Divriği and Sivas (westbound), as detailed in [Rail Turkey's Touristic Doğu Express guide](https://railturkey.org/travel/trains/mainline/doguturistik/)."
+      "text": "Both trains cross the exact same snow-covered Anatolian gorges, including the dramatic Karasu River canyon near Erzincan. Your choice comes down to privacy, budget, and whether you want organised daylight halts in Erzincan and Erzurum (eastbound) or İliç, Divriği and Sivas (westbound), as detailed in [Rail Turkey's Touristic Doğu Express guide](https://railturkey.org/travel/trains/mainline/doguturistik/)."
     },
     {
       "type": "table",
@@ -64,6 +64,24 @@
           "Premium cabin pricing (hundreds of euros per 2-person cabin)"
         ]
       ]
+    },
+    {
+      "type": "h2",
+      "text": "When does the 2026–27 Touristic season run?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Ankara to Kars: departures from 21 December 2026 to 10 March 2027, on Mondays, Wednesdays and Fridays.",
+        "Kars to Ankara: departures from 23 December 2026 to 12 March 2027, on Wednesdays, Fridays and Sundays.",
+        "35 departures in each direction, 70 in total, as reported by [DHA](https://www.dha.com.tr/gundem/turistik-dogu-ekspresi-yeni-sezonda-70-sefer-yapacak-2960568) on 11 October 2026.",
+        "Each sleeping car has 10 two-berth compartments, and the train carries a dining car.",
+        "Individual tickets went on sale on 26 October 2026 through TCDD Taşımacılık’s own channels. Tour packages are sold by authorised agencies."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Stop lengths change from season to season, so confirm them before planning a meal or a visit at a station. Our [2026–27 planning guide to the Touristic Eastern Express](https://itineraryofturkiye.com/blog/touristic-eastern-express-ankara-kars-planning) covers the booking checklist, and the shorter [Erzurum–Kars tourist train](https://itineraryofturkiye.com/blog/erzurum-kars-tourist-train-winter-2026-27) is the fallback when the sleeper is sold out."
     },
     {
       "type": "h2",
@@ -129,7 +147,7 @@
     },
     {
       "q": "Are the sightseeing excursions included in the Touristic train ticket?",
-      "a": "No. TCDD covers the rail transport and scheduled three-hour station stops; local bus excursions at Erzincan, İliç, Erzurum, or Divriği are paid separately on board or arranged independently."
+      "a": "No. TCDD covers the rail transport and scheduled three-hour station stops; local excursions at Erzincan and Erzurum on the way east, or at İliç, Divriği and Sivas on the way west, are paid separately on board or arranged independently."
     },
     {
       "q": "How far is Kars Harakani Airport from central Kars?",
@@ -160,7 +178,12 @@
     {
       "title": "Kars Harakani Airport (KSY)",
       "url": "https://dhmi.gov.tr/sayfalar/havalimani/kars/GenelBilgiler.aspx"
+    },
+    {
+      "title": "DHA: Touristic Eastern Express 2026–27 season",
+      "url": "https://www.dha.com.tr/gundem/turistik-dogu-ekspresi-yeni-sezonda-70-sefer-yapacak-2960568"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-26"
 }

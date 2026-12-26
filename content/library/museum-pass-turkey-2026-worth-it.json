@@ -80,7 +80,7 @@
     },
     {
       "type": "p",
-      "text": "Three of Istanbul's highest-demand landmarks, Hagia Sophia, the Basilica Cistern, and Dolmabahçe Palace, are completely excluded from both MuseumPass Türkiye and MuseumPass İstanbul. Because different institutions manage them (the Presidency of Religious Affairs, the Istanbul Metropolitan Municipality, and the Directorate of National Palaces respectively), you must buy separate tickets at their gates or official channels."
+      "text": "Three of Istanbul's highest-demand landmarks, Hagia Sophia, the Basilica Cistern, and Dolmabahçe Palace, are sold outside both MuseumPass Türkiye and MuseumPass İstanbul. Because different institutions manage them (Hagia Sophia and Dolmabahçe by their own administrations, and the Basilica Cistern through its own official ticket page, which does not mention either pass), you must buy separate tickets at their gates or official channels."
     },
     {
       "type": "p",
@@ -90,7 +90,7 @@
       "type": "ul",
       "items": [
         "Hagia Sophia (Visitor Gallery): €25 per foreign adult for upper-gallery access, as verified in [2026 Istanbul official ticket schedules](https://istanbulauthority.com/en/articles/istanbul-official-tickets). MuseumPass is not accepted.",
-        "Basilica Cistern (Yerebatan Sarnıcı): Operated by the municipality; daytime entry runs roughly 1,950–2,250 TL (around €38–€42), rising to 3,000 TL for evening visits, per [2026 Basilica Cistern fee listings](https://www.basilicacistern.gen.tr/basilica-cistern-ticket-price/).",
+        "Basilica Cistern (Yerebatan Sarnıcı): a single e-ticket at 2,250 TL on the [official site](https://www.yerebatansarnici.gov.tr/en/buy-ticket/) when checked on 26 December 2026. The page accepts MüzeKart for Turkish citizens and does not list the foreign-visitor MuseumPass.",
         "Dolmabahçe Palace: Managed by National Palaces (Milli Saraylar); combined entry costs roughly 2,000 TL (~€40) and requires its own ticket.",
         "Paid Sub-Sections Inside Covered Sites: Even at included sites, the Dark Church inside Göreme Open Air Museum and the Antique Pool at [Pamukkale](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-26-009) require separate add-on tickets. Verify Topkapı Palace Harem inclusions on your exact purchase date, as combined Topkapı tickets cost 2,750 TL (~€55)."
       ]
@@ -210,8 +210,12 @@
     {
       "title": "Ministry of Culture and Tourism — museum admissions and pass categories",
       "url": "https://muze.gov.tr/document/bakanlik_yonergesi_en.pdf"
+    },
+    {
+      "title": "Basilica Cistern official site: tickets and hours",
+      "url": "https://www.yerebatansarnici.gov.tr/en/buy-ticket/"
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-16"
+  "updatedISO": "2026-12-26"
 }
