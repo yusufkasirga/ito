@@ -3,17 +3,16 @@ import type { ReactNode } from 'react';
 import EditorialPhoto from '@/app/(en)/components/EditorialPhoto';
 import Icon from '../../components/Icon';
 import SiteFooter from '../../components/SiteFooter';
-import SiteHeader from '../../components/SiteHeader';
+import Shell from '../../preview/Shell';
 import LeadForm from '../../components/LeadForm';
 import s from './ServicePages.module.css';
 
+/** The shared frame (see preview/Shell) with this family's stylesheet and skip link. */
 export function ServiceShell({ children }: { children: ReactNode }) {
-  return <div className={s.shell}>
-    <a href="#service-content" className={s.skip}>Skip to content</a>
-    <SiteHeader />
-    <main id="service-content" className={s.main} tabIndex={-1}>{children}</main>
-    <SiteFooter />
-  </div>;
+  return <Shell live className={s.shell} mainId="service-content" mainClassName={s.main}
+    skip={<a href="#service-content" className={s.skip}>Skip to content</a>} footer={<SiteFooter />}>
+    {children}
+  </Shell>;
 }
 
 export function ServiceBreadcrumb({ current }: { current: string }) {

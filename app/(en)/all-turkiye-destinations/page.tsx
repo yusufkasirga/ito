@@ -1,7 +1,7 @@
+import Shell from '@/app/(en)/preview/Shell';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
-import SiteHeader from '@/app/(en)/components/SiteHeader';
 import { destinationSlugs } from '@/app/(en)/destinations/destinationData';
 import EditorialPhoto from '@/app/(en)/components/EditorialPhoto';
 import { destinationPhoto } from '../destinations/photography';
@@ -48,13 +48,13 @@ const DESTINATIONS: { name: string; note?: string }[] = [
 
 export default function DestinationsPage() {
   return (
-    <main className="dl">
+    <Shell live><div className="dl">
       <style>{`
         .dl { font-family: var(--font-inter), system-ui, sans-serif; background: #10243a; min-height: 100vh; color: #faf7f0; }
         .dl * { box-sizing: border-box; }
-        .dl-wrap { max-width: 1200px; margin: 0 auto; padding: 56px 40px 90px; }
+        .dl-wrap { max-width: 1240px; margin: 0 auto; padding: 140px 28px 110px; }
         .dl-eyebrow { color: #d8b878; font-size: 12px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; }
-        .dl-h1 { font-family: var(--font-playfair), serif; font-size: clamp(38px, 7vw, 68px); margin: 12px 0 14px; line-height: 1; letter-spacing: -.02em; }
+        .dl-h1 { font-family: var(--display); font-weight: 600; font-size: clamp(44px, 8vw, 120px); margin: 14px 0 22px; line-height: .94; letter-spacing: -.05em; max-width: 14ch; }
         .dl-lede { font-size: 16.5px; line-height: 1.8; color: rgba(255,250,241,.8); max-width: 700px; margin-bottom: 44px; }
         .dl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
         .dl-card { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-width: 0; aspect-ratio: 4 / 5; border-radius: 7px; overflow: hidden; text-decoration: none; color: #faf7f0; background: #18334c;
@@ -65,7 +65,7 @@ export default function DestinationsPage() {
         .dl-card:focus-visible { outline: 2px solid #8fe3d4; outline-offset: 4px; }
         .dl-card-body { position: relative; z-index: 2; padding: clamp(10px, 2vw, 20px); }
         .dl-card-body::before { position: absolute; inset: -24px 0 0; z-index: -1; background: linear-gradient(180deg, transparent, rgb(7 23 38 / 82%) 24px, rgb(7 23 38 / 96%)); content: ''; }
-        .dl-city { font-family: var(--font-playfair), serif; font-size: clamp(18px, 2.4vw, 26px); font-weight: 700; line-height: 1.1; letter-spacing: -.01em; overflow-wrap: anywhere; }
+        .dl-city { font-family: var(--display); font-size: clamp(18px, 2.4vw, 26px); font-weight: 700; line-height: 1.1; letter-spacing: -.01em; overflow-wrap: anywhere; }
         .dl-note { font-size: 12px; color: #faf7f0; margin-top: 5px; }
         .dl-photo-note { font-size: 12px; color: #ccd5dc; margin-top: 4px; }
         .dl-tag, .dl-arrow { position: absolute; top: 10px; z-index: 2; border-radius: 40px; background: rgb(7 23 38 / 82%); color: #faf7f0; }
@@ -78,15 +78,13 @@ export default function DestinationsPage() {
         .dl-btn { display: inline-block; padding: 14px 32px; border-radius: 999px; background: #c9a96a; color: #081f35; font-weight: 800; font-size: 14px; text-decoration: none; }
         .dl-cta small { display: block; margin-top: 16px; font-size: 13px; color: rgba(255,250,241,.6); }
         .dl-cta a.link { color: #d8b878; font-weight: 700; }
-        @media (max-width: 620px) { .dl-wrap { padding: 40px 20px 70px; } .dl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+        @media (max-width: 620px) { .dl-wrap { padding: 116px 20px 70px; } .dl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
         @media (prefers-reduced-motion: reduce) { .dl-card, .dl-arrow { transition: none; } .dl-card:hover, .dl-card:hover .dl-arrow { transform: none; } }
       `}</style>
 
-      <SiteHeader />
-
       <div className="dl-wrap">
         <span className="dl-eyebrow">All Türkiye Destinations</span>
-        <h1 className="dl-h1">Sixty reasons to come — <span style={{ color: '#d8b878' }}>one</span> way to see them.</h1>
+        <h1 className="dl-h1">Sixty reasons to come — <em style={{ color: '#ffb48a' }}>one</em> way to see them.</h1>
         <p className="dl-lede">
           Türkiye is far larger than the postcard. These are the places travellers ask us about most —
           from the obvious icons to the quiet coves. Wherever you want to go, we plan it privately,
@@ -131,6 +129,6 @@ export default function DestinationsPage() {
           </small>
         </div>
       </div>
-    </main>
+    </div></Shell>
   );
 }

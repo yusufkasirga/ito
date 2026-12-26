@@ -225,3 +225,24 @@
   .quickQuestions > div { gap: 0 30px; }
   .quickQuestions a { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/*
+ * The same language as the city pages: the frame's display face and a night
+ * opening that runs the full width under the floating header.
+ */
+.intro { padding: 132px 0 80px; color: #fff; background: #0b1a26; box-shadow: 0 0 0 100vmax #0b1a26; clip-path: inset(0 -100vmax); margin-bottom: 64px; }
+.intro h1 { font-family: var(--display); font-weight: 600; font-size: clamp(44px, 6.4vw, 100px); line-height: .96; letter-spacing: -.05em; }
+.filtered .intro h1 { font-size: clamp(40px, 5vw, 76px); }
+.intro .eyebrow { color: var(--ito-mint); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; }
+.intro .lede, .intro :is(label, small, p) { color: rgb(255 255 255 / .84); }
+.intro figure { color: rgb(255 255 255 / .7); }
+.intro figure > div:first-child { border: 0; border-radius: 26px; box-shadow: none; }
+.intro :is(a, button, input, select):focus-visible { outline-color: var(--ito-mint); }
+.sectionHeading h2, .resultsHeading h2 { font-family: var(--display); font-weight: 600; letter-spacing: -.04em; }
+.page h3 { font-family: var(--display); letter-spacing: -.02em; }
+@media (max-width: 760px) { .intro { padding: 112px 0 48px; margin-bottom: 40px; } }
+.page.filtered .intro { padding: 132px 0 56px; }
+.intro .collections a { border-color: rgb(255 255 255 / .32); border-radius: 99px; color: #fff; }
+.intro .collections a[aria-current="page"] { border-color: #fff; background: #fff; color: #0b1a26; }
+.intro .collections a:hover { border-color: var(--ito-mint); }
+@media (max-width: 760px) { .page.filtered .intro { padding: 112px 0 40px; } }

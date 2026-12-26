@@ -162,3 +162,32 @@
 
 /* Page and section titles share the site display face (see --ito-display in globals.css). */
 .heroCopy h1, .section h2, .enquiry h2 { font-family: var(--ito-display); letter-spacing: -.045em; }
+
+/*
+ * The same language as the city pages: the frame's display face and a night
+ * opening that runs the full width under the floating header.
+ */
+.main :is(h1, h2, h3) { font-family: var(--display); font-weight: 600; }
+.heroCopy h1, .section h2, .enquiry h2 { font-family: var(--display); letter-spacing: -.045em; }
+.heroCopy h1 > span, .section h2 > span { font-family: var(--accent-serif); font-style: italic; font-weight: 400; letter-spacing: -.02em; }
+.section h2 > span { color: var(--link); }
+.wrap.hero, .healthHero { width: 100%; padding: 124px max(48px, calc((100% - 1280px) / 2)) clamp(56px, 7vw, 96px); color: #fff; background: linear-gradient(160deg, #0b1a26 0%, #10243a 55%, #123b3b 130%); }
+.healthHero { padding-inline: 0; }
+.wrap.hero .breadcrumb, .healthHero .breadcrumb { color: rgb(255 255 255 / .74); }
+.wrap.hero .breadcrumb a:hover { color: #fff; }
+.wrap.hero .eyebrow, .healthHero .eyebrow { color: var(--mint); font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.wrap.hero .heroCopy h1, .healthHero .heroCopy h1 { font-size: clamp(44px, 6.2vw, 96px); line-height: .96; letter-spacing: -.05em; }
+.wrap.hero .heroCopy h1 > span, .healthHero .heroCopy h1 > span { color: #ffb48a; }
+.wrap.hero .lede, .wrap.hero .feeLine { color: rgb(255 255 255 / .84); }
+.wrap.hero .primary { color: #0b1a26; background: #fff; }
+.wrap.hero .primary:hover { background: var(--mint); }
+.wrap.hero .textLink { color: #fff; }
+.wrap.hero figure, .healthHero figure { color: rgb(255 255 255 / .7); }
+.wrap.hero :is(a, button):focus-visible { outline-color: var(--mint); }
+.main figure > div:first-child { border: 0; border-radius: 26px; box-shadow: none; }
+.wrap.hero + .atAGlance { border-top: 0; }
+@media (max-width: 760px) {
+  .wrap.hero, .healthHero { padding-top: 108px; }
+  .wrap.hero { padding-inline: 32px; }
+}
+@media (max-width: 480px) { .wrap.hero { padding-inline: 20px; } }
