@@ -1,9 +1,9 @@
 import { notFound } from 'next/navigation';
 import { SITE_URL } from '@/lib/config';
 import { getArticle } from './blogPosts';
-import { getBlogEntries } from './blogCatalog';
 import { getDestination } from '../destinations/destinationData';
-import ArticleLayout, { relatedEntries } from './ArticleLayout';
+import ArticleLayout from './ArticleLayout';
+import { relatedGuides } from './relatedGuides';
 
 export default async function JournalBlogArticle({ slug }: { slug: string }) {
   const a = getArticle(slug);
@@ -58,7 +58,7 @@ export default async function JournalBlogArticle({ slug }: { slug: string }) {
       dateISO: a.dateISO, updatedISO: a.updatedISO, readTime: a.readTime,
       author: { name: author.name, url: author.url },
       excerpt: a.excerpt, blocks: a.body, images, places, faq, sources, guides,
-      related: relatedEntries(getBlogEntries('en'), a.slug, a.category, a.relatedSlugs),
+      related: relatedGuides(`/blog/${a.slug}`, a.relatedSlugs),
       jsonLd: faqLd ? [articleLd, breadcrumbLd, faqLd] : [articleLd, breadcrumbLd],
     }} />
   );

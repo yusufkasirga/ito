@@ -10,6 +10,7 @@ import { getLibraryArticle, getLibraryArticles } from '@/lib/library-content.mjs
 import LibraryArticle, { libraryMetadata } from '@/app/blog/LibraryArticle';
 import styles from '@/app/destinations/[slug]/Destination.module.css';
 import { destinationPhoto } from '../photography';
+import { guidesForPlace } from '@/app/blog/relatedGuides';
 
 const planningGuides: Partial<Record<string, { label: string; href: string }[]>> = {
   istanbul: [
@@ -100,7 +101,9 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
 
   const comparable = ['istanbul', 'cappadocia', 'antalya', 'bodrum'].includes(d.slug);
   const comparisonTarget = d.slug === 'cappadocia' ? 'istanbul' : 'cappadocia';
-  const guides = planningGuides[d.slug];
+  const curatedGuides = planningGuides[d.slug] ?? [];
+  // Curated links first, then every guide that names this place, so city pages lead to their detail guides.
+  const guides = [...curatedGuides, ...guidesForPlace(d.slug, d.name, curatedGuides.map((guide) => guide.href), 12 - curatedGuides.length)];
 
   return <div className={styles.page}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -130,7 +133,7 @@ export default async function DestinationPage({ params }: { params: Promise<{ sl
         <div><dt>Time to allow</dt><dd>{d.practical.howLong}</dd></div>
         <div><dt>Getting there</dt><dd>{d.practical.gettingThere}</dd></div>
       </dl>
-        {guides && (
+        {guides.length > 0 && (
           <nav className={styles.planningGuides} aria-labelledby="planning-guides-title">
             <h3 id="planning-guides-title">Detailed planning guides</h3>
             <ul>{guides.map((guide) => <li key={guide.href}><Link href={guide.href} prefetch={false}>{guide.label}</Link></li>)}</ul>
