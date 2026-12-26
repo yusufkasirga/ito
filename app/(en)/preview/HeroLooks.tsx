@@ -8,7 +8,7 @@ import styles from './Preview.module.css';
 type Look = { key: string; name: string; line: string; image: string; href: string; open: string; film?: string };
 
 const looks: Look[] = [
-  { key: 'istanbul', name: 'Istanbul', line: 'Four days between two continents, planned hour by hour.', image: '/videos/loops/galata.jpg', film: '/videos/loops/galata.mp4', href: '/preview/istanbul', open: 'Open the Istanbul page' },
+  { key: 'istanbul', name: 'Istanbul', line: 'Four days between two continents, planned hour by hour.', image: '/videos/loops/galata.jpg', film: '/videos/loops/galata.mp4', href: '/destinations/istanbul', open: 'Open the Istanbul page' },
   { key: 'hair', name: 'Hair restoration', line: 'Clinics compared on who operates, what is quoted and what follows.', image: '/images/home/hair-restoration.jpg', href: '#selection', open: 'Compare clinics' },
   { key: 'cappadocia', name: 'Cappadocia', line: 'Balloons at dawn, valleys on foot, a cave room that is worth it.', image: '/videos/loops/balloons.jpg', film: '/videos/loops/balloons.mp4', href: '/destinations/cappadocia', open: 'Open Cappadocia' },
   { key: 'smile', name: 'A new smile', line: 'Dental work planned around healing days, not around a sales call.', image: '/images/home/dental-veneers.jpg', href: '#selection', open: 'Compare clinics' },

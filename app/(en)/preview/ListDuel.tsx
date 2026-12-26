@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
-import { SHORTLIST_EVENT } from './CompareTool';
+import { SHORTLIST_EVENT } from './events';
 import styles from './Preview.module.css';
 
 export type DuelEntry = {

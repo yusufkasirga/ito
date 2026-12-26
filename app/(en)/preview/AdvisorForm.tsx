@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from 'react';
 import { LEAD_TIMELINES, sendLead } from '@/lib/lead-form.mjs';
-import { SHORTLIST_EVENT } from './CompareTool';
+import { SHORTLIST_EVENT } from './events';
 import styles from './Preview.module.css';
 
 const needs = ['A trip', 'Treatment and a stay', 'Both'] as const;
