@@ -1017,3 +1017,16 @@
 @media (prefers-reduced-motion: reduce) {
   .flowYes i::after, .levelBody li, .cpCols li, .checksTrack { animation: none; }
 }
+
+/* City story on the public site */
+.csCrumbs { color: rgb(255 255 255 / 0.78); font-size: 13px; margin-bottom: 14px; }
+.csCrumbs a { text-decoration: none; }
+.csCrumbs a:hover { text-decoration: underline; }
+.csPlaceSolo { grid-template-columns: minmax(0, 860px); }
+.csPlaceSolo .csLead { max-width: 26ch; }
+.csGuides { margin-top: 36px; }
+.csGuides h3 { color: var(--ito-mint); font-family: inherit; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.csGuides ul { display: grid; gap: 0 32px; grid-template-columns: 1fr 1fr; margin-top: 8px; }
+.csGuides a { align-items: baseline; border-top: 1px solid rgb(255 255 255 / 0.16); color: rgb(255 255 255 / 0.9); display: flex; font-size: 15px; gap: 12px; justify-content: space-between; padding: 12px 0; text-decoration: none; }
+.csGuides a:hover { color: var(--ito-mint); }
+@media (max-width: 760px) { .csGuides ul { grid-template-columns: 1fr; } }
