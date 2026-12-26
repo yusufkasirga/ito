@@ -187,6 +187,20 @@ function sensitive(record) {
     || /医疗(?:旅游|建议|诊断|治疗|服务|手术|评估|判断|方案|效果|风险)|医療|手术|牙科|移植|移民|签证|投資|投资|의료\s*(?:관광|조언|진단|치료|서비스|평가)|치료|수술|치과|이민|시민권|투자|비자/.test(text);
 }
 
+/**
+ * Owner-approved series: the site owner has reviewed the format and approved publication of a
+ * named series whose subject would otherwise trip the sensitive-content gate (for example a
+ * public figure's own account of a procedure). Membership is explicit on both sides: the
+ * config lists the series and its topicKey prefix, and the article names the series it claims.
+ */
+export function ownerApprovedSeries(article, config = {}) {
+  const claimed = article?.quality?.ownerApproval?.series;
+  if (!nonempty(claimed)) return undefined;
+  return (Array.isArray(config.ownerApprovedSeries) ? config.ownerApprovedSeries : []).find((series) => series
+    && series.id === claimed && nonempty(series.topicKeyPrefix) && nonempty(series.approvedBy) && validDate(series.approvedISO)
+    && String(article.seo?.topicKey ?? '').startsWith(series.topicKeyPrefix));
+}
+
 function visitStrings(value, callback) {
   if (typeof value === 'string') callback(value);
   else if (Array.isArray(value)) value.forEach((item) => visitStrings(item, callback));
@@ -243,7 +257,14 @@ export function validateRecords(records, options = {}) {
     if (!article.seo || !['intent', 'topicKey', 'uniqueValue'].every((key) => nonempty(article.seo[key])) || !Array.isArray(article.seo.keywords) || !article.seo.keywords.length || !article.seo.keywords.every(nonempty)) error(article, 'complete SEO intent, keywords, topicKey and uniqueValue are required');
     const quality = article.quality;
     if (!quality || !Number.isFinite(quality.score) || quality.score < (config.minimumQualityScore ?? 85) || quality.score > 100 || ![quality.factChecked, quality.semanticReviewed, quality.localizationReviewed].every((value) => value === true)) error(article, 'editorial reviews and minimum quality score must pass');
-    if (quality?.risk !== 'low' || sensitive(article)) error(article, 'sensitive clinical/legal/financial content requires review and cannot auto-publish');
+    const series = ownerApprovedSeries(article, config);
+    if (series) {
+      // The series approval covers the format, not a relabelling: the record must stay marked sensitive,
+      // must not predate the approval, and must cite the person's own statement.
+      if (quality?.risk !== 'sensitive') error(article, 'owner-approved series articles must keep risk "sensitive"');
+      if (validDate(article.dateISO) && article.dateISO < series.approvedISO) error(article, 'article predates the owner approval of its series');
+      if (!(Array.isArray(article.sources) ? article.sources : []).some((source) => source?.ownStatement === true && httpsUrl(source.url))) error(article, 'owner-approved series articles need a source marked ownStatement (the person\'s own words)');
+    } else if (quality?.risk !== 'low' || sensitive(article)) error(article, 'sensitive clinical/legal/financial content requires review and cannot auto-publish');
     if (!nonempty(quality?.reviewNotes) || quality.reviewNotes.trim().length < 60 || /^(?:approved|reviewed|ok|passed)[.!\s]*$/i.test(quality.reviewNotes)) error(article, 'meaningful editorial reviewNotes are required');
     if (!Array.isArray(article.sources) || new Set(sourceUrls(article).map(canonicalSourceUrl)).size < 2) error(article, 'at least two distinct HTTPS sources are required');
     let approvedPrimary = false;
@@ -259,7 +280,7 @@ export function validateRecords(records, options = {}) {
         if (!Number.isFinite(timestamp) || (/^\d{4}-\d{2}-\d{2}/.test(source.publishedAt) && !validDate(source.publishedAt.slice(0, 10))) || istanbulDate(new Date(timestamp)) > today) error(article, 'source publication date cannot be invalid or in the future');
       }
     }
-    if (!approvedPrimary) error(article, 'at least one source must use an approved primary domain');
+    if (!approvedPrimary && !series) error(article, 'at least one source must use an approved primary domain');
     let active = false;
     visitStrings(article, (value) => { if (/<\s*\/?\s*(?:script|iframe|object|embed|style|link|meta)\b|javascript\s*:|data\s*:\s*text\/html|\bon\w+\s*=/i.test(value)) active = true; });
     if (active) error(article, 'raw active scripts/HTML are forbidden');
