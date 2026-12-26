@@ -1,0 +1,69 @@
+{
+  "id": "the-peninsula-istanbul",
+  "category": "hotel",
+  "name": "The Peninsula Istanbul",
+  "kind": "Luxury hotel",
+  "city": "Istanbul",
+  "district": "Karaköy",
+  "tier": "reviewed",
+  "officialUrl": null,
+  "summary": "A 177-room hotel on the Bosphorus waterfront at Galataport, in three restored buildings and one new one. It holds two MICHELIN Keys in the 2026 selection.",
+  "independent": [
+    {
+      "text": "Two MICHELIN Keys in the 2026 selection.",
+      "source": {
+        "label": "Time Out Istanbul on the MICHELIN Key 2026 selection",
+        "url": "https://www.timeout.com/istanbul/tr/haberler/michelin-guidein-2026-michelin-key-seckisi-aciklandi-turkiyeden-23-otel-101026"
+      }
+    },
+    {
+      "text": "Michelin lists 177 rooms at Kemankeş Caddesi 34, a waterfront pool, a spa and a rooftop restaurant.",
+      "source": {
+        "label": "MICHELIN Guide listing",
+        "url": "https://guide.michelin.com/en/hotels-stays/istanbul/the-peninsula-istanbul-12990"
+      }
+    }
+  ],
+  "own": [],
+  "ownSource": null,
+  "unknowns": [
+    "The opening year: Michelin’s pages say 2022 on some and 2023 on others.",
+    "Nightly rates for your dates.",
+    "Travel time to clinics at ordinary traffic hours."
+  ],
+  "ask": [
+    "Ask for the transfer time to your clinic before you book a stay around treatment."
+  ],
+  "facts": [
+    [
+      "Address",
+      "Kemankeş Cad. No:34, Karaköy, Beyoğlu"
+    ],
+    [
+      "Rooms",
+      "177 (Michelin listing)"
+    ],
+    [
+      "Best for",
+      "The Bosphorus, Galata and the ferries"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "H1",
+      "label": "Ministry operating licence",
+      "question": "Does the hotel hold a Ministry of Culture and Tourism operating licence?",
+      "status": "open",
+      "note": "Not yet confirmed against the ministry’s list of licensed facilities."
+    },
+    {
+      "id": "H2",
+      "label": "Independent selection",
+      "question": "Is the hotel in a selection it does not pay to be in?",
+      "status": "verified",
+      "note": "Two MICHELIN Keys, 2026 selection."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}

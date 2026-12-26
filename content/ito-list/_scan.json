@@ -1,0 +1,64 @@
+{
+  "updatedISO": "2026-12-26",
+  "note": "Counts of places examined for The ITO List. A place is counted once its independent record or its own website has been read.",
+  "categories": [
+    {
+      "category": "hair",
+      "city": "Istanbul",
+      "examined": 14,
+      "published": 9,
+      "onList": 0,
+      "reviewed": 9,
+      "pending": 4,
+      "eliminated": [
+        {
+          "reason": "A patient death under judicial investigation was reported in the last three years",
+          "count": 1
+        }
+      ],
+      "pendingNote": "Two clinics whose websites could not be read and two surgeons known only from their ISHRS record."
+    },
+    {
+      "category": "dental",
+      "city": "Istanbul",
+      "examined": 4,
+      "published": 2,
+      "onList": 0,
+      "reviewed": 2,
+      "pending": 2,
+      "eliminated": [],
+      "pendingNote": "Two JCI-listed dental centres whose own websites have not been read yet."
+    },
+    {
+      "category": "restaurant",
+      "city": "Istanbul",
+      "examined": 3,
+      "published": 3,
+      "onList": 1,
+      "reviewed": 2,
+      "pending": 0,
+      "eliminated": []
+    },
+    {
+      "category": "hotel",
+      "city": "Istanbul and Cappadocia",
+      "examined": 3,
+      "published": 3,
+      "onList": 0,
+      "reviewed": 3,
+      "pending": 0,
+      "eliminated": []
+    },
+    {
+      "category": "transfer",
+      "city": "Istanbul",
+      "examined": 3,
+      "published": 1,
+      "onList": 0,
+      "reviewed": 1,
+      "pending": 2,
+      "eliminated": [],
+      "pendingNote": "Two companies whose own websites have not been read yet."
+    }
+  ]
+}

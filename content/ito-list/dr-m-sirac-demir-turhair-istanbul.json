@@ -1,0 +1,103 @@
+{
+  "id": "dr-m-sirac-demir-turhair-istanbul",
+  "category": "hair",
+  "name": "Dr. M. Sıraç Demir (Turhair)",
+  "kind": "Hair transplant clinic",
+  "city": "Istanbul",
+  "district": "Zeytinburnu",
+  "tier": "reviewed",
+  "officialUrl": "https://www.turhair.com",
+  "summary": "A small clinic on the European side. The doctor is an ISHRS member, and the clinic says he opens the channels himself and takes one or two patients a day.",
+  "independent": [
+    {
+      "text": "Listed by the ISHRS as a full member, with a clinic in Zeytinburnu, Istanbul.",
+      "source": {
+        "label": "ISHRS profile",
+        "url": "https://ishrs.org/doctor/m-sirac-demir/"
+      }
+    }
+  ],
+  "own": [
+    {
+      "text": "Dr. Demir opens the channels personally and performs what the clinic calls the most important stages."
+    },
+    {
+      "text": "One to two patients a day."
+    },
+    {
+      "text": "Free consultation from photographs."
+    }
+  ],
+  "ownSource": {
+    "label": "Clinic's own website",
+    "url": "https://www.turhair.com"
+  },
+  "unknowns": [
+    "The health tourism authorisation record.",
+    "Who extracts and who places the grafts.",
+    "Prices: the site links to a separate price page that we have not read yet.",
+    "Formal follow-up or guarantee terms."
+  ],
+  "ask": [
+    "Who extracts the grafts and who places them?",
+    "Is there a written follow-up schedule?"
+  ],
+  "facts": [
+    [
+      "Address",
+      "Maltepe Mah., Londra Asfaltı Cd. No:45, Zeytinburnu (clinic statement)"
+    ],
+    [
+      "Patients per day",
+      "One to two (clinic statement)"
+    ],
+    [
+      "Price",
+      "On a separate page, not yet read"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "open",
+      "note": "Not yet confirmed against a Ministry of Health record. Ask the clinic for its facility licence and its international health tourism authorisation number."
+    },
+    {
+      "id": "E2",
+      "label": "Named doctor and their role",
+      "question": "Does the clinic say in writing which steps the named doctor performs?",
+      "status": "stated",
+      "note": "The clinic states that the doctor opens the channels. The other steps are not attributed."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "open",
+      "note": "Not yet read."
+    },
+    {
+      "id": "E4",
+      "label": "Follow-up and complications",
+      "question": "Is there a written follow-up plan and a remedy if something goes wrong?",
+      "status": "open",
+      "note": "No formal terms are stated on the home page."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [
+    {
+      "platform": "ProvenExpert",
+      "url": "https://www.provenexpert.com/turhair/"
+    }
+  ],
+  "checkedISO": "2026-12-26"
+}

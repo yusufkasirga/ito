@@ -1,0 +1,106 @@
+{
+  "id": "hermest-hair-clinic-istanbul",
+  "category": "hair",
+  "name": "Hermest Hair Clinic",
+  "kind": "Hair transplant clinic",
+  "city": "Istanbul",
+  "district": "Kadıköy",
+  "tier": "reviewed",
+  "officialUrl": "https://www.hermestclinic.com",
+  "summary": "A Kadıköy clinic with two named doctors and published starting prices. It says it works with a JCI-accredited partner hospital. Its lifetime guarantee is stated without terms.",
+  "independent": [
+    {
+      "text": "Florence Nightingale Hospital in Istanbul, which the clinic names as its partner hospital, is in the JCI directory (accredited since 2013). The directory does not show the clinic itself.",
+      "source": {
+        "label": "JCI directory of accredited organisations, Türkiye filter",
+        "url": "https://www.jointcommission.org/en/about-us/recognizing-excellence/find-accredited-international-organizations"
+      }
+    }
+  ],
+  "own": [
+    {
+      "text": "Dr. Ahmet Murat is medical director, and Dr. Nesim Tugen is co-director of hair restoration. Both are said to share medical responsibility for every operation."
+    },
+    {
+      "text": "Prices from €2,890 for Sapphire FUE, €3,490 for DHI and €4,250 for the clinic’s Unique FUE, described as all-inclusive and fixed after a free analysis."
+    },
+    {
+      "text": "A 12-month aftercare programme with photo updates, and a lifetime guarantee."
+    },
+    {
+      "text": "Ministry of Health registration and a hair transplant unit operating permit are stated."
+    }
+  ],
+  "ownSource": {
+    "label": "Clinic's own website",
+    "url": "https://www.hermestclinic.com"
+  },
+  "unknowns": [
+    "The health tourism authorisation record, and the permit numbers behind the clinic’s statement.",
+    "Who performs each surgical step: the site says operations are medically supervised.",
+    "How many patients are treated on the same day.",
+    "The exact terms of the lifetime guarantee."
+  ],
+  "ask": [
+    "Which steps do the doctors perform themselves?",
+    "Can you send the guarantee terms in writing, including who pays for travel?"
+  ],
+  "facts": [
+    [
+      "Price",
+      "From €2,890 (clinic statement, read 26 December 2026)"
+    ],
+    [
+      "Follow-up",
+      "12 months (clinic statement)"
+    ],
+    [
+      "District",
+      "Fenerbahçe, Kadıköy"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "stated",
+      "note": "The clinic states that it holds a Ministry of Health registration and an operating permit. We have not confirmed the record."
+    },
+    {
+      "id": "E2",
+      "label": "Named doctor and their role",
+      "question": "Does the clinic say in writing which steps the named doctor performs?",
+      "status": "open",
+      "note": "Two doctors are named. Their role in each step is not stated."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "stated",
+      "note": "Starting prices are published. An itemised personal quote has not been requested yet."
+    },
+    {
+      "id": "E4",
+      "label": "Follow-up and complications",
+      "question": "Is there a written follow-up plan and a remedy if something goes wrong?",
+      "status": "stated",
+      "note": "A 12-month programme and a lifetime guarantee are stated, without terms."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [
+    {
+      "platform": "Trustpilot",
+      "url": "https://www.trustpilot.com/review/www.hermestclinic.com"
+    }
+  ],
+  "checkedISO": "2026-12-26"
+}

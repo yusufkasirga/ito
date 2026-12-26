@@ -1,0 +1,83 @@
+{
+  "id": "karakoy-lokantasi",
+  "category": "restaurant",
+  "name": "Karaköy Lokantası",
+  "kind": "Lokanta and meyhane",
+  "city": "Istanbul",
+  "district": "Karaköy",
+  "tier": "reviewed",
+  "officialUrl": null,
+  "summary": "A Karaköy address that works as a lokanta at lunch and a meyhane in the evening, a short walk from Galataport. It holds a Bib Gourmand in the MICHELIN Guide Türkiye 2027.",
+  "independent": [
+    {
+      "text": "Bib Gourmand in the MICHELIN Guide Türkiye 2027.",
+      "source": {
+        "label": "MICHELIN Guide Türkiye 2027 selection",
+        "url": "https://guide.michelin.com/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2027-restaurant-selection"
+      }
+    },
+    {
+      "text": "Michelin lists Turkish cuisine, vegetarian options and a terrace, with lunch and evening service from Monday to Saturday and evening service on Sunday.",
+      "source": {
+        "label": "MICHELIN Guide listing",
+        "url": "https://guide.michelin.com/en/istanbul-province/istanbul/restaurant/karakoy-lokantas%C4%B1"
+      }
+    }
+  ],
+  "own": [],
+  "ownSource": null,
+  "unknowns": [
+    "The opening year and ownership from a source we can cite.",
+    "The share of Turkish-language reviews.",
+    "Current menu prices."
+  ],
+  "ask": [
+    "Book ahead for the evening."
+  ],
+  "facts": [
+    [
+      "Address",
+      "Kemankeş Cad. No:57, Karaköy, Beyoğlu"
+    ],
+    [
+      "Hours",
+      "Mon to Sat 12:00 to 16:00 and from 17:30, Sun from 16:00 (Michelin listing)"
+    ],
+    [
+      "Good to know",
+      "Vegetarian options (Michelin listing)"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "R1",
+      "label": "Listed in an independent guide",
+      "question": "Is the restaurant in a guide it does not pay to be in?",
+      "status": "verified",
+      "note": "Bib Gourmand, MICHELIN Guide Türkiye 2027."
+    },
+    {
+      "id": "R2",
+      "label": "Open, with a clear address",
+      "question": "Is it operating at a published address?",
+      "status": "verified",
+      "note": "Address and hours published in the Michelin listing."
+    },
+    {
+      "id": "L2",
+      "label": "Long-running",
+      "question": "Has the same family or the same address kept it going for years?",
+      "status": "open",
+      "note": "Not yet checked."
+    },
+    {
+      "id": "L3",
+      "label": "A local clientele",
+      "question": "Do Turkish-language reviews and press outweigh visitor reviews?",
+      "status": "open",
+      "note": "The share of Turkish-language reviews has not been measured yet."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}

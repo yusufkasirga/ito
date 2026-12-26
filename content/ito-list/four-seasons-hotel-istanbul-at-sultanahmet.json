@@ -1,0 +1,70 @@
+{
+  "id": "four-seasons-hotel-istanbul-at-sultanahmet",
+  "category": "hotel",
+  "name": "Four Seasons Hotel Istanbul at Sultanahmet",
+  "kind": "Luxury hotel",
+  "city": "Istanbul",
+  "district": "Sultanahmet",
+  "tier": "reviewed",
+  "officialUrl": null,
+  "summary": "A hotel of sixty-odd rooms in a former prison between Hagia Sophia and the Blue Mosque, and the only hotel in Türkiye with three MICHELIN Keys in the 2026 selection.",
+  "independent": [
+    {
+      "text": "Three MICHELIN Keys in the 2026 selection, the highest distinction and the only one in Türkiye.",
+      "source": {
+        "label": "Time Out Istanbul on the MICHELIN Key 2026 selection",
+        "url": "https://www.timeout.com/istanbul/tr/haberler/michelin-guidein-2026-michelin-key-seckisi-aciklandi-turkiyeden-23-otel-101026"
+      }
+    },
+    {
+      "text": "Michelin describes a former jail with a yellow neoclassical façade on Tevkifhane Sokak. Its regional pages give 65 or 67 rooms.",
+      "source": {
+        "label": "MICHELIN Guide listing",
+        "url": "https://guide.michelin.com/en/hotels-stays/istanbul/four-seasons-hotel-istanbul-at-sultanahmet-7293"
+      }
+    }
+  ],
+  "own": [],
+  "ownSource": null,
+  "unknowns": [
+    "The exact room count: Michelin’s pages give two figures.",
+    "Nightly rates for your dates.",
+    "Travel time to clinics in Şişli and Ataşehir at ordinary traffic hours.",
+    "Lift access and room service details for a recovery stay."
+  ],
+  "ask": [
+    "If you are staying for treatment, ask us to measure the transfer time to your clinic first. The old city is far from most clinics."
+  ],
+  "facts": [
+    [
+      "Address",
+      "Tevkifhane Sokak No:1, Sultanahmet, Fatih"
+    ],
+    [
+      "Rooms",
+      "65 or 67 (Michelin listing)"
+    ],
+    [
+      "Best for",
+      "Sightseeing in the old city on foot"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "H1",
+      "label": "Ministry operating licence",
+      "question": "Does the hotel hold a Ministry of Culture and Tourism operating licence?",
+      "status": "open",
+      "note": "Not yet confirmed against the ministry’s list of licensed facilities."
+    },
+    {
+      "id": "H2",
+      "label": "Independent selection",
+      "question": "Is the hotel in a selection it does not pay to be in?",
+      "status": "verified",
+      "note": "Three MICHELIN Keys, 2026 selection."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}
