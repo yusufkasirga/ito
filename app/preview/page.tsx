@@ -2,9 +2,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import AdvisorForm from './AdvisorForm';
 import CompareTool from './CompareTool';
-import HeroScene from './HeroScene';
+import HeroSlider from './HeroSlider';
 import Shell from './Shell';
-import Story from './Story';
 import { categories, cities, criteria, tiers } from './data';
 import styles from './Preview.module.css';
 
@@ -17,30 +16,20 @@ const asks = [
 export default function PreviewHome() {
   return (
     <Shell>
-      <section className={styles.hero} aria-labelledby="hero-title">
-        <HeroScene />
-        <div className={styles.heroVeil} />
-        <div className={`${styles.wrap} ${styles.heroInner}`}>
-          <p className={styles.label}>The ITO List · 2027</p>
-          <h1 id="hero-title">Türkiye, chosen <em>with evidence.</em></h1>
-          <p className={styles.heroLede}>Clinics, hotels and tables that pass published checks. An advisor in Istanbul who plans your visit around them.</p>
-          <div className={styles.heroActions}>
-            <a className={`${styles.button} ${styles.buttonLight}`} href="#advisor">Talk to an advisor<span aria-hidden="true">→</span></a>
-            <Link className={`${styles.button} ${styles.buttonGhost}`} href="/preview/plan">Build my plan</Link>
-          </div>
-          <div className={styles.ask}>
-            <p className={styles.askTitle}>What brings you to Türkiye?</p>
-            <div className={styles.askGrid}>
-              {asks.map((ask) => (
-                <Link key={ask.title} className={styles.askCard} href={ask.href}>
-                  <strong>{ask.title}</strong>
-                  <span>{ask.text}</span>
-                </Link>
-              ))}
-            </div>
+      <HeroSlider />
+
+      <section className={styles.askBand} aria-labelledby="ask-title">
+        <div className={styles.wrap}>
+          <h2 className={styles.askTitle} id="ask-title">What brings you to Türkiye?</h2>
+          <div className={styles.askGrid}>
+            {asks.map((ask) => (
+              <Link key={ask.title} className={styles.askCard} href={ask.href}>
+                <strong>{ask.title}</strong>
+                <span>{ask.text}</span>
+              </Link>
+            ))}
           </div>
         </div>
-        <span className={styles.scrollHint} aria-hidden="true">Scroll</span>
       </section>
 
       <div className={styles.promiseBand}>
@@ -50,8 +39,6 @@ export default function PreviewHome() {
           <li><strong>A person, not a call centre</strong>One advisor in Istanbul from first message to follow-up.</li>
         </ul>
       </div>
-
-      <Story />
 
       <section className={styles.section} id="selection" aria-labelledby="selection-title">
         <div className={styles.wrap}>
