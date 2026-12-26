@@ -1,10 +1,12 @@
 import type { ReactNode } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { healthGuideBlocks, healthGuideDescription, healthGuideFaq, removePaidHealthOffers } from '@/lib/health-guide-copy.mjs';
 import { getGuideTopic } from '@/lib/guide-topics';
 import JsonLd from '../components/JsonLd';
-import SiteFooter from '../components/SiteFooter';
-import SiteHeader from '../components/SiteHeader';
+import AdvisorForm from '../preview/AdvisorForm';
+import Shell from '../preview/Shell';
+import shell from '../preview/Preview.module.css';
 import EditorialPhoto from '../components/EditorialPhoto';
 import { blogPath, getBlogLanguages, type BlogEntry, type BlogLocale } from './blogCatalog';
 import BlogLanguageLinks from './BlogLanguageLinks';
@@ -113,8 +115,8 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
   const guideIndex = blogPath(locale);
   const section = view.section ?? { name: ui.guides, path: guideIndex };
   const isBlog = section.path === guideIndex;
-  const siteLocale = locale === 'de' || locale === 'ru' ? locale : 'en';
   const home = locale === 'en' ? '/' : locale === 'de' || locale === 'ru' ? `/${locale}` : null;
+  const form = locale === 'en';
   const visual = view.textOnly ? undefined : articleIllustration(view);
   const coverCredit = view.coverCredit && { label: view.coverCredit.name, href: view.coverCredit.sourceUrl || view.coverCredit.url };
   const coverCaption = view.heroCaption ?? (visual?.place ? `${ui.illustration} · ${visual.place}` : ui.illustration);
@@ -153,67 +155,113 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
     />];
   });
 
-  return <div className={styles.page}>
+  const shown = new Set<string>();
+  const chapters = outline.filter((heading) => heading.level === 2).slice(0, 5);
+  const dir = /^(ar|fa|he|ur)\b/.test(locale) ? 'rtl' : undefined;
+
+  return <Shell live locale={locale}>
     <JsonLd data={jsonLd} />
-    <SiteHeader locale={siteLocale} />
-    <main id="article-main" className={styles.wrap} lang={locale}>
-      <nav className={styles.breadcrumbs} aria-label={ui.readingGuide}><ol>
-        {home && <li><Link href={home}>{ui.home}</Link></li>}
-        <li><Link href={section.path}>{isBlog ? ui.guides : section.name}</Link></li>
-        {isBlog && locale === 'en' && <li><Link href={`/blog?topic=${topic.id}`}>{category}</Link></li>}
-        <li aria-current="page">{view.title}</li>
-      </ol></nav>
-      <header className={styles.opening}>
-        <p className={styles.category}>{category}</p>
-        <h1>{view.title}</h1>
-        <div className={styles.metadata}>
-          <span>{copy.by} <a href={view.author.url}>{copy.team}</a></span>
-          {published && <span>{copy.published} <time dateTime={view.dateISO}>{published}</time></span>}
-          {updated && <span>{copy.updated} <time dateTime={view.updatedISO}>{updated}</time></span>}
-          {view.readTime && <span>{view.readTime}</span>}
+    <div id="article-main" className={styles.story} lang={locale} dir={dir}>
+      <header className={styles.open}>
+        {visual && <Image src={visual.src} alt={view.heroAlt ?? visual.alt} fill priority sizes="100vw" style={visual.position ? { objectPosition: visual.position } : undefined} />}
+        <div className={styles.openShade} />
+        <div className={`${styles.wrap} ${styles.openInner}`}>
+          <div>
+            <nav className={styles.crumbs} aria-label={ui.readingGuide}><ol>
+              {home && <li><Link href={home}>{ui.home}</Link></li>}
+              <li><Link href={section.path}>{isBlog ? ui.guides : section.name}</Link></li>
+              {isBlog && locale === 'en' && <li><Link href={`/blog?topic=${topic.id}`}>{category}</Link></li>}
+              <li aria-current="page">{view.title}</li>
+            </ol></nav>
+            <p className={styles.category}>{category}</p>
+            <h1>{view.title}</h1>
+          </div>
+          <div className={styles.openFoot}>
+            <div className={styles.metadata}>
+              <span>{copy.by} <a href={view.author.url}>{copy.team}</a></span>
+              {published && <span>{copy.published} <time dateTime={view.dateISO}>{published}</time></span>}
+              {updated && <span>{copy.updated} <time dateTime={view.updatedISO}>{updated}</time></span>}
+              {view.readTime && <span>{view.readTime}</span>}
+            </div>
+            {languageCount > 1 && <div className={styles.languages}><BlogLanguageLinks locale={locale} slug={view.slug} /></div>}
+            {chapters.length > 1 && <nav className={styles.index} aria-label={ui.onThisPage}>
+              {chapters.map((heading, index) => <a key={heading.id} href={`#${heading.id}`}><b>{String(index + 1).padStart(2, '0')}</b>{heading.text}</a>)}
+            </nav>}
+            {visual && <p className={styles.openCredit}>{coverCaption}{coverCredit && <> · <a href={coverCredit.href}>{coverCredit.label}</a></>}</p>}
+          </div>
         </div>
-        {languageCount > 1 && <div className={styles.languages}><BlogLanguageLinks locale={locale} slug={view.slug} /></div>}
       </header>
-      <div className={styles.readingGrid}>
+
+      {opening.answer && <section className={styles.brief} aria-labelledby="article-answer-title">
+        <div className={`${styles.wrap} ${styles.briefGrid}`}>
+          <h2 id="article-answer-title">{opening.provided ? ui.quickAnswer : ui.inBrief}</h2>
+          <div data-reveal>
+            <p className={styles.briefLead}>{inline(opening.answer)}</p>
+            {isHealth && <p className={styles.healthScope}>{ui.healthScope}</p>}
+          </div>
+        </div>
+      </section>}
+
+      <div className={`${styles.wrap} ${styles.readingGrid} ${opening.answer ? '' : styles.readingSolo}`}>
         <article className={styles.article}>
-          {opening.answer && <section className={styles.answer} aria-labelledby="article-answer-title">
-            <h2 id="article-answer-title">{opening.provided ? ui.quickAnswer : ui.inBrief}</h2>
-            <p>{inline(opening.answer)}</p>
-          </section>}
-          {isHealth && <p className={styles.healthScope}>{ui.healthScope}</p>}
-          {toc.length > 0 && <details className={styles.mobileToc}><summary>{ui.onThisPage}</summary><nav aria-label={ui.onThisPage}>{tocLinks}</nav></details>}
-          {visual && <EditorialPhoto src={visual.src} alt={view.heroAlt ?? visual.alt} position={visual.position} sizes={articlePhotoSizes} caption={coverCaption} credit={coverCredit} priority className={styles.heroPhoto} />}
+          {!opening.answer && isHealth && <p className={styles.healthScope}>{ui.healthScope}</p>}
+          {toc.length > 0 && <details className={`${styles.toc} ${form ? styles.tocAlways : ''}`}><summary>{ui.onThisPage}</summary><nav aria-label={ui.onThisPage}>{tocLinks}</nav></details>}
           <div className={styles.prose}>{body}</div>
-          {guides.length > 0 && <nav className={styles.placeLinks} aria-label={copy.guides}><h2>{copy.guides}</h2><div>{guides.map((guide) => <Link key={guide.slug} href={`/destinations/${guide.slug}`}>{guide.name}</Link>)}</div></nav>}
-          {faq.length > 0 && <section className={styles.faq} aria-labelledby="article-faq"><h2 id="article-faq">{copy.faq}</h2>{faq.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{inline(item.a)}</p></details>)}</section>}
-          {sources.length > 0 && <section className={styles.sources} aria-labelledby="article-sources">
-            <p className={styles.eyebrow}>{ui.readingGuide}</p><h2 id="article-sources">{ui.references}</h2><p className={styles.sourceIntro}>{ui.sourceIntro}</p>
-            <ol>{sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>{source.publisher && <span>{source.publisher}</span>}{source.accessedISO && date(source.accessedISO) && <small>{ui.accessed} <time dateTime={source.accessedISO}>{date(source.accessedISO)}</time></small>}</li>)}</ol>
-          </section>}
-          <section className={styles.editorial} aria-labelledby="article-editorial-title"><div><h2 id="article-editorial-title">{ui.editorial}</h2><p>{copy.by} <a href={view.author.url}>{copy.team}</a></p><Link href="/editorial-policy">{copy.policy}</Link></div><div><h3>{ui.correction}</h3><p>{ui.correctionText}</p><a href={correctionHref}>{ui.report}</a></div></section>
+          {guides.length > 0 && <nav className={styles.placeLinks} aria-label={copy.guides}><h2>{copy.guides}</h2><div>{guides.map((guide) => <Link key={guide.slug} href={`/destinations/${guide.slug}`}>{guide.name}<span aria-hidden="true">↗</span></Link>)}</div></nav>}
         </article>
         <aside className={styles.sidebar}>
-          <div className={styles.sidebarInner}>
-            {toc.length > 0 && <nav className={styles.desktopToc} aria-label={ui.onThisPage}><p className={styles.eyebrow}>{ui.onThisPage}</p>{tocLinks}</nav>}
-            <div className={styles.topicCard}><p>{category}</p><Link href={locale === 'en' ? `/blog?topic=${topic.id}` : guideIndex}>{ui.exploreTopic}</Link></div>
-          </div>
+          {form
+            ? <div className={shell.sideForm} id="advisor"><AdvisorForm compact title={isHealth ? 'Planning treatment in Türkiye?' : 'Planning this trip?'} context={`Guide: ${view.title}`} page={`${section.path}/${view.slug}`} submitLabel="Ask an advisor" /></div>
+            : <div className={styles.sidebarInner}>
+              {toc.length > 0 && <nav className={styles.desktopToc} aria-label={ui.onThisPage}><p className={styles.eyebrow}>{ui.onThisPage}</p>{tocLinks}</nav>}
+              <div className={styles.topicCard}><p>{category}</p><Link href={guideIndex}>{ui.exploreTopic}</Link></div>
+            </div>}
         </aside>
       </div>
-      {view.related.length > 0 && <section className={styles.related} aria-labelledby="article-related-title"><div className={styles.relatedHeading}><div><p className={styles.eyebrow}>{copy.moreKicker}</p><h2 id="article-related-title">{ui.related}</h2></div><Link href={guideIndex}>{ui.guides}</Link></div><div className={styles.relatedGrid}>{view.related.map((entry) => {
-        const image = view.textOnly || entry.textOnly ? undefined : articleIllustration({ slug: entry.slug, title: entry.title, category: entry.category, heroPrimary: entry.primaryImage, heroFallback: entry.cover });
-        return <Link key={entry.href ?? entry.slug} href={entry.href ?? blogPath(locale, entry.slug)} className={styles.relatedCard} prefetch={false}>{image && <EditorialPhoto src={image.src} alt="" position={image.position} sizes="(max-width: 640px) calc(100vw - 38px), 31vw" className={styles.relatedPhoto} />}<p className={styles.category}>{locale === 'en' ? getGuideTopic(entry).label : entry.category}</p><h3>{entry.title}</h3><span>{ui.readGuide}</span></Link>;
-      })}</div></section>}
+
+      {faq.length > 0 && <section className={styles.faq} aria-labelledby="article-faq">
+        <div className={`${styles.wrap} ${styles.splitGrid}`}>
+          <h2 id="article-faq">{copy.faq}</h2>
+          <div>{faq.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{inline(item.a)}</p></details>)}</div>
+        </div>
+      </section>}
+
+      <section className={styles.foot}>
+        {sources.length > 0 && <div className={`${styles.wrap} ${styles.splitGrid} ${styles.sources}`}>
+          <div><p className={styles.eyebrow}>{ui.readingGuide}</p><h2 id="article-sources">{ui.references}</h2><p className={styles.sourceIntro}>{ui.sourceIntro}</p></div>
+          <ol>{sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>{source.publisher && <span>{source.publisher}</span>}{source.accessedISO && date(source.accessedISO) && <small>{ui.accessed} <time dateTime={source.accessedISO}>{date(source.accessedISO)}</time></small>}</li>)}</ol>
+        </div>}
+        <div className={`${styles.wrap} ${styles.editorial}`} aria-labelledby="article-editorial-title" role="group"><div><h2 id="article-editorial-title">{ui.editorial}</h2><p>{copy.by} <a href={view.author.url}>{copy.team}</a></p><Link href="/editorial-policy">{copy.policy}</Link></div><div><h3>{ui.correction}</h3><p>{ui.correctionText}</p><a href={correctionHref}>{ui.report}</a></div></div>
+      </section>
+
+      {view.related.length > 0 && <section className={styles.related} aria-labelledby="article-related-title">
+        <div className={styles.wrap}>
+          <div className={styles.relatedHeading}><div><p className={styles.eyebrow}>{copy.moreKicker}</p><h2 id="article-related-title">{ui.related}</h2></div><Link href={guideIndex}>{ui.guides}<span aria-hidden="true">→</span></Link></div>
+          <div className={styles.relatedGrid}>{view.related.map((entry, index) => {
+            const picture = view.textOnly || entry.textOnly ? undefined : articleIllustration({ slug: entry.slug, title: entry.title, category: entry.category, heroPrimary: entry.primaryImage, heroFallback: entry.cover });
+            // A photograph appears once in the row; a repeat becomes a plain card.
+            const image = picture && !shown.has(picture.src) ? picture : undefined;
+            if (image) shown.add(image.src);
+            return <Link key={entry.href ?? entry.slug} href={entry.href ?? blogPath(locale, entry.slug)} className={styles.relatedCard} prefetch={false}>
+              {image && <Image src={image.src} alt="" fill sizes="(max-width: 760px) 80vw, 400px" style={image.position ? { objectPosition: image.position } : undefined} />}
+              {!image && <b aria-hidden="true">{String(index + 1).padStart(2, '0')}</b>}
+              <div><span>{String(index + 1).padStart(2, '0')} · {locale === 'en' ? getGuideTopic(entry).label : entry.category}</span><h3>{entry.title}</h3><em>{ui.readGuide}<i aria-hidden="true">→</i></em></div>
+            </Link>;
+          })}</div>
+        </div>
+      </section>}
       {locale !== 'en' && <footer className={styles.footer}>
-        <Link href={home ?? guideIndex}><span lang="en">Itinerary of Türkiye</span>{!home && <> · {ui.guides}</>}</Link>
-        <nav aria-label={ui.readingGuide}>
-          {home && <Link href={guideIndex}>{ui.guides}</Link>}
-          <Link href="/editorial-policy" hrefLang="en">{copy.policy}</Link>
-          {isHealth ? <Link href="/services/medical-tourism" hrefLang="en" lang="en">Health travel guides</Link> : <Link href="/contact" hrefLang="en">{ui.contact}</Link>}
-        </nav>
+        <div className={styles.wrap}>
+          <Link href={home ?? guideIndex}><span lang="en">Itinerary of Türkiye</span>{!home && <> · {ui.guides}</>}</Link>
+          <nav aria-label={ui.readingGuide}>
+            {home && <Link href={guideIndex}>{ui.guides}</Link>}
+            <Link href="/editorial-policy" hrefLang="en">{copy.policy}</Link>
+            {isHealth ? <Link href="/services/medical-tourism" hrefLang="en" lang="en">Health travel guides</Link> : <Link href="/contact" hrefLang="en">{ui.contact}</Link>}
+          </nav>
+        </div>
       </footer>}
-    </main>
-    {locale === 'en' && <SiteFooter />}
-  </div>;
+    </div>
+  </Shell>;
 }
 
 /** Curated links first; otherwise shared intent and specific topic terms beat recency. */
