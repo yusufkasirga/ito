@@ -1,21 +1,20 @@
 import { acceptsMutation } from '@/lib/admin-auth.mjs';
 import { gateway } from '@/lib/admin-store.mjs';
 import { adminConfigured, allowedRequest, digest, privateJson, readJson, validId } from '@/lib/admin-server';
-import { normalizeLead, validateLeadStep } from '@/lib/lead-form.mjs';
+import { leadEmail, normalizeLead, validateLeadStep } from '@/lib/lead-form.mjs';
 import { WEB3FORMS_ACCESS_KEY, SITE_URL } from '@/lib/config';
 
 export const runtime = 'nodejs';
 export const maxDuration = 30;
 
-async function notify() {
+async function notify(lead: Record<string, unknown>) {
   const response = await fetch('https://api.web3forms.com/submit', {
     method: 'POST', cache: 'no-store', signal: AbortSignal.timeout(8000),
     headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: SITE_URL },
     body: JSON.stringify({
       access_key: WEB3FORMS_ACCESS_KEY,
-      subject: 'New enquiry in the ITO inbox',
       from_name: 'Itinerary of Türkiye',
-      message: `An enquiry was saved. Sign in to the ITO inbox to review it: ${SITE_URL}/admin`,
+      ...leadEmail(lead, { locale: String(lead.locale), page: String(lead.page), adminUrl: `${SITE_URL}/admin` }),
     }),
   });
   if (!response.ok || (await response.json())?.success !== true) throw new Error('notification-failed');
@@ -40,7 +39,7 @@ export async function POST(request: Request) {
     if (!saved.id) throw new Error('not-saved');
     if (saved.inserted) {
       let status = 'sent';
-      try { await notify(); }
+      try { await notify(payload); }
       catch { status = 'failed'; }
       try { await gateway('notify', { id: saved.id, status }); }
       catch { console.error('ITO notification status could not be updated'); }
