@@ -191,3 +191,11 @@
 .relatedCard:not(:has(img)) > div { background: none; }
 .relatedCard > b { color: rgb(255 255 255 / 0.1); font-family: var(--display); font-size: clamp(110px, 13vw, 190px); font-weight: 600; inset-inline-start: 22px; letter-spacing: -0.06em; line-height: 1; position: absolute; top: 14px; }
 .tableWrap :is(th, td) { overflow-wrap: break-word; }
+/* Touch screens: links that stand on their own get a finger-sized height (44px). */
+@media (pointer: coarse) {
+  .crumbs ol { align-items: center; gap: 0; }
+  .crumbs a, .metadata a, .index a { align-items: center; display: inline-flex; min-height: 44px; }
+  .index { gap: 0 32px; }
+  .toc a { padding: 11px 0; }
+  .sources li > a { display: inline-block; padding-block: 9px; }
+}

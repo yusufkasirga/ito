@@ -17,7 +17,7 @@ const S: Record<string, React.CSSProperties> = {
   meta: { fontSize: '13px', color: '#455c64', marginBottom: '36px' },
   h2: { fontFamily: "var(--font-playfair), serif", fontSize: '22px', color: '#081f35', margin: '34px 0 12px' },
   p: { fontSize: '15.5px', lineHeight: 1.85, marginBottom: '16px' },
-  back: { display: 'inline-block', color: '#8a6d33', fontWeight: 700, textDecoration: 'none', marginBottom: '28px', fontSize: '13px' },
+  back: { display: 'inline-flex', alignItems: 'center', minHeight: '44px', color: '#8a6d33', fontWeight: 700, textDecoration: 'none', marginBottom: '15px', fontSize: '14px' },
 };
 
 export default function PrivacyPage() {
@@ -54,7 +54,7 @@ export default function PrivacyPage() {
         <p style={S.p}>We also use Google Tag Manager and Google Analytics (Google Ireland Ltd. / Google LLC) to understand how visitors find and use the site. Google Analytics may set first-party cookies and receives information such as the page address (including any guide search term), referrer, approximate location, device and browser details, and the form submission and WhatsApp click events described above. It does not receive form field values or messages. For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics and advertising storage are switched off by default, so Google only receives cookieless signals. The administration area does not load these tags. See <a href="https://policies.google.com/technologies/partner-sites" style={{color:'#8a6d33'}}>how Google uses data from sites that use its services</a>; you can also use the <a href="https://tools.google.com/dlpage/gaoptout" style={{color:'#8a6d33'}}>Google Analytics opt-out add-on</a>.</p>
 
         <h2 style={S.h2}>Retention</h2>
-        <p style={S.p}>How long enquiry records, notes and correspondence need to be kept depends on whether the enquiry is still being handled, whether it leads to an engagement, and any applicable record-keeping obligations. Marking an enquiry complete in the administration area does not automatically erase it. You can ask about the retention of your records or request deletion by emailing <a href="mailto:info@itineraryofturkiye.com" style={{color:'#8a6d33'}}>info@itineraryofturkiye.com</a>.</p>
+        <p style={S.p}>How long enquiry records, notes and correspondence need to be kept depends on whether the enquiry is still being handled, whether it leads to an engagement, and any applicable record-keeping obligations. Marking an enquiry complete in the administration area does not automatically erase it. You can ask about the retention of your records or request deletion by emailing <a href="mailto:itineraryofturkiye@gmail.com" style={{color:'#8a6d33'}}>itineraryofturkiye@gmail.com</a>.</p>
 
         <h2 style={S.h2}>Your rights</h2>
         <p style={S.p}>Depending on your location, you may have the right to access, correct, delete, restrict or port your data, and to object to processing (GDPR Art. 15–21; Turkish KVKK Art. 11). To exercise these rights, contact us through the website. You may also lodge a complaint with your supervisory authority (in Türkiye: KVKK; in the EU: your local data protection authority; in the UK: the ICO).</p>

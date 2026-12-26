@@ -14,7 +14,8 @@
   --ito-display: var(--font-playfair), Georgia, serif;
 }
 
-html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+/* text-size-adjust: iPhone keeps our type sizes when the phone is turned sideways. */
+html { scroll-behavior: smooth; scroll-padding-top: 100px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* Right-to-left languages (Arabic, Persian).

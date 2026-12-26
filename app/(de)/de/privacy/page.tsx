@@ -18,7 +18,7 @@ const S: Record<string, React.CSSProperties> = {
   note: { fontSize: '12.5px', color: '#455c64', background: 'rgba(201,169,106,.1)', border: '1px solid rgba(201,169,106,.25)', borderRadius: '12px', padding: '12px 16px', marginBottom: '30px', lineHeight: 1.6 },
   h2: { fontFamily: "var(--font-playfair), serif", fontSize: '22px', color: '#081f35', margin: '34px 0 12px' },
   p: { fontSize: '15.5px', lineHeight: 1.85, marginBottom: '16px' },
-  back: { display: 'inline-block', color: '#8a6d33', fontWeight: 700, textDecoration: 'none', marginBottom: '28px', fontSize: '13px' },
+  back: { display: 'inline-flex', alignItems: 'center', minHeight: '44px', color: '#8a6d33', fontWeight: 700, textDecoration: 'none', marginBottom: '15px', fontSize: '14px' },
 };
 
 export default function PrivacyPageDe() {
@@ -61,7 +61,7 @@ export default function PrivacyPageDe() {
         <p style={S.p}>Außerdem verwenden wir Google Tag Manager und Google Analytics (Google Ireland Ltd. / Google LLC), um zu verstehen, wie Besucher die Website finden und nutzen. Google Analytics kann eigene Cookies setzen und erhält Informationen wie die Seitenadresse (einschließlich eines Suchbegriffs in den Reiseführern), die verweisende Seite, den ungefähren Standort, Geräte- und Browserangaben sowie die oben beschriebenen Ereignisse zu Formularübermittlungen und WhatsApp-Klicks. Formularwerte und Nachrichten werden nicht übermittelt. Für Besucher aus dem Europäischen Wirtschaftsraum, dem Vereinigten Königreich und der Schweiz sind Analyse- und Werbespeicherung standardmäßig deaktiviert, sodass Google nur cookielose Signale erhält. Der Verwaltungsbereich lädt diese Tags nicht. Siehe <a href="https://policies.google.com/technologies/partner-sites?hl=de" style={{color:'#8a6d33'}}>wie Google Daten von Websites verwendet, die Google-Dienste nutzen</a>; Sie können auch das <a href="https://tools.google.com/dlpage/gaoptout?hl=de" style={{color:'#8a6d33'}}>Browser-Add-on zur Deaktivierung von Google Analytics</a> verwenden.</p>
 
         <h2 style={S.h2}>Speicherdauer</h2>
-        <p style={S.p}>Die erforderliche Aufbewahrungsdauer für Anfragedaten, Notizen und Korrespondenz richtet sich danach, ob die Anfrage noch bearbeitet wird, ob sie zu einer Beauftragung führt und welche Aufbewahrungspflichten gelten. Wenn eine Anfrage im Verwaltungsbereich als abgeschlossen markiert wird, wird sie dadurch nicht automatisch gelöscht. Fragen zur Aufbewahrung Ihrer Daten und Löschanfragen richten Sie an <a href="mailto:info@itineraryofturkiye.com" style={{color:'#8a6d33'}}>info@itineraryofturkiye.com</a>.</p>
+        <p style={S.p}>Die erforderliche Aufbewahrungsdauer für Anfragedaten, Notizen und Korrespondenz richtet sich danach, ob die Anfrage noch bearbeitet wird, ob sie zu einer Beauftragung führt und welche Aufbewahrungspflichten gelten. Wenn eine Anfrage im Verwaltungsbereich als abgeschlossen markiert wird, wird sie dadurch nicht automatisch gelöscht. Fragen zur Aufbewahrung Ihrer Daten und Löschanfragen richten Sie an <a href="mailto:itineraryofturkiye@gmail.com" style={{color:'#8a6d33'}}>itineraryofturkiye@gmail.com</a>.</p>
 
         <h2 style={S.h2}>Ihre Rechte</h2>
         <p style={S.p}>Je nach Wohnsitz haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO; Art. 11 des türkischen KVKK). Kontaktieren Sie uns dazu über die Website. Sie können sich zudem bei Ihrer Aufsichtsbehörde beschweren (Türkei: KVKK; EU: Ihre lokale Datenschutzbehörde; UK: ICO).</p>

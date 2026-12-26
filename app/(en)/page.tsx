@@ -270,7 +270,7 @@ export default function Home() {
                 <p className={styles.eyebrow}>Private trip planning</p>
                 <h2 id="home-contact-title">Tell us what brings <em>you to Türkiye.</em></h2>
                 <div className={styles.inlineLinks}>
-                  <a className={styles.textLink} href="mailto:info@itineraryofturkiye.com">Email ITO<span aria-hidden="true"><HomeArrow /></span></a>
+                  <a className={styles.textLink} href="mailto:itineraryofturkiye@gmail.com">Email ITO<span aria-hidden="true"><HomeArrow /></span></a>
                   {whatsapp.startsWith('https:') && <a className={styles.textLink} href={whatsapp}>Message us on WhatsApp<span aria-hidden="true"><HomeArrow /></span></a>}
                 </div>
                 <section className={styles.planningTeam} id="meet-ito" aria-labelledby="team-intro-title">

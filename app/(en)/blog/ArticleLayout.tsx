@@ -121,7 +121,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
   const coverCredit = view.coverCredit && { label: view.coverCredit.name, href: view.coverCredit.sourceUrl || view.coverCredit.url };
   const coverCaption = view.heroCaption ?? (visual?.place ? `${ui.illustration} · ${visual.place}` : ui.illustration);
   const languageCount = Object.keys(getBlogLanguages(view.slug)).filter((key) => key !== 'x-default').length;
-  const correctionHref = `mailto:info@itineraryofturkiye.com?subject=${encodeURIComponent(`Guide correction: ${view.title}`)}`;
+  const correctionHref = `mailto:itineraryofturkiye@gmail.com?subject=${encodeURIComponent(`Guide correction: ${view.title}`)}`;
   const toc = [...outline, ...(faq.length ? [{ id: 'article-faq', text: copy.faq, level: 2 }] : []), ...(sources.length ? [{ id: 'article-sources', text: ui.references, level: 2 }] : [])];
   const tocLinks = <ol>{toc.map((heading) => <li key={heading.id} className={heading.level === 3 ? styles.tocSubsection : undefined}><a href={`#${heading.id}`}>{heading.text}</a></li>)}</ol>;
   const paragraphIndexes = opening.blocks.flatMap((block, index) => block.type === 'p' ? [index] : []);

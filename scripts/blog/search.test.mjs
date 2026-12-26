@@ -169,6 +169,6 @@ test('GET results describe relevance and provide a real, optional topic-suggesti
   const source = readFileSync(path.join(root, 'app/(en)/blog/page.tsx'), 'utf8');
   assert.ok(source.includes('Most relevant first'));
   assert.ok(source.includes('Search English guides, destinations and practical travel pages.'));
-  assert.match(source, /href="mailto:info@itineraryofturkiye\.com\?subject=Guide%20topic%20suggestion"[^>]*>Suggest a guide topic by email<\/a>/);
+  assert.match(source, /href="mailto:itineraryofturkiye@gmail\.com\?subject=Guide%20topic%20suggestion"[^>]*>Suggest a guide topic by email<\/a>/);
   assert.ok(source.includes('href={entry.href}'));
 });

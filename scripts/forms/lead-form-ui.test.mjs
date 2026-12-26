@@ -169,7 +169,7 @@ test('the form offers direct email when there is no configured WhatsApp number',
   host.prepare();
   host.submit();
   await settle();
-  assert.ok(host.nodes().some((node) => node.props.href === 'mailto:info@itineraryofturkiye.com'));
+  assert.ok(host.nodes().some((node) => node.props.href === 'mailto:itineraryofturkiye@gmail.com'));
   assert.equal(host.nodes().some((node) => node.props['data-wa-source'] === 'form_fallback'), false);
 });
 

@@ -4,7 +4,7 @@ import { getMessages } from '@/lib/i18n/messages';
 import HomeArrow from './HomeArrow';
 import styles from './HomeFooter.module.css';
 
-const email = 'info@itineraryofturkiye.com';
+const email = 'itineraryofturkiye@gmail.com';
 
 const directory = [
   {

@@ -8,10 +8,15 @@ export const SITE_SHORT_NAME = 'ITO';
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
-/** Address shown to readers on the contact page, the footer and llms.txt. */
-export const PUBLIC_EMAIL = 'info@itineraryofturkiye.com';
-/** Mailbox that receives enquiries; published in the Organization schema. */
-export const ORGANIZATION_EMAIL = 'itineraryofturkiye@gmail.com';
+/**
+ * The one mailbox of the site: enquiries from the form arrive here, and it is
+ * the address shown to readers and published in the Organization schema.
+ * The domain has no mail records, so an @itineraryofturkiye.com address would bounce.
+ */
+export const PUBLIC_EMAIL = 'itineraryofturkiye@gmail.com';
+export const ORGANIZATION_EMAIL = PUBLIC_EMAIL;
+/** Author line of guides that carry no named author. */
+export const EDITORIAL_TEAM = 'ITO Editorial Team';
 
 export const SOCIAL_PROFILES = ['https://www.instagram.com/itineraryofturkiye'];
 

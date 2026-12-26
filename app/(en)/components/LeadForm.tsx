@@ -171,7 +171,7 @@ export default function LeadForm({
       <Icon name="whatsapp" size={17} /> {copy.whatsapp}
     </a>
   ) : (
-    <a className="lf-btn lf-direct" href="mailto:info@itineraryofturkiye.com">{copy.directEmail}</a>
+    <a className="lf-btn lf-direct" href="mailto:itineraryofturkiye@gmail.com">{copy.directEmail}</a>
   );
 
   if (!availableInterests.length) return <p>{copy.unavailable}</p>;
