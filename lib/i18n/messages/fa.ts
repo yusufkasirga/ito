@@ -8,7 +8,7 @@
 // zero-width non-joiner Persian spelling needs.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'برنامه\u200cریزی سفر', language: 'زبان', navigation: 'منوی اصلی', open: 'باز کردن منو', close: 'بستن منو', menu: 'مسیر شما به ترکیه', search: 'جست\u200cوجو در راهنماها', guideTopics: 'موضوع\u200cهای وبلاگ و راهنماها', help: 'کمک فوری',
@@ -16,7 +16,7 @@ export const header: HeaderMessages = {
   searchHref: '/blog#guide-search',
   groups: [
     {
-      id: 'private', label: 'سفرهای خصوصی', href: '/services/tourism',
+      id: 'private', label: 'سفرهای خصوصی', href: '/fa/services',
       description: 'سفری که بر اساس علاقه\u200cها، زمان و آهنگ دلخواه شما چیده می\u200cشود.',
       overview: 'با برنامه\u200cریزی سفر خصوصی آشنا شوید',
       links: [
@@ -172,4 +172,57 @@ export const home: HomeMessages = {
     { label: 'شرایط', href: '/terms', english: true },
     { label: 'مشخصات شرکت', href: '/legal-notice', english: true },
   ],
+};
+
+export const footer: FooterMessages = {
+  home: '/fa', homeLabel: 'ITO. Itinerary of Türkiye، صفحه اصلی', navLabel: 'پیوندهای پایین صفحه', legalLabel: 'اطلاعات حقوقی',
+  groups: [
+    { title: 'ترکیه را بشناسید', links: [{ label: 'راهنماها و مقاله\u200cها (به انگلیسی)', href: '/blog' }, { label: 'همه مقصدها (به انگلیسی)', href: '/all-turkiye-destinations' }] },
+    { title: 'برنامه\u200cریزی با ITO', links: [{ label: 'خدمات', href: '/fa/services' }, { label: 'تماس', href: '/fa#contact' }] },
+    { title: 'درباره ITO', links: [{ label: 'درباره ما (به انگلیسی)', href: '/about' }] },
+  ],
+  legal: [
+    { label: 'حریم خصوصی (به انگلیسی)', href: '/privacy', hrefLang: 'en' },
+    { label: 'شرایط (به انگلیسی)', href: '/terms', hrefLang: 'en' },
+    { label: 'مشخصات شرکت (به انگلیسی)', href: '/legal-notice', hrefLang: 'en' },
+  ],
+};
+
+export const services: ServicesMessages = {
+  meta: {
+    title: 'خدمات ما: برنامه\u200cریزی سفر خصوصی در ترکیه | Itinerary of Türkiye',
+    description: 'برنامه\u200cریزی سفر خصوصی در ترکیه بر اساس علاقه\u200cها و تاریخ\u200cهای شما، و راهنماهای کاربردی برای آمادگی سفر و سفرهای درمانی.',
+  },
+  eyebrow: 'چه کاری انجام می\u200cدهیم',
+  title: ['', 'خدمات ما.'],
+  lede: 'برنامه\u200cریزی شخصی برای سفرهای خصوصی و راهنماهای کاربردی برای آمادگی پیش از سفر به ترکیه.',
+  heroPhoto: { src: '/images/dest/antalya.jpg', alt: 'قایق\u200cها در بندر بافت قدیمی کالیچی در آنتالیا', caption: 'بندر کالیچی، آنتالیا' },
+  services: [
+    {
+      title: 'برنامه\u200cریزی سفر خصوصی',
+      text: 'مسیر خصوصی شما را بر اساس علاقه\u200cها و تاریخ\u200cهایتان می\u200cچینیم. پیش از شروع هر کار پولی، محدوده کمک در اقامت، راهنما و ترانسفر و هزینه خدمات را کتبی با شما توافق می\u200cکنیم.',
+      photo: { src: '/images/dest/kas.jpg', alt: 'قایق\u200cها در خلیجی نزدیک شهر کاش در ساحل لیکیه', caption: 'کاش، ساحل لیکیه' },
+      href: '/fa#contact',
+      action: 'درخواست برنامه\u200cریزی سفر',
+      linksLabel: 'مقاله\u200cهای مرتبط (به انگلیسی)',
+      links: [
+        { label: 'برنامه هفت\u200cروزه', href: '/blog/7-day-turkey-itinerary', hrefLang: 'en' },
+        { label: 'کاپادوکیه و بالن\u200cها', href: '/blog/cappadocia-hot-air-balloon-2026', hrefLang: 'en' },
+        { label: 'ریویرای ترکیه', href: '/blog/turkish-riviera-antalya-bodrum-fethiye-guide', hrefLang: 'en' },
+        { label: 'راهنمای استانبول برای سفر اول', href: '/blog/best-things-to-do-istanbul-first-time', hrefLang: 'en' },
+        { label: 'ویزا و ورود', href: '/blog/turkey-visa-requirements-2026', hrefLang: 'en' },
+      ],
+    },
+    {
+      title: 'راهنماهای گردشگری سلامت',
+      text: 'اطلاعات کلی درباره آمادگی برای سفر درمانی: چه چیزهایی را می\u200cتوان درباره یک کلینیک بررسی کرد و چه پرسش\u200cهایی را بهتر است پیش از سفر با پزشک خود مطرح کنید. ما مشاوره پزشکی نمی\u200cدهیم.',
+      photo: { src: '/images/home/aesthetic-clinic.jpg', alt: 'اتاق درمان خالی با تختی سفید و آبی', caption: 'تصویر نمونه: اتاق درمان' },
+      href: '/services/medical-tourism',
+      hrefLang: 'en',
+      action: 'راهنماها را بخوانید (به انگلیسی)',
+      linksLabel: 'مقاله\u200cهای مرتبط',
+      links: [{ label: 'همه مقاله\u200cهای این موضوع (به انگلیسی)', href: '/blog?topic=health', hrefLang: 'en' }],
+    },
+  ],
+  cta: { title: ['از سفرتان', 'برایمان بگویید.'], text: 'از سفر خصوصی\u200cتان و کمکی که در برنامه\u200cریزی می\u200cخواهید بنویسید.', href: '/fa#contact', action: 'درخواست مشاوره' },
 };

@@ -7,7 +7,7 @@
 // digits keep their order inside right-to-left text.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'خطّط لزيارتك', language: 'اللغة', navigation: 'القائمة الرئيسية', open: 'فتح القائمة', close: 'إغلاق القائمة', menu: 'طريقك إلى تركيا', search: 'ابحث في الأدلة', guideTopics: 'مواضيع المدونة والأدلة', help: 'مساعدة عاجلة',
@@ -15,7 +15,7 @@ export const header: HeaderMessages = {
   searchHref: '/blog#guide-search',
   groups: [
     {
-      id: 'private', label: 'رحلات خاصة', href: '/services/tourism',
+      id: 'private', label: 'رحلات خاصة', href: '/ar/services',
       description: 'رحلة تُبنى على اهتماماتك ووقتك والإيقاع الذي يريحك.',
       overview: 'تعرّف على تخطيط الرحلات الخاصة',
       links: [
@@ -171,4 +171,57 @@ export const home: HomeMessages = {
     { label: 'الشروط', href: '/terms', english: true },
     { label: 'بيانات الشركة', href: '/legal-notice', english: true },
   ],
+};
+
+export const footer: FooterMessages = {
+  home: '/ar', homeLabel: 'ITO. Itinerary of Türkiye، الصفحة الرئيسية', navLabel: 'روابط أسفل الصفحة', legalLabel: 'معلومات قانونية',
+  groups: [
+    { title: 'اكتشف تركيا', links: [{ label: 'الأدلة والمقالات (بالإنجليزية)', href: '/blog' }, { label: 'كل الوجهات (بالإنجليزية)', href: '/all-turkiye-destinations' }] },
+    { title: 'خطّط مع ITO', links: [{ label: 'الخدمات', href: '/ar/services' }, { label: 'تواصل معنا', href: '/ar#contact' }] },
+    { title: 'عن ITO', links: [{ label: 'من نحن (بالإنجليزية)', href: '/about' }] },
+  ],
+  legal: [
+    { label: 'الخصوصية (بالإنجليزية)', href: '/privacy', hrefLang: 'en' },
+    { label: 'الشروط (بالإنجليزية)', href: '/terms', hrefLang: 'en' },
+    { label: 'بيانات الشركة (بالإنجليزية)', href: '/legal-notice', hrefLang: 'en' },
+  ],
+};
+
+export const services: ServicesMessages = {
+  meta: {
+    title: 'خدماتنا: تخطيط الرحلات الخاصة في تركيا | Itinerary of Türkiye',
+    description: 'تخطيط رحلات خاصة في تركيا وفق اهتماماتك وتواريخك، وأدلة عملية تساعدك على التحضير للسفر وللرحلات العلاجية.',
+  },
+  eyebrow: 'ما الذي نقدّمه',
+  title: ['', 'خدماتنا.'],
+  lede: 'تخطيط شخصي للرحلات الخاصة، وأدلة عملية تساعدك على التحضير لزيارتك إلى تركيا.',
+  heroPhoto: { src: '/images/dest/antalya.jpg', alt: 'قوارب في ميناء البلدة القديمة كاليتشي في أنطاليا', caption: 'ميناء كاليتشي، أنطاليا' },
+  services: [
+    {
+      title: 'تخطيط الرحلات الخاصة',
+      text: 'نخطّط مسارًا خاصًا وفق اهتماماتك وتواريخك. ونتّفق معك كتابةً، قبل أي عمل مدفوع، على حدود المساعدة في الإقامة والمرشدين والتنقّلات وعلى رسوم الخدمة.',
+      photo: { src: '/images/dest/kas.jpg', alt: 'قوارب في خليج قرب مدينة كاش على الساحل الليكي', caption: 'كاش، الساحل الليكي' },
+      href: '/ar#contact',
+      action: 'اطلب تخطيط رحلتك',
+      linksLabel: 'مقالات ذات صلة (بالإنجليزية)',
+      links: [
+        { label: 'برنامج لسبعة أيام', href: '/blog/7-day-turkey-itinerary', hrefLang: 'en' },
+        { label: 'كابادوكيا والمناطيد', href: '/blog/cappadocia-hot-air-balloon-2026', hrefLang: 'en' },
+        { label: 'الريفييرا التركية', href: '/blog/turkish-riviera-antalya-bodrum-fethiye-guide', hrefLang: 'en' },
+        { label: 'دليل إسطنبول للزيارة الأولى', href: '/blog/best-things-to-do-istanbul-first-time', hrefLang: 'en' },
+        { label: 'التأشيرة والدخول', href: '/blog/turkey-visa-requirements-2026', hrefLang: 'en' },
+      ],
+    },
+    {
+      title: 'أدلة السياحة العلاجية',
+      text: 'معلومات عامة عن التحضير لرحلة علاجية: ما الذي يمكن التحقّق منه في بيانات العيادة، وما الأسئلة التي يحسن طرحها على طبيبك قبل السفر. لا نقدّم استشارات طبية.',
+      photo: { src: '/images/home/aesthetic-clinic.jpg', alt: 'غرفة علاج فارغة فيها سرير أبيض وأزرق', caption: 'صورة توضيحية: غرفة علاج' },
+      href: '/services/medical-tourism',
+      hrefLang: 'en',
+      action: 'اقرأ الأدلة (بالإنجليزية)',
+      linksLabel: 'مقالات ذات صلة',
+      links: [{ label: 'كل المقالات في هذا الموضوع (بالإنجليزية)', href: '/blog?topic=health', hrefLang: 'en' }],
+    },
+  ],
+  cta: { title: ['أخبرنا', 'عن رحلتك.'], text: 'حدّثنا عن رحلتك الخاصة وعن المساعدة التي تحتاجها في التخطيط.', href: '/ar#contact', action: 'اطلب استشارة' },
 };

@@ -24,3 +24,4 @@ html { scroll-behavior: smooth; scroll-padding-top: 100px; }
    the like): do not write left/right in new CSS. */
 [dir="rtl"] *:not([dir="ltr"], [lang="en"]) { letter-spacing: 0 !important; }
 [dir="rtl"] :is(h1, h2, h3) { line-height: 1.4 !important; }
+[dir="rtl"] :is(em, i) { font-style: normal; }

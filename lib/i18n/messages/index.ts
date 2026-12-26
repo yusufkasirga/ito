@@ -18,4 +18,4 @@ export function getMessages(code: string): Messages | undefined {
   return Object.hasOwn(MESSAGES, code) ? MESSAGES[code] : undefined;
 }
 
-export type { EnquiryMessages, HeaderMessages, HomeMessages, LeadFormMessages, Messages } from './types';
+export type { EnquiryMessages, FooterMessages, ServicesMessages, HeaderMessages, HomeMessages, LeadFormMessages, Messages } from './types';

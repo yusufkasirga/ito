@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useId, useRef, useState } from 'react';
 import { whatsAppUrl } from '@/lib/config';
 import { DEFAULT_LOCALE, coreLocales, liveLocales, localePrefix } from '@/lib/i18n/locales.mjs';
+import { LANGUAGE_GROUPS } from '@/lib/seo/routes.mjs';
 import { header as englishHeader } from '@/lib/i18n/messages/en';
 import type { GroupId, HeaderMessages, NavigationLink } from '@/lib/i18n/messages/types';
 import Icon from './Icon';
@@ -17,18 +18,8 @@ type Locale = string;
 const languages = coreLocales().map((language) => ({ locale: language.code, label: language.name, tag: language.tag }));
 const prefixed = liveLocales().map((language) => language.code).filter((code) => code !== DEFAULT_LOCALE);
 
-// Keep a subpage only when the corresponding translation exists.
-const translatedPages: Record<string, Locale[]> = {
-  '/': languages.map((language) => language.locale),
-  '/about': ['en', 'de', 'ru'],
-  '/services': ['en', 'de', 'ru'],
-  '/future-services': ['en', 'de', 'ru'],
-  '/blog': ['en', 'de', 'ru'],
-  '/testimonials': ['en', 'de'],
-  '/privacy': ['en', 'de'],
-  '/terms': ['en', 'de'],
-  '/links': ['en', 'de'],
-};
+// Guide indexes are not fixed pages, so they are not in LANGUAGE_GROUPS.
+const guideIndexes = ['en', 'de', 'ru'];
 
 /** The language a path is written in: a core language, or null for a language that only has guides. */
 function pathLocale(pathname: string): Locale | null {
@@ -37,13 +28,17 @@ function pathLocale(pathname: string): Locale | null {
   return languages.some((language) => language.locale === code) ? code : null;
 }
 
+/** The same page in another language when it exists (lib/seo/routes.mjs), otherwise that language's home page. */
 function languageHref(pathname: string, target: Locale) {
   const currentLocale = pathLocale(pathname);
   if (target === currentLocale) return pathname;
-  const page = (currentLocale && currentLocale !== DEFAULT_LOCALE ? pathname.slice(currentLocale.length + 1) : pathname) || '/';
-  const translatedPage = translatedPages[page]?.includes(target) ? page : '/';
-  const home = localePrefix(target);
-  return translatedPage === '/' ? home || '/' : `${home}${translatedPage}`;
+  const group = (LANGUAGE_GROUPS as readonly Record<string, string>[]).find((pages) => Object.values(pages).includes(pathname));
+  if (group?.[target]) return group[target];
+  const page = currentLocale && currentLocale !== DEFAULT_LOCALE ? pathname.slice(currentLocale.length + 1) : pathname;
+  if (page === '/blog' && guideIndexes.includes(target)) return `${localePrefix(target)}/blog`;
+  if (page === '/links' && target === 'de') return '/de/links';
+  if (pathname === '/de/links' && target === 'en') return '/links';
+  return localePrefix(target) || '/';
 }
 
 export default function SiteHeaderClient({

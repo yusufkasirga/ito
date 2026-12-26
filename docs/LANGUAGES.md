@@ -17,11 +17,11 @@ foreign visitors), grouped by the language those visitors read.
 | English | open | UK 3.75 m, USA 1.38 m, Canada 0.31 m | Main language of the site and the common second language |
 | Russian | open | Russia 6.72 m, Kazakhstan 0.78 m, Belarus 0.29 m | Largest source market |
 | German | open | Germany 6.34 m, Austria 0.52 m, Switzerland 0.38 m | Second largest source market |
-| Arabic | live: home, menu, enquiry form | Iraq 0.99 m, Saudi Arabia 0.80 m, Algeria 0.33 m, plus the Gulf | Strong demand for health travel and higher-budget private trips |
-| Persian | live: home, menu, enquiry form | Iran 2.86 m | Fourth largest source market |
-| Polish | live: home, menu, enquiry form | Poland 1.81 m | Sixth largest source market |
-| Dutch | live: home, menu, enquiry form | Netherlands 1.21 m, part of Belgium 0.56 m | |
-| French | live: home, menu, enquiry form | France 0.97 m, parts of Belgium, Switzerland and North Africa | |
+| Arabic | live: home, services, menu, enquiry form | Iraq 0.99 m, Saudi Arabia 0.80 m, Algeria 0.33 m, plus the Gulf | Strong demand for health travel and higher-budget private trips |
+| Persian | live: home, services, menu, enquiry form | Iran 2.86 m | Fourth largest source market |
+| Polish | live: home, services, menu, enquiry form | Poland 1.81 m | Sixth largest source market |
+| Dutch | live: home, services, menu, enquiry form | Netherlands 1.21 m, part of Belgium 0.56 m | |
+| French | live: home, services, menu, enquiry form | France 0.97 m, parts of Belgium, Switzerland and North Africa | |
 | Spanish | open | Spain 0.42 m, plus Latin America | Already published; wide reach beyond Spain |
 | Chinese (Simplified) | open | China 0.54 m, up 38.7% on 2025 | Already published; fastest growing market |
 
@@ -51,9 +51,10 @@ served by Russian first.
    to `lib/i18n/messages/<code>.ts`, rewrite it for the new audience (their
    countries in the examples, their phone format, links to guides they can
    read), and add it to `lib/i18n/messages/index.ts`. That one file holds the
-   menu, the home page, the enquiry form and the enquiry block.
+   menu, the home page, the services page, the footer, the enquiry form and
+   the enquiry block.
 4. **Set the status to `live` and `core: true`** in `lib/i18n/locales.mjs`,
-   and add the home page to `STATIC_PAGES` and the `/` group of
+   and add the home and services pages to `STATIC_PAGES` and to their groups in
    `LANGUAGE_GROUPS` in `lib/seo/routes.mjs`. The home page is then served by
    `app/[locale]/page.tsx`, the language appears in the language menu, and
    the enquiry API accepts it. No new route or component is needed.
