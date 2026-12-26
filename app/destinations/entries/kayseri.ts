@@ -1,0 +1,56 @@
+import type { Destination } from '../destinationData';
+
+export const kayseri: Destination = {
+  slug: 'kayseri',
+  name: 'Kayseri',
+  region: 'Central Anatolia · Kayseri province',
+  tagline: 'A Seljuk trading city under a 3,917-metre volcano, with a Bronze Age capital and ski slopes half an hour from the airport.',
+  intro: [
+    'Most visitors see Kayseri through a car window on the way to Cappadocia. The city deserves a stop of its own: it has been a trading centre for four thousand years, and the evidence is still standing, from the clay tablets of Assyrian merchants at Kültepe to the Seljuk mosque complexes and covered bazaars around the castle.',
+    'Mount Erciyes rises directly behind the city. In winter it is one of the country’s largest ski areas, and in every season it shapes the province: the volcanic rock of the Soğanlı and Koramaz valleys, the wetlands of Sultan Marshes below it, and the short transfer that lets you ski in the morning and sleep in a cave hotel the same night.',
+    'We treat Kayseri as the practical anchor of a Central Anatolia route. A night or two here adds history that Göreme does not have, and it makes arrival and departure days far easier.',
+  ],
+  practical: {
+    bestTime: 'December to late March for skiing on Erciyes. April to June and September to October for the city, Kültepe and the valleys, when days are mild and the plateau is green or golden. July and August are hot and dry at midday.',
+    howLong: 'One full day for the city and Kültepe. Add a day for Soğanlı and the south, and two more if you are skiing.',
+    gettingThere: 'Kayseri Erkilet Airport (ASR) is about 5 km from the city centre, with daily flights from both Istanbul airports. Erciyes is roughly 30 to 35 minutes from the airport by road and Göreme about 65 to 70 minutes.',
+  },
+  pairWith: ['cappadocia', 'konya', 'ankara'],
+  faq: [
+    { q: 'Is Kayseri worth visiting, or only a gateway to Cappadocia?', a: 'It is worth at least one full day. Kültepe, the archaeology museum inside the castle and the Seljuk buildings of the centre tell a part of Anatolian history that the Cappadocian valleys do not, and all of it is close to the airport you are probably already using.' },
+    { q: 'How far is Erciyes ski resort from Kayseri and from Cappadocia?', a: 'The Tekir gate is about 30 to 35 minutes from Kayseri Airport. From Göreme allow 75 to 95 minutes on dry winter roads, and longer during snowfall. Skiers usually sleep at the mountain or in the city for the ski days and move to Cappadocia before or after.' },
+    { q: 'Can I visit Kültepe on my own?', a: 'Yes. The site is about 20 km north-east of the city on the Sivas road and is run by the Ministry of Culture and Tourism. Most of the finds, including the tablets, are displayed in the Kayseri Archaeology Museum, so see the two on the same day.' },
+    { q: 'Is Soğanlı Valley the same as the Cappadocia most people visit?', a: 'It is the same volcanic landscape and the same tradition of rock-cut churches, but it lies in Yeşilhisar district at the southern edge of the region and receives far fewer visitors. The ministry lists around 50 rock churches and caves there, of which eight are open.' },
+    { q: 'What should I eat in Kayseri?', a: 'Kayseri mantı, tiny meat dumplings served with yoghurt and butter, is the dish the city is known for across the country. Pastırma, the air-dried cured beef, and sucuk are the things people take home.' },
+  ],
+  cover: '',
+  accent: '#5a4a3a',
+  attractions: [
+    { name: 'Kültepe (ancient Kanesh)', desc: 'The capital of the Kanesh kingdom and the centre of the Assyrian trading colonies in the second millennium BC, about 20 km north-east of the city. The cuneiform tablets found here first came to light in 1871 and excavations have run since 1948. On the UNESCO Tentative List since 2014.' },
+    { name: 'Kayseri Archaeology Museum', desc: 'Housed inside the walls of Kayseri Castle since October 2019. This is where the Kültepe finds are shown, so it reads best straight after the site itself.' },
+    { name: 'Hunat Hatun Complex', desc: 'A thirteenth-century Seljuk mosque, medrese and bath in the centre of the city. The medrese was the home of the city’s first museum, opened in 1930.' },
+    { name: 'Güpgüpoğlu Mansion', desc: 'An ethnography museum in a stone mansion whose oldest parts date from 1419 to 1497. The family quarters are arranged as a traditional Kayseri house.' },
+    { name: 'Mount Erciyes', desc: 'The 3,917-metre volcano above the city. The ski area is entered through four gates, Tekir, Hacılar, Develi and Hisarcık, and the operator reports 112 km of pistes.' },
+    { name: 'Soğanlı Valley', desc: 'Rock-cut churches with frescoes in the style of the tenth to twelfth centuries, 15 km from Yeşilhisar. Eight churches are open, among them Karabaş, Kubbeli, Yılanlı and Tahtalı (St Barbara).' },
+    { name: 'Koramaz Valley', desc: 'A chain of old villages, rock-cut spaces and dovecotes east of the city, added to the UNESCO Tentative List in 2020 and still little visited.' },
+    { name: 'The covered bazaars', desc: 'The historic market quarter beside the castle is where to buy pastırma and sucuk, and the easiest place to see how much of a merchant city Kayseri still is.' },
+  ],
+  districts: [
+    { name: 'Melikgazi and Kocasinan', desc: 'The two central districts. The castle, the museums, Hunat Hatun and the bazaars are in Melikgazi; Kültepe lies in Kocasinan on the Sivas road.' },
+    { name: 'Ağırnas', desc: 'The village where the architect Sinan was born, in Melikgazi district at the head of Koramaz Valley. Check before you go: the ministry lists the Mimar Sinan House Museum as closed for restoration.' },
+    { name: 'Yeşilhisar', desc: 'The district for Soğanlı Valley, where the rock churches stand among the houses of the village and local women still sew the cloth Soğanlı dolls.' },
+    { name: 'Develi and Yahyalı', desc: 'The southern side of Erciyes. Sultan Marshes National Park spreads across the plain here, and Yahyalı is the starting point for the Kapuzbaşı waterfalls in the Aladağlar range.' },
+    { name: 'Hacılar', desc: 'The small town on the north slope of Erciyes and one of the four gates to the ski area, closer to the city than Tekir.' },
+    { name: 'Talas', desc: 'A hillside district just south-east of the centre with old stone houses, an easy half day when you have an evening flight.' },
+  ],
+  sources: [
+    { label: 'Ministry of Culture and Tourism: Kültepe archaeological site', url: 'https://www.turkishmuseums.com/museum/detail/2114-kayseri-kultepe-orenyeri/2114/1' },
+    { label: 'Ministry of Culture and Tourism: Kayseri Archaeology Museum', url: 'https://www.turkishmuseums.com/museum/detail/2111-kayseri-arkeoloji-muzesi/2111/1' },
+    { label: 'Ministry of Culture and Tourism: Soğanlı archaeological site', url: 'https://www.turkishmuseums.com/museum/detail/2115-kayseri-yesilhisar-soganli-orenyeri/2115/1' },
+    { label: 'Ministry of Culture and Tourism: Güpgüpoğlu Ethnography Museum', url: 'https://www.turkishmuseums.com/museum/detail/2113-kayseri-gupgupoglu-etnografya-muzesi/2113/1' },
+    { label: 'Ministry of Culture and Tourism: Mimar Sinan House Museum', url: 'https://www.turkishmuseums.com/museum/detail/22383-kayseri-mimar-sinan-evi-muzesi/22383/1' },
+    { label: 'Ministry of Culture and Tourism: Türkiye’s UNESCO Tentative List', url: 'https://kvmgm.ktb.gov.tr/TR-44395/dunya-miras-gecici-listesi.html' },
+    { label: 'DHMİ: Kayseri Airport', url: 'https://www.dhmi.gov.tr/Sayfalar/Havalimani/Kayseri/AnaSayfa.aspx' },
+  ],
+  reviewed: '2026-12-26',
+};

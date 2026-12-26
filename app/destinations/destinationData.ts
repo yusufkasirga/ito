@@ -1,3 +1,5 @@
+import { destinationEntries } from './entries/index';
+
 // =====================================================
 // DESTINASYON İÇ SAYFA VERİSİ — 52 rehber (10 + 20 + 22, Eylül 2026).
 // Göreme, Uçhisar, Ölüdeniz vb. alt bölgeler ayrı sayfa DEĞİL; liste sayfasında
@@ -37,6 +39,12 @@ export interface Destination {
   pairWith: string[];
   // Sayfada SSS + FAQPage yapılandırılmış verisi
   faq: DestinationFaq[];
+  // İlçeler ve yakın rotalar — yeni il sayfalarında (entries/) zorunlu
+  districts?: Attraction[];
+  // Sayfadaki bilgilerin doğrulandığı kaynaklar (resmi/birincil öncelikli)
+  sources?: { label: string; url: string }[];
+  // Son doğrulama tarihi (YYYY-MM-DD)
+  reviewed?: string;
 }
 
 // Denetlenmiş, destinasyona uygun görseller (bkz. D-63):
@@ -47,7 +55,7 @@ const IMG = {
   greenHighland: '/images/pexels-2419278-800x1200.jpg', // yeşil dağ-göl (jenerik doğa) ✓
 };
 
-export const destinations: Destination[] = [
+const coreDestinations: Destination[] = [
   {
     slug: 'istanbul',
     name: 'Istanbul',
@@ -93,7 +101,7 @@ export const destinations: Destination[] = [
       howLong: '2–3 nights. Balloons are weather-dependent, so a spare morning matters more than an extra sight.',
       gettingThere: 'Fly to Kayseri (ASR) or Nevşehir Kapadokya (NAV) from Istanbul, then about an hour by road to Göreme or Uçhisar.',
     },
-    pairWith: ['konya', 'ankara', 'istanbul'],
+    pairWith: ['kayseri', 'konya', 'ankara', 'istanbul'],
     faq: [
       { q: 'What happens if my balloon flight is cancelled?', a: 'Flights are cancelled when wind or visibility is unsafe, which is why we plan at least two possible mornings. Reputable operators rebook or refund; we confirm the policy in writing before you pay.' },
       { q: 'Is Cappadocia worth it without a balloon ride?', a: 'Yes. Sunrise from the viewpoints, the valley walks, the underground cities and the rock-cut churches of Göreme are the substance of the region; the balloons are the headline.' },
@@ -1534,7 +1542,7 @@ export const destinations: Destination[] = [
       howLong: '1–2 days.',
       gettingThere: 'Çukurova International Airport, which serves Adana and Mersin.',
     },
-    pairWith: ['hatay', 'gaziantep'],
+    pairWith: ['mersin', 'hatay', 'gaziantep'],
     faq: [
       { q: 'What is the difference between Adana kebab and Urfa kebab?', a: 'Adana kebab is spicy; Urfa kebab is made the same way but without the chilli heat.' },
       { q: 'Is Adana worth visiting?', a: 'For food lovers and as a base for the eastern Mediterranean, yes.' },
@@ -1611,6 +1619,8 @@ export const destinations: Destination[] = [
     ],
   },
 ];
+
+export const destinations: Destination[] = [...coreDestinations, ...destinationEntries];
 
 export function getDestination(slug: string): Destination | undefined {
   return destinations.find((d) => d.slug === slug);
