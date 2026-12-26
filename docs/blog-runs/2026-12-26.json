@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "dailyLimit": {
+    "limit": 3,
+    "basis": "maxTopicsPerDay (no dailyLimitOverrides entry covers 2026-12-26); owner asked on 2026-12-16 for one article per day"
+  },
+  "sourceScan": {
+    "collectedAt": "2026-12-26T05:45:42.188Z",
+    "itemsInspected": 100,
+    "freshItems": 100,
+    "shortfall": 0,
+    "screeningDepth": "All 100 collected headlines screened for visitor relevance; five items opened, then the ministry listings, brochure and news pages for the selected topic.",
+    "collector": "npm run blog:collect: 13 of 15 sources succeeded.",
+    "digest": "Not committed; opened URLs used in the article are listed in decisions[].sourceUrls."
+  },
+  "decisions": [
+    {
+      "slug": "zeugma-mosaic-museum-or-ancient-city-winter-2026-27",
+      "topicKey": "zeugma-mosaic-museum-or-ancient-city-winter-choice",
+      "decision": "publish",
+      "intent": "Choose between the Zeugma Mosaic Museum in Gaziantep and the Zeugma ancient city at Belkıs near Nizip in winter 2026-27, with hours, prices and what is closed.",
+      "reason": "A 26 December trade article on the museum prompted a check of the ministry listings, which give separate winter hours and prices for the museum and the ancient site and disagree with the ministry brochure on Monday opening and the ticket cut-off. The museum price is reported to rise to EUR 13 on 1 April 2027. No blog or library article separates the two places or gives the site's hours.",
+      "semanticReview": {
+        "reviewedSlugs": [
+          "5-reasons-foreign-investors-buying-property-turkiye",
+          "7-day-turkey-itinerary-istanbul-cappadocia",
+          "akdamar-island-lake-van-visit-planning",
+          "antalya-november-2026-culture-route-festival-cop31",
+          "attend-a-turkish-wedding",
+          "belek-antalya-golf-trip-season-planning",
+          "best-real-estate-deal-turkiye",
+          "best-things-to-do-istanbul-first-time",
+          "best-time-to-visit-turkiye-month-by-month",
+          "business-travellers-guide-istanbul",
+          "buying-property-turkey-foreigner-guide",
+          "cappadocia-hot-air-balloon-guide",
+          "cappadocia-where-to-stay-base-town",
+          "christmas-istanbul-2026-services-concerts-markets",
+          "combining-multiple-procedures-one-trip",
+          "cosmetic-surgery-consultation-questions",
+          "cost-of-living-turkey-foreigners-2026",
+          "dental-veneers-implants-turkey-cost-guide-2026",
+          "ephesus-winter-day-trip-izmir-selcuk",
+          "erzurum-kars-tourist-train-winter-2026-27",
+          "first-time-business-traveller-guide-istanbul",
+          "foreign-investors-property-turkiye",
+          "fue-vs-dhi-hair-transplant-comparison",
+          "gaziantep-food-weekend-planning",
+          "gobeklitepe-sanliurfa-visit-planning",
+          "hagia-sophia-mosque-visitor-guide",
+          "hair-transplant-aftercare-first-30-days",
+          "hair-transplant-recovery-timeline",
+          "hair-transplant-turkey-cost-guide-2026",
+          "hidden-gems-turkiye",
+          "hidden-gems-turkiye-most-tourists-never-find",
+          "hollywood-smile-turkey-process-cost-2026",
+          "hollywood-smile-turkiye",
+          "hollywood-smile-turkiye-complete-guide",
+          "how-to-choose-hair-transplant-clinic-istanbul",
+          "how-to-get-the-best-real-estate-deal-turkiye",
+          "implants-veneers-crowns-which-do-you-need",
+          "is-medical-tourism-turkey-safe",
+          "is-turkey-safe-2026",
+          "is-turkiye-safe-to-visit-2026",
+          "istanbul-airport-or-sabiha-gokcen",
+          "istanbul-ankara-yht-booking-checklist",
+          "istanbul-art-exhibitions-november-december-2026",
+          "istanbul-edirne-train-cerkezkoy-transfer",
+          "istanbul-ferry-cancellations-bad-weather",
+          "istanbul-itinerary-3-5-7-days",
+          "istanbul-museum-access-planning-checklist",
+          "istanbul-museum-pass-or-single-tickets",
+          "istanbul-new-year-markets-closing-dates-2026-27",
+          "istanbul-new-years-eve-2027-transport",
+          "istanbul-public-transport-tourist-guide",
+          "istanbul-trade-fair-venues-business-trip",
+          "istanbul-vs-antalya-property-foreign-buyers",
+          "izmir-food-two-day-planning",
+          "konya-seb-i-arus-ceremonies-december-2026",
+          "lake-cildir-frozen-lake-sleigh-season",
+          "medical-tourism-insurance-complications-coverage",
+          "medical-travel-turkey-planning-checklist",
+          "private-turkiye-itinerary-cappadocia-guide",
+          "ramadan-2027-turkiye-trip-planning",
+          "rhinoplasty-turkey-cost-process-recovery-2026",
+          "rhinoplasty-turkiye",
+          "rhinoplasty-turkiye-choosing-the-right-surgeon",
+          "safranbolu-winter-weekend-planning",
+          "side-ancient-city-visit-planning",
+          "topkapi-darphane-museums-archaeology-museums-visit",
+          "touristic-eastern-express-ankara-kars-planning",
+          "troy-assos-canakkale-visit-planning",
+          "turkey-in-winter-premium-travel-guide",
+          "turkey-tourist-scams-how-to-avoid",
+          "turkey-visa-travel-requirements-2026",
+          "turkish-riviera-antalya-bodrum-fethiye-guide",
+          "turkiye-business-destination",
+          "turkiye-customs-allowances-arrival-checklist",
+          "turkiye-flights-power-bank-rules-2027",
+          "turkiye-geographical-indication-foods-guide",
+          "turkiye-mobile-data-sim-esim-visitors",
+          "turkiye-museum-site-fees-2027",
+          "turkiye-museum-site-winter-hours-2026-27",
+          "turkiye-resort-flights-summer-2027-booking",
+          "turkiye-school-semester-break-2027-travel",
+          "turkiye-ski-resort-choice-winter-2026-27",
+          "turkiye-thermal-towns-winter-break",
+          "turkiye-tourism-2026",
+          "turkiye-tourism-2026-2027-government-initiatives",
+          "turkiye-winter-driving-rental-car-2026-27",
+          "unesco-2026-baklava-felt-yogurt-where-to-see-turkiye",
+          "uzungol-winter-2027-festival-visit-planning",
+          "what-to-pack-medical-trip-turkey",
+          "why-turkiye-attractive-business-destination",
+          "why-turkiye-hair-transplant-capital-of-the-world",
+          "why-turkiye-hair-transplants",
+          "zirconium-emax-porcelain-veneers-compared"
+        ],
+        "closestSlugs": [
+          "gaziantep-food-weekend-planning",
+          "gobeklitepe-sanliurfa-visit-planning",
+          "turkiye-museum-site-winter-hours-2026-27",
+          "turkiye-museum-site-fees-2027"
+        ],
+        "whyDifferent": "The Gaziantep food weekend article paces meals and has one paragraph on fitting the museum before departure, without hours, prices or the ancient site. The Göbeklitepe article covers Şanlıurfa sites. The winter hours article covers Ephesus, Hierapolis, Göreme and Termessos, and the 2027 fees article lists national headline prices without Zeugma. In the library, gaziantep-food-guide gives the museum three hours inside a food route and mesopotamia-turkey-itinerary lists it as a stop; neither covers the ancient city at Belkıs, the Monday closure or the castle and Rumkale closures."
+      },
+      "sourceUrls": [
+        "https://turkishmuseums.com/museum/detail/2047-gaziantep-zeugma-mosaic-museum/2047/4",
+        "https://turkishmuseums.com/museum/detail/2052-gaziantep-zeugma-archaeological-site/2052/4",
+        "https://gaziantep.ktb.gov.tr/EN-200730/zeugma-mosaic-museum.html",
+        "https://kvmgm.ktb.gov.tr/Eklenti/92068,gaziantep-zeugma-archaeological-sitepdf.pdf?0",
+        "https://goturkiye.com/gaziantep/see",
+        "https://zeugma.org.tr/en-gb/harita/",
+        "https://www.sabirgazetesi.com/zeugma-gaziantepe-ne-kazandiriyor-muze-ve-turizm-verileri",
+        "https://www.yenisafak.com/hayat/zeugmada-bir-roma-konutu-muzalar-evi-4762217",
+        "https://www.turizmguncel.com/haber/muze-ve-oren-yerlerine-giris-ucretlerine-zam-2027-tarifesi-belli-oldu",
+        "https://turkishmuseums.com/museum/detail/2049-gaziantep-castle/2049/4",
+        "https://turkishmuseums.com/museum/detail/2050-gaziantep-rumkale/2050/4",
+        "https://turkishmuseums.com/museum/detail/2046-gaziantep-archaeology-museum/2046/4"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "Card tipping in restaurants and hotels",
+      "reason": "Still a sector proposal; no rule in force. Library article tipping-in-turkey-guide already covers the January 2026 service charge ban."
+    },
+    {
+      "topic": "Tourism bill (unlicensed hotels, short-term rentals)",
+      "reason": "Passed committee only according to trade press; legal topic, and not yet law."
+    },
+    {
+      "topic": "Cabin baggage rules of Turkish airlines 2027",
+      "reason": "Too close to yesterday's power bank article and to library baggage articles; no rule change found."
+    },
+    {
+      "topic": "Erciyes ski costs",
+      "reason": "Covered by turkiye-ski-resort-choice-winter-2026-27 and library erciyes-ski-resort-cappadocia; prices could not be verified on an operator page."
+    },
+    {
+      "topic": "Istanbul New Year topics",
+      "reason": "Reserved for the separate New Year series through 30 December."
+    }
+  ],
+  "publishedSlugs": [
+    "zeugma-mosaic-museum-or-ancient-city-winter-2026-27"
+  ],
+  "state": "prepared"
+}
