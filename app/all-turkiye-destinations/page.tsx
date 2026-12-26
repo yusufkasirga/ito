@@ -42,6 +42,7 @@ const DESTINATIONS: { name: string; note?: string }[] = [
   { name: 'Kuşadası', note: 'Gateway to Ephesus' }, { name: 'Didim', note: 'Temple of Apollo' }, { name: 'Bergama', note: 'Pergamon' }, { name: 'Afyon', note: 'Thermal spas' },
   { name: 'Eskişehir', note: 'Student city' }, { name: 'Hatay', note: 'Ancient Antioch' }, { name: 'Adana', note: 'Kebab capital' }, { name: 'Diyarbakır', note: 'Walls on the Tigris' },
   { name: 'Edirne', note: 'Home of Selimiye' }, { name: 'Bitlis', note: 'Ahlat & crater lake' },
+  { name: 'Kayseri', note: 'Erciyes & Kültepe' }, { name: 'Mersin', note: 'Sea castles & sinkholes' },
 ];
 
 export default function DestinationsPage() {

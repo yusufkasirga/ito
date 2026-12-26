@@ -1,0 +1,41 @@
+# Destination pages: provinces and districts
+
+Goal: a guide page under `/destinations/<slug>` for each of Türkiye's 81 provinces, plus the districts that are travel destinations in their own right. Two new pages a day at most. Publishing fewer is expected when a place cannot be verified.
+
+## Where a page lives
+
+One file per place in `app/destinations/entries/<slug>.ts`, exported as a `Destination` and added to the array in `app/destinations/entries/index.ts`. Add the place to `DESTINATIONS` in `app/all-turkiye-destinations/page.tsx`. Sitemap, FAQ and breadcrumb schema, related guides and the pairing links are generated from the entry. The entry is plain data, so it can move to a new page template without rewriting.
+
+## What every page must carry
+
+- `intro`: three paragraphs that could only be written about this place.
+- `practical`: when to go, time to allow, getting there (nearest airport with code, real transfer times).
+- `attractions`: eight, each with at least one checkable fact (date, distance, status).
+- `districts`: five or six districts or nearby routes, saying which sights are where.
+- `faq`: five questions a foreign visitor would actually search for.
+- `sources`: the pages the facts were checked against, and `reviewed` with the check date.
+- `pairWith`: existing slugs only. Add the new slug to one or two neighbouring pages so links run both ways.
+
+## Rules
+
+- Every date, distance, height and status comes from a source opened on the day. Prefer the Ministry of Culture and Tourism (`turkishmuseums.com/museums?s=<province>`, `kvmgm.ktb.gov.tr` for the UNESCO lists), the airport operator and the municipality. If a fact cannot be confirmed, leave it out.
+- Report closures and restorations that the source shows.
+- No prices. No invented first-hand visits. No em dashes, no stock phrases, no promotional paragraph about ITO.
+- Byline is "ITO Editorial Team" (rendered by the template).
+- A photo is used only if it shows the place itself. Without one the page uses the typographic hero.
+- A district gets its own page only if it has enough of its own to fill the template. Otherwise it stays a `districts` item on the province page.
+- Before writing, search `content/library/` and `content/blog/en/` for existing guides to the place and make sure the page links to them and does not repeat them.
+
+## Order
+
+By foreign visitor demand, not alphabet.
+
+Provinces with no page yet (47): Sivas, Samsun, Kastamonu, Bolu, Isparta, Çorum, Aksaray, Niğde, Kütahya, Manisa, Tokat, Ordu, Giresun, Malatya, Elazığ, Batman, Ağrı, Tekirdağ, Kırklareli, Kocaeli, Sakarya, Yalova, Bartın, Zonguldak, Burdur, Kahramanmaraş, Erzincan, Tunceli, Iğdır, Ardahan, Uşak, Karaman, Bilecik, Düzce, Gümüşhane, Bayburt, Çankırı, Yozgat, Kırşehir, Kırıkkale, Siirt, Muş, Bingöl, Hakkâri, Şırnak, Kilis, Osmaniye.
+
+Provinces covered only through a district or site page, to get a province page later (7): Muğla, Aydın, Balıkesir, Denizli, Nevşehir, Karabük, Adıyaman.
+
+District candidates: Çeşme and Alaçatı, Ürgüp, Kemer, Belek, Selçuk, Urla, İznik, Amasra, Midyat, Halfeti, Şile and Ağva, Eğirdir, Kaş's Kekova, Ayder.
+
+## Checks before a pull request
+
+`npm run lint`, `npm run build`, then open the page locally and read it once from top to bottom.
