@@ -35,7 +35,6 @@ const assurances = [
   { title: 'Everything in English', text: 'Your advisor, your plan and every document we send are in English, written by people, not translated at the last minute.' },
   { title: 'Your money never passes through us', text: 'You pay the clinic, the hotel and the restaurant yourself. Our fee is the only invoice you receive from us.' },
   { title: 'Someone answers after you fly home', text: 'The same contact stays reachable in your time zone, when the questions that matter usually begin.' },
-  { title: 'Prefer to talk first?', text: 'Ask for a 15-minute video call in your note. You will speak to an advisor, not a sales desk.' },
 ];
 
 const proof = [
@@ -60,7 +59,7 @@ const leftOut = [
   { reason: 'No itemised quote after two requests', note: 'A single package price hides what is counted and what is extra.' },
   { reason: 'Authorisation we could not verify', note: 'We check the public registers ourselves. A certificate on a wall is not enough.' },
   { reason: 'Reviews that lead nowhere', note: 'Praise that cannot be traced to a dated, independent source does not count.' },
-  { reason: 'A deposit asked for before answers', note: 'Countdowns and last places are sales tools. They tell you nothing about care.' },
+  { reason: 'Pressure to pay before questions are answered', note: 'Countdowns and “last places” are sales tools. They tell you nothing about care.' },
   { reason: 'No written plan for after you fly home', note: 'Follow-up that depends on one coordinator’s goodwill is not a plan.' },
 ];
 
@@ -135,11 +134,38 @@ export default function PreviewHome() {
             <div className={styles.flowNode}><b>Clinics, hotels, tables</b><span>Cannot buy a place</span></div>
           </div>
           <p className={styles.oneNote} data-reveal>That is why a place can leave the ITO List the day it stops passing, and why we can tell you when we are not the right help.</p>
+          <p className={styles.oneCheck} data-reveal>Check us yourself. We do not publish testimonials we cannot trace, so here is what can be counted.</p>
+          <dl className={`${styles.proof} ${styles.oneProof}`} id="proof">
+            {proof.map((item, index) => (
+              <div key={item.label} data-reveal style={{ '--d': `${index * 90}ms` } as React.CSSProperties}>
+                <dt><span data-count={item.count} data-suffix={item.suffix}>{item.count}{item.suffix}</span></dt>
+                <dd><b>{item.label}</b>{item.text}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 
       <section className={styles.checksSection} id="method" aria-labelledby="method-title">
         <Checks />
+        <div className={styles.out} id="left-out">
+          <div className={`${styles.wrap} ${styles.outGrid}`}>
+            <header data-reveal>
+              <p className={styles.label}>Not on the list</p>
+              <h3>A list is defined by <em>what it leaves out.</em></h3>
+              <p>We do not name the places we pass over. We do publish why. These are the reasons a clinic does not reach the ITO List, however well it advertises.</p>
+              <p className={styles.outCount}>The number of places reviewed and left out will be shown here once the first review round is complete.</p>
+            </header>
+            <ol className={styles.outList}>
+              {leftOut.map((item, index) => (
+                <li key={item.reason} data-reveal style={{ '--d': `${index * 60}ms` } as React.CSSProperties}>
+                  <strong>{item.reason}</strong>
+                  <span>{item.note}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
       </section>
 
       <section className={styles.duelSection} id="selection" aria-labelledby="selection-title">
@@ -155,22 +181,21 @@ export default function PreviewHome() {
         </div>
       </section>
 
-      <section className={styles.out} id="left-out" aria-labelledby="out-title">
-        <div className={`${styles.wrap} ${styles.outGrid}`}>
-          <header data-reveal>
-            <p className={styles.label}>Not on the list</p>
-            <h2 id="out-title">A list is defined by <em>what it leaves out.</em></h2>
-            <p>We do not name the places we pass over. We do publish why. These are the reasons a clinic does not reach the ITO List, however well it advertises.</p>
-            <p className={styles.outCount}>The number of places reviewed and left out will be shown here once the first review round is complete.</p>
-          </header>
-          <ol className={styles.outList}>
-            {leftOut.map((item, index) => (
-              <li key={item.reason} data-reveal style={{ '--d': `${index * 60}ms` } as React.CSSProperties}>
-                <strong>{item.reason}</strong>
-                <span>{item.note}</span>
-              </li>
-            ))}
-          </ol>
+      <section className={styles.call} id="call" aria-labelledby="call-title">
+        <div className={`${styles.wrap} ${styles.callGrid}`}>
+          <div data-reveal>
+            <p className={styles.label}>Prefer to talk first?</p>
+            <h2 id="call-title">Fifteen minutes. <em>A person, on video.</em></h2>
+            <p>Tell us what you are weighing up and when you are free. An advisor in Istanbul calls you at a time that works where you live. It is free, and it is not a sales call.</p>
+            <ul className={styles.callPoints}>
+              <li>You speak to an advisor, in English</li>
+              <li>We answer what we can and say what we cannot</li>
+              <li>Nothing to pay and nothing to sign</li>
+            </ul>
+          </div>
+          <div data-reveal style={{ '--d': '120ms' } as React.CSSProperties}>
+            <AdvisorForm compact listen={false} page="/preview#call" context="15-minute video call request" title="Ask for a 15-minute call" sub="Free. We reply within one working day with a time." noteLabel="Good days and times for you, and your time zone" noteRows={3} submitLabel="Request a call" />
+          </div>
         </div>
       </section>
 
@@ -198,7 +223,7 @@ export default function PreviewHome() {
         </div>
       </section>
 
-      <section className={`${styles.section} ${styles.sectionSand}`} id="service" aria-labelledby="service-title">
+      <section className={`${styles.section} ${styles.sectionSand}`} id="service" aria-labelledby="service-title" style={{ paddingBottom: 0 }}>
         <div className={styles.wrap}>
           <header className={styles.head} data-reveal>
             <div>
@@ -209,17 +234,17 @@ export default function PreviewHome() {
           </header>
           <div data-reveal><Levels /></div>
         </div>
-      </section>
-
-      <section className={styles.fit} id="fit" aria-labelledby="fit-title">
-        <Image src="/images/istanbul/golden-horn-rooftops.jpg" alt="" fill sizes="100vw" />
-        <div className={`${styles.wrap} ${styles.fitGrid}`}>
-          <div data-reveal>
-            <p className={styles.label}>Not sure which level?</p>
-            <h2 id="fit-title">Sixty seconds. <em>Four questions.</em></h2>
-            <p>Answer them and we show the level that fits and the first step to take. Nothing is sent until you choose to send it.</p>
+        <div className={styles.fitGap} />
+        <div className={styles.fit} id="fit">
+          <Image src="/images/istanbul/golden-horn-rooftops.jpg" alt="" fill sizes="100vw" />
+          <div className={`${styles.wrap} ${styles.fitGrid}`}>
+            <div data-reveal>
+              <p className={styles.label}>Not sure which level?</p>
+              <h3>Sixty seconds. <em>Four questions.</em></h3>
+              <p>Answer them and we show the level that fits and the first step to take. Nothing is sent until you choose to send it.</p>
+            </div>
+            <div data-reveal style={{ '--d': '120ms' } as React.CSSProperties}><FitQuiz /></div>
           </div>
-          <div data-reveal style={{ '--d': '120ms' } as React.CSSProperties}><FitQuiz /></div>
         </div>
       </section>
 
@@ -227,7 +252,7 @@ export default function PreviewHome() {
         <div className={styles.wrap}>
           <header className={styles.head} data-reveal>
             <div>
-              <p className={styles.label}>A week as our guest</p>
+              <p className={styles.label}>A week as our guest, from the US, the UK or Canada</p>
               <h2 id="week-title">From the arrivals hall <em>to your own front door.</em></h2>
             </div>
             <p><span className={styles.sampleFlag}>Illustrative</span> A hair restoration week at the Private level, as we plan it. Real guest stories will replace this once our first guests have travelled.</p>
@@ -243,17 +268,8 @@ export default function PreviewHome() {
             </li>
           ))}
         </ol>
-      </section>
-
-      <section className={styles.section} id="abroad" aria-labelledby="abroad-title">
-        <div className={styles.wrap}>
-          <header className={styles.head} data-reveal>
-            <div>
-              <p className={styles.label}>Coming from the US, the UK or Canada</p>
-              <h2 id="abroad-title">Far enough to matter. <em>Close enough to plan.</em></h2>
-            </div>
-            <p>Flying in from North America or Britain is a real journey. This is what the distance looks like, and what we do about it.</p>
-          </header>
+        <div className={`${styles.wrap} ${styles.weekFrom}`} id="abroad">
+          <h3 data-reveal>Far enough to matter. <em>Close enough to plan.</em></h3>
           <div className={styles.originsPanel} data-reveal>
             <Image src="/images/home/kadikoy-ferry-pier.webp" alt="" fill sizes="(max-width: 1240px) 100vw, 1240px" />
             <ul className={styles.origins}>
@@ -271,26 +287,6 @@ export default function PreviewHome() {
               <li key={item.title} data-reveal style={{ '--d': `${index * 70}ms` } as React.CSSProperties}><b>{item.title}</b><span>{item.text}</span></li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      <section className={`${styles.section} ${styles.sectionDark}`} id="proof" aria-labelledby="proof-title">
-        <div className={styles.wrap}>
-          <header className={styles.head} data-reveal>
-            <div>
-              <p className={styles.label}>Check us yourself</p>
-              <h2 id="proof-title">Nothing here asks you <em>to take our word.</em></h2>
-            </div>
-            <p>We do not publish testimonials we cannot trace. What we can show is the work, and where each claim comes from.</p>
-          </header>
-          <dl className={styles.proof}>
-            {proof.map((item, index) => (
-              <div key={item.label} data-reveal style={{ '--d': `${index * 90}ms` } as React.CSSProperties}>
-                <dt><span data-count={item.count} data-suffix={item.suffix}>{item.count}{item.suffix}</span></dt>
-                <dd><b>{item.label}</b>{item.text}</dd>
-              </div>
-            ))}
-          </dl>
         </div>
       </section>
 

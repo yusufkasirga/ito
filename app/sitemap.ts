@@ -5,6 +5,7 @@ import { getLibraryArticles } from '@/lib/library-content.mjs';
 import { SITE_URL } from '@/lib/config';
 import { getStaticPageLanguages, isSearchPreview } from '@/lib/site-seo';
 import { sitemapStaticPaths } from '@/lib/seo/routes.mjs';
+import listIndex from '@/content/ito-list/_index.json';
 
 const BASE = SITE_URL;
 
@@ -41,5 +42,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: a.updatedISO ?? a.dateISO,
   }));
 
-  return [...staticPages, ...blogPages, ...destinations, ...libraryPages];
+  const listPages: MetadataRoute.Sitemap = [
+    { url: `${BASE}/the-ito-list` },
+    ...(listIndex as { id: string; checkedISO: string }[]).map((entry) => ({ url: `${BASE}/the-ito-list/${entry.id}`, lastModified: entry.checkedISO })),
+  ];
+
+  return [...staticPages, ...blogPages, ...destinations, ...libraryPages, ...listPages];
 }

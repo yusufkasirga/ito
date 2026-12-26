@@ -1,0 +1,83 @@
+{
+  "id": "yanyali-fehmi-lokantasi-kadikoy",
+  "category": "restaurant",
+  "name": "Yanyalı Fehmi Lokantası",
+  "kind": "Lokanta",
+  "city": "Istanbul",
+  "district": "Kadıköy",
+  "tier": "list",
+  "officialUrl": null,
+  "summary": "A lokanta in the Kadıköy market that has been open since 1919 and is run by the third generation of the same family. It holds a Bib Gourmand in the MICHELIN Guide Türkiye 2027.",
+  "independent": [
+    {
+      "text": "Bib Gourmand in the MICHELIN Guide Türkiye 2027.",
+      "source": {
+        "label": "MICHELIN Guide Türkiye 2027 selection",
+        "url": "https://guide.michelin.com/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2027-restaurant-selection"
+      }
+    },
+    {
+      "text": "Michelin describes it as open since 1919 and run by the third generation of the family. It mentions the aubergine with minced meat and béchamel, the leg of lamb and the kadayıf with pistachio.",
+      "source": {
+        "label": "MICHELIN Guide listing",
+        "url": "https://guide.michelin.com/en/istanbul-province/istanbul/restaurant/yanyali-fehmi-lokantasi"
+      }
+    }
+  ],
+  "own": [],
+  "ownSource": null,
+  "unknowns": [
+    "Current menu prices. Michelin calls it good value.",
+    "The share of Turkish-language reviews.",
+    "Halal and allergy information in writing."
+  ],
+  "ask": [
+    "Arrive early at lunch, when the full range of dishes is on the counter."
+  ],
+  "facts": [
+    [
+      "Address",
+      "Osmanağa Mah., Yağlıkçı İsmail Sk. No:1, Kadıköy"
+    ],
+    [
+      "Cuisine",
+      "Traditional lokanta cooking"
+    ],
+    [
+      "Good to know",
+      "Soft, warm dishes that suit the days after dental treatment. This is our own view."
+    ]
+  ],
+  "checks": [
+    {
+      "id": "R1",
+      "label": "Listed in an independent guide",
+      "question": "Is the restaurant in a guide it does not pay to be in?",
+      "status": "verified",
+      "note": "Bib Gourmand, MICHELIN Guide Türkiye 2027."
+    },
+    {
+      "id": "R2",
+      "label": "Open, with a clear address",
+      "question": "Is it operating at a published address?",
+      "status": "verified",
+      "note": "Address published in the Michelin listing."
+    },
+    {
+      "id": "L2",
+      "label": "Long-running",
+      "question": "Has the same family or the same address kept it going for years?",
+      "status": "verified",
+      "note": "Open since 1919, third generation, according to Michelin."
+    },
+    {
+      "id": "L3",
+      "label": "A local clientele",
+      "question": "Do Turkish-language reviews and press outweigh visitor reviews?",
+      "status": "open",
+      "note": "The share of Turkish-language reviews has not been measured yet."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}

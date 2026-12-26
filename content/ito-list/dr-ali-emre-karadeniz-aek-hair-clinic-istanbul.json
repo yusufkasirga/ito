@@ -1,0 +1,80 @@
+{
+  "id": "dr-ali-emre-karadeniz-aek-hair-clinic-istanbul",
+  "category": "hair",
+  "name": "Dr. Ali Emre Karadeniz (AEK Hair Clinic)",
+  "kind": "Hair transplant surgeon",
+  "city": "Istanbul",
+  "district": "Ataşehir",
+  "tier": "reviewed",
+  "officialUrl": null,
+  "summary": "A plastic surgeon who is both an ISHRS Fellow and an ABHRS diplomate. The clinic website did not load when we tried to read it, so this profile rests on the ISHRS record alone.",
+  "independent": [
+    {
+      "text": "Listed by the ISHRS as a Fellow member (FISHRS), member since 2011, and an ABHRS diplomate. Clinic in Ataşehir, Istanbul.",
+      "source": {
+        "label": "ISHRS profile",
+        "url": "https://ishrs.org/doctor/50809/"
+      }
+    }
+  ],
+  "own": [],
+  "ownSource": null,
+  "unknowns": [
+    "Everything the clinic says about itself: its website returned an error on 26 December 2026 and will be read again.",
+    "The health tourism authorisation record.",
+    "Prices, patients per day and follow-up terms."
+  ],
+  "ask": [
+    "Which steps does the surgeon perform himself?",
+    "How many patients are treated on the same day?"
+  ],
+  "facts": [
+    [
+      "Board certification",
+      "ABHRS diplomate (ISHRS profile)"
+    ],
+    [
+      "Price",
+      "Not yet read"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "open",
+      "note": "Not yet confirmed against a Ministry of Health record. Ask the clinic for its facility licence and its international health tourism authorisation number."
+    },
+    {
+      "id": "E2",
+      "label": "Named doctor and their role",
+      "question": "Does the clinic say in writing which steps the named doctor performs?",
+      "status": "open",
+      "note": "Not yet read from the clinic. ISHRS Fellow membership is confirmed independently."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "open",
+      "note": "Not yet read."
+    },
+    {
+      "id": "E4",
+      "label": "Follow-up and complications",
+      "question": "Is there a written follow-up plan and a remedy if something goes wrong?",
+      "status": "open",
+      "note": "Not yet read."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}

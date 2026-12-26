@@ -1,0 +1,102 @@
+{
+  "id": "dr-serkan-aygin-clinic-istanbul",
+  "category": "hair",
+  "name": "Dr. Serkan Aygın Clinic",
+  "kind": "Hair transplant clinic",
+  "city": "Istanbul",
+  "district": "Şişli",
+  "tier": "reviewed",
+  "officialUrl": "https://www.drserkanaygin.com",
+  "summary": "A well-known Şişli clinic that publishes a price range. Its website does not say who performs the extraction, the channel opening or the implantation.",
+  "independent": [
+    {
+      "text": "The JCI directory for Türkiye, read on 26 December 2026, has no entry under this clinic’s own name. The clinic’s JCI statement may refer to a partner hospital.",
+      "source": {
+        "label": "JCI directory of accredited organisations, Türkiye filter",
+        "url": "https://www.jointcommission.org/en/about-us/recognizing-excellence/find-accredited-international-organizations"
+      }
+    }
+  ],
+  "own": [
+    {
+      "text": "Dr. Serkan Aygın designs the hairline. The site also mentions a team of more than five doctors without naming them."
+    },
+    {
+      "text": "Described as JCI accredited and ISO 9001 certified."
+    },
+    {
+      "text": "Packages are said to average €2,700 to €4,500 and to be all-inclusive. The FAQ on the same page gives slightly different ranges."
+    },
+    {
+      "text": "A written aftercare plan for each patient, with graft growth reviewed at 12 months."
+    }
+  ],
+  "ownSource": {
+    "label": "Clinic's own website",
+    "url": "https://www.drserkanaygin.com"
+  },
+  "unknowns": [
+    "The health tourism authorisation record.",
+    "Who performs each surgical step.",
+    "How many patients are treated on the same day.",
+    "Which organisation the JCI statement refers to.",
+    "No results guarantee or refund terms are stated, although a 98% success rate is claimed."
+  ],
+  "ask": [
+    "Who extracts the grafts, opens the channels and places the grafts in your case?",
+    "Which hospital or facility holds the JCI accreditation you mention?"
+  ],
+  "facts": [
+    [
+      "Address",
+      "Key Plaza, Merkez Mah., İstiklal Sk. No:11/A, Şişli (clinic statement)"
+    ],
+    [
+      "Price",
+      "About €2,700 to €4,500 (clinic statement, read 26 December 2026)"
+    ],
+    [
+      "Follow-up",
+      "Review at 12 months (clinic statement)"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "open",
+      "note": "Not yet confirmed against a Ministry of Health record. Ask the clinic for its facility licence and its international health tourism authorisation number."
+    },
+    {
+      "id": "E2",
+      "label": "Named doctor and their role",
+      "question": "Does the clinic say in writing which steps the named doctor performs?",
+      "status": "open",
+      "note": "The doctor is named for hairline design only. The other steps are not attributed."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "stated",
+      "note": "A price range is published. An itemised personal quote has not been requested yet."
+    },
+    {
+      "id": "E4",
+      "label": "Follow-up and complications",
+      "question": "Is there a written follow-up plan and a remedy if something goes wrong?",
+      "status": "stated",
+      "note": "A written aftercare plan and a 12-month review are stated. No remedy terms are published."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}

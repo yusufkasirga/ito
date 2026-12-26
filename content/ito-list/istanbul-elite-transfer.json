@@ -1,0 +1,77 @@
+{
+  "id": "istanbul-elite-transfer",
+  "category": "transfer",
+  "name": "Istanbul Elite Transfer",
+  "kind": "Airport transfer company",
+  "city": "Istanbul",
+  "district": "Both airports",
+  "tier": "reviewed",
+  "officialUrl": "https://www.istanbulelitetransfer.com",
+  "summary": "An airport transfer company with a Tripadvisor Travelers’ Choice badge for 2026. Its website states fixed rates and English-speaking drivers. It shows no licence number and no route prices.",
+  "independent": [
+    {
+      "text": "Tripadvisor Travelers’ Choice 2026, with a score of 5.0 from 802 reviews when we read it on 26 December 2026. The badge reflects traveller reviews and says nothing about permits.",
+      "source": {
+        "label": "Tripadvisor",
+        "url": "https://www.tripadvisor.com"
+      }
+    }
+  ],
+  "own": [
+    {
+      "text": "Fixed rates with VAT included, licensed and insured vehicles, English-speaking drivers."
+    },
+    {
+      "text": "The site is offered in English, Arabic, German, Russian and Spanish."
+    }
+  ],
+  "ownSource": {
+    "label": "Company's own website",
+    "url": "https://www.istanbulelitetransfer.com"
+  },
+  "unknowns": [
+    "The company’s legal name and its passenger transport permit.",
+    "A TÜRSAB registration, if it sells transfers as a travel agency.",
+    "Route prices, free waiting time and whether flights are tracked.",
+    "Cancellation terms: the site links to a refund page that we have not read yet."
+  ],
+  "ask": [
+    "Ask for the fare in writing, with waiting time and tolls included.",
+    "Ask which permit the vehicle operates under."
+  ],
+  "facts": [
+    [
+      "Price",
+      "Not published by route"
+    ],
+    [
+      "Languages",
+      "English-speaking drivers (company statement)"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "T1",
+      "label": "Passenger transport permit",
+      "question": "Does the company hold the permit required to carry passengers commercially?",
+      "status": "open",
+      "note": "No permit or licence number is shown on the website."
+    },
+    {
+      "id": "T2",
+      "label": "Fixed written price",
+      "question": "Is the fare confirmed in writing, with waiting time and tolls?",
+      "status": "stated",
+      "note": "Fixed rates are stated. No route price is published."
+    },
+    {
+      "id": "T3",
+      "label": "Independent customer reports",
+      "question": "What do customers say on a platform the company does not control?",
+      "status": "verified",
+      "note": "Tripadvisor Travelers’ Choice 2026."
+    }
+  ],
+  "reviews": [],
+  "checkedISO": "2026-12-26"
+}
