@@ -6,6 +6,7 @@ import vm from 'node:vm';
 import ts from 'typescript';
 import * as auth from '../../lib/admin-auth.mjs';
 import * as lead from '../../lib/lead-form.mjs';
+import * as locales from '../../lib/i18n/locales.mjs';
 
 // Execute the saved route handlers and their actual server/auth helpers. Only
 // framework cookies, environment configuration, persistence and email are faked.
@@ -63,6 +64,7 @@ function harness({ authorized = false, configured = true, env: extraEnv = {}, ga
     './admin-auth.mjs': auth, '@/lib/admin-auth.mjs': auth,
     './admin-store.mjs': store, '@/lib/admin-store.mjs': store,
     '@/lib/lead-form.mjs': lead,
+    '@/lib/i18n/locales.mjs': locales,
     '@/lib/config': { SITE_URL: origin, WEB3FORMS_ACCESS_KEY: 'test-only-public-form-key' },
   };
   function load(path) {

@@ -12,6 +12,22 @@ const componentJs = ts.transpileModule(
   { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX } },
 ).outputText;
 
+// The form's text lives in lib/i18n/messages/<code>.ts. English is built into
+// the component; the site passes every other language as the `messages` prop.
+const messageCache = {};
+function messagesFor(locale) {
+  if (!messageCache[locale]) {
+    const source = ts.transpileModule(
+      readFileSync(new URL(`../../lib/i18n/messages/${locale}.ts`, import.meta.url), 'utf8'),
+      { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS } },
+    ).outputText;
+    const loaded = { exports: {} };
+    vm.runInNewContext(source, { exports: loaded.exports, require: (name) => { assert.equal(name, '@/lib/lead-form.mjs'); return lead; } });
+    messageCache[locale] = loaded.exports;
+  }
+  return messageCache[locale];
+}
+
 function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example', props = {}, search = '') {
   const state = [];
   const events = [];
@@ -44,6 +60,7 @@ function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example
   const modules = {
     react,
     'react/jsx-runtime': { jsx, jsxs: jsx },
+    '@/lib/i18n/messages/en': messagesFor('en'),
     '@/lib/config': { whatsAppUrl: (message) => message ? `${whatsappUrl}?text=${encodeURIComponent(message)}` : whatsappUrl },
     '@/lib/lead-form.mjs': { ...lead, sendLead: (data, options) => lead.sendLead(data, { ...options, fetchImpl, timeoutMs: 1000 }) },
     '@vercel/analytics': { track: (...args) => events.push(args) },
@@ -62,7 +79,7 @@ function formHost(fetchImpl, locale = 'en', whatsappUrl = 'https://wa.me/example
       cursor = 0;
       rerender = false;
       rendering = true;
-      const tree = evaluated.exports.default({ locale, ...props });
+      const tree = evaluated.exports.default({ locale, ...(locale === 'en' ? {} : { messages: messagesFor(locale).leadForm }), ...props });
       rendering = false;
       if (!rerender) return tree;
     }
@@ -161,6 +178,7 @@ test('each language shows a factual privacy notice beside final submission', () 
     en: ['We use these details to respond to your enquiry.', '/privacy'],
     de: ['Wir verwenden diese Angaben, um Ihre Anfrage zu beantworten.', '/de/privacy'],
     ru: ['Мы используем эти данные, чтобы ответить на вашу заявку.', '/privacy'],
+    ar: ['نستخدم هذه البيانات للردّ على طلبك.', '/privacy'],
   };
   for (const [locale, [notice, path]] of Object.entries(notices)) {
     const host = formHost(async () => assert.fail('Preparing a form must not send it'), locale);
@@ -175,7 +193,7 @@ test('each language shows a factual privacy notice beside final submission', () 
 test('only private-trip and general enquiries are offered in default and customized forms', () => {
   const neverSend = async () => assert.fail('No user submitted a form');
   const options = (host) => host.nodes().filter((node) => node.type === 'option').map((node) => node.props.value);
-  for (const locale of ['en', 'de', 'ru']) {
+  for (const locale of ['en', 'de', 'ru', 'ar']) {
     assert.deepEqual(options(formHost(neverSend, locale)), ['', 'Tourism', 'Other']);
   }
 
@@ -352,6 +370,7 @@ test('general questions use a bounded message without a travel timeline and foll
     en: ['Your question', 'We will email you to arrange a video call.'],
     de: ['Ihre Frage', 'Wir schreiben Ihnen per E-Mail, um ein Videogespräch zu vereinbaren.'],
     ru: ['Ваш вопрос', 'Мы свяжемся с вами по электронной почте, чтобы назначить видеозвонок.'],
+    ar: ['سؤالك', 'سنراسلك بالبريد الإلكتروني لترتيب مكالمة فيديو.'],
   };
   for (const [locale, [label, confirmation]] of Object.entries(cases)) {
     const requests = [];

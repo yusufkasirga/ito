@@ -17,7 +17,7 @@ foreign visitors), grouped by the language those visitors read.
 | English | open | UK 3.75 m, USA 1.38 m, Canada 0.31 m | Main language of the site and the common second language |
 | Russian | open | Russia 6.72 m, Kazakhstan 0.78 m, Belarus 0.29 m | Largest source market |
 | German | open | Germany 6.34 m, Austria 0.52 m, Switzerland 0.38 m | Second largest source market |
-| Arabic | planned | Iraq 0.99 m, Saudi Arabia 0.80 m, Algeria 0.33 m, plus the Gulf | Strong demand for health travel and higher-budget private trips |
+| Arabic | live: home, menu, enquiry form | Iraq 0.99 m, Saudi Arabia 0.80 m, Algeria 0.33 m, plus the Gulf | Strong demand for health travel and higher-budget private trips |
 | Persian | planned | Iran 2.86 m | Fourth largest source market |
 | Polish | planned | Poland 1.81 m | Sixth largest source market |
 | Dutch | planned | Netherlands 1.21 m, part of Belgium 0.56 m | |
@@ -47,9 +47,20 @@ served by Russian first.
    sentence. Translating all guides into all languages at once would create
    thousands of near-identical pages, which search engines treat as
    mass-produced content.
-3. **Set the status to `live`** in `lib/i18n/locales.mjs`. Until then the
-   build refuses pages in that language.
-4. **Checks.** `npm run build` validates every article file. `npm run
+3. **Write the text file.** Copy `lib/i18n/messages/<a language you read>.ts`
+   to `lib/i18n/messages/<code>.ts`, rewrite it for the new audience (their
+   countries in the examples, their phone format, links to guides they can
+   read), and add it to `lib/i18n/messages/index.ts`. That one file holds the
+   menu, the home page, the enquiry form and the enquiry block.
+4. **Set the status to `live` and `core: true`** in `lib/i18n/locales.mjs`,
+   and add the home page to `STATIC_PAGES` and the `/` group of
+   `LANGUAGE_GROUPS` in `lib/seo/routes.mjs`. The home page is then served by
+   `app/[locale]/page.tsx`, the language appears in the language menu, and
+   the enquiry API accepts it. No new route or component is needed.
+5. **Have a native reader go through the pages** before the language is
+   promoted. The Arabic text was written by the site's AI assistant and is
+   waiting for that review.
+6. **Checks.** `npm run build` validates every article file. `npm run
    seo:check` then confirms that each page states its language and direction,
    that language links are mutual, and that the sitemap matches.
 
@@ -62,6 +73,17 @@ served by Russian first.
   structure; new languages do not get a folder of their own.
 - Translations of the same fixed page are tied together in `LANGUAGE_GROUPS`
   in `lib/seo/routes.mjs`; article translations by sharing a slug.
+- Text of the menu, home page, enquiry form and enquiry block:
+  `lib/i18n/messages/<code>.ts` (shape in `types.ts`). English is built into
+  the client components; every other language is read on the server and
+  passed down as props, so no visitor downloads a language they do not read.
+  Client components must not import `lib/i18n/messages/index.ts`.
 - Arabic and Persian read right to left. The document sets `dir="rtl"` for
-  them; styles written for them should use logical properties
-  (`margin-inline-start`, not `margin-left`).
+  them and puts Noto Sans Arabic and Noto Naskh Arabic at the head of the two
+  font variables (`app/_root/RootDocument.tsx`); the base rules are at the
+  end of `app/globals.css`. Styles should use logical properties
+  (`margin-inline-start`, not `margin-left`). Latin fragments that must keep
+  their order (the wordmark, phone numbers) get `dir="ltr"` or the isolate
+  characters U+2066 and U+2069.
+- A link from a translated page to an English page carries the small
+  "English" label, so nobody lands in another language by surprise.

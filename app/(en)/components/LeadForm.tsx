@@ -2,137 +2,14 @@
 
 import { useEffect, useId, useRef, useState, useSyncExternalStore } from 'react';
 import { whatsAppUrl } from '@/lib/config';
+import { leadForm as englishLeadForm } from '@/lib/i18n/messages/en';
+import type { LeadFormMessages } from '@/lib/i18n/messages/types';
 import { LEAD_TIMELINES, QUESTION_LIMIT, TRIP_DETAILS, TRIP_STYLES, contactRequirements, readTripContext, sendLead, validateLeadStep } from '@/lib/lead-form.mjs';
 import type { LeadData, LeadErrorCode, TripStyle } from '@/lib/lead-form.mjs';
 import { track } from '@vercel/analytics';
 import { pushDataLayer } from '@/lib/gtm';
 import Icon from './Icon';
 
-const COPY = {
-  en: {
-    titles: ['What brings you to Türkiye?', 'What are you planning?', 'How can we reach you?'],
-    interest: 'Area of interest', interestPlaceholder: 'Select your interest',
-    interests: ['Private trip planning', 'General question'],
-    unavailable: 'Online enquiries are unavailable for this service.',
-    timeline: 'When would you like to travel?', timelinePlaceholder: 'Select an approximate timeframe',
-    timelines: ['Within 2 weeks', 'In 2–4 weeks', 'In 1–2 months', 'In 2–3 months', 'In 3–6 months', 'More than 6 months from now', 'Still deciding'],
-    optional: 'Optional',
-    tripLabels: { groupSize: 'Number of travellers', destination: 'Places you are considering', support: 'What you need help with' },
-    destinations: ['Istanbul', 'Cappadocia', 'Aegean Coast', 'Mediterranean Coast', 'Several regions', 'Another region', 'Still deciding'],
-    support: ['Itinerary', 'Stay options', 'Transport options', 'Planning the whole trip'],
-    styles: ['Culture & city life', 'Food & local experiences', 'Coast & slower journeys', 'Family travel'],
-    stylesLabel: 'What would you like to explore?',
-    tripNote: 'What matters most to you on this trip?',
-    samples: {
-      'istanbul-3-days': 'Starting from the three-day Istanbul itinerary',
-      'istanbul-food-days': 'Food-focused days in Istanbul',
-      'kas-3-days': 'Three slower days in Kaş',
-      'turkiye-5-days': 'Five days in Istanbul and Cappadocia',
-      'istanbul-car-free-family': 'Car-free Istanbul with kids',
-    },
-    removeSample: 'Remove sample',
-    questionTitle: 'What would you like to ask?',
-    question: 'Your question',
-    questionHelp: `Use up to ${QUESTION_LIMIT} characters. Leave out health information, ID numbers and payment details.`,
-    name: 'Your name', namePlaceholder: 'Full name', country: 'Country', countryPlaceholder: 'UK, UAE, Germany…',
-    contact: 'Preferred contact', contactPlaceholder: 'Select method',
-    contacts: ['Email', 'WhatsApp', 'Phone call', 'Video meeting'],
-    email: 'Email', phone: 'Phone number', phoneHelp: 'Include your country code, for example +44 7700 900123.',
-    back: 'Back', next: 'Continue →', send: 'Submit request', sending: 'Sending…', retry: 'Try again',
-    errors: { select: 'Please select an option.', required: 'This field is required.', email: 'Enter a valid email address.', phone: 'Enter a valid phone number with + and your country code.', question: 'Use a short message in plain text.' },
-    failure: 'We could not confirm receipt. Your details are still in this form. You can try again or contact ITO directly.',
-    successTitle: 'Thank you. Your enquiry was recorded.',
-    successTrip: 'The ITO team will review your enquiry and discuss your route and planning needs with you.',
-    successQuestion: 'The ITO team will review your question.',
-    successChannels: ['We will reply by email.', 'We will message you on WhatsApp.', 'We will call the number you provided.', 'We will email you to arrange a video call.'],
-    whatsapp: 'Message us on WhatsApp', directEmail: 'Email ITO',
-    safety: 'Please leave medical reports, photos, ID documents and payment details out of your first message.',
-    privacy: 'We use these details to respond to your enquiry.', privacyLink: 'Privacy policy',
-    step: (step: number, total: number) => `Step ${step} of ${total}`,
-  },
-  de: {
-    titles: ['Was führt Sie in die Türkei?', 'Was planen Sie für Ihre Reise?', 'Wie können wir Sie erreichen?'],
-    interest: 'Interesse', interestPlaceholder: 'Bitte Interesse auswählen',
-    interests: ['Private Reiseplanung', 'Allgemeine Frage'],
-    unavailable: 'Für diese Leistung sind Online-Anfragen derzeit nicht verfügbar.',
-    timeline: 'Gewünschter Zeitraum', timelinePlaceholder: 'Bitte Zeitraum auswählen',
-    timelines: ['Innerhalb von 2 Wochen', 'In 2–4 Wochen', 'In 1–2 Monaten', 'In 2–3 Monaten', 'In 3–6 Monaten', 'Frühestens in 6 Monaten', 'Noch unentschieden'],
-    optional: 'Optional',
-    tripLabels: { groupSize: 'Anzahl der Reisenden', destination: 'Welche Regionen kommen infrage?', support: 'Wobei wünschen Sie Unterstützung?' },
-    destinations: ['Istanbul', 'Kappadokien', 'Ägäisküste', 'Mittelmeerküste', 'Mehrere Regionen', 'Eine andere Region', 'Noch unentschieden'],
-    support: ['Reiseroute', 'Unterkunftsauswahl', 'Transportmöglichkeiten', 'Gesamte Reiseplanung'],
-    styles: ['Kultur & Stadtleben', 'Kulinarik & lokale Erlebnisse', 'Küste & entspanntes Reisen', 'Familienreise'],
-    stylesLabel: 'Was möchten Sie entdecken?',
-    tripNote: 'Was ist Ihnen auf dieser Reise besonders wichtig?',
-    samples: {
-      'istanbul-3-days': 'Ausgehend von der dreitägigen Istanbul-Route',
-      'istanbul-food-days': 'Kulinarische Tage in Istanbul',
-      'kas-3-days': 'Drei entspannte Tage in Kaş',
-      'turkiye-5-days': 'Fünf Tage in Istanbul und Kappadokien',
-      'istanbul-car-free-family': 'Istanbul mit Kindern ohne Auto',
-    },
-    removeSample: 'Beispiel entfernen',
-    questionTitle: 'Was möchten Sie fragen?',
-    question: 'Ihre Frage',
-    questionHelp: `Verwenden Sie bis zu ${QUESTION_LIMIT} Zeichen. Geben Sie keine Gesundheitsinformationen, Ausweisnummern oder Zahlungsdaten an.`,
-    name: 'Ihr Name', namePlaceholder: 'Vollständiger Name', country: 'Land', countryPlaceholder: 'Deutschland, Österreich, Schweiz…',
-    contact: 'Gewünschter Kontaktweg', contactPlaceholder: 'Bitte Kontaktweg auswählen',
-    contacts: ['E-Mail', 'WhatsApp', 'Telefonanruf', 'Videogespräch'],
-    email: 'E-Mail', phone: 'Telefonnummer', phoneHelp: 'Mit Landesvorwahl eingeben, zum Beispiel +49 151 12345678.',
-    back: 'Zurück', next: 'Weiter →', send: 'Anfrage senden', sending: 'Wird gesendet…', retry: 'Erneut versuchen',
-    errors: { select: 'Bitte wählen Sie eine Option.', required: 'Dieses Feld ist erforderlich.', email: 'Bitte geben Sie eine gültige E-Mail-Adresse ein.', phone: 'Bitte geben Sie eine gültige Telefonnummer mit + und Landesvorwahl ein.', question: 'Schreiben Sie eine kurze Nachricht als einfachen Text.' },
-    failure: 'Wir konnten den Eingang nicht bestätigen. Ihre Angaben bleiben im Formular erhalten. Sie können es erneut versuchen oder ITO direkt kontaktieren.',
-    successTitle: 'Vielen Dank. Ihre Anfrage wurde erfasst.',
-    successTrip: 'Das ITO-Team prüft Ihre Anfrage und bespricht mit Ihnen Ihre Reiseroute und den gewünschten Planungsumfang.',
-    successQuestion: 'Das ITO-Team prüft Ihre Frage.',
-    successChannels: ['Wir antworten Ihnen per E-Mail.', 'Wir schreiben Ihnen über WhatsApp.', 'Wir rufen Sie unter der angegebenen Nummer an.', 'Wir schreiben Ihnen per E-Mail, um ein Videogespräch zu vereinbaren.'],
-    whatsapp: 'Über WhatsApp schreiben', directEmail: 'ITO per E-Mail kontaktieren',
-    safety: 'Bitte lassen Sie medizinische Berichte, Fotos, Ausweisdokumente und Zahlungsdaten in Ihrer ersten Nachricht weg.',
-    privacy: 'Wir verwenden diese Angaben, um Ihre Anfrage zu beantworten.', privacyLink: 'Datenschutzerklärung',
-    step: (step: number, total: number) => `Schritt ${step} von ${total}`,
-  },
-  ru: {
-    titles: ['Что привело вас в Турцию?', 'Какую поездку вы планируете?', 'Как с вами связаться?'],
-    interest: 'Что вас интересует', interestPlaceholder: 'Выберите направление',
-    interests: ['Планирование частной поездки', 'Общий вопрос'],
-    unavailable: 'Онлайн-заявки на эту услугу недоступны.',
-    timeline: 'Желаемые сроки', timelinePlaceholder: 'Выберите сроки',
-    timelines: ['В течение 2 недель', 'Через 2–4 недели', 'Через 1–2 месяца', 'Через 2–3 месяца', 'Через 3–6 месяцев', 'Более чем через 6 месяцев', 'Пока не решили'],
-    optional: 'Необязательно',
-    tripLabels: { groupSize: 'Количество путешественников', destination: 'Какие места вы рассматриваете?', support: 'С чем вам нужна помощь?' },
-    destinations: ['Стамбул', 'Каппадокия', 'Эгейское побережье', 'Средиземноморское побережье', 'Несколько регионов', 'Другой регион', 'Пока не решили'],
-    support: ['Маршрут', 'Выбор жилья', 'Варианты транспорта', 'Планирование всей поездки'],
-    styles: ['Культура и городская жизнь', 'Гастрономия и местные традиции', 'Побережье и неспешный отдых', 'Семейное путешествие'],
-    stylesLabel: 'Что вам хотелось бы открыть для себя?',
-    tripNote: 'Что для вас важнее всего в этой поездке?',
-    samples: {
-      'istanbul-3-days': 'На основе трёхдневного маршрута по Стамбулу',
-      'istanbul-food-days': 'Гастрономические дни в Стамбуле',
-      'kas-3-days': 'Три неспешных дня в Каше',
-      'turkiye-5-days': 'Пять дней в Стамбуле и Каппадокии',
-      'istanbul-car-free-family': 'Стамбул с детьми без автомобиля',
-    },
-    removeSample: 'Убрать пример',
-    questionTitle: 'Что вы хотите спросить?',
-    question: 'Ваш вопрос',
-    questionHelp: `До ${QUESTION_LIMIT} символов. Не указывайте сведения о здоровье, номера документов и платёжные данные.`,
-    name: 'Ваше имя', namePlaceholder: 'Полное имя', country: 'Страна', countryPlaceholder: 'Россия, Казахстан, ОАЭ…',
-    contact: 'Предпочтительный способ связи', contactPlaceholder: 'Выберите способ связи',
-    contacts: ['Электронная почта', 'WhatsApp', 'Телефонный звонок', 'Видеовстреча'],
-    email: 'Электронная почта', phone: 'Номер телефона', phoneHelp: 'Укажите код страны, например +7 999 1234567.',
-    back: 'Назад', next: 'Продолжить →', send: 'Отправить заявку', sending: 'Отправляем…', retry: 'Попробовать снова',
-    errors: { select: 'Выберите один из вариантов.', required: 'Обязательное поле.', email: 'Введите действительный адрес электронной почты.', phone: 'Введите действительный номер телефона с + и кодом страны.', question: 'Введите короткое сообщение обычным текстом.' },
-    failure: 'Не удалось подтвердить получение заявки. Ваши данные остались в форме. Вы можете попробовать снова или связаться с ITO напрямую.',
-    successTitle: 'Спасибо. Ваша заявка зарегистрирована.',
-    successTrip: 'Команда ITO рассмотрит заявку и обсудит с вами маршрут и необходимую помощь в планировании.',
-    successQuestion: 'Команда ITO рассмотрит ваш вопрос.',
-    successChannels: ['Мы ответим по электронной почте.', 'Мы напишем вам в WhatsApp.', 'Мы позвоним по указанному номеру.', 'Мы свяжемся с вами по электронной почте, чтобы назначить видеозвонок.'],
-    whatsapp: 'Написать в WhatsApp', directEmail: 'Написать в ITO по электронной почте',
-    safety: 'Пожалуйста, не включайте в первое сообщение медицинские заключения, фотографии, удостоверения личности и платёжные данные.',
-    privacy: 'Мы используем эти данные, чтобы ответить на вашу заявку.', privacyLink: 'Политика конфиденциальности',
-    step: (step: number, total: number) => `Шаг ${step} из ${total}`,
-  },
-};
 const INTERESTS = ['Tourism', 'Other'];
 const CONTACTS = ['Email', 'WhatsApp', 'Phone call', 'Video meeting'];
 const TRIP_FIELDS = ['groupSize', 'destination', 'support'] as const;
@@ -153,7 +30,10 @@ export type LeadTripSelection = {
 };
 
 type LeadFormProps = {
-  locale?: 'en' | 'de' | 'ru';
+  /** Language code, recorded with the enquiry. */
+  locale?: string;
+  /** Form text of the language; leave out for English. */
+  messages?: LeadFormMessages;
   interestOptions?: { value: string; label: string }[];
   initialInterest?: string;
   appearance?: 'dark' | 'light';
@@ -163,9 +43,9 @@ type LeadFormProps = {
 
 /** Shared enquiry form. A recorded state requires explicit acceptance by the site. */
 export default function LeadForm({
-  locale = 'en', interestOptions, initialInterest = '', appearance = 'dark', acceptTripContext = false, tripSelection,
+  locale = 'en', messages = englishLeadForm, interestOptions, initialInterest = '', appearance = 'dark', acceptTripContext = false, tripSelection,
 }: LeadFormProps) {
-  const copy = COPY[locale];
+  const copy = messages;
   const availableInterests = interestOptions
     ? interestOptions.filter((option) => INTERESTS.includes(option.value))
     : INTERESTS.map((value, index) => ({ value, label: copy.interests[index] }));
@@ -360,7 +240,7 @@ export default function LeadForm({
       <form className="lf-box" noValidate aria-busy={sending} onSubmit={(event) => { event.preventDefault(); void submit(); }}>
         {!submitted ? (
           <>
-            <div className="lf-prog" role="progressbar" aria-label={copy.step(displayedStep, totalSteps)} aria-valuenow={displayedStep} aria-valuemin={1} aria-valuemax={totalSteps}>
+            <div className="lf-prog" role="progressbar" aria-label={copy.step.replace('{step}', String(displayedStep)).replace('{total}', String(totalSteps))} aria-valuenow={displayedStep} aria-valuemin={1} aria-valuemax={totalSteps}>
               <div className="lf-bar" style={{ width: `${(displayedStep / totalSteps) * 100}%` }} />
             </div>
             <fieldset className="lf-fields" disabled={sending}>
@@ -480,7 +360,7 @@ export default function LeadForm({
               )}
               {step === 3 && (
                 <p className="lf-help" style={{ marginTop: '16px' }}>
-                  {copy.privacy}{' '}<a href={locale === 'de' ? '/de/privacy' : '/privacy'}>{copy.privacyLink}</a>.
+                  {copy.privacy}{' '}<a href={copy.privacyHref}>{copy.privacyLink}</a>.
                 </p>
               )}
               <div style={{ display: 'flex', gap: '12px', marginTop: '20px' }}>

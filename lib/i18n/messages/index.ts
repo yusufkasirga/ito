@@ -1,0 +1,17 @@
+// Server-side entry to the language files. Client components must not import
+// this file (it would ship every language to the browser); they take the text
+// they need as props, with English from ./en as the fallback.
+import * as ar from './ar';
+import * as de from './de';
+import * as en from './en';
+import * as ru from './ru';
+import type { Messages } from './types';
+
+const MESSAGES: Record<string, Messages> = { en, de, ru, ar };
+
+/** The text of a language, or undefined when the language has no core pages yet. */
+export function getMessages(code: string): Messages | undefined {
+  return Object.hasOwn(MESSAGES, code) ? MESSAGES[code] : undefined;
+}
+
+export type { EnquiryMessages, HeaderMessages, HomeMessages, LeadFormMessages, Messages } from './types';

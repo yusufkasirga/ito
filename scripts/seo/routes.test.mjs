@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
+import { coreLocales } from '../../lib/i18n/locales.mjs';
 import { LANGUAGE_GROUPS, PRIVATE_PREFIXES, STATIC_PAGES } from '../../lib/seo/routes.mjs';
 
 const appDir = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../app');
@@ -19,15 +20,26 @@ function fixedRoutes(dir = appDir, route = '') {
   }).filter((found) => !PRIVATE_PREFIXES.some((prefix) => found === prefix || found.startsWith(`${prefix}/`)));
 }
 
+/**
+ * Home pages served by app/[locale]/page.tsx: core languages that have their
+ * text in lib/i18n/messages/<code>.ts and no page folder of their own.
+ */
+function messageHomes() {
+  return coreLocales()
+    .filter((language) => language.code !== 'en' && !fs.existsSync(path.join(appDir, `(${language.code})`)))
+    .filter((language) => fs.existsSync(path.join(appDir, `../lib/i18n/messages/${language.code}.ts`)))
+    .map((language) => `/${language.code}`);
+}
+
 const registered = STATIC_PAGES.map((page) => page.path);
 
 test('every fixed page on disk is in the route register', () => {
-  const missing = fixedRoutes().filter((route) => !registered.includes(route));
+  const missing = [...fixedRoutes(), ...messageHomes()].filter((route) => !registered.includes(route));
   assert.deepEqual(missing, [], 'Add these pages to STATIC_PAGES in lib/seo/routes.mjs');
 });
 
 test('the route register lists no page that does not exist', () => {
-  const onDisk = fixedRoutes();
+  const onDisk = [...fixedRoutes(), ...messageHomes()];
   assert.deepEqual(registered.filter((route) => !onDisk.includes(route)), []);
   assert.equal(new Set(registered).size, registered.length, 'duplicate path in STATIC_PAGES');
 });

@@ -3,6 +3,7 @@ import { gateway } from '@/lib/admin-store.mjs';
 import { adminConfigured, allowedRequest, digest, privateJson, readJson, validId } from '@/lib/admin-server';
 import { leadEmail, normalizeLead, validateLeadStep } from '@/lib/lead-form.mjs';
 import { WEB3FORMS_ACCESS_KEY, SITE_URL } from '@/lib/config';
+import { coreLocales } from '@/lib/i18n/locales.mjs';
 
 export const runtime = 'nodejs';
 export const maxDuration = 30;
@@ -28,7 +29,7 @@ export async function POST(request: Request) {
     const errors = Object.assign({}, ...[1, 2, 3].map(step => validateLeadStep(body, step)));
     if (Object.keys(errors).length || !validId(body.requestId)
       || !['Tourism', 'Other'].includes(data.interest)
-      || !['en', 'de', 'ru'].includes(String(body.locale))
+      || !coreLocales().some((language) => language.code === String(body.locale))
       || typeof body.page !== 'string' || !body.page.startsWith('/') || body.page.startsWith('//') || body.page.length > 512) return privateJson({ error: 'invalid-input' }, 400);
     if (!(await allowedRequest(request, 'form'))) return privateJson({ error: 'try-later' }, 429);
     const payload = { ...data, locale: body.locale, page: body.page, requestId: body.requestId };

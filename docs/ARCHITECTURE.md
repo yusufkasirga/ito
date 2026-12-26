@@ -53,6 +53,9 @@ folders; a page placed directly under `app/` has no document and fails the
 build. `app/global-not-found.tsx` is the 404 page for addresses that match
 nothing. The list of languages is `lib/i18n/locales.mjs`; see
 `docs/LANGUAGES.md`.
+The text of the shared parts (menu, translated home page, enquiry form) is in
+`lib/i18n/messages/<code>.ts`, one file per language; see `docs/LANGUAGES.md`.
+
 
 Fixed pages are listed once in `lib/seo/routes.mjs`. That register feeds the
 sitemap and the language links, and `scripts/seo/routes.test.mjs` fails the

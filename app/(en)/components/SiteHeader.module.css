@@ -24,16 +24,16 @@
 .overlay :is(a, button, summary):focus-visible, .mobile :is(a, button):focus-visible { outline-color: var(--gold); }
 .bar { display: flex; align-items: center; gap: clamp(14px, 2vw, 30px); max-width: 1560px; min-height: 88px; margin-inline: auto; padding: 15px clamp(24px, 2.8vw, 44px); }
 .brand { display: inline-flex; align-items: center; gap: 19px; flex-shrink: 0; color: var(--ink); text-decoration: none; }
-.brandMark { display: block; padding-right: 4px; font-size: 58px; font-weight: 750; line-height: .86; letter-spacing: -.085em; }
+.brandMark { display: block; padding-inline-end: 4px; font-size: 58px; font-weight: 750; line-height: .86; letter-spacing: -.085em; }
 .brandDescriptor { display: block; font-size: 10px; line-height: 1.35; font-weight: 650; letter-spacing: .065em; text-transform: uppercase; }
-.desktopNav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+.desktopNav { display: flex; align-items: center; gap: 4px; margin-inline-start: auto; }
 .navButton { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 11px; border: 0; border-radius: 999px; color: inherit; background: transparent; font: inherit; font-size: 14px; font-weight: 560; white-space: nowrap; cursor: pointer; transition: color 180ms ease, background 180ms ease; }
 .navButton:hover, .navButton[aria-expanded="true"] { color: var(--nav-hover); background: var(--nav-hover-bg); }
 .blogGroup { display: flex; align-items: center; }
 .blogLink { padding-inline-end: 7px; border-radius: 999px 0 0 999px; text-decoration: none; }
 .blogLink[aria-current="page"] { color: var(--nav-hover); background: var(--nav-hover-bg); }
 .blogDisclosure { position: relative; width: 28px; padding-inline: 0; border-radius: 0 999px 999px 0; }
-.blogDisclosure::before { position: absolute; inset: 14px auto 14px 0; width: 1px; background: var(--edge); content: ''; }
+.blogDisclosure::before { position: absolute; inset-block: 14px; inset-inline-start: 0; width: 1px; background: var(--edge); content: ''; }
 .expander { width: 7px; height: 7px; flex-shrink: 0; margin-block-start: -3px; border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(45deg); transition: transform 180ms ease; }
 [aria-expanded="true"] > .expander { transform: rotate(225deg); }
 .actions { display: flex; align-items: center; gap: 15px; flex-shrink: 0; }
@@ -49,7 +49,7 @@
 .language summary { display: flex; align-items: center; gap: 7px; min-width: 48px; min-height: 44px; padding: 4px; list-style: none; cursor: pointer; font-size: 14px; font-weight: 500; }
 .language summary::-webkit-details-marker { display: none; }
 .visuallyHidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.languageOptions { position: absolute; right: 0; top: calc(100% + 12px); z-index: 3; display: grid; min-width: 160px; padding: 7px; border: 1px solid rgb(204 213 220 / 25%); border-radius: 10px; background: var(--navy); box-shadow: 0 18px 44px rgb(0 0 0 / 20%); }
+.languageOptions { position: absolute; inset-inline-end: 0; top: calc(100% + 12px); z-index: 3; display: grid; min-width: 160px; padding: 7px; border: 1px solid rgb(204 213 220 / 25%); border-radius: 10px; background: var(--navy); box-shadow: 0 18px 44px rgb(0 0 0 / 20%); }
 .languageOptions a { display: flex; align-items: center; min-height: 44px; padding: 9px 12px; border-radius: 5px; color: var(--ivory); font-size: 14px; text-decoration: none; }
 .languageOptions a:hover, .languageOptions a[aria-current] { color: var(--mint); background: rgb(143 227 212 / 9%); }
 .languageOptions a:focus-visible { outline-color: var(--gold); }
@@ -103,7 +103,7 @@
 .mobileHelp { color: var(--gold); }
 .mobileGroup { border-top: 1px solid rgb(204 213 220 / 24%); }
 .mobileGroup:last-child { border-bottom: 1px solid rgb(204 213 220 / 24%); }
-.mobileGroupButton { display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 100%; min-height: 59px; padding: 13px 4px 13px 0; border: 0; color: var(--ivory); background: transparent; font-family: var(--font-playfair), Georgia, serif; font-size: clamp(21px, 5.4vw, 29px); font-weight: 500; letter-spacing: -.02em; line-height: 1.2; text-align: left; cursor: pointer; }
+.mobileGroupButton { display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 100%; min-height: 59px; padding-block: 13px; padding-inline: 0 4px; border: 0; color: var(--ivory); background: transparent; font-family: var(--font-playfair), Georgia, serif; font-size: clamp(21px, 5.4vw, 29px); font-weight: 500; letter-spacing: -.02em; line-height: 1.2; text-align: start; cursor: pointer; }
 .mobileGroupButton[aria-expanded="true"] { color: var(--mint); }
 .mobileBlogGroup { display: grid; grid-template-columns: minmax(0, 1fr) 44px; align-items: stretch; }
 .mobileBlogGroup .mobileGroupLinks { grid-column: 1 / -1; }
@@ -154,3 +154,6 @@
   .header, .header *, .header *::after { animation: none !important; transition: none !important; }
   .feature:hover img { scale: 1; }
 }
+
+/* Right-to-left: arrows point the way the text runs; the wordmark stays Latin. */
+:global([dir="rtl"]) :is(.overview, .mobileOverview, .mobileFeature)::after { content: '←'; }

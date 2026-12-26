@@ -3,49 +3,26 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { usePathname } from 'next/navigation';
+import { DEFAULT_LOCALE, liveLocales } from '@/lib/i18n/locales.mjs';
+import { enquiry as englishEnquiry } from '@/lib/i18n/messages/en';
+import type { EnquiryMessages, LeadFormMessages } from '@/lib/i18n/messages/types';
 import LeadForm from './LeadForm';
 
-type Locale = 'en' | 'de' | 'ru';
-
-const COPY: Record<Locale, { eyebrow: string; title: string; lede: string; points: string[]; trip: string; other: string }> = {
-  en: {
-    eyebrow: 'Ask ITO',
-    title: 'Have a question about your trip?',
-    lede: 'Leave your details and a member of the ITO team will reply personally. There is no obligation and no automated sales call.',
-    points: ['A real person reads every enquiry', 'Reply by email, WhatsApp, phone or video call', 'Independent planning, paid by you, not by providers'],
-    trip: 'Private trip planning', other: 'General question',
-  },
-  de: {
-    eyebrow: 'Fragen Sie ITO',
-    title: 'Haben Sie eine Frage zu Ihrer Reise?',
-    lede: 'Hinterlassen Sie Ihre Angaben, und ein Mitglied des ITO-Teams antwortet Ihnen persönlich. Unverbindlich und ohne automatisierte Verkaufsanrufe.',
-    points: ['Jede Anfrage wird von einem Menschen gelesen', 'Antwort per E-Mail, WhatsApp, Telefon oder Video', 'Unabhängige Planung, bezahlt von Ihnen, nicht von Anbietern'],
-    trip: 'Private Reiseplanung', other: 'Allgemeine Frage',
-  },
-  ru: {
-    eyebrow: 'Спросите ITO',
-    title: 'Есть вопрос о поездке?',
-    lede: 'Оставьте свои данные, и сотрудник ITO ответит вам лично. Без обязательств и без автоматических звонков.',
-    points: ['Каждую заявку читает живой человек', 'Ответ по почте, в WhatsApp, по телефону или видео', 'Независимое планирование: платите вы, а не поставщики'],
-    trip: 'Планирование частной поездки', other: 'Общий вопрос',
-  },
-};
-
-// Pages that are not content pages, or that already carry their own enquiry form.
-const EXCLUDED = /^\/(?:$|admin|preview|contact|urgent-help|links|(?:de|ru|es|ko|zh-cn)\/?$|de\/links)/;
-
-function localeFor(pathname: string): Locale {
-  if (pathname === '/de' || pathname.startsWith('/de/')) return 'de';
-  if (pathname === '/ru' || pathname.startsWith('/ru/')) return 'ru';
-  return 'en';
-}
+// Pages that are not content pages, or that already carry their own enquiry form:
+// the home page of every language among them.
+const homes = liveLocales().map((language) => language.code).filter((code) => code !== DEFAULT_LOCALE).join('|');
+const EXCLUDED = new RegExp(`^/(?:$|admin|preview|contact|urgent-help|links|(?:${homes})/?$|de/links)`);
 
 /**
  * Adds a short "ask ITO" enquiry section above the footer of every inner page.
  * It mounts after hydration, skips pages that already show the enquiry form,
  * and places itself before the page's last footer so it reads as part of the page.
+ * The root document passes the language and, for every language but English, its text.
  */
-export default function PageEnquiry() {
+export default function PageEnquiry({ locale = DEFAULT_LOCALE, messages }: {
+  locale?: string;
+  messages?: { enquiry: EnquiryMessages; leadForm: LeadFormMessages };
+}) {
   const pathname = usePathname() ?? '/';
   const [host, setHost] = useState<HTMLElement | null>(null);
 
@@ -73,8 +50,7 @@ export default function PageEnquiry() {
   }, [pathname]);
 
   if (!host) return null;
-  const locale = localeFor(pathname);
-  const t = COPY[locale];
+  const t = messages?.enquiry ?? englishEnquiry;
   return createPortal(
     <div className="ito-pe-wrap">
       <style>{`
@@ -84,9 +60,9 @@ export default function PageEnquiry() {
         .ito-pe-title { margin: 0 0 16px; font-family: var(--font-playfair), Georgia, serif; font-weight: 500; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -.02em; }
         .ito-pe-lede { margin: 0 0 24px; font-size: 17px; line-height: 1.6; color: #40545b; }
         .ito-pe-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
-        .ito-pe-points li { position: relative; padding-left: 28px; font-size: 15px; line-height: 1.5; }
-        .ito-pe-points li::before { content: ''; position: absolute; left: 0; top: 4px; width: 16px; height: 16px; border-radius: 50%; background: #e4f3ed; border: 1px solid #517c70; }
-        .ito-pe-points li::after { content: ''; position: absolute; left: 5px; top: 7px; width: 5px; height: 8px; border: solid #133939; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+        .ito-pe-points li { position: relative; padding-inline-start: 28px; font-size: 15px; line-height: 1.5; }
+        .ito-pe-points li::before { content: ''; position: absolute; inset-inline-start: 0; top: 4px; width: 16px; height: 16px; border-radius: 50%; background: #e4f3ed; border: 1px solid #517c70; }
+        .ito-pe-points li::after { content: ''; position: absolute; inset-inline-start: 5px; top: 7px; width: 5px; height: 8px; border: solid #133939; border-width: 0 2px 2px 0; transform: rotate(45deg); }
         .ito-pe-form { background: #fffdf8; border: 1px solid #e0d8c8; border-radius: 16px; padding: clamp(20px, 3vw, 32px); }
         @media (max-width: 820px) { .ito-pe-wrap { grid-template-columns: 1fr; } }
       `}</style>
@@ -97,7 +73,7 @@ export default function PageEnquiry() {
         <ul className="ito-pe-points">{t.points.map((point) => <li key={point}>{point}</li>)}</ul>
       </div>
       <div className="ito-pe-form">
-        <LeadForm key={pathname} locale={locale} appearance="light"
+        <LeadForm key={pathname} locale={locale} messages={messages?.leadForm} appearance="light"
           interestOptions={[{ value: 'Tourism', label: t.trip }, { value: 'Other', label: t.other }]} />
       </div>
     </div>,
