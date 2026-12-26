@@ -245,11 +245,9 @@ export const homeText: HomeText = {
   },
   abroad: {
     title: ['آن‌قدر دور که حال‌وهوا عوض شود.', 'آن‌قدر نزدیک که بشود برنامه ریخت.'],
-    origins: [
-      { city: 'تهران', hours: '3', note: 'پرواز مستقیم به استانبول، حدود سه ساعت. ساعت استانبول نیم ساعت از شما عقب‌تر است.' },
-      { city: 'تبریز', hours: '2', note: 'پرواز مستقیم به استانبول، حدود دو ساعت. ساعت استانبول نیم ساعت از شما عقب‌تر است.' },
-      { city: 'مشهد', hours: '4', note: 'پرواز مستقیم به استانبول، حدود چهار ساعت. ساعت استانبول نیم ساعت از شما عقب‌تر است.' },
-    ],
+    // Turkish carriers have suspended Iran flights until at least March 2027 (checked 2026-12-26),
+    // so no direct flights are named. Fill this in again when they return.
+    origins: [],
     to: 'استانبول',
     unit: 'ساعت',
     assurances: [
