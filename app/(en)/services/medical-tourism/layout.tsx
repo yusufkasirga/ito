@@ -1,3 +1,4 @@
+import { DEFAULT_SHARE_IMAGE } from '@/lib/seo/identity';
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
 import JsonLd from '@/app/(en)/components/JsonLd';
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, type: 'website' },
+  openGraph: { title, description, url, type: 'website', images: [DEFAULT_SHARE_IMAGE] },
 };
 
 export default function MedicalTourismLayout({ children }: { children: React.ReactNode }) {
