@@ -8,7 +8,7 @@ import * as lead from '../../lib/lead-form.mjs';
 // Execute the real component's event handlers with a small hook host. No DOM,
 // real network request, or third-party test dependency is needed for this flow.
 const componentJs = ts.transpileModule(
-  readFileSync(new URL('../../app/components/LeadForm.tsx', import.meta.url), 'utf8'),
+  readFileSync(new URL('../../app/(en)/components/LeadForm.tsx', import.meta.url), 'utf8'),
   { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX } },
 ).outputText;
 

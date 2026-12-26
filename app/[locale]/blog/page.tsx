@@ -1,8 +1,8 @@
 import { notFound } from 'next/navigation';
-import { getBlogEntries, localeFromPath } from '../../blog/blogCatalog';
-import LocalizedBlogIndex from '../../blog/LocalizedBlogIndex';
-import { contentIndexMetadata } from '../../blog/contentPresentation';
-import { getLocalizedGuideListing } from '../../blog/localizedGuideSearch';
+import { getBlogEntries, localeFromPath } from '@/app/(en)/blog/blogCatalog';
+import LocalizedBlogIndex from '@/app/(en)/blog/LocalizedBlogIndex';
+import { contentIndexMetadata } from '@/app/(en)/blog/contentPresentation';
+import { getLocalizedGuideListing } from '@/app/(en)/blog/localizedGuideSearch';
 
 type Props = {
   params: Promise<{ locale: string }>;

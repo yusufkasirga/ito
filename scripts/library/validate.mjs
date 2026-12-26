@@ -7,7 +7,7 @@ import { libraryProblems, librarySection } from '../../lib/library-content.mjs';
 const root = process.cwd();
 const dir = path.join(root, 'content', 'library');
 const files = existsSync(dir) ? readdirSync(dir).filter((n) => n.endsWith('.json')).sort() : [];
-const destinationSource = readFileSync(path.join(root, 'app', 'destinations', 'destinationData.ts'), 'utf8');
+const destinationSource = readFileSync(path.join(root, 'app', '(en)', 'destinations', 'destinationData.ts'), 'utf8');
 const destinationSlugs = new Set([...destinationSource.matchAll(/slug:\s*'([a-z0-9-]+)'/g)].map((m) => m[1]));
 const blogSlugs = new Set(readdirSync(path.join(root, 'content', 'blog', 'en')).map((n) => n.replace(/\.json$/, '')));
 const errors = [], warnings = [];

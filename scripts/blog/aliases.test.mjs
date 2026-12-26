@@ -41,7 +41,7 @@ function loadTs(relative) {
   new vm.Script(code, { filename }).runInNewContext({ exports, require, URL, process: { env: {} } }, { timeout: 1500 });
   return exports;
 }
-const catalog = loadTs('app/blog/blogCatalog.ts');
+const catalog = loadTs('app/(en)/blog/blogCatalog.ts');
 const inventory = discoverInventory(root);
 const canonical = (slug, locale = 'en') => catalog.getBlogEntry(slug, locale);
 const normalize = (value) => value.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
@@ -127,7 +127,7 @@ test('sitemap and alternate metadata contain canonical URLs and only real transl
 });
 
 test('approved article translations appear in the catalog and sitemap with reciprocal language links', () => {
-  const published = loadTs('app/blog/publishedTranslations.ts');
+  const published = loadTs('app/(en)/blog/publishedTranslations.ts');
   const sitemap = new Map(loadTs('app/sitemap.ts').default().map((page) => [page.url, page]));
   const english = 'https://itineraryofturkiye.com';
   for (const locale of catalog.blogLocales.filter((value) => value !== 'en')) {

@@ -11,11 +11,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PRIVATE_PREFIXES, STATIC_PAGES } from '../../lib/seo/routes.mjs';
+import { DEFAULT_LOCALE, LOCALES as LANGUAGES } from '../../lib/i18n/locales.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const appOut = path.join(root, '.next/server/app');
 const SITE = 'https://itineraryofturkiye.com';
-const LOCALES = ['de', 'ru', 'es', 'ko', 'zh-cn'];
+const LOCALES = LANGUAGES.filter((language) => language.code !== DEFAULT_LOCALE).map((language) => language.code);
 
 if (!fs.existsSync(appOut)) {
   console.error('No build found. Run `npm run build` first.');
@@ -51,6 +52,7 @@ const pages = htmlFiles(appOut).map((file) => {
     noindex: [...html.matchAll(/<meta name="robots" content="(.*?)"/g)].some((match) => match[1].includes('noindex')),
     h1: (html.match(/<h1[\s>]/g) ?? []).length,
     lang: first(html, /<html[^>]*\slang="(.*?)"/),
+    dir: first(html, /<html[^>]*\sdir="(.*?)"/),
     languages: [...html.matchAll(/<link rel="alternate" hrefLang="(.*?)" href="(.*?)"/g)].map((match) => ({ tag: match[1], url: match[2] })),
     structured,
     shareImage: first(html, /<meta property="og:image" content="(.*?)"/),
@@ -120,9 +122,16 @@ if (fs.existsSync(llmsFile)) {
   report(errors, 'llms.txt links to a page that does not exist', [...new Set(links)].filter((url) => !byUrl.has(url) && !dynamicRoutes.has(url.replace(SITE, '') || '/')));
 }
 
-report(warnings, '<html lang> does not match the page language (raw HTML; fixed in the browser only)', pages.filter((p) => {
-  const locale = LOCALES.find((code) => p.route === `/${code}` || p.route.startsWith(`/${code}/`));
-  return locale && p.lang?.toLowerCase() !== locale;
+// The raw HTML must state its language and direction: most AI crawlers and
+// some search engines never run the scripts that could correct it later.
+report(errors, '<html lang> or dir does not match the page language', pages.filter((p) => {
+  const code = LOCALES.find((prefix) => p.route === `/${prefix}` || p.route.startsWith(`/${prefix}/`)) ?? DEFAULT_LOCALE;
+  const language = LANGUAGES.find((entry) => entry.code === code);
+  return p.lang !== language.tag || p.dir !== language.dir;
+}).map((p) => `${p.route} (lang=${p.lang}, dir=${p.dir})`));
+report(errors, 'Page published in a language that is not open yet', pages.filter((p) => {
+  const code = LOCALES.find((prefix) => p.route === `/${prefix}` || p.route.startsWith(`/${prefix}/`));
+  return code && LANGUAGES.find((entry) => entry.code === code).status !== 'live';
 }).map((p) => p.route));
 report(warnings, 'Title longer than 65 characters (may be cut in results)', indexable.filter((p) => p.title && p.title.length > 65).map((p) => p.route));
 report(warnings, 'Description shorter than 70 characters', indexable.filter((p) => p.description && p.description.length < 70).map((p) => p.route));

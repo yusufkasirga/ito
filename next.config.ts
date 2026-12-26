@@ -5,6 +5,8 @@ import { getGuideMergeRedirects } from "./lib/guide-merges.mjs";
 const nextConfig: NextConfig = {
   // Do not advertise the framework in response headers.
   poweredByHeader: false,
+  // One branded 404 for every unmatched address (app/global-not-found.tsx).
+  experimental: { globalNotFound: true },
   async headers() {
     return [{ source: '/:path*', headers: [
       { key: 'X-Content-Type-Options', value: 'nosniff' },

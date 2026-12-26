@@ -26,12 +26,13 @@ Environment variables are optional for local work. They are listed in
 
 | You want to change | Look in |
 | --- | --- |
-| A fixed page (home, about, contact, services) | `app/<path>/page.tsx` |
+| A fixed page (home, about, contact, services) | `app/(en)/<path>/page.tsx` |
 | A guide or blog article | `content/blog/<language>/` and `content/library/` (JSON) |
-| A city page | `app/destinations/` |
+| A city page | `app/(en)/destinations/` |
+| The languages of the site | `lib/i18n/locales.mjs`, `docs/LANGUAGES.md` |
 | What search engines and AI crawlers are told | `lib/seo/`, `app/sitemap.ts`, `app/robots.ts`, `public/llms.txt` |
-| The enquiry form and where enquiries go | `app/components/LeadForm.tsx`, `lib/lead-form.mjs`, `app/api/leads/` |
-| The admin panel | `app/admin/`, `docs/admin-panel.md` |
+| The enquiry form and where enquiries go | `app/(en)/components/LeadForm.tsx`, `lib/lead-form.mjs`, `app/api/leads/` |
+| The admin panel | `app/(en)/admin/`, `docs/admin-panel.md` |
 | Redirects and response headers | `next.config.ts` |
 | Checks that run before every build | `scripts/` |
 

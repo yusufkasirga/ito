@@ -1,9 +1,9 @@
 import { notFound } from 'next/navigation';
-import { getBlogEntries, getBlogContentArticle, localeFromPath } from '../../../blog/blogCatalog';
-import ContentBlogArticle from '../../../blog/ContentBlogArticle';
-import { contentMetadata } from '../../../blog/contentPresentation';
-import { getPublishedTranslation } from '../../../blog/publishedTranslations';
-import TranslatedBlogArticle, { translationMetadata } from '../../../blog/TranslatedBlogArticle';
+import { getBlogEntries, getBlogContentArticle, localeFromPath } from '@/app/(en)/blog/blogCatalog';
+import ContentBlogArticle from '@/app/(en)/blog/ContentBlogArticle';
+import { contentMetadata } from '@/app/(en)/blog/contentPresentation';
+import { getPublishedTranslation } from '@/app/(en)/blog/publishedTranslations';
+import TranslatedBlogArticle, { translationMetadata } from '@/app/(en)/blog/TranslatedBlogArticle';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 const paths = ['zh-cn', 'ko', 'es'];

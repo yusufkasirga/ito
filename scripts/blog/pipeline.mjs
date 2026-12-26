@@ -82,9 +82,9 @@ function normalizeLegacyBody(article) {
 
 export function discoverInventory(root = process.cwd()) {
   const legacy = [
-    ...legacyArray(root, 'app/blog/blogPosts.ts', 'blogArticles').map((article) => ({ ...article, source: 'journal', locale: 'en' })),
-    ...legacyArray(root, 'app/blogs/blogData.ts', 'blogPosts').map((article) => ({ ...article, source: 'guide', locale: 'en' })),
-    ...legacyArray(root, 'app/blogs/blogDataDe.ts', 'blogPostsDe').map((article) => ({ ...article, source: 'guide', locale: 'de' })),
+    ...legacyArray(root, 'app/(en)/blog/blogPosts.ts', 'blogArticles').map((article) => ({ ...article, source: 'journal', locale: 'en' })),
+    ...legacyArray(root, 'app/(en)/blogs/blogData.ts', 'blogPosts').map((article) => ({ ...article, source: 'guide', locale: 'en' })),
+    ...legacyArray(root, 'app/(en)/blogs/blogDataDe.ts', 'blogPostsDe').map((article) => ({ ...article, source: 'guide', locale: 'de' })),
   ].map((article) => ({ ...article, body: normalizeLegacyBody(article) }));
   return [...legacy, ...getJsonRecords(root).filter((article) => article.status === 'published').map((article) => ({ ...article, source: 'content' }))];
 }
@@ -104,7 +104,7 @@ export function discoverKnownRoutes(root = process.cwd(), inventory = discoverIn
   }
   walk(path.join(root, 'app'));
   // Dynamic destination slugs are known existing routes, not guessed URLs.
-  const destinations = path.join(root, 'app/destinations/destinationData.ts');
+  const destinations = path.join(root, 'app/(en)/destinations/destinationData.ts');
   if (existsSync(destinations)) {
     for (const match of readFileSync(destinations, 'utf8').matchAll(/\bslug:\s*['"]([^'"]+)['"]/g)) routes.add(`/destinations/${match[1]}`);
   }

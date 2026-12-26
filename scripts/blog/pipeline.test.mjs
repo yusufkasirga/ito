@@ -101,11 +101,11 @@ test('tracking parameters and page fragments do not fabricate a second source', 
 test('inventory transcribes legacy TS arrays without losing their full bodies', () => {
   const root = mkdtempSync(path.join(tmpdir(), 'ito-inventory-test-'));
   try {
-    mkdirSync(path.join(root, 'app/blog'), { recursive: true });
-    mkdirSync(path.join(root, 'app/blogs'), { recursive: true });
-    writeFileSync(path.join(root, 'app/blog/blogPosts.ts'), "export const blogArticles = [{slug:'journal',title:'Journal',body:[{type:'p',text:'Complete original text.'}]}];");
-    writeFileSync(path.join(root, 'app/blogs/blogData.ts'), "export const blogPosts = [{slug:'guide',title:'Guide',content:['## Heading','Complete original guide.']}];");
-    writeFileSync(path.join(root, 'app/blogs/blogDataDe.ts'), "export const blogPostsDe = [{slug:'guide',title:'Ratgeber',content:['Vollständiger deutscher Text.']}];");
+    mkdirSync(path.join(root, 'app/(en)/blog'), { recursive: true });
+    mkdirSync(path.join(root, 'app/(en)/blogs'), { recursive: true });
+    writeFileSync(path.join(root, 'app/(en)/blog/blogPosts.ts'), "export const blogArticles = [{slug:'journal',title:'Journal',body:[{type:'p',text:'Complete original text.'}]}];");
+    writeFileSync(path.join(root, 'app/(en)/blogs/blogData.ts'), "export const blogPosts = [{slug:'guide',title:'Guide',content:['## Heading','Complete original guide.']}];");
+    writeFileSync(path.join(root, 'app/(en)/blogs/blogDataDe.ts'), "export const blogPostsDe = [{slug:'guide',title:'Ratgeber',content:['Vollständiger deutscher Text.']}];");
     const inventory = discoverInventory(root);
     assert.equal(inventory.filter((article) => article.locale === 'en').length, 2);
     assert.equal(inventory.find((article) => article.slug === 'journal').body[0].text, 'Complete original text.');
