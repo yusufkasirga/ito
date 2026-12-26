@@ -1,20 +1,27 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
-import EditorialPhoto from '@/app/(en)/components/EditorialPhoto';
 import { PageArrow, pageStyles as s } from './PageShell';
 
 export type Photo = { src: string; alt: string; caption?: string; position?: string };
 
+/** The opening of a page: a full-width photograph under the title, or a night band when the page has none. */
 export function PageHero({ eyebrow, title, lede, photo, children }: { eyebrow: string; title: ReactNode; lede?: ReactNode; photo?: Photo; children?: ReactNode }) {
   return (
-    <section className={`${s.wrap} ${photo ? s.hero : s.heroPlain}`}>
-      <div>
-        <p className={s.eyebrow}>{eyebrow}</p>
-        <h1>{title}</h1>
-        {lede && <p className={s.lede}>{lede}</p>}
-        {children}
+    <section className={`${s.open} ${photo ? '' : s.openPlain}`}>
+      {photo && <Image src={photo.src} alt={photo.alt} fill priority sizes="100vw" style={photo.position ? { objectPosition: photo.position } : undefined} />}
+      {photo && <div className={s.openShade} />}
+      <div className={`${s.wrap} ${s.openInner}`}>
+        <div>
+          <p className={s.eyebrow}>{eyebrow}</p>
+          <h1>{title}</h1>
+        </div>
+        <div className={s.openFoot}>
+          {lede && <p className={s.lede}>{lede}</p>}
+          {children}
+          {photo?.caption && <p className={s.openCaption}>{photo.caption}</p>}
+        </div>
       </div>
-      {photo && <EditorialPhoto className={s.heroPhoto} {...photo} sizes="(max-width: 860px) calc(100vw - 56px), (max-width: 1380px) 43vw, 560px" priority />}
     </section>
   );
 }
