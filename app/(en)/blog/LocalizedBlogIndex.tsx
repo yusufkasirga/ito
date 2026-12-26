@@ -57,7 +57,7 @@ export default function LocalizedBlogIndex({
         @media (max-width: 760px) { .localized-blog-intro { grid-template-columns: 1fr; } }
       `}</style>
       <div className="localized-blog-wrap">
-        {locale !== 'ru' && <Link href={indexPath} style={{ color: '#e6c78b', textDecoration: 'none', fontWeight: 800 }}>Itinerary of Türkiye</Link>}
+        {locale !== 'ru' && <Link href={indexPath} style={{ color: '#e6c78b', textDecoration: 'none', fontWeight: 800, display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>Itinerary of Türkiye</Link>}
         <div className="localized-blog-intro">
           <div>
             <h1>{copy.journal}</h1>

@@ -53,7 +53,7 @@ export default function DestinationsPage() {
         .dl { font-family: var(--font-inter), system-ui, sans-serif; background: #10243a; min-height: 100vh; color: #faf7f0; }
         .dl * { box-sizing: border-box; }
         .dl-wrap { max-width: 1200px; margin: 0 auto; padding: 56px 40px 90px; }
-        .dl-eyebrow { color: #d8b878; font-size: 11px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; }
+        .dl-eyebrow { color: #d8b878; font-size: 12px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; }
         .dl-h1 { font-family: var(--font-playfair), serif; font-size: clamp(38px, 7vw, 68px); margin: 12px 0 14px; line-height: 1; letter-spacing: -.02em; }
         .dl-lede { font-size: 16.5px; line-height: 1.8; color: rgba(255,250,241,.8); max-width: 700px; margin-bottom: 44px; }
         .dl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
@@ -67,9 +67,9 @@ export default function DestinationsPage() {
         .dl-card-body::before { position: absolute; inset: -24px 0 0; z-index: -1; background: linear-gradient(180deg, transparent, rgb(7 23 38 / 82%) 24px, rgb(7 23 38 / 96%)); content: ''; }
         .dl-city { font-family: var(--font-playfair), serif; font-size: clamp(18px, 2.4vw, 26px); font-weight: 700; line-height: 1.1; letter-spacing: -.01em; overflow-wrap: anywhere; }
         .dl-note { font-size: 12px; color: #faf7f0; margin-top: 5px; }
-        .dl-photo-note { font-size: 10px; color: #ccd5dc; margin-top: 4px; }
+        .dl-photo-note { font-size: 12px; color: #ccd5dc; margin-top: 4px; }
         .dl-tag, .dl-arrow { position: absolute; top: 10px; z-index: 2; border-radius: 40px; background: rgb(7 23 38 / 82%); color: #faf7f0; }
-        .dl-tag { left: 10px; padding: 4px 7px; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+        .dl-tag { left: 10px; padding: 4px 7px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
         .dl-arrow { right: 10px; padding: 1px 7px; transition: transform .3s, color .3s; }
         .dl-card:hover .dl-arrow { transform: translate(3px,-3px); color: #d8b878; }
         .dl-cta { margin-top: 50px; padding: 44px 36px; border-radius: 22px; background: linear-gradient(150deg, rgba(216,184,120,.14), rgba(142,216,220,.05)); border: 1px solid rgba(216,184,120,.22); text-align: center; }
