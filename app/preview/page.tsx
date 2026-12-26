@@ -1,0 +1,244 @@
+import Image from 'next/image';
+import Link from 'next/link';
+import AdvisorForm from './AdvisorForm';
+import Checks from './Checks';
+import CompareDuel from './CompareDuel';
+import HeroLooks from './HeroLooks';
+import HeroLoop from './HeroLoop';
+import Levels from './Levels';
+import OfferScan from './OfferScan';
+import Shell from './Shell';
+import { cities } from './data';
+import styles from './Preview.module.css';
+
+const paths = [
+  { title: 'A treatment', image: '/images/home/dental-veneers.jpg', text: 'Compare clinics on the same six checks, then plan the stay around your appointments.', next: ['Tell us the procedure and your dates', 'Read two or three places side by side', 'Travel with the open questions answered'], href: '#selection', cta: 'Compare clinics' },
+  { title: 'A journey', image: '/images/home/uchisar-guide.webp', text: 'Build a day-by-day plan in two minutes and see where an advisor would improve it.', next: ['Pick cities, days and pace', 'Get a plan you can edit', 'Have an advisor reserve it'], href: '/preview/plan', cta: 'Build a plan' },
+  { title: 'Both', image: '/images/home/antalya-konyaalti.webp', text: 'Recover somewhere worth staying. Tell us the dates and we design the whole visit.', next: ['Appointments first', 'Quiet days placed after them', 'The holiday around the rest'], href: '#advisor', cta: 'Talk to an advisor' },
+];
+
+const steps = [
+  { title: 'Tell us the dates and the reason', text: 'Three fields and a note. No documents, photos or medical reports at this stage.', cost: 'Free', get: 'You get: a confirmation that a person has it.' },
+  { title: 'A person replies within one working day', text: 'Honest first thoughts: what is realistic, what to ask, and whether we can help at all.', cost: 'Free', get: 'You get: a first reading of your plan or quotes.' },
+  { title: 'Choose how much we should arrange', text: 'Guidance, a fully planned stay, or someone beside you. The fee is written down before work begins.', cost: 'Fixed fee, in writing', get: 'You get: a one-page scope with the price.' },
+  { title: 'Travel with someone on your side', text: 'A day-by-day plan, a contact who speaks your language, and a follow-up after you are home.', cost: 'Included in your level', get: 'You get: the trip, and a name to call.' },
+];
+
+const origins = [
+  { city: 'New York', hours: 10, note: 'Nonstop to Istanbul, about ten hours. Istanbul is seven or eight hours ahead of you.' },
+  { city: 'London', hours: 4, note: 'Nonstop to Istanbul, about four hours. Istanbul is two or three hours ahead of you.' },
+  { city: 'Toronto', hours: 10, note: 'Nonstop to Istanbul, about ten hours. Istanbul is seven or eight hours ahead of you.' },
+];
+
+const assurances = [
+  { title: 'Everything in English', text: 'Your advisor, your plan and every document we send are in English, written by people, not translated at the last minute.' },
+  { title: 'Your money never passes through us', text: 'You pay the clinic, the hotel and the restaurant yourself. Our fee is the only invoice you receive from us.' },
+  { title: 'Someone answers after you fly home', text: 'The same contact stays reachable in your time zone, when the questions that matter usually begin.' },
+  { title: 'Prefer to talk first?', text: 'Ask for a 15-minute video call in your note. You will speak to an advisor, not a sales desk.' },
+];
+
+const proof = [
+  { count: 0, suffix: '', label: 'Paid listings', text: 'No clinic, hotel or restaurant can buy a place or a higher position.' },
+  { count: 6, suffix: '', label: 'Checks per entry', text: 'The same six for every name, each with the source and the date we looked.' },
+  { count: 560, suffix: '+', label: 'Guides in our library', text: 'Written by the ITO Editorial Team, with official sources linked.' },
+  { count: 1, suffix: ' day', label: 'To a first reply', text: 'From a person, on working days. If we cannot help, we say so.' },
+];
+
+const after = ['Your note reaches an advisor in Istanbul', 'A person replies within one working day', 'You decide whether to go further. No charge until then'];
+
+export default function PreviewHome() {
+  return (
+    <Shell>
+      <HeroLooks />
+
+      <section className={styles.paths} aria-labelledby="ask-title">
+        <div className={styles.wrap}>
+          <h2 className={styles.pathsTitle} id="ask-title" data-reveal>What brings you <em>to Türkiye?</em></h2>
+          <div className={styles.pathsRow}>
+            {paths.map((path, index) => (
+              <Link key={path.title} className={styles.path} href={path.href} data-reveal style={{ '--d': `${index * 90}ms` } as React.CSSProperties}>
+                <Image src={path.image} alt="" fill sizes="(max-width: 980px) 100vw, 50vw" />
+                <span className={styles.pathNo}>0{index + 1}</span>
+                <span className={styles.pathText}>
+                  <strong>{path.title}</strong>
+                  <span>{path.text}</span>
+                  <span className={styles.pathNext}>{path.next.map((item, at) => <i key={item}><b>{at + 1}</b>{item}</i>)}</span>
+                  <em>{path.cta}<span aria-hidden="true"> →</span></em>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className={styles.scanSection} id="why" aria-labelledby="why-title">
+        <header className={`${styles.wrap} ${styles.scanHead}`} data-reveal>
+          <p className={styles.label}>Why people write to us</p>
+          <h2 id="why-title">The price is rarely the problem. <em>Choosing blind is.</em></h2>
+        </header>
+        <OfferScan />
+      </section>
+
+      <section className={styles.one} id="about" aria-labelledby="about-title">
+        <HeroLoop name="golden-horn" className={styles.oneFilm} />
+        <div className={styles.oneShade} />
+        <div className={`${styles.wrap} ${styles.oneInner}`}>
+          <p className={styles.label} data-reveal>Who we are</p>
+          <h2 id="about-title" data-reveal>We work for one side. <em>Yours.</em></h2>
+          <p className={styles.oneLede} data-reveal>Itinerary of Türkiye is a small advisory team in Istanbul. We research clinics, hotels and tables against published checks, plan the visit around your dates, and stay with you in your own language while you are here.</p>
+
+          <div className={styles.flow} data-reveal role="img" aria-label="You pay us one written fee. You pay clinics, hotels and restaurants directly. They pay us nothing.">
+            <p className={styles.flowBridge}><span>Treatment, hotel and tables: paid by you, directly to them</span></p>
+            <div className={styles.flowNode}><b>You</b><span>The only one who pays us</span></div>
+            <div className={`${styles.flowLink} ${styles.flowYes}`}><span>One written fee</span><i /></div>
+            <div className={`${styles.flowNode} ${styles.flowUs}`}><b>ITO</b><span>Your advisor</span></div>
+            <div className={`${styles.flowLink} ${styles.flowNo}`}><span>No commission. No listing fee.</span><i /></div>
+            <div className={styles.flowNode}><b>Clinics, hotels, tables</b><span>Cannot buy a place</span></div>
+          </div>
+          <p className={styles.oneNote} data-reveal>That is why a place can leave the ITO List the day it stops passing, and why we can tell you when we are not the right help.</p>
+        </div>
+      </section>
+
+      <section className={styles.checksSection} id="method" aria-labelledby="method-title">
+        <Checks />
+      </section>
+
+      <section className={styles.duelSection} id="selection" aria-labelledby="selection-title">
+        <div className={styles.wrap}>
+          <header className={styles.head} data-reveal>
+            <div>
+              <p className={styles.label}>The ITO List</p>
+              <h2 id="selection-title">Compare before <em>you commit.</em></h2>
+            </div>
+            <p>Pick two places and read how each answers the same six questions, including what is still unanswered.</p>
+          </header>
+          <div data-reveal><CompareDuel /></div>
+        </div>
+      </section>
+
+      <section className={styles.deckScene} id="steps" aria-labelledby="steps-title" data-scene>
+        <div className={styles.deckPin}>
+          <div className={`${styles.wrap} ${styles.deckGrid}`}>
+            <header>
+              <p className={styles.label}>How it works</p>
+              <h2 id="steps-title">Four steps. <em>No commitment in the first two.</em></h2>
+              <p>You always know what happens next, what it costs and who is responsible for it.</p>
+              <div className={styles.deckRail} aria-hidden="true">{steps.map((step, index) => <i key={step.title} style={{ '--i': index } as React.CSSProperties} />)}</div>
+            </header>
+            <ol className={styles.deck}>
+              {steps.map((step, index) => (
+                <li key={step.title} style={{ '--i': index } as React.CSSProperties}>
+                  <span className={styles.deckNo}>{index + 1}</span>
+                  <small>{step.cost}</small>
+                  <h3>{step.title}</h3>
+                  <p>{step.text}</p>
+                  <p className={styles.deckGet}>{step.get}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section className={`${styles.section} ${styles.sectionSand}`} id="service" aria-labelledby="service-title">
+        <div className={styles.wrap}>
+          <header className={styles.head} data-reveal>
+            <div>
+              <p className={styles.label}>Three ways to travel with us</p>
+              <h2 id="service-title">Same destination. <em>You choose the cabin.</em></h2>
+            </div>
+            <p>The clinics and places are the same at every level. What changes is how much of the trip is already taken care of when you land.</p>
+          </header>
+          <div data-reveal><Levels /></div>
+        </div>
+      </section>
+
+      <section className={styles.section} id="abroad" aria-labelledby="abroad-title">
+        <div className={styles.wrap}>
+          <header className={styles.head} data-reveal>
+            <div>
+              <p className={styles.label}>Coming from the US, the UK or Canada</p>
+              <h2 id="abroad-title">Far enough to matter. <em>Close enough to plan.</em></h2>
+            </div>
+            <p>Flying in from North America or Britain is a real journey. This is what the distance looks like, and what we do about it.</p>
+          </header>
+          <div className={styles.originsPanel} data-reveal>
+            <Image src="/images/home/kadikoy-ferry-pier.webp" alt="" fill sizes="(max-width: 1240px) 100vw, 1240px" />
+            <ul className={styles.origins}>
+              {origins.map((origin) => (
+                <li key={origin.city}>
+                  <p>{origin.city} <span aria-hidden="true">→</span> Istanbul</p>
+                  <strong><span data-count={origin.hours}>{origin.hours}</span><small> h</small></strong>
+                  <span>{origin.note}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <ul className={styles.assure}>
+            {assurances.map((item, index) => (
+              <li key={item.title} data-reveal style={{ '--d': `${index * 70}ms` } as React.CSSProperties}><b>{item.title}</b><span>{item.text}</span></li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className={`${styles.section} ${styles.sectionDark}`} id="proof" aria-labelledby="proof-title">
+        <div className={styles.wrap}>
+          <header className={styles.head} data-reveal>
+            <div>
+              <p className={styles.label}>Check us yourself</p>
+              <h2 id="proof-title">Nothing here asks you <em>to take our word.</em></h2>
+            </div>
+            <p>We do not publish testimonials we cannot trace. What we can show is the work, and where each claim comes from.</p>
+          </header>
+          <dl className={styles.proof}>
+            {proof.map((item, index) => (
+              <div key={item.label} data-reveal style={{ '--d': `${index * 90}ms` } as React.CSSProperties}>
+                <dt><span data-count={item.count} data-suffix={item.suffix}>{item.count}{item.suffix}</span></dt>
+                <dd><b>{item.label}</b>{item.text}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      <section className={`${styles.section} ${styles.sectionSand}`} id="cities" aria-labelledby="cities-title">
+        <div className={styles.wrap}>
+          <header className={styles.head} data-reveal>
+            <div>
+              <p className={styles.label}>Cities</p>
+              <h2 id="cities-title">Start with <em>a place.</em></h2>
+            </div>
+            <p>Each city page tells the place in pictures, then gives you plans for one, three and seven days: what to do and what to eat.</p>
+          </header>
+        </div>
+        <div className={styles.rail} data-drift>
+          {cities.map((city, index) => (
+            <Link key={city.name} className={styles.city} href={city.href} prefetch={false}>
+              <Image src={city.image} alt="" fill sizes="(max-width: 640px) 78vw, 380px" />
+              <span className={styles.cityNo}>0{index + 1}</span>
+              <span className={styles.cityText}><strong>{city.name}</strong><span>{city.line}</span></span>
+            </Link>
+          ))}
+        </div>
+        <div className={styles.wrap}>
+          <p className={styles.railHint}>The row moves on its own. Hover, touch or drag to take over.</p>
+        </div>
+      </section>
+
+      <section className={`${styles.section} ${styles.sectionDark}`} id="advisor" aria-labelledby="advisor-title">
+        <div className={`${styles.wrap} ${styles.advisor}`}>
+          <div data-reveal>
+            <p className={styles.label}>Talk to an advisor</p>
+            <h2 id="advisor-title">Tell us the dates. <em>We tell you what is realistic.</em></h2>
+            <p style={{ color: 'rgb(255 255 255 / 0.8)' }}>The first reply is free and comes from a person. If we are not the right help, we will say so.</p>
+            <ol className={styles.afterSend}>
+              {after.map((item, index) => <li key={item} style={{ '--i': index } as React.CSSProperties}><b>{index + 1}</b>{item}</li>)}
+            </ol>
+          </div>
+          <div data-reveal style={{ '--d': '120ms' } as React.CSSProperties}><AdvisorForm page="/preview" /></div>
+        </div>
+      </section>
+    </Shell>
+  );
+}

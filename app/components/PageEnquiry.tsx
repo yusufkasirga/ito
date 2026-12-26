@@ -32,7 +32,7 @@ const COPY: Record<Locale, { eyebrow: string; title: string; lede: string; point
 };
 
 // Pages that are not content pages, or that already carry their own enquiry form.
-const EXCLUDED = /^\/(?:$|admin|contact|urgent-help|links|(?:de|ru|es|ko|zh-cn)\/?$|de\/links)/;
+const EXCLUDED = /^\/(?:$|admin|preview|contact|urgent-help|links|(?:de|ru|es|ko|zh-cn)\/?$|de\/links)/;
 
 function localeFor(pathname: string): Locale {
   if (pathname === '/de' || pathname.startsWith('/de/')) return 'de';
