@@ -201,6 +201,27 @@ test('list follows metadata cursors, loads only newest 200 and projects safe UI 
   }
 });
 
+test('report reads only enquiries from the requested period and returns no contact fields beyond the test filter', async () => {
+  const mock = fakeBlob();
+  await gateway('create', { ...valid, tripNote: 'Quote review request' }, mock.options);
+  const template = JSON.parse(mock.files.get(pathname).body);
+  mock.files.clear();
+  const day = 86400000;
+  const seeded = [[1, time - 40 * day, time - 40 * day], [2, time - 40 * day, time - day], [3, time - 2 * day, time - day]];
+  for (const [index, created, uploaded] of seeded) {
+    const leadId = `00000000-0000-4000-8000-${String(index).padStart(12, '0')}`;
+    mock.seed(`ito/leads/${leadId}.json`, { ...template, id: leadId, created_at: new Date(created).toISOString(), notes: 'private note' }, uploaded);
+  }
+  const { leads } = await gateway('report', { since: time - 7 * day }, mock.options);
+  // The old enquiry edited last week is read but not counted; the untouched old one is never read.
+  assert.equal(mock.calls.filter(call => call.method === 'get').length, 2);
+  assert.deepEqual(leads, [{ created_at: new Date(time - 2 * day).toISOString(), page: '/de', locale: 'de',
+    interest: 'Tourism', tripNote: 'Quote review request', name: 'Test Visitor', email: 'visitor@example.test' }]);
+  for (const payload of [{}, { since: '0' }, { since: -1 }, { since: 1.5 }, { since: 0, extra: 1 }]) {
+    await assert.rejects(gateway('report', payload, mock.options), /^Error: admin-store-unavailable$/);
+  }
+});
+
 test('rotating Vercel OIDC is resolved by the SDK instead of captured as a static token', async () => {
   const mock = fakeBlob();
   const oidcEnv = { BLOB_STORE_ID: 'store_testonly1234567890', VERCEL: '1' };
