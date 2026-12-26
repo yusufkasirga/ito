@@ -37,10 +37,14 @@ After a language goes live, send one enquiry from its form on the live site
 and check that it is saved in the panel. A page that renders is not proof
 that the form works.
 
+Menu labels must fit the desktop header: after adding a language, load its home
+page at 1100, 1280 and 1440 px and shorten the labels if the page scrolls sideways.
+
 ### Second ten
 
-Korean (open: core pages and guides), Italian (open: core pages, 0.77 m), Romanian (1.06 m),
-Ukrainian (1.03 m), Bulgarian (2.46 m), Greek (0.54 m), Swedish (0.40 m),
+Korean (open: core pages and guides), Italian (open, 0.77 m), Romanian (open,
+1.06 m), Ukrainian (open, 1.03 m), Bulgarian (open, 2.46 m), Greek (open,
+0.54 m), Swedish (0.40 m),
 Czech (0.38 m), Georgian (1.23 m) and Azerbaijani (0.87 m).
 
 Bulgaria and Georgia rank high by head count, but most of those crossings are
