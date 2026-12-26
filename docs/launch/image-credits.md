@@ -123,3 +123,14 @@ Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
 - `public/images/dest/sivas/04-city-square-sifaiye.jpg`: https://www.pexels.com/photo/aerial-view-of-sivas-city-center-turkey-36884058/ (Yunuscan Zeybek)
 - `public/images/dest/sivas/05-divrigi-great-mosque.jpg`: https://www.pexels.com/photo/aerial-view-of-ancient-mosque-in-turkey-39551089/ (Murat Köse)
 - `public/images/dest/sivas/06-railway-station.jpg`: https://www.pexels.com/photo/historic-steam-locomotive-at-sivas-railway-station-36884062/ (Yunuscan Zeybek)
+
+## Home page loops (Pexels videos, Pexels licence)
+
+Cut to 3.6 seconds, cropped and re-encoded without sound.
+
+- `public/videos/loops/table.{mp4,jpg}`: https://www.pexels.com/video/lavish-turkish-breakfast-spread-on-patio-35771838/
+- `public/videos/loops/antalya.{mp4,jpg}`: https://www.pexels.com/video/33186747/ (Antalya cliffs, aerial)
+- `public/videos/loops/bodrum.{mp4,jpg}`: https://www.pexels.com/video/40843731/ (Bodrum, aerial)
+- `public/videos/loops/smile.{mp4,jpg}`: https://www.pexels.com/video/video-of-a-dental-clinic-6763242/
+- `public/videos/loops/hair.mp4`: https://www.pexels.com/video/a-person-styling-a-mans-hair-using-his-hand-7686559/
+- `public/videos/loops/call.{mp4,jpg}`: https://www.pexels.com/video/7156550/ (video call, illustrative)

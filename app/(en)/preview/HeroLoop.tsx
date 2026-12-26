@@ -6,7 +6,7 @@ import { useEffect, useRef } from 'react';
  * A two-second silent film loop behind an inner-page hero. The poster paints
  * first. The film only plays when motion and data use are not restricted.
  */
-export default function HeroLoop({ name, className }: { name: 'galata' | 'balloons' | 'golden-horn'; className?: string }) {
+export default function HeroLoop({ name, className }: { name: 'galata' | 'balloons' | 'golden-horn' | 'call'; className?: string }) {
   const video = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {

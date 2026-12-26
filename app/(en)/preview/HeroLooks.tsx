@@ -9,25 +9,23 @@ type Look = { key: string; name: string; line: string; image: string; href: stri
 
 const looks: Look[] = [
   { key: 'istanbul', name: 'Istanbul', line: 'Four days between two continents, planned hour by hour.', image: '/videos/loops/galata.jpg', film: '/videos/loops/galata.mp4', href: '/destinations/istanbul', open: 'Open the Istanbul page' },
-  { key: 'hair', name: 'Hair restoration', line: 'Clinics compared on who operates, what is quoted and what follows.', image: '/images/home/hair-restoration.jpg', href: '#selection', open: 'Compare clinics' },
+  { key: 'hair', name: 'Hair restoration', line: 'Clinics compared on who operates, what is quoted and what follows.', image: '/images/home/hair-restoration.jpg', film: '/videos/loops/hair.mp4', href: '#selection', open: 'Compare clinics' },
   { key: 'cappadocia', name: 'Cappadocia', line: 'Balloons at dawn, valleys on foot, a cave room that is worth it.', image: '/videos/loops/balloons.jpg', film: '/videos/loops/balloons.mp4', href: '/destinations/cappadocia', open: 'Open Cappadocia' },
-  { key: 'smile', name: 'A new smile', line: 'Dental work planned around healing days, not around a sales call.', image: '/images/home/dental-veneers.jpg', href: '#selection', open: 'Compare clinics' },
-  { key: 'bodrum', name: 'The Aegean', line: 'Bodrum and the coast, for recovery or for no reason at all.', image: '/images/dest/bodrum.jpg', href: '/destinations/bodrum', open: 'Open Bodrum' },
-  { key: 'table', name: 'A table', line: 'Restaurants that locals book twice, with honest price bands.', image: '/images/home/turkish-breakfast.jpg', href: '#selection', open: 'See the tables' },
-  { key: 'antalya', name: 'Antalya', line: 'Old town mornings and a sea you can swim in until November.', image: '/images/dest/antalya.jpg', href: '/destinations/antalya', open: 'Open Antalya' },
+  { key: 'smile', name: 'A new smile', line: 'Dental work planned around healing days, not around a sales call.', image: '/videos/loops/smile.jpg', film: '/videos/loops/smile.mp4', href: '#selection', open: 'Compare clinics' },
+  { key: 'bodrum', name: 'The Aegean', line: 'Bodrum and the coast, for recovery or for no reason at all.', image: '/videos/loops/bodrum.jpg', film: '/videos/loops/bodrum.mp4', href: '/destinations/bodrum', open: 'Open Bodrum' },
+  { key: 'table', name: 'A table', line: 'Restaurants that locals book twice, with honest price bands.', image: '/videos/loops/table.jpg', film: '/videos/loops/table.mp4', href: '#selection', open: 'See the tables' },
+  { key: 'antalya', name: 'Antalya', line: 'Old town mornings and a sea you can swim in until November.', image: '/videos/loops/antalya.jpg', film: '/videos/loops/antalya.mp4', href: '/destinations/antalya', open: 'Open Antalya' },
   { key: 'stay', name: 'A stay', line: 'Hotels judged on quiet, access and what happens when plans change.', image: '/videos/loops/golden-horn.jpg', film: '/videos/loops/golden-horn.mp4', href: '#selection', open: 'See the hotels' },
 ];
 
-const COLS = 20;
-const ROWS = 26;
-const DURATION = 1150;
-const optimised = (src: string) => `/_next/image?url=${encodeURIComponent(src)}&w=828&q=75`;
+const DURATION = 1100;
+const optimised = (src: string, width = 828) => `/_next/image?url=${encodeURIComponent(src)}&w=${width}&q=75`;
 
 /**
  * The opening of the home page. One window stays still in the middle while the
- * visitor picks what brings them: the picture inside breaks into tiles and the
- * next one assembles in the same frame. The choices hang on an arc and turn so
- * the picked one sits in front. Without scripts or motion it is a plain photo
+ * visitor picks what brings them: the next picture opens from the foot of the
+ * frame, where the picked choice sits. The choices hang on an arc and turn so
+ * the picked one sits in front, and a ring around it fills until the next turn. Without scripts or motion it is a plain photo
  * with a list of links.
  */
 export default function HeroLooks() {
@@ -36,8 +34,12 @@ export default function HeroLooks() {
   const cache = useRef(new Map<string, HTMLImageElement>());
   const shown = useRef(0);
   const frame = useRef(0);
-  const auto = useRef(true);
+  const [auto, setAuto] = useState(true);
+  const [seen, setSeen] = useState(true);
+  const [moved, setMoved] = useState(false);
   const idle = useRef(0);
+  const drift = useRef<Animation | null>(null);
+  const arc = useRef<HTMLUListElement>(null);
   const film = useRef<HTMLVideoElement>(null);
   const [filmFor, setFilmFor] = useState(-1);
   const root = useRef<HTMLElement>(null);
@@ -53,7 +55,7 @@ export default function HeroLooks() {
     image.src = optimised(src);
   }), []);
 
-  // Break the old picture into tiles and assemble the new one in its place.
+  // The new picture opens from the foot of the window, where the picked choice sits on the arc.
   const play = useCallback(async (from: number, to: number) => {
     const el = canvas.current;
     if (!el) return;
@@ -66,52 +68,43 @@ export default function HeroLooks() {
     el.height = Math.round(box.height * ratio);
     const ctx = el.getContext('2d');
     if (!ctx) return;
-    const cover = (image: HTMLImageElement) => {
-      const scale = Math.max(el.width / image.naturalWidth, el.height / image.naturalHeight);
-      const width = el.width / scale;
-      const height = el.height / scale;
-      return { x: (image.naturalWidth - width) / 2, y: (image.naturalHeight - height) / 2, width, height };
+    const paint = (image: HTMLImageElement, zoom: number) => {
+      const scale = Math.max(el.width / image.naturalWidth, el.height / image.naturalHeight) * zoom;
+      const width = image.naturalWidth * scale;
+      const height = image.naturalHeight * scale;
+      ctx.drawImage(image, (el.width - width) / 2, (el.height - height) / 2, width, height);
     };
-    const a = cover(before);
-    const b = cover(after);
-    const tw = el.width / COLS;
-    const th = el.height / ROWS;
-    const tiles = Array.from({ length: COLS * ROWS }, (_, i) => {
-      const col = i % COLS;
-      const row = Math.floor(i / COLS);
-      const spread = Math.hypot(col - COLS / 2, row - ROWS / 2) / Math.hypot(COLS / 2, ROWS / 2);
-      return { col, row, delay: spread * 0.22 + Math.random() * 0.2, dx: (Math.random() - 0.5) * el.width * 0.5, dy: (Math.random() - 0.7) * el.height * 0.4 };
-    });
     const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const ease = (t: number) => 1 - (1 - t) ** 3;
+    const ease = (t: number) => 1 - (1 - t) ** 4;
+    const reach = Math.hypot(el.width / 2, el.height) * 1.04;
     const started = performance.now();
     cancelAnimationFrame(frame.current);
+    drift.current?.cancel();
     el.dataset.on = 'true';
     const draw = (now: number) => {
-      const time = still ? 1 : Math.min(1, (now - started) / DURATION);
+      const time = still ? 1 : Math.min(1, Math.max(0, (now - started) / DURATION));
+      const open = ease(time);
       ctx.clearRect(0, 0, el.width, el.height);
-      ctx.fillStyle = '#e7e1d6';
+      paint(before, 1 + 0.05 * open);
+      ctx.fillStyle = `rgb(7 21 33 / ${0.28 * Math.sin(Math.PI * time)})`;
       ctx.fillRect(0, 0, el.width, el.height);
-      for (const tile of tiles) {
-        const out = Math.min(1, Math.max(0, (time - tile.delay * 0.6) / 0.42));
-        const into = ease(Math.min(1, Math.max(0, (time - 0.3 - tile.delay * 0.6) / 0.46)));
-        const x = tile.col * tw;
-        const y = tile.row * th;
-        if (into > 0) {
-          const s = into;
-          ctx.globalAlpha = into;
-          ctx.drawImage(after, b.x + (tile.col / COLS) * b.width, b.y + (tile.row / ROWS) * b.height, b.width / COLS, b.height / ROWS,
-            x - tile.dx * (1 - into) + (tw * (1 - s)) / 2, y - tile.dy * (1 - into) + (th * (1 - s)) / 2, tw * s + 0.6, th * s + 0.6);
-        }
-        if (out < 1) {
-          const s = 1 - out;
-          ctx.globalAlpha = 1 - out;
-          ctx.drawImage(before, a.x + (tile.col / COLS) * a.width, a.y + (tile.row / ROWS) * a.height, a.width / COLS, a.height / ROWS,
-            x + tile.dx * ease(out) + (tw * (1 - s)) / 2, y + tile.dy * ease(out) + (th * (1 - s)) / 2, tw * s + 0.6, th * s + 0.6);
-        }
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(el.width / 2, el.height, reach * open, 0, Math.PI * 2);
+      ctx.clip();
+      paint(after, 1.14 - 0.14 * open);
+      ctx.restore();
+      if (time < 1) {
+        ctx.beginPath();
+        ctx.arc(el.width / 2, el.height, reach * open, 0, Math.PI * 2);
+        ctx.strokeStyle = `rgb(255 255 255 / ${0.7 * (1 - time)})`;
+        ctx.lineWidth = 3 * ratio;
+        ctx.stroke();
+        frame.current = requestAnimationFrame(draw);
+      } else if (!still) {
+        // A slow push in, so a still photograph never sits frozen.
+        drift.current = el.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.09) translateY(-1.5%)' }], { duration: 9000, easing: 'ease-out', fill: 'forwards' });
       }
-      ctx.globalAlpha = 1;
-      if (time < 1) frame.current = requestAnimationFrame(draw);
     };
     frame.current = requestAnimationFrame(draw);
   }, [load]);
@@ -141,23 +134,31 @@ export default function HeroLooks() {
     return () => window.clearTimeout(start);
   }, [active]);
 
-  // Turn through the looks on its own; a pick pauses it for a while.
+  // The ring around the active choice is the clock: when it closes, the arc turns.
+  // It waits while the opening is off screen and after a pick.
   useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    let visible = true;
-    const watcher = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }, { threshold: 0.4 });
+    const watcher = new IntersectionObserver(([entry]) => setSeen(entry.isIntersecting), { threshold: 0.4 });
     if (root.current) watcher.observe(root.current);
     const warm = window.setTimeout(() => load(1).catch(() => {}), 1500);
-    const timer = window.setInterval(() => {
-      if (auto.current && visible && !document.hidden) setActive((value) => (value + 1) % looks.length);
-    }, 5200);
-    return () => { watcher.disconnect(); window.clearTimeout(warm); window.clearInterval(timer); window.clearTimeout(idle.current); cancelAnimationFrame(frame.current); };
+    return () => { watcher.disconnect(); window.clearTimeout(warm); window.clearTimeout(idle.current); cancelAnimationFrame(frame.current); };
   }, [load]);
 
+  // On a phone the choices are a row: keep the active one in view without moving the page.
+  useEffect(() => {
+    const list = arc.current;
+    if (!list || list.scrollWidth <= list.clientWidth) return;
+    const item = list.children[active] as HTMLElement | undefined;
+    if (!item) return;
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    list.scrollTo({ left: item.offsetLeft - (list.clientWidth - item.offsetWidth) / 2, behavior: still ? 'auto' : 'smooth' });
+  }, [active]);
+
+  const next = () => { setMoved(true); setActive((value) => (value + 1) % looks.length); };
   const pick = (index: number) => {
-    auto.current = false;
+    setAuto(false);
     window.clearTimeout(idle.current);
-    idle.current = window.setTimeout(() => { auto.current = true; }, 14000);
+    idle.current = window.setTimeout(() => setAuto(true), 14000);
+    setMoved(true);
     setActive(index);
   };
   const look = looks[active];
@@ -176,7 +177,9 @@ export default function HeroLooks() {
           <video ref={film} data-on={filmFor === active} muted loop playsInline preload="none" aria-hidden="true" tabIndex={-1} />
         </div>
 
-        <ul className={styles.looksArc} aria-label="What brings you to Türkiye">
+        {moved && <span key={active} className={styles.looksFlow} style={{ backgroundImage: `url("${optimised(looks[active].image, 256)}")` }} aria-hidden="true" />}
+
+        <ul ref={arc} className={styles.looksArc} data-auto={auto && seen} aria-label="What brings you to Türkiye">
           {looks.map((item, index) => {
             let offset = index - active;
             if (offset > looks.length / 2 - 1) offset -= looks.length;
@@ -186,7 +189,14 @@ export default function HeroLooks() {
             return (
               <li key={item.key} style={style} data-active={index === active}>
                 <button type="button" aria-pressed={index === active} onClick={() => pick(index)}>
-                  <span className={styles.looksBubble}><Image src={item.image} alt="" width={96} height={96} /></span>
+                  <span className={styles.looksBubble}>
+                    <Image src={item.image} alt="" width={96} height={96} />
+                    {index === active && (
+                      <svg className={styles.looksRing} viewBox="0 0 100 100" aria-hidden="true">
+                        <circle cx="50" cy="50" r="47" pathLength={100} onAnimationEnd={next} />
+                      </svg>
+                    )}
+                  </span>
                   <span>{item.name}</span>
                 </button>
               </li>
@@ -196,13 +206,15 @@ export default function HeroLooks() {
 
         <div className={styles.looksNote}>
           <p><b>Pick what brings you.</b> The place changes. The questions we ask stay the same.</p>
-          <a className={styles.button} href="#advisor">Talk to an advisor<span aria-hidden="true">→</span></a>
+          <a className={`${styles.button} ${styles.buttonLight}`} href="#advisor">Talk to an advisor<span aria-hidden="true">→</span></a>
         </div>
 
         <div className={styles.looksCaption} aria-live="polite">
-          <strong>{look.name}</strong>
-          <p>{look.line}</p>
-          <Link href={look.href}>{look.open}<span aria-hidden="true"> →</span></Link>
+          <div key={active}>
+            <strong>{look.name}</strong>
+            <p>{look.line}</p>
+            <Link href={look.href}>{look.open}<span aria-hidden="true"> →</span></Link>
+          </div>
         </div>
       </div>
     </section>
