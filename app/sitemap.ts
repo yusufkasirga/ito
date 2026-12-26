@@ -4,25 +4,16 @@ import { destinationSlugs } from './destinations/destinationData';
 import { getLibraryArticles } from '@/lib/library-content.mjs';
 import { SITE_URL } from '@/lib/config';
 import { getStaticPageLanguages, isSearchPreview } from '@/lib/site-seo';
+import { sitemapStaticPaths } from '@/lib/seo/routes.mjs';
 
 const BASE = SITE_URL;
-
-const staticPaths = [
-  '/', '/about', '/services', '/services/tourism', '/services/medical-tourism',
-  '/contact', '/all-turkiye-destinations', '/destinations/compare', '/urgent-help',
-  '/future-services', '/privacy', '/terms', '/legal-notice', '/standard',
-  '/how-we-work', '/editorial-policy', '/de', '/de/impressum', '/de/about',
-  '/de/services', '/de/privacy', '/de/terms', '/de/future-services',
-  '/ru', '/ru/about', '/ru/services',
-  '/ru/future-services',
-];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   if (isSearchPreview()) return [];
 
   // Static pages have no maintained content-update field. Omit lastmod rather
   // than advertise a single, unrelated date for every page.
-  const staticPages: MetadataRoute.Sitemap = staticPaths.map((path) => {
+  const staticPages: MetadataRoute.Sitemap = sitemapStaticPaths().map((path) => {
     const languages = getStaticPageLanguages(path);
     return { url: `${BASE}${path}`, ...(languages ? { alternates: { languages } } : {}) };
   });

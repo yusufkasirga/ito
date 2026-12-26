@@ -1,0 +1,44 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+import { LANGUAGE_GROUPS, PRIVATE_PREFIXES, STATIC_PAGES } from '../../lib/seo/routes.mjs';
+
+const appDir = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../app');
+
+/** Fixed routes on disk: every page.tsx whose path has no dynamic segment. */
+function fixedRoutes(dir = appDir, route = '') {
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    if (entry.isDirectory()) {
+      if (entry.name.startsWith('[') || entry.name.startsWith('_')) return [];
+      const segment = entry.name.startsWith('(') ? '' : `/${entry.name}`;
+      return fixedRoutes(path.join(dir, entry.name), route + segment);
+    }
+    return entry.name === 'page.tsx' ? [route || '/'] : [];
+  }).filter((found) => !PRIVATE_PREFIXES.some((prefix) => found === prefix || found.startsWith(`${prefix}/`)));
+}
+
+const registered = STATIC_PAGES.map((page) => page.path);
+
+test('every fixed page on disk is in the route register', () => {
+  const missing = fixedRoutes().filter((route) => !registered.includes(route));
+  assert.deepEqual(missing, [], 'Add these pages to STATIC_PAGES in lib/seo/routes.mjs');
+});
+
+test('the route register lists no page that does not exist', () => {
+  const onDisk = fixedRoutes();
+  assert.deepEqual(registered.filter((route) => !onDisk.includes(route)), []);
+  assert.equal(new Set(registered).size, registered.length, 'duplicate path in STATIC_PAGES');
+});
+
+test('pages left out of the sitemap say why', () => {
+  for (const page of STATIC_PAGES) if (page.sitemap === false) assert.ok(page.why, `${page.path} needs a "why"`);
+});
+
+test('language groups only point at registered pages, once each', () => {
+  const grouped = LANGUAGE_GROUPS.flatMap((group) => Object.values(group));
+  assert.deepEqual(grouped.filter((route) => !registered.includes(route)), []);
+  assert.equal(new Set(grouped).size, grouped.length, 'a page appears in two language groups');
+  for (const group of LANGUAGE_GROUPS) assert.ok(group.en, 'each group needs its English page (x-default)');
+});

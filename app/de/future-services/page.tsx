@@ -1,3 +1,5 @@
+import JsonLd from '@/app/components/JsonLd';
+import { breadcrumbSchema } from '@/lib/seo/schema';
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Metadata } from 'next';
@@ -24,19 +26,15 @@ export const metadata: Metadata = {
   },
 };
 
-const breadcrumbJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Startseite', item: `${SITE_URL}/de` },
-    { '@type': 'ListItem', position: 2, name: 'Weitere Reisethemen', item: `${SITE_URL}/de/future-services` },
-  ],
-};
+const breadcrumbJsonLd = breadcrumbSchema([
+  { name: 'Startseite', path: '/de' },
+  { name: 'Weitere Reisethemen', path: '/de/future-services' },
+]);
 
 export default function FutureServicesPage() {
   return (
     <main lang="de" style={{ fontFamily: "var(--font-inter), system-ui, sans-serif", background: '#fffaf1', minHeight: '100vh' }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <JsonLd data={breadcrumbJsonLd} />
       <style>{`
         * { box-sizing: border-box; margin: 0; padding: 0; }
         :root {
