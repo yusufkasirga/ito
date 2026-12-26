@@ -25,3 +25,6 @@ html { scroll-behavior: smooth; scroll-padding-top: 100px; }
 [dir="rtl"] *:not([dir="ltr"], [lang="en"]) { letter-spacing: 0 !important; }
 [dir="rtl"] :is(h1, h2, h3) { line-height: 1.4 !important; }
 [dir="rtl"] :is(em, i) { font-style: normal; }
+
+/* Korean breaks lines between words, not inside them. */
+:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
