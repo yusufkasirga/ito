@@ -5,7 +5,7 @@ import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
 import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ListMessages } from './types';
 
 export const header: HeaderMessages = {
-  contact: 'Aufenthalt planen', language: 'Sprache', navigation: 'Hauptnavigation', open: 'Menü öffnen', close: 'Menü schließen', menu: 'Ihr Weg in die Türkei', search: 'Ratgeber suchen', guideTopics: 'Themen in Blog und Ratgebern', help: 'Hilfe im Notfall',
+  contact: 'Aufenthalt planen', contactHref: '/de#contact', language: 'Sprache', navigation: 'Hauptnavigation', open: 'Menü öffnen', close: 'Menü schließen', menu: 'Ihr Weg in die Türkei', search: 'Ratgeber suchen', guideTopics: 'Themen in Blog und Ratgebern', help: 'Hilfe im Notfall',
   groups: [
     {
       id: 'private', label: 'Private Reisen', href: '/services/tourism',

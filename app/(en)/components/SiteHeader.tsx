@@ -10,6 +10,8 @@ export default function SiteHeader({ locale = 'en', planningLink }: {
   locale?: string;
   planningLink?: { href: string; label: string };
 }) {
-  const messages = locale === 'en' ? undefined : getMessages(locale)?.header;
+  const all = locale === 'en' ? undefined : getMessages(locale);
+  // The card and the strip of the wide menu borrow the enquiry text the language already has.
+  const messages = all?.header && { ...all.header, cardText: all.header.cardText ?? all.enquiry?.lede, points: all.header.points ?? all.enquiry?.points?.slice(0, 2) };
   return <SiteHeaderClient locale={messages ? locale : 'en'} messages={messages} planningLink={planningLink} />;
 }

@@ -9,7 +9,7 @@
 // for that audience (do not translate word by word), register it in index.ts and
 // follow docs/LANGUAGES.md.
 
-export type GroupId = 'first' | 'private' | 'health' | 'destinations' | 'guides' | 'about';
+export type GroupId = 'list' | 'first' | 'private' | 'health' | 'destinations' | 'guides' | 'about';
 export type NavigationLink = { label: string; href: string; description?: string };
 export type NavigationGroup = NavigationLink & {
   id: GroupId;
@@ -26,8 +26,8 @@ export type HeaderMessages = {
   contactHref?: string;
   /** Where "search guides" goes. Default: the guide index of the language. */
   searchHref?: string;
-  /** One sentence under the title of the contact card in the wide menu. */
-  cardText?: string;
+  /** The card in the wide menu. Without a title it repeats the main button; the text falls back to the enquiry lede of the language. */
+  cardTitle?: string; cardText?: string; cardAction?: string; cardHref?: string;
   /** Short facts in the strip under the wide menu. Only what we can show to be true. */
   points?: string[];
   /** Links outside the language's own prefix are marked "English" automatically. */

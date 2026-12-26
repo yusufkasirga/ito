@@ -28,6 +28,14 @@ Güncelleme 30 Kasım 2026. Panel adresi `/admin`. Kullanıcı adı yoktur ve gi
 
 Oturum HttpOnly cookie ile en fazla **8 saat** sürer. Çıkış mevcut tarayıcıdaki cookie'yi kaldırır. Tüm açık oturumları geçersiz kılmak için **hem şifre hash'ini hem session secret'ı değiştirin ve yeniden dağıtın**; yalnız şifre değişimi mevcut imzalı cookie'leri geçersiz kılmaz. Form kötüye kullanımına karşı uygulama ham IP'yi başvuru kaydına yazmaz; oran sınırlama için anahtarlı bir hash kullanır. Vercel'in altyapı logları ayrı bir veri işlemidir.
 
+## Haftalık başvuru sayıları
+
+`/api/admin/report` adresi, içinde bulunulan hafta ile ondan önceki dört tam haftanın başvuru sayılarını verir: toplam, sayfa, dil ve başvuru kapısı (form, teklif okuma, 15 dakikalık görüşme, uygunluk testi, karşılaştırma, genel soru) kırılımıyla. Haftalar İstanbul saatiyle pazartesiden pazara sayılır. Yanıtta yalnızca sayılar bulunur; ad, e-posta, telefon ya da not yer almaz.
+
+- Ekibin deneme kayıtları sayılmaz ve `tests` alanında ayrı gösterilir. Bir kayıt, adında "test", "testi", "deneme" ya da "silinebilir" sözcüğü geçiyorsa veya e-postası ekibin kendi adresi ya da `example.*` ise deneme sayılır. Deneme yaparken ada "test" yazın.
+- Adres, panel oturumuyla ya da `ITO_REPORT_TOKEN` ortam değişkenindeki anahtarla (`?key=` ya da `Authorization: Bearer`) açılır. Anahtar en az 32 karakterdir, yalnızca bu sayıları açar; başvuru ayrıntılarına ve panele erişim vermez. Değişken tanımlı değilse adres yalnızca panel oturumuyla çalışır. Anahtarı değiştirmek için değişkeni yenileyip yeniden dağıtın.
+- Her okuma bir Blob listeleme işlemi ve dönemdeki her başvuru için bir okuma tüketir; haftada bir çağrı kotayı etkilemez.
+
 ## Kota, saklama ve işletim
 
 Vercel'in 26 Ekim 2026'da kontrol edilen belgelerinde Hobby için dahil Blob kotası aylık **1 GB depolama**, **10.000 basit işlem**, **2.000 gelişmiş işlem** ve **10 GB veri aktarımıdır**. Yükleme, listeleme ve store oluşturma gelişmiş işlem tüketir; paneli yenilemek ve Vercel dashboard işlemleri de kota tüketebilir. Hobby kotası aşılınca ek kullanım ücreti yerine Blob erişimi durur; sağlayıcıya göre yeniden kullanım için 30 gün beklemek gerekebilir. Pro planın ücretlendirmesi farklıdır. Planı veya ücretli seçeneği değiştirmeden önce onay alın; bu uygulama otomatik plan yükseltmez. Güncel durumu Vercel Usage ekranından izleyin. [Resmî kota ve fiyatlandırma](https://vercel.com/docs/vercel-blob/usage-and-pricing).

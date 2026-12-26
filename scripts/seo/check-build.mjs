@@ -136,7 +136,7 @@ report(errors, 'Page published in a language that is not open yet', pages.filter
 report(warnings, 'Title longer than 65 characters (may be cut in results)', indexable.filter((p) => p.title && p.title.length > 65).map((p) => p.route));
 report(warnings, 'Description shorter than 70 characters', indexable.filter((p) => p.description && p.description.length < 70).map((p) => p.route));
 report(warnings, 'Description longer than 170 characters', indexable.filter((p) => p.description && p.description.length > 170).map((p) => p.route));
-report(warnings, 'No share image (og:image)', indexable.filter((p) => !p.shareImage).map((p) => p.route));
+report(errors, 'No share image (og:image)', indexable.filter((p) => !p.shareImage).map((p) => p.route));
 
 const print = (heading, list) => {
   if (!list.length) return;
