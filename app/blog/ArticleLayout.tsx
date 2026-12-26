@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { healthGuideBlocks, healthGuideDescription, healthGuideFaq, removePaidHealthOffers } from '@/lib/health-guide-copy.mjs';
 import { getGuideTopic } from '@/lib/guide-topics';
+import JsonLd from '../components/JsonLd';
 import SiteFooter from '../components/SiteFooter';
 import SiteHeader from '../components/SiteHeader';
 import EditorialPhoto from '../components/EditorialPhoto';
@@ -153,7 +154,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
   });
 
   return <div className={styles.page}>
-    {jsonLd.map((data, index) => <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} />)}
+    <JsonLd data={jsonLd} />
     <SiteHeader locale={siteLocale} />
     <main id="article-main" className={styles.wrap} lang={locale}>
       <nav className={styles.breadcrumbs} aria-label={ui.readingGuide}><ol>

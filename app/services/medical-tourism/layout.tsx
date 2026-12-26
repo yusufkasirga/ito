@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
+import JsonLd from '@/app/components/JsonLd';
+import { webPageSchema } from '@/lib/seo/schema';
 
 const url = `${SITE_URL}/services/medical-tourism`;
 const title = 'Health Travel Guides for Türkiye — Itinerary of Türkiye';
@@ -13,20 +15,11 @@ export const metadata: Metadata = {
 };
 
 export default function MedicalTourismLayout({ children }: { children: React.ReactNode }) {
-  const page = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    '@id': url,
-    name: title,
-    description,
-    url,
-    inLanguage: 'en',
-    isPartOf: { '@id': `${SITE_URL}/#website` },
-  };
+  const page = webPageSchema({ path: '/services/medical-tourism', name: title, description });
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(page) }} />
+      <JsonLd data={page} />
       {children}
     </>
   );

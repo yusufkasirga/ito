@@ -1,3 +1,4 @@
+import { DEFAULT_SHARE_IMAGE } from '@/lib/seo/identity';
 import type { Metadata } from 'next';
 import type { LibraryArticle as Article } from '@/lib/library-content.mjs';
 import { librarySection } from '@/lib/library-content.mjs';
@@ -23,6 +24,8 @@ export function libraryMetadata(article: Article): Metadata {
   const url = libraryUrl(article);
   const photo = libraryPhoto(article);
   const images = photo ? [{ url: new URL(photo.src, SITE_URL).toString(), alt: photo.alt }] : [];
+  // A guide without its own picture still needs a share image.
+  const shareImages = photo ? images : [DEFAULT_SHARE_IMAGE];
   return {
     title: { absolute: article.seoTitle },
     description: article.metaDescription,
@@ -31,7 +34,7 @@ export function libraryMetadata(article: Article): Metadata {
     alternates: { canonical: url },
     openGraph: {
       title: article.title, description: article.metaDescription, url, siteName: 'Itinerary of Türkiye', type: 'article', locale: 'en_US',
-      publishedTime: article.dateISO, modifiedTime: article.updatedISO ?? article.dateISO, images,
+      publishedTime: article.dateISO, modifiedTime: article.updatedISO ?? article.dateISO, images: shareImages,
     },
     twitter: { card: photo ? 'summary_large_image' : 'summary', title: article.title, description: article.metaDescription, images },
   };

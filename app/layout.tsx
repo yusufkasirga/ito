@@ -6,6 +6,9 @@ import PageEnquiry from "./components/PageEnquiry";
 import { SITE_URL } from "@/lib/config";
 import { isSearchPreview } from "@/lib/site-seo";
 import { GTM_ID, gtmBootstrap } from "@/lib/gtm";
+import JsonLd from "./components/JsonLd";
+import { DEFAULT_SHARE_IMAGE, SITE_NAME } from "@/lib/seo/identity";
+import { organizationSchema, websiteSchema } from "@/lib/seo/schema";
 import "./globals.css";
 
 // Fontlar derleme sırasında indirilip sitemizden sunulur (Google'a istek yok,
@@ -37,16 +40,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Itinerary of Türkiye",
     description: "Travel guides and independent planning for visits to Türkiye.",
-    siteName: "Itinerary of Türkiye",
+    siteName: SITE_NAME,
     locale: "en_US",
     type: "website",
-    images: [{ url: "/images/hero-poster-1920x1080.jpg", width: 1920, height: 1080, alt: "The historic peninsula and coastline of Istanbul" }],
+    images: [DEFAULT_SHARE_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: "Itinerary of Türkiye",
     description: "Travel guides and independent planning for visits to Türkiye.",
-    images: ["/images/hero-poster-1920x1080.jpg"],
+    images: [DEFAULT_SHARE_IMAGE.url],
   },
   robots: { index: !isSearchPreview(), follow: true },
 };
@@ -61,43 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             independently of their production indexing preferences. */}
         {isSearchPreview() && <meta name="robots" content="noindex, follow" />}
         {loadGtm && <script dangerouslySetInnerHTML={{ __html: gtmBootstrap(GTM_ID) }} />}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              "@id": "https://itineraryofturkiye.com/#organization",
-              "name": "Itinerary of Türkiye",
-              "alternateName": "ITO",
-              "description": "Independent, client-paid private trip planning and travel guides to Türkiye. Our health travel guides provide general information.",
-              "url": "https://itineraryofturkiye.com",
-              "logo": "https://itineraryofturkiye.com/logo.png",
-              "image": "https://itineraryofturkiye.com/images/hero-poster-1920x1080.jpg",
-              ...(/^\+[1-9]\d{6,14}$/.test(process.env.NEXT_PUBLIC_WHATSAPP_E164_NUMBER ?? "")
-                ? { telephone: process.env.NEXT_PUBLIC_WHATSAPP_E164_NUMBER } : {}),
-              "email": "itineraryofturkiye@gmail.com",
-              "address": { "@type": "PostalAddress", "addressCountry": "TR" },
-              "areaServed": { "@type": "Country", "name": "Türkiye" },
-              "sameAs": ["https://www.instagram.com/itineraryofturkiye"]
-            })
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "WebSite",
-              "@id": "https://itineraryofturkiye.com/#website",
-              "url": "https://itineraryofturkiye.com",
-              "name": "Itinerary of Türkiye",
-              "description": "Travel guides and independent private trip planning in Türkiye.",
-              "inLanguage": ["en", "de", "ru", "zh-CN", "ko", "es"],
-              "publisher": { "@id": "https://itineraryofturkiye.com/#organization" }
-            })
-          }}
-        />
+        <JsonLd data={[organizationSchema(), websiteSchema()]} />
       </head>
       <body style={{margin:0, padding:0}}>
         {loadGtm && (

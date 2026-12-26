@@ -1,0 +1,26 @@
+import { SITE_URL } from '../config';
+
+// Who the site is, stated once. Structured data, llms.txt checks and page
+// metadata read these values instead of repeating strings.
+export const SITE_NAME = 'Itinerary of Türkiye';
+export const SITE_SHORT_NAME = 'ITO';
+export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
+export const WEBSITE_ID = `${SITE_URL}/#website`;
+
+/** Address shown to readers on the contact page, the footer and llms.txt. */
+export const PUBLIC_EMAIL = 'info@itineraryofturkiye.com';
+/** Mailbox that receives enquiries; published in the Organization schema. */
+export const ORGANIZATION_EMAIL = 'itineraryofturkiye@gmail.com';
+
+export const SOCIAL_PROFILES = ['https://www.instagram.com/itineraryofturkiye'];
+
+/** Languages the site publishes in, as BCP 47 tags. */
+export const SITE_LANGUAGES = ['en', 'de', 'ru', 'zh-CN', 'ko', 'es'];
+
+/** Share image used when a page has no picture of its own. */
+export const DEFAULT_SHARE_IMAGE = {
+  url: '/images/hero-poster-1920x1080.jpg',
+  width: 1920,
+  height: 1080,
+  alt: 'The historic peninsula and coastline of Istanbul',
+};

@@ -34,3 +34,5 @@ jobs:
           fi
       - name: Build
         run: npm run build
+      - name: Check built pages for search engines
+        run: npm run seo:check
