@@ -1,7 +1,7 @@
+import Shell from '@/app/(en)/preview/Shell';
 import EditorialPhoto from '@/app/(en)/components/EditorialPhoto';
 import photoStyles from '@/app/(en)/components/EditorialPhoto.module.css';
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import styles from '../TravelTools.module.css';
 
 export const metadata: Metadata = {
@@ -12,12 +12,8 @@ export const metadata: Metadata = {
 
 export default function UrgentHelp() {
   return (
-    <div className={styles.page}>
-      <header className={styles.utilityHeader}>
-        <Link href="/" aria-label="Itinerary of Türkiye home">ito.</Link>
-        <Link href="/blog?topic=planning">Travel planning guides</Link>
-      </header>
-      <main className={`${styles.content} ${styles.help}`}>
+    <Shell live><div className={styles.page}>
+      <div className={`${styles.content} ${styles.help}`}>
         <h1>Urgent help in Türkiye</h1>
         <section className={styles.emergency} aria-labelledby="emergency-title">
           <div>
@@ -49,7 +45,7 @@ export default function UrgentHelp() {
           <p className={styles.context}>Sources checked <time dateTime="2026-11-28">28 November 2026</time>.</p>
         </section>
         <EditorialPhoto className={photoStyles.band} src="/images/dest/ankara.jpg" alt="" sizes="(max-width: 900px) calc(100vw - 40px), 820px" position="center 57%" />
-      </main>
-    </div>
+      </div>
+    </div></Shell>
   );
 }
