@@ -2,7 +2,7 @@
 // Shape and field notes: lib/i18n/messages/types.ts
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Спланировать визит', language: 'Язык', navigation: 'Основная навигация', open: 'Открыть меню', close: 'Закрыть меню', menu: 'Ваш путь в Турцию', search: 'Поиск путеводителей', guideTopics: 'Темы блога и путеводителей', help: 'Экстренная помощь',
@@ -159,4 +159,14 @@ export const home: HomeMessages = {
     { label: 'Условия', href: '/terms', english: true },
     { label: 'Информация о компании', href: '/legal-notice', english: true },
   ],
+};
+
+export const footer: FooterMessages = {
+  home: '/ru', homeLabel: 'ITO. Itinerary of Türkiye, главная', navLabel: 'Нижнее меню', legalLabel: 'Правовая информация',
+  groups: [
+    { title: 'О Турции', links: [{ label: 'Статьи', href: '/ru/blog' }, { label: 'Другие темы поездок', href: '/ru/future-services' }] },
+    { title: 'Планирование с ITO', links: [{ label: 'Услуги', href: '/ru/services' }, { label: 'Контакты', href: '/ru#contact' }] },
+    { title: 'Об ITO', links: [{ label: 'О нас', href: '/ru/about' }] },
+  ],
+  legal: [{ label: 'Конфиденциальность (на английском)', href: '/privacy', hrefLang: 'en' }, { label: 'Условия (на английском)', href: '/terms', hrefLang: 'en' }, { label: 'Информация о компании (на английском)', href: '/legal-notice', hrefLang: 'en' }],
 };

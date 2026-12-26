@@ -6,7 +6,7 @@
 // line by line. Guides are still English, so their links carry `english: true`.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Préparer votre séjour', language: 'Langue', navigation: 'Navigation principale', open: 'Ouvrir le menu', close: 'Fermer le menu', menu: 'Votre chemin vers la Turquie', search: 'Chercher dans les guides', guideTopics: 'Thèmes du blog et des guides', help: 'Aide urgente',
@@ -14,7 +14,7 @@ export const header: HeaderMessages = {
   searchHref: '/blog#guide-search',
   groups: [
     {
-      id: 'private', label: 'Voyages privés', href: '/services/tourism',
+      id: 'private', label: 'Voyages privés', href: '/fr/services',
       description: 'Un voyage construit autour de vos envies, de vos dates et du rythme qui vous convient.',
       overview: 'Découvrir la planification de voyages privés',
       links: [
@@ -170,4 +170,57 @@ export const home: HomeMessages = {
     { label: 'Conditions', href: '/terms', english: true },
     { label: 'Informations sur la société', href: '/legal-notice', english: true },
   ],
+};
+
+export const footer: FooterMessages = {
+  home: '/fr', homeLabel: 'ITO. Itinerary of Türkiye, accueil', navLabel: 'Pied de page', legalLabel: 'Mentions légales',
+  groups: [
+    { title: 'Découvrir la Turquie', links: [{ label: 'Guides et articles (en anglais)', href: '/blog' }, { label: 'Toutes les destinations (en anglais)', href: '/all-turkiye-destinations' }] },
+    { title: 'Préparer avec ITO', links: [{ label: 'Services', href: '/fr/services' }, { label: 'Contact', href: '/fr#contact' }] },
+    { title: 'À propos d’ITO', links: [{ label: 'Qui sommes-nous (en anglais)', href: '/about' }] },
+  ],
+  legal: [
+    { label: 'Confidentialité (en anglais)', href: '/privacy', hrefLang: 'en' },
+    { label: 'Conditions (en anglais)', href: '/terms', hrefLang: 'en' },
+    { label: 'Informations sur la société (en anglais)', href: '/legal-notice', hrefLang: 'en' },
+  ],
+};
+
+export const services: ServicesMessages = {
+  meta: {
+    title: 'Services\u00a0: planification de voyages privés en Turquie | Itinerary of Türkiye',
+    description: 'Planification de voyages privés en Turquie selon vos envies et vos dates, et guides pratiques pour préparer un séjour ou un voyage médical.',
+  },
+  eyebrow: 'Ce que nous faisons',
+  title: ['Nos', 'services.'],
+  lede: 'Une planification personnelle de voyages privés et des guides pratiques pour préparer votre séjour en Turquie.',
+  heroPhoto: { src: '/images/dest/antalya.jpg', alt: 'Des bateaux dans le port de la vieille ville de Kaleiçi, à Antalya', caption: 'Port de Kaleiçi, Antalya' },
+  services: [
+    {
+      title: 'Planification de voyages privés',
+      text: 'Nous construisons un itinéraire privé selon vos envies et vos dates. L’étendue de l’aide pour l’hébergement, les guides et les transferts, ainsi que les frais de service, sont convenus par écrit avant tout travail payant.',
+      photo: { src: '/images/dest/kas.jpg', alt: 'Des bateaux dans une baie près de Kaş, sur la côte lycienne', caption: 'Kaş, côte lycienne' },
+      href: '/fr#contact',
+      action: 'Demander une planification',
+      linksLabel: 'Articles liés (en anglais)',
+      links: [
+        { label: 'Itinéraire de sept jours', href: '/blog/7-day-turkey-itinerary', hrefLang: 'en' },
+        { label: 'La Cappadoce et ses montgolfières', href: '/blog/cappadocia-hot-air-balloon-2026', hrefLang: 'en' },
+        { label: 'La Riviera turque', href: '/blog/turkish-riviera-antalya-bodrum-fethiye-guide', hrefLang: 'en' },
+        { label: 'Istanbul pour une première visite', href: '/blog/best-things-to-do-istanbul-first-time', hrefLang: 'en' },
+        { label: 'Visa et entrée', href: '/blog/turkey-visa-requirements-2026', hrefLang: 'en' },
+      ],
+    },
+    {
+      title: 'Guides sur le tourisme médical',
+      text: 'Des informations générales pour préparer un voyage médical\u00a0: ce que l’on peut vérifier au sujet d’une clinique et les questions à aborder au préalable avec votre médecin. Nous ne donnons pas d’avis médical.',
+      photo: { src: '/images/home/aesthetic-clinic.jpg', alt: 'Une salle de soins vide avec une table d’examen blanche et bleue', caption: 'Illustration\u00a0: salle de soins' },
+      href: '/services/medical-tourism',
+      hrefLang: 'en',
+      action: 'Lire les guides (en anglais)',
+      linksLabel: 'Articles liés',
+      links: [{ label: 'Tous les articles sur ce thème (en anglais)', href: '/blog?topic=health', hrefLang: 'en' }],
+    },
+  ],
+  cta: { title: ['Parlez-nous', 'de votre voyage.'], text: 'Décrivez le voyage privé que vous envisagez et l’aide dont vous avez besoin pour le préparer.', href: '/fr#contact', action: 'Envoyer une demande' },
 };

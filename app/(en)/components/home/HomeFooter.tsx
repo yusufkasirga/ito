@@ -1,4 +1,6 @@
 import Link from 'next/link';
+import { getLocale } from '@/lib/i18n/locales.mjs';
+import { getMessages } from '@/lib/i18n/messages';
 import HomeArrow from './HomeArrow';
 import styles from './HomeFooter.module.css';
 
@@ -32,42 +34,20 @@ const directory = [
   },
 ];
 
-type FooterLocale = 'en' | 'de' | 'ru';
-
-const localized = {
-  de: {
-    home: '/de', homeLabel: 'ITO. Itinerary of Türkiye, Startseite', navLabel: 'Fußzeile', legalLabel: 'Rechtliches',
-    groups: [
-      { title: 'Türkei entdecken', links: [{ label: 'Deutschsprachige Ratgeber', href: '/de/blog' }, { label: 'Weitere Reisethemen', href: '/de/future-services' }] },
-      { title: 'Mit ITO planen', links: [{ label: 'Leistungen', href: '/de/services' }, { label: 'Kontakt', href: '/de#contact' }] },
-      { title: 'Über ITO', links: [{ label: 'Über uns', href: '/de/about' }] },
-    ],
-    legal: [{ label: 'Datenschutz', href: '/de/privacy' }, { label: 'AGB', href: '/de/terms' }, { label: 'Impressum', href: '/de/impressum' }],
-  },
-  ru: {
-    home: '/ru', homeLabel: 'ITO. Itinerary of Türkiye, главная', navLabel: 'Нижнее меню', legalLabel: 'Правовая информация',
-    groups: [
-      { title: 'О Турции', links: [{ label: 'Статьи', href: '/ru/blog' }, { label: 'Другие темы поездок', href: '/ru/future-services' }] },
-      { title: 'Планирование с ITO', links: [{ label: 'Услуги', href: '/ru/services' }, { label: 'Контакты', href: '/ru#contact' }] },
-      { title: 'Об ITO', links: [{ label: 'О нас', href: '/ru/about' }] },
-    ],
-    legal: [{ label: 'Конфиденциальность (на английском)', href: '/privacy', hrefLang: 'en' }, { label: 'Условия (на английском)', href: '/terms', hrefLang: 'en' }, { label: 'Информация о компании (на английском)', href: '/legal-notice', hrefLang: 'en' }],
-  },
-} as const;
-
-export default function HomeFooter({ locale = 'en' }: { locale?: FooterLocale }) {
-  const t = locale === 'en' ? null : localized[locale];
+/** The footer of every public page. Text of other languages: lib/i18n/messages/<code>.ts (`footer`). */
+export default function HomeFooter({ locale = 'en' }: { locale?: string }) {
+  const t = locale === 'en' ? null : getMessages(locale)?.footer ?? null;
   const groups: readonly { title: string; links: readonly { label: string; href: string }[] }[] = t ? t.groups : directory;
   const legal: readonly { label: string; href: string; hrefLang?: string }[] = t ? t.legal : [
     { label: 'Privacy', href: '/privacy' }, { label: 'Terms', href: '/terms' }, { label: 'Legal notice', href: '/legal-notice' },
   ];
   return (
-    <footer className={styles.footer} lang={locale}>
+    <footer className={styles.footer} lang={t ? getLocale(locale)?.tag : 'en'}>
       <div className={styles.inner}>
         <div className={styles.directory}>
           <div className={styles.brandBlock}>
             <Link className={styles.brand} href={t ? t.home : '/'} aria-label={t ? t.homeLabel : 'ITO. Itinerary of Türkiye home'}>
-              <span className={styles.wordmark} aria-hidden="true">ito.</span>
+              <span className={styles.wordmark} dir="ltr" aria-hidden="true">ito.</span>
               <span className={styles.brandName} aria-hidden="true" lang="en">Itinerary of<br />Türkiye</span>
             </Link>
             <a className={styles.email} href={`mailto:${email}`}>
@@ -90,7 +70,7 @@ export default function HomeFooter({ locale = 'en' }: { locale?: FooterLocale })
         </div>
 
         <div className={styles.legal}>
-          <small>© {new Date().getUTCFullYear()} <span lang="en">Itinerary of Türkiye</span></small>
+          <small dir="ltr">© {new Date().getUTCFullYear()} <span lang="en">Itinerary of Türkiye</span></small>
           <nav className={styles.legalLinks} aria-label={t ? t.legalLabel : 'Legal'}>
             {legal.map(({ label, href, hrefLang }) => <Link href={href} hrefLang={hrefLang} prefetch={false} key={href}>{label}</Link>)}
           </nav>

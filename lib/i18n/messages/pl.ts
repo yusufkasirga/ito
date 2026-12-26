@@ -6,7 +6,7 @@
 // English, so their links carry `english: true`.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Zaplanuj wizytę', language: 'Język', navigation: 'Menu główne', open: 'Otwórz menu', close: 'Zamknij menu', menu: 'Twoja droga do Turcji', search: 'Szukaj w poradnikach', guideTopics: 'Tematy bloga i poradników', help: 'Pilna pomoc',
@@ -14,7 +14,7 @@ export const header: HeaderMessages = {
   searchHref: '/blog#guide-search',
   groups: [
     {
-      id: 'private', label: 'Podróże prywatne', href: '/services/tourism',
+      id: 'private', label: 'Podróże prywatne', href: '/pl/services',
       description: 'Trasa ułożona wokół Twoich zainteresowań, terminu i tempa, które lubisz.',
       overview: 'Zobacz, jak planujemy podróże prywatne',
       links: [
@@ -170,4 +170,57 @@ export const home: HomeMessages = {
     { label: 'Regulamin', href: '/terms', english: true },
     { label: 'Dane firmy', href: '/legal-notice', english: true },
   ],
+};
+
+export const footer: FooterMessages = {
+  home: '/pl', homeLabel: 'ITO. Itinerary of Türkiye, strona główna', navLabel: 'Stopka', legalLabel: 'Informacje prawne',
+  groups: [
+    { title: 'Poznaj Turcję', links: [{ label: 'Poradniki i artykuły (po angielsku)', href: '/blog' }, { label: 'Wszystkie kierunki (po angielsku)', href: '/all-turkiye-destinations' }] },
+    { title: 'Planuj z ITO', links: [{ label: 'Usługi', href: '/pl/services' }, { label: 'Kontakt', href: '/pl#contact' }] },
+    { title: 'O ITO', links: [{ label: 'O nas (po angielsku)', href: '/about' }] },
+  ],
+  legal: [
+    { label: 'Prywatność (po angielsku)', href: '/privacy', hrefLang: 'en' },
+    { label: 'Regulamin (po angielsku)', href: '/terms', hrefLang: 'en' },
+    { label: 'Dane firmy (po angielsku)', href: '/legal-notice', hrefLang: 'en' },
+  ],
+};
+
+export const services: ServicesMessages = {
+  meta: {
+    title: 'Usługi: planowanie prywatnych podróży po Turcji | Itinerary of Türkiye',
+    description: 'Planowanie prywatnych podróży po Turcji według Twoich zainteresowań i terminów oraz praktyczne poradniki o przygotowaniu wyjazdu, także medycznego.',
+  },
+  eyebrow: 'Czym się zajmujemy',
+  title: ['Nasze', 'usługi.'],
+  lede: 'Indywidualne planowanie podróży prywatnych i praktyczne poradniki, które pomagają przygotować się do wizyty w Turcji.',
+  heroPhoto: { src: '/images/dest/antalya.jpg', alt: 'Łodzie w porcie starego miasta Kaleiçi w Antalyi', caption: 'Port Kaleiçi, Antalya' },
+  services: [
+    {
+      title: 'Planowanie podróży prywatnych',
+      text: 'Układamy prywatną trasę według Twoich zainteresowań i terminów. Zakres pomocy przy noclegach, przewodnikach i transferach oraz opłatę za usługę ustalamy na piśmie, zanim zacznie się płatna praca.',
+      photo: { src: '/images/dest/kas.jpg', alt: 'Łodzie w zatoce koło miasta Kaş na Wybrzeżu Licyjskim', caption: 'Kaş, Wybrzeże Licyjskie' },
+      href: '/pl#contact',
+      action: 'Zapytaj o planowanie podróży',
+      linksLabel: 'Powiązane artykuły (po angielsku)',
+      links: [
+        { label: 'Plan na siedem dni', href: '/blog/7-day-turkey-itinerary', hrefLang: 'en' },
+        { label: 'Kapadocja i balony', href: '/blog/cappadocia-hot-air-balloon-2026', hrefLang: 'en' },
+        { label: 'Riwiera Turecka', href: '/blog/turkish-riviera-antalya-bodrum-fethiye-guide', hrefLang: 'en' },
+        { label: 'Stambuł na pierwszy raz', href: '/blog/best-things-to-do-istanbul-first-time', hrefLang: 'en' },
+        { label: 'Wiza i wjazd', href: '/blog/turkey-visa-requirements-2026', hrefLang: 'en' },
+      ],
+    },
+    {
+      title: 'Poradniki o turystyce medycznej',
+      text: 'Ogólne informacje o przygotowaniu wyjazdu na leczenie: co można sprawdzić w danych kliniki i jakie pytania warto wcześniej omówić ze swoim lekarzem. Nie udzielamy porad medycznych.',
+      photo: { src: '/images/home/aesthetic-clinic.jpg', alt: 'Pusty gabinet zabiegowy z biało-niebieską leżanką', caption: 'Zdjęcie poglądowe: gabinet zabiegowy' },
+      href: '/services/medical-tourism',
+      hrefLang: 'en',
+      action: 'Czytaj poradniki (po angielsku)',
+      linksLabel: 'Powiązane artykuły',
+      links: [{ label: 'Wszystkie artykuły na ten temat (po angielsku)', href: '/blog?topic=health', hrefLang: 'en' }],
+    },
+  ],
+  cta: { title: ['Opowiedz nam', 'o swojej podróży.'], text: 'Napisz, jaką prywatną podróż planujesz i jakiej pomocy potrzebujesz.', href: '/pl#contact', action: 'Wyślij zapytanie' },
 };

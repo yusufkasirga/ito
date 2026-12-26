@@ -2,7 +2,7 @@
 // Shape and field notes: lib/i18n/messages/types.ts
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Aufenthalt planen', language: 'Sprache', navigation: 'Hauptnavigation', open: 'Menü öffnen', close: 'Menü schließen', menu: 'Ihr Weg in die Türkei', search: 'Ratgeber suchen', guideTopics: 'Themen in Blog und Ratgebern', help: 'Hilfe im Notfall',
@@ -160,4 +160,14 @@ export const home: HomeMessages = {
     { label: 'AGB', href: '/de/terms' },
     { label: 'Impressum', href: '/de/impressum' },
   ],
+};
+
+export const footer: FooterMessages = {
+  home: '/de', homeLabel: 'ITO. Itinerary of Türkiye, Startseite', navLabel: 'Fußzeile', legalLabel: 'Rechtliches',
+  groups: [
+    { title: 'Türkei entdecken', links: [{ label: 'Deutschsprachige Ratgeber', href: '/de/blog' }, { label: 'Weitere Reisethemen', href: '/de/future-services' }] },
+    { title: 'Mit ITO planen', links: [{ label: 'Leistungen', href: '/de/services' }, { label: 'Kontakt', href: '/de#contact' }] },
+    { title: 'Über ITO', links: [{ label: 'Über uns', href: '/de/about' }] },
+  ],
+  legal: [{ label: 'Datenschutz', href: '/de/privacy' }, { label: 'AGB', href: '/de/terms' }, { label: 'Impressum', href: '/de/impressum' }],
 };

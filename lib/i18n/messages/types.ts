@@ -53,4 +53,26 @@ export type HomeMessages = {
   privateInterest: string; otherInterest: string; footerLabel: string; footerLinks: Omit<HomeLink, 'description'>[];
 };
 
-export type Messages = { header: HeaderMessages; leadForm: LeadFormMessages; enquiry: EnquiryMessages; home?: HomeMessages };
+/** Footer of inner pages. Say in the label when a link leads to an English page. */
+export type FooterMessages = {
+  home: string; homeLabel: string; navLabel: string; legalLabel: string;
+  groups: readonly { title: string; links: readonly { label: string; href: string }[] }[];
+  legal: readonly { label: string; href: string; hrefLang?: string }[];
+};
+
+export type PagePhoto = { src: string; alt: string; caption: string };
+/** Services page, served by app/[locale]/services. A title is [plain part, emphasised part]. */
+export type ServicesMessages = {
+  meta: { title: string; description: string };
+  eyebrow: string; title: [string, string]; lede: string; heroPhoto: PagePhoto;
+  services: {
+    title: string; text: string; photo: PagePhoto; href: string; action: string; hrefLang?: string;
+    linksLabel: string; links: { label: string; href: string; hrefLang?: string }[];
+  }[];
+  cta: { title: [string, string]; text: string; href: string; action: string };
+};
+
+export type Messages = {
+  header: HeaderMessages; leadForm: LeadFormMessages; enquiry: EnquiryMessages;
+  home?: HomeMessages; footer?: FooterMessages; services?: ServicesMessages;
+};

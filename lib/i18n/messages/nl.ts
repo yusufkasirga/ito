@@ -6,7 +6,7 @@
 // English, so their links carry `english: true`.
 
 import { QUESTION_LIMIT } from '@/lib/lead-form.mjs';
-import type { EnquiryMessages, HeaderMessages, HomeMessages, LeadFormMessages } from './types';
+import type { EnquiryMessages, FooterMessages, HeaderMessages, HomeMessages, LeadFormMessages, ServicesMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Plan je bezoek', language: 'Taal', navigation: 'Hoofdmenu', open: 'Menu openen', close: 'Menu sluiten', menu: 'Jouw weg naar Turkije', search: 'Zoek in de gidsen', guideTopics: 'Onderwerpen van blog en gidsen', help: 'Dringende hulp',
@@ -14,7 +14,7 @@ export const header: HeaderMessages = {
   searchHref: '/blog#guide-search',
   groups: [
     {
-      id: 'private', label: 'Privéreizen', href: '/services/tourism',
+      id: 'private', label: 'Privéreizen', href: '/nl/services',
       description: 'Een reis rond jouw interesses, je data en het tempo dat bij je past.',
       overview: 'Bekijk hoe we privéreizen plannen',
       links: [
@@ -170,4 +170,57 @@ export const home: HomeMessages = {
     { label: 'Voorwaarden', href: '/terms', english: true },
     { label: 'Bedrijfsgegevens', href: '/legal-notice', english: true },
   ],
+};
+
+export const footer: FooterMessages = {
+  home: '/nl', homeLabel: 'ITO. Itinerary of Türkiye, startpagina', navLabel: 'Voettekst', legalLabel: 'Juridisch',
+  groups: [
+    { title: 'Ontdek Turkije', links: [{ label: 'Gidsen en artikelen (Engels)', href: '/blog' }, { label: 'Alle bestemmingen (Engels)', href: '/all-turkiye-destinations' }] },
+    { title: 'Plannen met ITO', links: [{ label: 'Diensten', href: '/nl/services' }, { label: 'Contact', href: '/nl#contact' }] },
+    { title: 'Over ITO', links: [{ label: 'Over ons (Engels)', href: '/about' }] },
+  ],
+  legal: [
+    { label: 'Privacy (Engels)', href: '/privacy', hrefLang: 'en' },
+    { label: 'Voorwaarden (Engels)', href: '/terms', hrefLang: 'en' },
+    { label: 'Bedrijfsgegevens (Engels)', href: '/legal-notice', hrefLang: 'en' },
+  ],
+};
+
+export const services: ServicesMessages = {
+  meta: {
+    title: 'Diensten: planning van privéreizen door Turkije | Itinerary of Türkiye',
+    description: 'Planning van privéreizen door Turkije rond jouw interesses en data, en praktische gidsen voor de voorbereiding van je reis of medische reis.',
+  },
+  eyebrow: 'Wat we doen',
+  title: ['Onze', 'diensten.'],
+  lede: 'Persoonlijke planning van privéreizen en praktische gidsen waarmee je je bezoek aan Turkije voorbereidt.',
+  heroPhoto: { src: '/images/dest/antalya.jpg', alt: 'Boten in de haven van de oude stad Kaleiçi in Antalya', caption: 'Haven van Kaleiçi, Antalya' },
+  services: [
+    {
+      title: 'Planning van privéreizen',
+      text: 'We stellen een privéroute samen rond jouw interesses en data. Hoeveel hulp je krijgt bij verblijf, gidsen en transfers en wat de service kost, leggen we schriftelijk vast voordat betaald werk begint.',
+      photo: { src: '/images/dest/kas.jpg', alt: 'Boten in een baai bij Kaş aan de Lycische kust', caption: 'Kaş, Lycische kust' },
+      href: '/nl#contact',
+      action: 'Vraag een reisplanning aan',
+      linksLabel: 'Gerelateerde artikelen (Engels)',
+      links: [
+        { label: 'Route voor zeven dagen', href: '/blog/7-day-turkey-itinerary', hrefLang: 'en' },
+        { label: 'Cappadocië en de ballonnen', href: '/blog/cappadocia-hot-air-balloon-2026', hrefLang: 'en' },
+        { label: 'De Turkse Rivièra', href: '/blog/turkish-riviera-antalya-bodrum-fethiye-guide', hrefLang: 'en' },
+        { label: 'Istanbul voor de eerste keer', href: '/blog/best-things-to-do-istanbul-first-time', hrefLang: 'en' },
+        { label: 'Visum en inreis', href: '/blog/turkey-visa-requirements-2026', hrefLang: 'en' },
+      ],
+    },
+    {
+      title: 'Gidsen over medisch toerisme',
+      text: 'Algemene informatie over de voorbereiding van een medische reis: wat je van een kliniek kunt controleren en welke vragen je vooraf met je eigen arts bespreekt. Wij geven geen medisch advies.',
+      photo: { src: '/images/home/aesthetic-clinic.jpg', alt: 'Lege behandelkamer met een wit-blauwe behandeltafel', caption: 'Illustratie: behandelkamer' },
+      href: '/services/medical-tourism',
+      hrefLang: 'en',
+      action: 'Lees de gidsen (Engels)',
+      linksLabel: 'Gerelateerde artikelen',
+      links: [{ label: 'Alle artikelen over dit onderwerp (Engels)', href: '/blog?topic=health', hrefLang: 'en' }],
+    },
+  ],
+  cta: { title: ['Vertel ons', 'over je reis.'], text: 'Vertel welke privéreis je voor ogen hebt en welke hulp je bij de planning wilt.', href: '/nl#contact', action: 'Aanvraag sturen' },
 };
