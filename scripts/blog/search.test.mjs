@@ -5,6 +5,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import ts from 'typescript';
 import * as aliases from '../../lib/blog-aliases.mjs';
+import * as merges from '../../lib/guide-merges.mjs';
 import * as content from '../../lib/blog-content.mjs';
 import * as library from '../../lib/library-content.mjs';
 
@@ -22,6 +23,7 @@ function loadTs(relative) {
   const exports = {};
   cache.set(filename, exports);
   const require = (specifier) => {
+    if (specifier.endsWith('/guide-merges.mjs')) return merges;
     if (specifier.endsWith('/blog-aliases.mjs')) return aliases;
     if (specifier.endsWith('/blog-content.mjs')) return content;
     if (specifier.endsWith('/library-content.mjs')) return library;

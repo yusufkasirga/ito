@@ -37,7 +37,7 @@ const englishGroups: NavigationGroup[] = [
     description: 'Start with the decisions that make your arrival and first few days easier.',
     overview: 'Start here',
     links: [
-      { label: 'Visa & entry', description: 'Find the checks to make for your passport.', href: '/blog/turkey-visa-travel-requirements-2026' },
+      { label: 'Visa & entry', description: 'Find the checks to make for your passport.', href: '/blog/turkey-visa-requirements-2026' },
       { label: 'Airport to your hotel', description: 'Compare Istanbul airport transfers.', href: '/blog/istanbul-airport-transfer' },
       { label: 'Trip costs', description: 'See an example travel budget.', href: '/blog/turkey-trip-cost-2026' },
       { label: 'SIM & mobile data', description: 'Get connected when you arrive.', href: '/blog/turkiye-mobile-data-sim-esim-visitors' },

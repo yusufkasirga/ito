@@ -121,7 +121,7 @@ const sampleDays: readonly [ItineraryDay, ItineraryDay, ItineraryDay] = [
 
 const essentials = [
   { label: 'Visa & entry', href: 'https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa' },
-  { label: 'Istanbul transport', href: '/blog/istanbul-public-transport-tourist-guide' },
+  { label: 'Istanbul transport', href: '/blog/istanbul-public-transport-guide' },
   { label: 'Trip costs', href: '/blog/turkey-trip-cost-2026' },
   { label: 'Where to stay', href: '/blog/where-to-stay-in-istanbul' },
   { label: 'SIM & internet', href: '/blog/turkiye-mobile-data-sim-esim-visitors' },

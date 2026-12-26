@@ -119,6 +119,68 @@
     {
       "type": "p",
       "text": "Taking an hour to verify TDB credentials, Ministry of Health authorization, and written treatment plans prevents costly surprises after landing. We coordinate your visit. Your licensed medical team makes clinical decisions."
+    },
+    {
+      "type": "h2",
+      "text": "Why should multi-implant cases involve both a surgeon and a prosthodontist?"
+    },
+    {
+      "type": "p",
+      "text": "Full-arch rehabilitations and multi-implant bridges demand two distinct skill sets: surgical precision in bone and biomechanical precision in bite alignment. Pairing an oral and maxillofacial surgeon with a specialist prosthodontist ensures implants are positioned at the exact angle, depth, and load distribution required to support durable, balanced prosthetics over the long term."
+    },
+    {
+      "type": "p",
+      "text": "When one generalist rushes both surgery and bite engineering inside a compressed five-day trip, patients face higher risks of misaligned occlusion, screw loosening, jaw-joint strain, or premature ceramic fractures. Planning two staged visits, allowing proper osseointegration between implant placement and final prosthetic loading when clinically indicated, also protects long-term stability."
+    },
+    {
+      "type": "h2",
+      "text": "What lab traceability documents should you request?"
+    },
+    {
+      "type": "p",
+      "text": "Before leaving Türkiye, request complete material traceability records in English so your home dentist can service your work safely years later. Under [EU Medical Device Regulation (EU) 2017/745 Article 18](https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng), implantable medical devices carry strict identification and implant-card expectations across Europe: standards reputable international dental clinics in Türkiye mirror through formal implant passports and manufacturer batch documentation."
+    },
+    {
+      "type": "h3",
+      "text": "Dental Traceability & Discharge Document Checklist"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Implant Passport: Official manufacturer booklet with original peel-off lot/batch stickers showing brand, diameter, length, and tooth position for every implant.",
+        "Abutment & Screw Specifications: Written details of multi-unit abutments and prosthetic screw systems so a dentist at home knows which driver fits.",
+        "Dental Lab Material Certificate: Lab work order stating the exact ceramic or zirconia block brand (e.g., monolithic zirconia vs. lithium disilicate) and shade code.",
+        "Pre- and Post-Op Imaging: Digital copies of your panoramic X-ray and 3D CBCT scan (DICOM files) on USB or secure download.",
+        "Itemized Written Warranty: Clear terms stating what is covered, required home hygiene checkups, and whether flights or hotel nights are excluded in a warranty claim."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Why didn't my dentist's name appear on the TDB search tool?"
+    },
+    {
+      "type": "p",
+      "text": "Double-check Turkish spelling and special characters (ş, ğ, ç, ı, ö, ü) and verify whether the clinic gave you a coordinator's name instead of the treating clinician's legal name."
+    },
+    {
+      "type": "h3",
+      "text": "Are dental crowns and veneers covered by EU MDR implant cards?"
+    },
+    {
+      "type": "p",
+      "text": "Article 18 of Regulation (EU) 2017/745 exempts standard tooth crowns and fillings from statutory implant cards, so for crowns and veneers you should request the dental laboratory's written material certificate and shade record instead."
+    },
+    {
+      "type": "h3",
+      "text": "How many trips to Türkiye do dental implants usually require?"
+    },
+    {
+      "type": "p",
+      "text": "Many multi-implant plans involve two visits separated by three to six months of bone healing, though your licensed surgical and prosthodontic team will determine whether staged or immediate loading is appropriate."
+    },
+    {
+      "type": "p",
+      "text": "As the [CDC Yellow Book on medical tourism](https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html) emphasizes, bringing complete English records back to your local clinician is essential for safe follow-up care. Through our [medical tourism coordination service](https://itineraryofturkiye.com/services/medical-tourism), our two-founder team helps clients build realistic multi-visit dental schedules and organize non-clinical logistics without clinic commissions. Read more at [About Itinerary of Türkiye](https://itineraryofturkiye.com/about)."
     }
   ],
   "faq": [
@@ -145,6 +207,10 @@
     {
       "q": "Can Itinerary of Türkiye verify clinic licenses and organize my visit independently?",
       "a": "Yes. Through our [medical tourism advisory service](https://itineraryofturkiye.com/services/medical-tourism), we help check public licensing records, review written logistical schedules, and plan travel in Istanbul, Antalya, or İzmir without taking clinic commissions."
+    },
+    {
+      "q": "What if a clinic refuses to provide an implant passport with original batch stickers?",
+      "a": "Treat that refusal as a serious red flag. Without manufacturer batch stickers and exact implant dimensions, a dentist in your home country cannot easily order compatible replacement parts."
     }
   ],
   "sources": [
@@ -171,7 +237,16 @@
     {
       "title": "clinical review on PMC",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11276053/"
+    },
+    {
+      "title": "EU Medical Device Regulation (EU) 2017/745 Article 18",
+      "url": "https://eur-lex.europa.eu/eli/reg/2017/745/2026-11-09/eng"
+    },
+    {
+      "title": "CDC Yellow Book on medical tourism",
+      "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-26"
 }

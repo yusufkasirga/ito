@@ -15,11 +15,11 @@ export default function ServicesPage() {
         action: 'See private trip planning',
         linksLabel: 'Related travel guides',
         links: [
-          { label: 'A seven-day route', href: '/blog/7-day-turkey-itinerary-istanbul-cappadocia' },
-          { label: 'Cappadocia balloons', href: '/blog/cappadocia-hot-air-balloon-guide' },
+          { label: 'A seven-day route', href: '/blog/7-day-turkey-itinerary' },
+          { label: 'Cappadocia balloons', href: '/blog/cappadocia-hot-air-balloon-2026' },
           { label: 'The Turkish Riviera', href: '/blog/turkish-riviera-antalya-bodrum-fethiye-guide' },
           { label: 'Istanbul for a first visit', href: '/blog/best-things-to-do-istanbul-first-time' },
-          { label: 'Visa and entry', href: '/blog/turkey-visa-travel-requirements-2026' },
+          { label: 'Visa and entry', href: '/blog/turkey-visa-requirements-2026' },
         ],
       },
       {

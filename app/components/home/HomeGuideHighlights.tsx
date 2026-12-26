@@ -28,7 +28,7 @@ const guides = [
     label: 'When to go',
     title: 'Türkiye, month by month',
     description: 'Compare weather and crowds in Istanbul, Cappadocia and on the coast.',
-    href: '/blog/best-time-to-visit-turkey',
+    href: '/blog/best-time-to-visit-turkiye-month-by-month',
     image: '/images/dest/ephesus.jpg',
     sizes: compactSizes,
   },

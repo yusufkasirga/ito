@@ -354,7 +354,7 @@ export const blogPosts: BlogPost[] = [
       '## Day 4: Fly to Cappadocia',
       'Morning flight to Kayseri or Nevşehir (about one hour), transfer to Göreme or Uçhisar, and spend the afternoon gently: the Göreme Open-Air Museum and a sunset viewpoint. Early night — tomorrow starts before dawn.',
       '## Days 5–6: Balloons and Valleys',
-      'Day five begins with the [sunrise hot-air balloon flight](/blog/cappadocia-hot-air-balloon-guide) — book it for your first possible morning so weather cancellations can be rebooked. Spend the rest of the day recovering slowly: Avanos pottery, a long lunch, cave-hotel terrace time. Day six: hike Rose or Pigeon Valley with a guide, visit Kaymaklı or Derinkuyu underground city, and end at a quiet viewpoint away from the crowds.',
+      'Day five begins with the [sunrise hot-air balloon flight](/blog/cappadocia-hot-air-balloon-2026) — book it for your first possible morning so weather cancellations can be rebooked. Spend the rest of the day recovering slowly: Avanos pottery, a long lunch, cave-hotel terrace time. Day six: hike Rose or Pigeon Valley with a guide, visit Kaymaklı or Derinkuyu underground city, and end at a quiet viewpoint away from the crowds.',
       '## Day 7: Return and Depart',
       'Fly back to Istanbul for your international connection, or extend: with three more days, the [Aegean coast](/blog/turkish-riviera-antalya-bodrum-fethiye-guide) (Ephesus, Şirince) turns this route into the classic Türkiye triangle.',
       "## Picking a single hotel for each base",

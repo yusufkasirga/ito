@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
 import { BLOG_SLUG_ALIASES, getCanonicalBlogSlug } from '@/lib/blog-aliases.mjs';
+import { mergedInto } from '@/lib/guide-merges.mjs';
 import { CONTENT_LOCALES, CONTENT_LOCALE_PATHS, getContentArticles, type ContentArticle, type ContentLocale } from '@/lib/blog-content.mjs';
 import { getLibraryArticles, healthGuideDescription } from '@/lib/library-content.mjs';
 import { getGuideTopic } from '@/lib/guide-topics';
@@ -129,7 +130,8 @@ for (const locale of blogLocales) {
       throw new Error(`Blog alias chains are not allowed: ${locale}/${alias.slug}`);
     }
   }
-  const canonicalEntries = entries.filter((entry) => getCanonicalBlogSlug(entry.slug, locale) === entry.slug);
+  const canonicalEntries = entries.filter((entry) => getCanonicalBlogSlug(entry.slug, locale) === entry.slug
+    && !(locale === 'en' && mergedInto(`/blog/${entry.slug}`)));
   entriesByLocale.set(locale, canonicalEntries
     .map((entry, insertionOrder) => ({ entry, insertionOrder }))
     .sort((a, b) => b.entry.dateISO.localeCompare(a.entry.dateISO) || b.insertionOrder - a.insertionOrder)

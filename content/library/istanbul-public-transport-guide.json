@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "updatedISO": "2026-12-16",
+  "updatedISO": "2026-12-26",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -115,6 +115,67 @@
       "text": "[Şehir Hatları](https://sehirhatlari.istanbul/en/timetables) runs frequent boats from Eminönü, Karaköy, Beşiktaş, and Kabataş to Kadıköy and Üsküdar. You can also connect straight into our [Balat and Fener walking route](https://itineraryofturkiye.com/blog/balat-fener-istanbul-guide) or [Princes' Islands day-trip guide](https://itineraryofturkiye.com/blog/princes-islands-istanbul)."
     },
     {
+      "type": "h2",
+      "text": "Which lines do visitors use most?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "T1 tram (Kabataş to Bağcılar): Kabataş, Karaköy, Eminönü, Sirkeci, Sultanahmet, Beyazıt and Aksaray. It serves Hagia Sophia, the Blue Mosque, Topkapı Palace and the Grand Bazaar, and runs from about 06:00 to midnight.",
+        "M2 metro (Yenikapı to Hacıosman): for stays around Taksim, Şişli and Levent.",
+        "Marmaray: the rail link under the Bosphorus between the European and Asian sides.",
+        "Metrobus: fast over long distances, but the least comfortable choice with luggage."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which lines should you avoid in the rush hour?"
+    },
+    {
+      "type": "p",
+      "text": "Weekday commuter peaks run roughly from 07:00 to 09:30 and from 16:30 to 19:30. In those hours the M2, the Metrobus and the T1 stops at Eminönü, Sirkeci, Sultanahmet, Beyazıt and Aksaray are the most crowded. If your day allows it, ride before or after the peak and check the live service status before leaving the hotel."
+    },
+    {
+      "type": "h3",
+      "text": "Check each leg before relying on a bank card"
+    },
+    {
+      "type": "p",
+      "text": "A card that opens a metro gate may still need a different payment process for the airport coach. Check the fare medium and transfer terms for each leg of the actual journey before setting out. If two people are travelling together, check whether each needs their own ticket or tap. Carry a payment alternative you have already tested, especially for the first ride after landing. [Istanbulkart tariffs and limits](https://www.istanbulkart.istanbul/ucretler-limitler) · [Havaist routes and fares](https://www.hava.ist/duraklar.php?lang=en)"
+    },
+    {
+      "type": "h3",
+      "text": "Choose the easier route when travelling with large cases"
+    },
+    {
+      "type": "p",
+      "text": "Count how many times each person will have to move a packed case between vehicles and platforms. Check the station you will enter, any interchange and the exit closest to the hotel, including live lift status where the operator publishes it. Metro İstanbul lists luggage limits and conditions for additional items. If moving two large cases across a busy interchange would be difficult, compare a direct service with a longer journey. [Metro İstanbul travel rules](https://www.metro.istanbul/en/content/yolculuk_kurallari)"
+    },
+    {
+      "type": "h2",
+      "text": "What is good manners on the metro and tram?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Let passengers get off before you board, and step aside from the doors.",
+        "Keep bags off the seats and close to you.",
+        "Use headphones and keep the volume low.",
+        "Stand to one side on escalators and move out of the corridor before checking a map.",
+        "Offer your seat to older passengers, pregnant women and anyone who needs it more.",
+        "Do not photograph strangers, children in particular, without permission.",
+        "Keep your phone, wallet and passport secure when boarding and leaving a crowded carriage."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When is a taxi the better choice?"
+    },
+    {
+      "type": "p",
+      "text": "Public transport wins in heavy traffic, when your stop is near a metro or tram station, and for Sultanahmet and the other central sights. A taxi is worth it with several large suitcases, when the hotel is far from a station, with elderly relatives or small children, and late at night."
+    },
+    {
       "type": "p",
       "text": "If you want airport transfers, private drivers for out-of-town legs, and realistic daily routing that respects Istanbul's traffic windows, [Itinerary of Türkiye](https://itineraryofturkiye.com/) is an independent, flat-fee advisory run by its two founders."
     }
@@ -185,6 +246,14 @@
     {
       "title": "Şehir Hatları Ferry",
       "url": "https://sehirhatlari.istanbul/en/price-list"
+    },
+    {
+      "title": "Havaist routes and fares",
+      "url": "https://www.hava.ist/duraklar.php?lang=en"
+    },
+    {
+      "title": "Metro İstanbul travel rules",
+      "url": "https://www.metro.istanbul/en/content/yolculuk_kurallari"
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."

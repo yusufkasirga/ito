@@ -2761,6 +2761,7 @@ export const blogArticles: BlogArticle[] = [
       "Eastern Anatolia"
     ],
     "dateISO": "2026-09-25",
+    "updatedISO": "2026-12-26",
     "readTime": "7 min read",
     "excerpt": "When to visit Türkiye for Istanbul, Cappadocia, the coast or the east — a month-by-month guide to weather, crowds and the best places to be.",
     "body": [
@@ -2784,6 +2785,51 @@ export const blogArticles: BlogArticle[] = [
           "Mediterranean and Aegean coast: late May–June and September–October for warm sea without peak crowds.",
           "Southeast (Mardin, Şanlıurfa, Gaziantep): October–April; summers are extremely hot.",
           "Eastern Anatolia and the Black Sea: June–September; Kars and the Eastern Express in winter for snow."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Temperatures and Crowds by Season"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Winter (December to February): Istanbul 8–11°C, Cappadocia 6–9°C with nights down to -5°C, the Aegean and Antalya 14–16°C and rainy. Lowest crowds and rates.",
+          "Early spring (March and April): Istanbul 12–17°C, Cappadocia 12–18°C, the coast 18–22°C. Crowds are moderate and rise in April.",
+          "Late spring (May and June): Istanbul 21–26°C, Cappadocia 22–27°C, the coast 25–31°C, sea at Antalya 20–24°C. Busy but balanced.",
+          "High summer (July and August): Istanbul 28–30°C, Cappadocia 30–32°C, the coast 33–35°C, sea 27–29°C. Peak crowds and hotel rates.",
+          "Autumn (September and October): Istanbul 20–25°C, Cappadocia 18–26°C, the coast 24–30°C, sea 23–27°C. Warm water and easing crowds.",
+          "November: Istanbul about 15°C, Cappadocia about 12°C, the coast about 20°C. Quiet, with shoulder-season prices."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When the Sea Is Warm Enough to Swim"
+      },
+      {
+        "type": "p",
+        "text": "The Mediterranean coast around Antalya, Kaş and Fethiye is comfortable for swimming from mid-May to late October. The cooler Aegean around Bodrum, Çeşme and Ayvalık is best from early June to early October. The sea warms slowly in spring and holds its heat into autumn: off Antalya it ranges from about 17°C in February to 29°C in August, stays near 24–27°C through September and is still around 22–23°C in October. If warm water matters most, September and early October beat May by 4 to 6°C."
+      },
+      {
+        "type": "h2",
+        "text": "When It Is Too Hot for Ephesus and the Southeast"
+      },
+      {
+        "type": "p",
+        "text": "July and August are too hot for comfortable midday sightseeing at Ephesus, where the July average maximum is close to 33°C and the marble streets give little shade. If you must go in summer, be at the gate when it opens at 08:00. Farther east, Şanlıurfa peaks at about 40°C and Mardin at about 39°C in July, so keep the southeast for March to May or October and November."
+      },
+      {
+        "type": "h2",
+        "text": "How Hotel Rates Move Through the Year"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Coastal boutique hotels in Bodrum, Kaş and Antalya often double or triple between May and August.",
+          "Istanbul stays busy in the spring and autumn conference periods and drops by roughly 25 to 45 percent in winter.",
+          "Late May, early June and October give high-season sunshine at rates about 20 to 40 percent lower.",
+          "Ramazan Bayramı and Kurban Bayramı bring domestic surges that fill Bodrum, Alaçatı and Cappadocia months ahead.",
+          "Many seasonal beach clubs and small Aegean hotels close between November and mid-April."
         ]
       },
       {
@@ -2899,6 +2945,39 @@ export const blogArticles: BlogArticle[] = [
       {
         "q": "When is the best time for Cappadocia balloons?",
         "a": "April to June and September to October usually have the most stable flying conditions. Flights run year-round when weather allows, but winter cancellations are more frequent."
+      },
+      {
+        "q": "Can you swim in Türkiye in October?",
+        "a": "Yes. Along the Mediterranean coast (Antalya, Kaş, Kalkan, Fethiye) the sea stays around 22–25°C through October, which makes early to mid-October one of the best swimming windows of the year."
+      },
+      {
+        "q": "When should I avoid visiting Ephesus?",
+        "a": "Avoid the midday hours in July and August, when temperatures climb above 33°C and cruise groups fill the marble streets. In summer, enter at 08:00 when the gates open."
+      },
+      {
+        "q": "When is the best time for southeastern Türkiye (Gaziantep, Şanlıurfa, Mardin)?",
+        "a": "April, May and October, with warm 20–27°C days and cool evenings before summer temperatures climb towards 39–40°C."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Türkiye in four seasons",
+        "url": "https://goturkiye.com/fourseasons",
+        "publisher": "GoTürkiye"
+      },
+      {
+        "title": "Istanbul forecast and climate data",
+        "url": "https://www.mgm.gov.tr/eng/forecast-cities.aspx?m=ISTANBUL",
+        "publisher": "Turkish State Meteorological Service"
+      },
+      {
+        "title": "Sea surface temperatures",
+        "url": "https://www.mgm.gov.tr/eng/marine-sea-surface-temperature.aspx",
+        "publisher": "Turkish State Meteorological Service"
+      },
+      {
+        "title": "Selçuk (Ephesus) climate",
+        "url": "https://visitephesus.org/selcuk-ephesus/climate-and-vegetation/"
       }
     ]
   }
