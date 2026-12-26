@@ -247,7 +247,6 @@ export const homeText: HomeText = {
     title: ['Mühiti dəyişəcək qədər uzaq.', 'Planlaşdıracaq qədər yaxın.'],
     origins: [
       { city: 'Bakı', hours: '3', note: 'İstanbula birbaşa uçuş, təxminən üç saat. İstanbul sizdən bir saat geridədir.' },
-      { city: 'Gəncə', hours: '2½', note: 'İstanbula birbaşa uçuş, təxminən iki saat yarım. İstanbul sizdən bir saat geridədir.' },
     ],
     to: 'İstanbul',
     unit: 'saat',
