@@ -29,7 +29,7 @@
 .metadata { display: flex; flex-wrap: wrap; gap: 10px 24px; color: #65727a; font-size: 14px; line-height: 1.7; }
 .metadata a { color: var(--navy); text-decoration-color: #b4bdbb; }
 .languages { margin-top: 20px; color: #536c73; }
-.languages nav { margin: 0 !important; }
+.languages nav { margin: 0 0 0 -6px !important; }
 .readingGrid { display: grid; grid-template-columns: minmax(0, 850px) minmax(220px, 280px); gap: clamp(36px, 5.5vw, 85px); align-items: start; }
 .article { min-width: 0; }
 .answer { position: relative; padding: 29px 33px 31px; overflow: hidden; border: 1px solid #8ba99f4d; border-radius: 19px; background: #edf2ea; }
