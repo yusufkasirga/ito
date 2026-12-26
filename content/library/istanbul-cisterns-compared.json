@@ -7,7 +7,7 @@
   "status": "published",
   "title": "Basilica Cistern vs Binbirdirek vs Theodosius Cistern Compared",
   "seoTitle": "Istanbul Cisterns Compared: Basilica, Binbirdirek & Şerefiye",
-  "metaDescription": "Compare Basilica, Binbirdirek, and Theodosius (Şerefiye) cisterns: scale, crowds, evening shows, ticket prices, and queues.",
+  "metaDescription": "Compare Basilica, Binbirdirek and Şerefiye cisterns: scale, crowds, the projection show, current Basilica ticket rules and queues.",
   "imageIdeas": [],
   "quickAnswer": "Istanbul's three major Sultanahmet cisterns offer completely different experiences within a five-minute walk of each other. Basilica Cistern (Yerebatan) delivers monumental scale with 336 columns and heavy crowds; Şerefiye (Theodosius) Cistern is compact, uncrowded, and famous for its 360-degree projection mapping; and Binbirdirek (Philoxenos) offers towering stacked columns in a quiet, dry subterranean hall.",
   "category": "Inner Pages — 20 Deep Istanbul Practical & Hidden-Gem Guides",
@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "updatedISO": "2026-12-16",
+  "updatedISO": "2026-12-26",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -49,7 +49,7 @@
           "Basilica (Yerebatan)",
           "6th c. (Justinian I)",
           "336 columns, water reflections, Medusa heads",
-          "1,950 TL day / 3,000 TL night",
+          "2,250 TL e-ticket (checked 26 Dec 2026)",
           "Heavy (midday peak)"
         ],
         [
@@ -63,7 +63,7 @@
           "Theodosius (Şerefiye)",
           "5th c. (Theodosius II)",
           "32 columns, 360° projection mapping show",
-          "900 TL",
+          "Check current rate on Passo",
           "Light"
         ]
       ]
@@ -74,11 +74,11 @@
     },
     {
       "type": "p",
-      "text": "Şerefiye (Theodosius) Cistern delivers Istanbul's best dedicated 360-degree projection mapping show, while Binbirdirek offers the quietest daytime atmosphere and Basilica Cistern's Night Shift (19:30–22:00) trades crowds for moodier illumination and occasional live concerts."
+      "text": "Şerefiye (Theodosius) Cistern delivers Istanbul's best dedicated 360-degree projection mapping show, and Binbirdirek offers the quietest daytime atmosphere. Basilica Cistern no longer advertises an evening session: its official site lists opening hours of 09:00 to 18:00 every day."
     },
     {
       "type": "p",
-      "text": "At [Şerefiye Cistern](https://www.serefiyesarnici.istanbul/Home/Event), custom 3D projection mapping sweeps across the Byzantine brick vaults and Corinthian capitals, narrating Istanbul's \"water civilization\" history with synchronized sound. By contrast, [Basilica Cistern's Night Shift](https://istanbultravelblog.com/basilica-cistern-tickets/) (19:30–22:00, after a 18:30–19:30 changeover closure) keeps the space quieter than daytime hours and periodically hosts acoustic recitals or art installations. If you prefer raw stonework without digital effects or tour-group chatter, Binbirdirek (open 10:00–17:00) feels remarkably still."
+      "text": "At Şerefiye Cistern, custom 3D projection mapping sweeps across the Byzantine brick vaults and Corinthian capitals, narrating Istanbul's \"water civilization\" history with synchronized sound. Basilica Cistern used to sell a separate Night Shift ticket for the evening. The [official Basilica Cistern site](https://www.yerebatansarnici.gov.tr/en/buy-ticket/), now published under the Ministry of Culture and Tourism, shows a single e-ticket and daytime hours only when we checked on 26 December 2026. If you prefer raw stonework without digital effects or tour-group chatter, Binbirdirek feels remarkably still; confirm its hours on Passo before walking over."
     },
     {
       "type": "h2",
@@ -86,11 +86,11 @@
     },
     {
       "type": "p",
-      "text": "Foreign visitors pay 1,950 TL for daytime Basilica Cistern entry (3,000 TL for the Night Shift), compared with 900 TL for Şerefiye (Theodosius) Cistern, and MuseumPass Istanbul is not accepted at any of the three cisterns. Because all three are municipally or separately managed, budget them outside your Ministry of Culture museum pass."
+      "text": "Foreign visitors pay 2,250 TL for the Basilica Cistern e-ticket on the [official Basilica Cistern site](https://www.yerebatansarnici.gov.tr/en/buy-ticket/) (checked 26 December 2026). Payment is by credit or debit card only, an online ticket is valid for 30 days from purchase and one ticket gives one entry. Turkish and Northern Cyprus citizens enter with a MüzeKart instead of a ticket, and there are no discounted tickets. The page does not mention the MuseumPass sold to foreign visitors, so do not count on it. Şerefiye and Binbirdirek are sold separately through Passo, where you should check the current rate."
     },
     {
       "type": "p",
-      "text": "Current comparisons ([Istanbul Authority](https://istanbulauthority.com/en/articles/citerne-basilique-ou-theodose-laquelle-visiter)) show Şerefiye costing less than half of Basilica Cistern's daytime admission while including its projection show. For [Binbirdirek Cistern](https://www.passo.com.tr/en/event-group/binbirdirek-sarnici-passo/526613), verify same-week foreign-visitor pricing and any private-event closures directly on Passo before walking over, as the hall occasionally closes for cultural events."
+      "text": "Şerefiye includes its projection show in the entry ticket. For [Binbirdirek Cistern](https://www.passo.com.tr/en/event-group/binbirdirek-sarnici-passo/526613), verify same-week foreign-visitor pricing and any private-event closures directly on Passo before walking over, as the hall occasionally closes for cultural events."
     },
     {
       "type": "h2",
@@ -111,10 +111,10 @@
     {
       "type": "ul",
       "items": [
-        "Choose Basilica Cistern if it is your first time in Istanbul and you want the iconic Medusa heads and 336-column scale; arrive at 09:00 sharp or buy a Passo e-ticket.",
-        "Choose Theodosius (Şerefiye) Cistern if you want a 360-degree projection mapping show, half the ticket price, wheelchair elevator access, and minimal lines.",
+        "Choose Basilica Cistern if it is your first time in Istanbul and you want the iconic Medusa heads and 336-column scale; arrive at 09:00 sharp or buy the official e-ticket in advance.",
+        "Choose Theodosius (Şerefiye) Cistern if you want a 360-degree projection mapping show, wheelchair elevator access, and minimal lines.",
         "Choose Binbirdirek Cistern if you want a quiet, dry, architecturally raw space with towering double-tiered columns.",
-        "Do not rely on MuseumPass Istanbul: none of the three cisterns accept it.",
+        "Do not rely on a MuseumPass at any of the three. At Basilica Cistern leave large bags and strollers behind: backpacks, suitcases and strollers are not admitted.",
         "Bring a light layer even in summer; underground air stays noticeably cooler and damper than street level."
       ]
     },
@@ -126,7 +126,7 @@
   "faq": [
     {
       "q": "Is MuseumPass Istanbul valid at the Basilica Cistern or Theodosius Cistern?",
-      "a": "No. MuseumPass Istanbul covers Ministry of Culture and Tourism sites and selected National Palaces, not Istanbul's underground cisterns."
+      "a": "Do not count on it. Basilica Cistern’s official ticket page lists its own e-ticket and, for Turkish and Northern Cyprus citizens, MüzeKart; it does not mention the MuseumPass sold to foreign visitors. Şerefiye and Binbirdirek are ticketed separately."
     },
     {
       "q": "Which cistern is best if I only have time for one?",
@@ -137,8 +137,8 @@
       "a": "Budget 35–45 minutes for Basilica Cistern, 25–30 minutes for Theodosius (Şerefiye) including one full projection cycle, and 20–30 minutes for Binbirdirek."
     },
     {
-      "q": "Is the Basilica Cistern Night Shift worth 3,000 TL?",
-      "a": "It is worthwhile if you value thinner crowds, dramatic evening lighting, or a scheduled live musical performance. For pure daytime architecture at lower cost, the 09:00 opening slot is better value."
+      "q": "Does Basilica Cistern still have an evening session?",
+      "a": "Not according to its official site, which lists opening hours of 09:00 to 18:00 every day and a single e-ticket (2,250 TL when checked on 26 December 2026). For thinner crowds, enter at the 09:00 opening."
     },
     {
       "q": "Can you visit all three cisterns in one afternoon?",
@@ -146,7 +146,7 @@
     },
     {
       "q": "Are the cisterns stroller- and wheelchair-friendly?",
-      "a": "Theodosius (Şerefiye) Cistern has elevator access and flat viewing walkways. Basilica Cistern has ramped access at the main entrance and wide raised walkways inside, though low lighting requires extra care."
+      "a": "Theodosius (Şerefiye) Cistern has elevator access and flat viewing walkways. Basilica Cistern does not admit strollers, backpacks or suitcases; babies can be carried in a sling or carrier, and medical aids are exempt."
     }
   ],
   "sources": [
@@ -181,6 +181,10 @@
     {
       "title": "Istanbeautiful Accessibility Guide",
       "url": "https://istanbeautiful.com/serefiye-cistern-istanbul/"
+    },
+    {
+      "title": "Basilica Cistern official site: tickets and visitor rules",
+      "url": "https://www.yerebatansarnici.gov.tr/en/buy-ticket/"
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
