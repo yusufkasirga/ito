@@ -164,7 +164,7 @@ export default function SiteHeaderClient({
       <div className={styles.bar}>
         <Link className={styles.brand} href={home} aria-label="ITO. Itinerary of Türkiye" onClick={closeNavigation}>
           <span className={styles.brandMark} dir="ltr" aria-hidden="true">ito.</span>
-          <span className={styles.brandDescriptor} aria-hidden="true">Itinerary of<br />Türkiye</span>
+          <span className={styles.brandDescriptor} lang="en" aria-hidden="true">Itinerary of<br />Türkiye</span>
         </Link>
         <nav className={styles.desktopNav} aria-label={t.navigation}>
           {groups.map((group) => (
