@@ -1,0 +1,109 @@
+{
+  "id": "hair-of-istanbul",
+  "category": "hair",
+  "name": "Hair of Istanbul",
+  "kind": "Hair transplant clinic",
+  "city": "Istanbul",
+  "district": "Bakırköy",
+  "tier": "reviewed",
+  "officialUrl": "https://www.hairofistanbul.com",
+  "summary": "A clinic in Ataköy that publishes its prices by graft count and its health tourism authorisation number. It names the doctor who plans the hairline and opens the channels, and says it performs one to four operations a day.",
+  "independent": [],
+  "own": [
+    {
+      "text": "Dr. Mahmut Satekin, a medical aesthetics physician, performs the operation, plans the hairline and opens the recipient channels."
+    },
+    {
+      "text": "The team also names a plastic surgeon (Dr. Ahmet Dilber), an anaesthesiologist (Dr. Barış Adaklı) and a cardiologist (Dr. Hayriye Dilber). The anaesthesiologist gives the local anaesthesia."
+    },
+    {
+      "text": "One to four operations a day."
+    },
+    {
+      "text": "Prices by graft count: €3,445 up to 1,500 grafts, €3,945 for 1,501 to 2,500, €4,800 for 2,501 to 3,500 and €5,500 for 3,501 to 4,500. Hotel and VIP transfers add €555."
+    },
+    {
+      "text": "A Ministry of Health international health tourism authorisation certificate, No. AK-0141, and a travel agency certificate, No. 12439, are listed. The site links to a HealthTürkiye entry for a private polyclinic, Özel Yalı Ataköy Polikliniği."
+    },
+    {
+      "text": "Follow-up reviews at set intervals, some of them possible at a consultation office in Dubai."
+    }
+  ],
+  "ownSource": {
+    "label": "Clinic's own website",
+    "url": "https://www.hairofistanbul.com"
+  },
+  "unknowns": [
+    "An independent record: we have not yet confirmed the authorisation number against the ministry record, and we have not found the clinic or its doctors in the ISHRS or JCI listings we read.",
+    "Who extracts and who places the grafts.",
+    "Guarantee or touch-up terms: none are stated.",
+    "How the one to four daily operations are shared among the doctors."
+  ],
+  "ask": [
+    "Who extracts the grafts and who places them in your case?",
+    "How many other patients will be treated on your day, and by whom?",
+    "Is there a written remedy if density falls short?"
+  ],
+  "facts": [
+    [
+      "Address",
+      "Ataköy 2-5-6. Kısım Mah., Rauf Orbay Cad., Yalı Ataköy C Blok No:4, Bakırköy (clinic statement)"
+    ],
+    [
+      "Price",
+      "€3,445 to €5,500 by graft count (clinic statement, read 26 December 2026)"
+    ],
+    [
+      "Operations per day",
+      "One to four (clinic statement)"
+    ],
+    [
+      "Authorisation",
+      "No. AK-0141 (clinic statement, not yet confirmed by us)"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "E1",
+      "label": "Licence and health tourism authorisation",
+      "question": "Is the facility licensed, and authorised to treat international patients?",
+      "status": "stated",
+      "note": "The clinic publishes a health tourism authorisation number, AK-0141. We have not yet confirmed it against the ministry record."
+    },
+    {
+      "id": "E2",
+      "label": "Named doctor and their role",
+      "question": "Does the clinic say in writing which steps the named doctor performs?",
+      "status": "stated",
+      "note": "The clinic names the doctor who plans the hairline and opens the channels. Extraction and implantation are not attributed."
+    },
+    {
+      "id": "E3",
+      "label": "Written, itemised quote",
+      "question": "Is the price given in writing, with what is and is not included?",
+      "status": "stated",
+      "note": "Prices are published by graft count, with the hotel and transfer supplement shown. An itemised personal quote has not been requested yet."
+    },
+    {
+      "id": "E4",
+      "label": "Follow-up and complications",
+      "question": "Is there a written follow-up plan and a remedy if something goes wrong?",
+      "status": "stated",
+      "note": "Follow-up reviews are stated. No guarantee or remedy terms are published."
+    },
+    {
+      "id": "E5",
+      "label": "Sanctions and serious incidents",
+      "question": "Has a serious sanction or a patient death been reported in the last three years?",
+      "status": "partial",
+      "note": "Our press search on 26 December 2026 found no report naming this clinic. A search of court and ministry announcements is still to be done."
+    }
+  ],
+  "reviews": [
+    {
+      "platform": "Trustpilot",
+      "url": "https://www.trustpilot.com/review/hairofistanbul.com"
+    }
+  ],
+  "checkedISO": "2026-12-26"
+}
