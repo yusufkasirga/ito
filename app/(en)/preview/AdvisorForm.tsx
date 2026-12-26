@@ -3,10 +3,12 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { LEAD_TIMELINES, sendLead } from '@/lib/lead-form.mjs';
 import { SHORTLIST_EVENT } from './events';
+import { homeText, type HomeText } from '@/lib/i18n/home/en';
 import styles from './Preview.module.css';
 
-const needs = ['A trip', 'Treatment and a stay', 'Both'] as const;
-const levels = ['Guidance', 'Planned', 'Private', 'Not sure yet'] as const;
+// What the team reads in the enquiry stays English; the visitor sees the words of the page.
+const needs = homeText.form.needs;
+const levels = [...homeText.service.levels.map((item) => item.name), homeText.form.unsure];
 const NOTE_LIMIT = 800;
 
 type Props = {
@@ -24,13 +26,19 @@ type Props = {
   noteMax?: number;
   /** Whether a shortlist or quiz result picked elsewhere on the page is added to the note. */
   listen?: boolean;
+  /** Text of the form in another language, with the names of the three levels. */
+  text?: { form: HomeText['form']; levels: string[]; arrow: string };
+  locale?: string;
 };
 
 /**
  * One-screen enquiry. It records through the site's existing intake, so the
  * team receives the same email and panel record as for the full form.
  */
-export default function AdvisorForm({ context = '', page, submitLabel = 'Send to an advisor', compact = false, title, sub = 'Free first reply from a person in Istanbul, within one working day.', noteLabel = 'Anything we should know', noteRows, noteMax = 500, listen = true }: Props) {
+export default function AdvisorForm({ context = '', page, submitLabel, compact = false, title, sub, noteLabel, noteRows, noteMax = 500, listen = true, text, locale = 'en' }: Props) {
+  const t = text?.form ?? homeText.form;
+  const arrow = text?.arrow ?? homeText.arrow;
+  const levelNames = [...(text?.levels ?? homeText.service.levels.map((item) => item.name)), t.unsure];
   const id = useId();
   const [need, setNeed] = useState<string>(needs[0]);
   const [level, setLevel] = useState<string>(levels[3]);
@@ -64,7 +72,7 @@ export default function AdvisorForm({ context = '', page, submitLabel = 'Send to
     try {
       await sendLead(
         { interest: 'Tourism', country: '', timeline, contact: 'Email', name, email, phone, tripNote },
-        { requestId: requestId.current, page, website },
+        { requestId: requestId.current, page, website, locale },
       );
       setState('done');
     } catch {
@@ -75,63 +83,63 @@ export default function AdvisorForm({ context = '', page, submitLabel = 'Send to
   if (state === 'done') {
     return (
       <div className={`${styles.form} ${styles.formDone}`} role="status">
-        <h3>Thank you, {name.trim().split(' ')[0]}.</h3>
-        <p>Your message is with our team in Istanbul. A person will reply to {email.trim()} within one working day.</p>
+        <h3>{t.thanks.replace('{name}', name.trim().split(' ')[0])}</h3>
+        <p>{t.done.replace('{email}', email.trim())}</p>
       </div>
     );
   }
 
   return (
     <form className={styles.form} onSubmit={submit} noValidate>
-      {title && <><p className={styles.formTitle}>{title}</p><p className={styles.formSub}>{sub}</p></>}
+      {title && <><p className={styles.formTitle}>{title}</p><p className={styles.formSub}>{sub ?? t.sub}</p></>}
       <fieldset className={styles.field}>
-        <legend>What are you planning?</legend>
+        <legend>{t.need}</legend>
         <div className={styles.chips}>
-          {needs.map((item) => <button key={item} type="button" className={styles.chip} aria-pressed={need === item} onClick={() => setNeed(item)}>{item}</button>)}
+          {needs.map((item, index) => <button key={item} type="button" className={styles.chip} aria-pressed={need === item} onClick={() => setNeed(item)}>{t.needs[index]}</button>)}
         </div>
       </fieldset>
       {!compact && (
         <fieldset className={styles.field}>
-          <legend>How much should we take care of?</legend>
+          <legend>{t.level}</legend>
           <div className={styles.chips}>
-            {levels.map((item) => <button key={item} type="button" className={styles.chip} aria-pressed={level === item} onClick={() => setLevel(item)}>{item}</button>)}
+            {levels.map((item, index) => <button key={item} type="button" className={styles.chip} aria-pressed={level === item} onClick={() => setLevel(item)}>{levelNames[index]}</button>)}
           </div>
         </fieldset>
       )}
       <div className={styles.formRow}>
         <p className={styles.field}>
-          <label className={styles.fieldLabel} htmlFor={`${id}-name`}>Your name</label>
+          <label className={styles.fieldLabel} htmlFor={`${id}-name`}>{t.name}</label>
           <input className={styles.input} id={`${id}-name`} value={name} onChange={(event) => setName(event.target.value)} autoComplete="name" maxLength={150} required />
         </p>
         <p className={styles.field}>
-          <label className={styles.fieldLabel} htmlFor={`${id}-when`}>When would you travel?</label>
+          <label className={styles.fieldLabel} htmlFor={`${id}-when`}>{t.when}</label>
           <select className={styles.select} id={`${id}-when`} value={timeline} onChange={(event) => setTimeline(event.target.value)} required>
-            <option value="">Choose</option>
-            {LEAD_TIMELINES.map((item) => <option key={item}>{item}</option>)}
+            <option value="">{t.choose}</option>
+            {LEAD_TIMELINES.map((item, index) => <option key={item} value={item}>{t.timelines[index]}</option>)}
           </select>
         </p>
       </div>
       <div className={styles.formRow}>
         <p className={styles.field}>
-          <label className={styles.fieldLabel} htmlFor={`${id}-email`}>Email</label>
+          <label className={styles.fieldLabel} htmlFor={`${id}-email`}>{t.email}</label>
           <input className={styles.input} id={`${id}-email`} type="email" value={email} onChange={(event) => setEmail(event.target.value)} autoComplete="email" maxLength={254} required />
         </p>
         {!compact && (
         <p className={styles.field}>
-          <label className={styles.fieldLabel} htmlFor={`${id}-phone`}>WhatsApp (optional)</label>
-          <input className={styles.input} id={`${id}-phone`} type="tel" value={phone} onChange={(event) => setPhone(event.target.value)} autoComplete="tel" maxLength={40} placeholder="+44 …" />
+          <label className={styles.fieldLabel} htmlFor={`${id}-phone`}>{t.phone}</label>
+          <input className={styles.input} id={`${id}-phone`} type="tel" value={phone} onChange={(event) => setPhone(event.target.value)} autoComplete="tel" maxLength={40} placeholder={t.phonePlaceholder} dir="ltr" />
         </p>
         )}
       </div>
       <p className={styles.field}>
-        <label className={styles.fieldLabel} htmlFor={`${id}-note`}>{noteLabel}</label>
+        <label className={styles.fieldLabel} htmlFor={`${id}-note`}>{noteLabel ?? t.note}</label>
         <textarea className={styles.textarea} rows={noteRows ?? (compact ? 2 : 4)} id={`${id}-note`} value={note} onChange={(event) => setNote(event.target.value)} maxLength={noteMax} />
       </p>
       <input className={styles.hp} tabIndex={-1} autoComplete="off" aria-hidden="true" value={website} onChange={(event) => setWebsite(event.target.value)} name="website" />
-      {state === 'invalid' && <p className={styles.formError} role="alert">Please add your name, a valid email and when you would travel.</p>}
-      {state === 'failed' && <p className={styles.formError} role="alert">We could not send this just now. Please try again in a moment.</p>}
-      <button className={styles.button} type="submit" disabled={state === 'sending'}>{state === 'sending' ? 'Sending…' : submitLabel}<span aria-hidden="true">→</span></button>
-      <p className={styles.formNote}>A person in Istanbul reads every message. We are paid only by you, never by a clinic, hotel or restaurant.</p>
+      {state === 'invalid' && <p className={styles.formError} role="alert">{t.invalid}</p>}
+      {state === 'failed' && <p className={styles.formError} role="alert">{t.failed}</p>}
+      <button className={styles.button} type="submit" disabled={state === 'sending'}>{state === 'sending' ? t.sending : submitLabel ?? t.submit}<span aria-hidden="true">{arrow}</span></button>
+      <p className={styles.formNote}>{t.foot}</p>
     </form>
   );
 }

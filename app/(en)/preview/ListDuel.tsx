@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { SHORTLIST_EVENT } from './events';
+import { homeText, type HomeText } from '@/lib/i18n/home/en';
 import styles from './Preview.module.css';
 
 export type DuelEntry = {
@@ -21,7 +22,11 @@ export type DuelGroup = { id: string; label: string; entries: DuelEntry[] };
 const initials = (name: string) => name.replace(/^(Prof\. |Dr\. )+/, '').split(/\s+/).slice(0, 2).map((word) => word[0]).join('');
 
 /** Two real entries of the ITO List, the same entry questions, read side by side. No scores. */
-export default function ListDuel({ groups, brief = false, max = 2 }: { groups: DuelGroup[]; brief?: boolean; max?: 2 | 3 }) {
+export default function ListDuel({ groups, brief = false, max = 2, t = homeText.selection, arrow = homeText.arrow, english = '' }: {
+  groups: DuelGroup[]; brief?: boolean; max?: 2 | 3;
+  /** Text of the short comparison on a home page in another language. The full page is English. */
+  t?: HomeText['selection']; arrow?: string; english?: string;
+}) {
   const [groupId, setGroupId] = useState(groups[0].id);
   const group = groups.find((item) => item.id === groupId) ?? groups[0];
   const [picked, setPicked] = useState<string[]>(group.entries.slice(0, 2).map((entry) => entry.id));
@@ -60,15 +65,15 @@ export default function ListDuel({ groups, brief = false, max = 2 }: { groups: D
   return (
     <div className={styles.duel} data-n={pair.length} data-brief={brief}>
       <div className={styles.duelBar}>
-        <div className={styles.duelTabs} role="tablist" aria-label="List categories">
+        <div className={styles.duelTabs} role="tablist" aria-label={t.tabsAria}>
           {groups.map((item) => (
             <button key={item.id} type="button" role="tab" aria-selected={item.id === group.id} onClick={() => change(item)}>{item.label}</button>
           ))}
         </div>
-        <span className={styles.duelLive}>Real entries, read from public records</span>
+        <span className={styles.duelLive}>{t.live}</span>
       </div>
 
-      <ul className={styles.duelPicks} aria-label={`Choose ${max === 3 ? 'two or three' : 'two'}: ${group.label}`}>
+      <ul className={styles.duelPicks} aria-label={max === 3 ? `Choose two or three: ${group.label}` : t.choose.replace('{label}', group.label)}>
         {group.entries.map((entry) => (
           <li key={entry.id}>
             <button type="button" aria-pressed={picked.includes(entry.id)} onClick={() => pick(entry.id)}>
@@ -85,9 +90,9 @@ export default function ListDuel({ groups, brief = false, max = 2 }: { groups: D
             <article key={entry.id} className={`${styles.duelHead} ${styles.duelHeadPlain}`}>
               <div>
                 <p className={styles.duelMark}>{entry.tier}</p>
-                <h3><Link href={`/the-ito-list/${entry.id}`} prefetch={false}>{entry.name}</Link></h3>
+                <h3><Link href={`/the-ito-list/${entry.id}`} prefetch={false} hrefLang={english ? 'en' : undefined}>{entry.name}</Link></h3>
                 <p>{entry.kind} · {entry.place}</p>
-                <p className={styles.duelDate}>Record read {entry.checked}</p>
+                <p className={styles.duelDate}>{t.read.replace('{date}', entry.checked)}</p>
               </div>
             </article>
           ))}
@@ -103,8 +108,8 @@ export default function ListDuel({ groups, brief = false, max = 2 }: { groups: D
                   return (
                     <div key={entry.id} className={styles.duelCell}>
                       <small className={styles.duelWho}>{entry.name}</small>
-                      <span className={styles.duelStatus} data-s={check?.status ?? 'open'}>{check?.statusLabel ?? 'Not confirmed yet'}</span>
-                      <p>{check?.note}</p>
+                      <span className={styles.duelStatus} data-s={check?.status ?? 'open'}>{check?.statusLabel ?? t.status.open}</span>
+                      <p lang={english ? 'en' : undefined}>{check?.note}</p>
                     </div>
                   );
                 })}
@@ -129,8 +134,8 @@ export default function ListDuel({ groups, brief = false, max = 2 }: { groups: D
 
         {brief ? (
           <div className={styles.duelMore}>
-            <p><b>{all.length - rows.length + 1} more rows on the full page</b>, with what to ask each place before you pay. Compare up to three there.</p>
-            <Link className={`${styles.button} ${styles.buttonLight}`} href={full} prefetch={false}>Open the full comparison<span aria-hidden="true">→</span></Link>
+            <p><b>{t.moreStrong.replace('{n}', String(all.length - rows.length + 1))}</b>{t.more}{t.notesEnglish ? ` ${t.notesEnglish}` : ''}</p>
+            <Link className={`${styles.button} ${styles.buttonLight}`} href={full} prefetch={false} hrefLang={english ? 'en' : undefined}>{t.open}{english ? <small className={styles.enTag} lang="en">{english}</small> : null}<span aria-hidden="true">{arrow}</span></Link>
           </div>
         ) : (
           <div className={styles.duelFoot}>

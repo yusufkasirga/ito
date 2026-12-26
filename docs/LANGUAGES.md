@@ -69,6 +69,12 @@ served by Russian first.
    read), and add it to `lib/i18n/messages/index.ts`. That one file holds the
    menu, the home page, the services page, The ITO List page, the footer, the
    enquiry form and the enquiry block.
+   **Then write the home page text** the same way in
+   `lib/i18n/home/<code>.ts` (shape and notes in `lib/i18n/home/en.ts`) and
+   add it to `lib/i18n/home/index.ts`. Every language shows the same home
+   page as English (`app/(en)/components/HomeView.tsx`); a language without
+   this file fails the build. Use departure cities with direct flights to
+   Istanbul for that audience, or leave `abroad.origins` empty.
 4. **Set the status to `live` and `core: true`** in `lib/i18n/locales.mjs`,
    and add the home, services and The ITO List pages to `STATIC_PAGES` and to their groups in
    `LANGUAGE_GROUPS` in `lib/seo/routes.mjs`. The home page is then served by
@@ -96,6 +102,10 @@ served by Russian first.
   the client components; every other language is read on the server and
   passed down as props, so no visitor downloads a language they do not read.
   Client components must not import `lib/i18n/messages/index.ts`.
+- Text of the home page sections: `lib/i18n/home/<code>.ts`, read through
+  `lib/i18n/home/index.ts` on the server. The comparison on the home page
+  uses The ITO List records, whose notes exist in English only; translated
+  pages say so and mark links to English pages with a small "English" tag.
 - Arabic and Persian read right to left. The document sets `dir="rtl"` for
   them and puts Noto Sans Arabic and Noto Naskh Arabic at the head of the two
   font variables (`app/_root/RootDocument.tsx`); the base rules are at the

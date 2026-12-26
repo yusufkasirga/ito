@@ -2,64 +2,21 @@
 
 import Image from 'next/image';
 import { useState } from 'react';
+import { homeText, type HomeText } from '@/lib/i18n/home/en';
 import styles from './Preview.module.css';
 
-type Level = {
-  name: string;
-  cabin: string;
-  price: string;
-  who: string;
-  image: string;
-  /** One line for each moment of the trip, in the order of `moments`. `null` means you handle it yourself. */
-  days: (string | null)[];
-};
-
-const moments = ['Before you book', 'The plan', 'Landing', 'Appointment and big days', 'After you are home'];
-
-const levels: Level[] = [
-  {
-    name: 'Guidance', cabin: 'You fly the same route', price: '$390', who: 'You book everything yourself and want an expert to check it first.',
-    image: '/images/home/galata-tower.jpg',
-    days: [
-      'A one-hour call with an advisor. Your plan or quotes are read against our entry questions.',
-      'A written shortlist from the ITO List, with our notes on each name.',
-      null,
-      null,
-      null,
-    ],
-  },
-  {
-    name: 'Planned', cabin: 'The journey is arranged', price: '$1,900', who: 'You want the whole stay designed and reserved before you fly.',
-    image: '/images/istanbul/ortakoy-mosque.jpg',
-    days: [
-      'Everything in Guidance: the call, the checks and the written shortlist.',
-      'A day-by-day plan with hotels, tables and transfers reserved, and your appointment dates fitted into it.',
-      'A driver we chose is waiting with your name.',
-      'The day is built around your appointment times. Changes are handled before you travel.',
-      null,
-    ],
-  },
-  {
-    name: 'Private', cabin: 'Someone is with you', price: 'from $4,900', who: 'You want a person in Istanbul on your side from landing to take-off.',
-    image: '/images/istanbul/bosphorus-ferry.jpg',
-    days: [
-      'Everything in Planned, with one named advisor from the first message.',
-      'Your plan, kept current by the same person if anything moves.',
-      'An airport welcome and a private driver for the stay.',
-      'An interpreter beside you at clinic visits, and your advisor reachable throughout.',
-      'A follow-up after you are home, from the advisor you already know.',
-    ],
-  },
-];
+const images = ['/images/home/galata-tower.jpg', '/images/istanbul/ortakoy-mosque.jpg', '/images/istanbul/bosphorus-ferry.jpg'];
 
 /** Three levels shown as the same trip, so the difference is what happens to you. */
-export default function Levels() {
+export default function Levels({ t = homeText.service, arrow = homeText.arrow }: { t?: HomeText['service']; arrow?: string }) {
+  const levels = t.levels;
+  const moments = t.moments;
   const [active, setActive] = useState(1);
   const level = levels[active];
 
   return (
     <div className={styles.levels}>
-      <div className={styles.levelTabs} role="tablist" aria-label="Service level">
+      <div className={styles.levelTabs} role="tablist" aria-label={t.tabsAria}>
         {levels.map((item, index) => (
           <button key={item.name} type="button" role="tab" aria-selected={index === active} onClick={() => setActive(index)}>
             <small>{item.cabin}</small>
@@ -72,10 +29,10 @@ export default function Levels() {
       <div className={styles.levelStage}>
         <figure className={styles.levelPhoto}>
           {levels.map((item, index) => (
-            <Image key={item.name} src={item.image} alt="" fill sizes="(max-width: 980px) 100vw, 42vw" data-active={index === active} />
+            <Image key={item.name} src={images[index]} alt="" fill sizes="(max-width: 980px) 100vw, 42vw" data-active={index === active} />
           ))}
           <figcaption>
-            <span>Your trip with</span>
+            <span>{t.tripWith}</span>
             <strong>{level.name}</strong>
             <p>{level.who}</p>
           </figcaption>
@@ -86,20 +43,20 @@ export default function Levels() {
             {moments.map((moment, index) => {
               const text = level.days[index];
               return (
-                <li key={moment} data-yours={text !== null} style={{ '--i': index } as React.CSSProperties}>
+                <li key={moment} data-yours={text !== ''} style={{ '--i': index } as React.CSSProperties}>
                   <b>{moment}</b>
-                  <p>{text ?? 'You handle this yourself.'}</p>
+                  <p>{text || t.yourself}</p>
                 </li>
               );
             })}
           </ol>
           <div className={styles.levelFoot}>
-            <p><b>{level.price}</b> fixed fee, agreed in writing before any work starts.</p>
-            <a className={styles.button} href="#advisor">Ask about {level.name}<span aria-hidden="true">→</span></a>
+            <p><b>{level.price}</b> {t.fee}</p>
+            <a className={styles.button} href="#advisor">{t.ask.replace('{level}', level.name)}<span aria-hidden="true">{arrow}</span></a>
           </div>
         </div>
       </div>
-      <p className={styles.tierNote}>A fixed fee, never a percentage, so we gain nothing from a more expensive choice. Treatment, hotels and tables are paid by you directly to the provider. Something larger than Private is quoted individually.</p>
+      <p className={styles.tierNote}>{t.note}</p>
     </div>
   );
 }

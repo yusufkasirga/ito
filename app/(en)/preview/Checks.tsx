@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { homeText, type HomeText } from '@/lib/i18n/home/en';
 import styles from './Preview.module.css';
 
 /**
@@ -11,7 +12,9 @@ import styles from './Preview.module.css';
  */
 export type CheckGroup = { id: string; label: string; total: number; rows: { id: string; label: string; question: string; verified: number; stated: number }[] };
 
-export default function Checks({ groups }: { groups: CheckGroup[] }) {
+const fill = (text: string, values: Record<string, string | number>) => text.replace(/\{(\w+)\}/g, (_, key) => String(values[key] ?? ''));
+
+export default function Checks({ groups, t = homeText.method }: { groups: CheckGroup[]; t?: HomeText['method'] }) {
   const [category, setCategory] = useState(groups[0].id);
   const group = groups.find((item) => item.id === category) ?? groups[0];
   const rows = group.rows;
@@ -21,12 +24,12 @@ export default function Checks({ groups }: { groups: CheckGroup[] }) {
       <div className={styles.checksPin}>
         <header className={`${styles.wrap} ${styles.checksHead}`}>
           <div>
-            <p className={styles.label}>How we choose</p>
-            <h2 id="method-title">The same questions. <em>For every place.</em></h2>
+            <p className={styles.label}>{t.label}</p>
+            <h2 id="method-title">{t.title[0]} <em>{t.title[1]}</em></h2>
           </div>
           <div>
-            <p>A place is on the ITO List only when every entry question is confirmed from a source we can cite. Until then it is shown as Reviewed, with what is still open.</p>
-            <div className={styles.checksTabs} role="tablist" aria-label="What is being checked">
+            <p>{t.lede}</p>
+            <div className={styles.checksTabs} role="tablist" aria-label={t.tabsAria}>
               {groups.map((item) => (
                 <button key={item.id} type="button" role="tab" aria-selected={item.id === category} onClick={() => setCategory(item.id)}>{item.label}</button>
               ))}
@@ -40,14 +43,14 @@ export default function Checks({ groups }: { groups: CheckGroup[] }) {
                 <span className={styles.checksNo}>{String(index + 1).padStart(2, '0')}</span>
                 <h3>{row.label}</h3>
                 <p>{row.question}</p>
-                <p className={styles.checksProof}><b>Where the {group.total} entries stand today</b>Confirmed independently for {row.verified}. Stated by the place itself for {row.stated}. Still open for {group.total - row.verified - row.stated}.</p>
+                <p className={styles.checksProof}><b>{fill(t.stand, { n: group.total })}</b>{fill(t.standText, { verified: row.verified, stated: row.stated, open: group.total - row.verified - row.stated })}</p>
               </li>
             ))}
             <li className={styles.checksEnd}>
               <span className={styles.checksNo}>◆</span>
-              <h3>Two layers. Nothing for sale.</h3>
-              <p>On the ITO List: every entry question confirmed. Reviewed: a place we have read that still has an open question, shown with the reason.</p>
-              <p className={styles.checksProof}><b>Dated and sourced</b>Each entry shows the date its record was read and where each statement comes from.</p>
+              <h3>{t.endTitle}</h3>
+              <p>{t.endText}</p>
+              <p className={styles.checksProof}><b>{t.endProofLabel}</b>{t.endProof}</p>
             </li>
           </ol>
         </div>

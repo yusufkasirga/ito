@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
 import { getStaticPageAlternates } from '@/lib/site-seo';
-import LocalizedHome from '@/app/(en)/components/LocalizedHome';
+import HomeView from '@/app/(en)/components/HomeView';
 
 const title = 'Турция: путеводители и планирование поездки | Itinerary of Türkiye';
 const description = 'Откройте направления Турции, читайте путеводители и материалы о поездках на лечение или спланируйте частное путешествие с ITO.';
@@ -14,5 +14,5 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  return <LocalizedHome locale="ru" />;
+  return <HomeView locale="ru" />;
 }

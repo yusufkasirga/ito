@@ -3,19 +3,20 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { homeText, type HomeText } from '@/lib/i18n/home/en';
 import styles from './Preview.module.css';
 
-type Look = { key: string; name: string; line: string; image: string; href: string; open: string; film?: string };
+type Look = { key: keyof HomeText['hero']['looks']; image: string; href: string; film?: string };
 
 const looks: Look[] = [
-  { key: 'istanbul', name: 'Istanbul', line: 'Four days between two continents, planned hour by hour.', image: '/videos/loops/galata.jpg', film: '/videos/loops/galata.mp4', href: '/destinations/istanbul', open: 'Open the Istanbul page' },
-  { key: 'hair', name: 'Hair restoration', line: 'Clinics compared on who operates, what is quoted and what follows.', image: '/images/home/hair-restoration.jpg', film: '/videos/loops/hair.mp4', href: '#selection', open: 'Compare clinics' },
-  { key: 'cappadocia', name: 'Cappadocia', line: 'Balloons at dawn, valleys on foot, a cave room that is worth it.', image: '/videos/loops/balloons.jpg', film: '/videos/loops/balloons.mp4', href: '/destinations/cappadocia', open: 'Open Cappadocia' },
-  { key: 'smile', name: 'A new smile', line: 'Dental work planned around healing days, not around a sales call.', image: '/videos/loops/smile.jpg', film: '/videos/loops/smile.mp4', href: '#selection', open: 'Compare clinics' },
-  { key: 'bodrum', name: 'The Aegean', line: 'Bodrum and the coast, for recovery or for no reason at all.', image: '/videos/loops/bodrum.jpg', film: '/videos/loops/bodrum.mp4', href: '/destinations/bodrum', open: 'Open Bodrum' },
-  { key: 'table', name: 'A table', line: 'Restaurants that locals book twice, with honest price bands.', image: '/videos/loops/table.jpg', film: '/videos/loops/table.mp4', href: '#selection', open: 'See the tables' },
-  { key: 'antalya', name: 'Antalya', line: 'Old town mornings and a sea you can swim in until November.', image: '/videos/loops/antalya.jpg', film: '/videos/loops/antalya.mp4', href: '/destinations/antalya', open: 'Open Antalya' },
-  { key: 'stay', name: 'A stay', line: 'Hotels judged on quiet, access and what happens when plans change.', image: '/videos/loops/golden-horn.jpg', film: '/videos/loops/golden-horn.mp4', href: '#selection', open: 'See the hotels' },
+  { key: 'istanbul', image: '/videos/loops/galata.jpg', film: '/videos/loops/galata.mp4', href: '/destinations/istanbul' },
+  { key: 'hair', image: '/images/home/hair-restoration.jpg', film: '/videos/loops/hair.mp4', href: '#selection' },
+  { key: 'cappadocia', image: '/videos/loops/balloons.jpg', film: '/videos/loops/balloons.mp4', href: '/destinations/cappadocia' },
+  { key: 'smile', image: '/videos/loops/smile.jpg', film: '/videos/loops/smile.mp4', href: '#selection' },
+  { key: 'bodrum', image: '/videos/loops/bodrum.jpg', film: '/videos/loops/bodrum.mp4', href: '/destinations/bodrum' },
+  { key: 'table', image: '/videos/loops/table.jpg', film: '/videos/loops/table.mp4', href: '#selection' },
+  { key: 'antalya', image: '/videos/loops/antalya.jpg', film: '/videos/loops/antalya.mp4', href: '/destinations/antalya' },
+  { key: 'stay', image: '/videos/loops/golden-horn.jpg', film: '/videos/loops/golden-horn.mp4', href: '#selection' },
 ];
 
 const DURATION = 1100;
@@ -28,7 +29,7 @@ const optimised = (src: string, width = 828) => `/_next/image?url=${encodeURICom
  * the picked one sits in front, and a ring around it fills until the next turn. Without scripts or motion it is a plain photo
  * with a list of links.
  */
-export default function HeroLooks() {
+export default function HeroLooks({ t = homeText.hero, arrow = homeText.arrow, english = '' }: { t?: HomeText['hero']; arrow?: string; english?: string }) {
   const [active, setActive] = useState(0);
   const canvas = useRef<HTMLCanvasElement>(null);
   const cache = useRef(new Map<string, HTMLImageElement>());
@@ -162,13 +163,14 @@ export default function HeroLooks() {
     setActive(index);
   };
   const look = looks[active];
+  const text = t.looks[look.key];
 
   return (
     <section ref={root} className={styles.looks} aria-labelledby="hero-title">
       <div className={`${styles.wrap} ${styles.looksInner}`}>
         <h1 id="hero-title" className={styles.looksTitle}>
-          <span>Türkiye, chosen</span>
-          <em>with evidence.</em>
+          <span>{t.title[0]}</span>
+          <em>{t.title[1]}</em>
         </h1>
 
         <div className={styles.looksWindow}>
@@ -179,7 +181,7 @@ export default function HeroLooks() {
 
         {moved && <span key={active} className={styles.looksFlow} style={{ backgroundImage: `url("${optimised(looks[active].image, 256)}")` }} aria-hidden="true" />}
 
-        <ul ref={arc} className={styles.looksArc} data-auto={auto && seen} aria-label="What brings you to Türkiye">
+        <ul ref={arc} className={styles.looksArc} data-auto={auto && seen} aria-label={t.aria}>
           {looks.map((item, index) => {
             let offset = index - active;
             if (offset > looks.length / 2 - 1) offset -= looks.length;
@@ -197,7 +199,7 @@ export default function HeroLooks() {
                       </svg>
                     )}
                   </span>
-                  <span>{item.name}</span>
+                  <span>{t.looks[item.key].name}</span>
                 </button>
               </li>
             );
@@ -205,15 +207,15 @@ export default function HeroLooks() {
         </ul>
 
         <div className={styles.looksNote}>
-          <p><b>Pick what brings you.</b> The place changes. The questions we ask stay the same.</p>
-          <a className={`${styles.button} ${styles.buttonLight}`} href="#advisor">Talk to an advisor<span aria-hidden="true">→</span></a>
+          <p><b>{t.noteStrong}</b> {t.note}</p>
+          <a className={`${styles.button} ${styles.buttonLight}`} href="#advisor">{t.cta}<span aria-hidden="true">{arrow}</span></a>
         </div>
 
         <div className={styles.looksCaption} aria-live="polite">
           <div key={active}>
-            <strong>{look.name}</strong>
-            <p>{look.line}</p>
-            <Link href={look.href}>{look.open}<span aria-hidden="true"> →</span></Link>
+            <strong>{text.name}</strong>
+            <p>{text.line}</p>
+            <Link href={look.href} hrefLang={english && look.href.startsWith('/') ? 'en' : undefined}>{text.open}{english && look.href.startsWith('/') ? <small className={styles.enTag} lang="en">{english}</small> : null}<span aria-hidden="true"> {arrow}</span></Link>
           </div>
         </div>
       </div>

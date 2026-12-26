@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/config';
 import { getStaticPageAlternates } from '@/lib/site-seo';
-import LocalizedHome from '@/app/(en)/components/LocalizedHome';
+import HomeView from '@/app/(en)/components/HomeView';
 
 const title = 'Türkei-Reiseführer & persönliche Planung | Itinerary of Türkiye';
 const description = 'Reiseziele entdecken, praktische Ratgeber zu Reisen und Gesundheitsreisen lesen oder eine private Türkei-Reise mit ITO planen.';
@@ -14,5 +14,5 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  return <LocalizedHome locale="de" />;
+  return <HomeView locale="de" />;
 }
