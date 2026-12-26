@@ -9,7 +9,7 @@
   "seoTitle": "Buying or Importing a Car in Türkiye: MA–MZ Plates Guide",
   "metaDescription": "Compare tax-free MA–MZ blue plates, local Turkish car ÖTV taxes, the 24-month foreign car rule, and mandatory Trafik & Kasko insurance.",
   "imageIdeas": [],
-  "quickAnswer": "Foreign residents in Türkiye can either buy a standard local-plate car subject to high ÖTV and KDV taxes, buy or temporarily import a tax-free MA–MZ (\"guest\") plate vehicle through [TURING](https://turing.tr/ytggk-mavi-karne/) with a refundable deposit, or drive a foreign-registered car for up to 730 days under [Ministry of Trade](https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-beraberi-tasitlar) rules.",
+  "quickAnswer": "Foreign residents in Türkiye can either buy a standard local-plate car subject to high ÖTV and KDV taxes, buy or temporarily import a tax-free MA–MZ (\"guest\") plate vehicle through [TURING](https://turing.tr/ytggk-mavi-karne/) with a refundable deposit, or bring in a foreign-registered car under [Ministry of Trade](https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-beraberi-tasitlar) rules. For a foreign national that car may stay only as long as the owner is allowed to stay: 90 days in any 180 without a residence permit, or the length of the residence permit up to a ceiling of 730 days.",
   "category": "Inner Pages — 20 Business, Trade Fair, Real Estate & Legal Guides",
   "focusKeyword": "buying car turkey foreigners",
   "cover": "",
@@ -53,7 +53,7 @@
           "ÖTV & KDV Taxes",
           "Exempt (refundable TURING deposit required)",
           "Paid in full (embedded in local market price)",
-          "Exempt for up to 730 days"
+          "Exempt for the permitted stay (see the limits below)"
         ],
         [
           "Who Can Drive",
@@ -83,15 +83,48 @@
     },
     {
       "type": "h2",
-      "text": "How long can a foreign-registered car stay in Türkiye (24-month rule)?"
+      "text": "How long can a foreign-registered car stay in Türkiye?"
     },
     {
       "type": "p",
-      "text": "Under the [Ministry of Trade's Passenger Vehicle FAQ](https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-beraberi-tasitlar) and [2026 Foreign-Plated Vehicle Passenger Guide](https://ticaret.gov.tr/data/5d4831d913b8762b40ceade8/Rehber-05.01.2026.pdf), a foreign-registered car can stay in Türkiye for up to 730 days (24 months) provided the driver has spent at least 185 days abroad within the 365 days preceding entry, verified automatically via passport entry-exit records."
+      "text": "It depends on who you are, and the 730-day figure does not apply to everyone. The [Ministry of Trade's passenger vehicle FAQ](https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-beraberi-tasitlar) (dated 10 August 2026) and its [2026 Foreign-Plated Vehicle Passenger Guide](https://ticaret.gov.tr/data/5d4831d913b8762b40ceade8/Rehber-05.01.2026.pdf) set these limits, in every case on the condition that the person bringing the car lives abroad and spent at least 185 of the 365 days before entry outside Türkiye."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Who brings the car",
+        "How long it may stay"
+      ],
+      "rows": [
+        [
+          "Turkish citizen, dual citizen or Blue Card holder living abroad",
+          "Up to 730 days"
+        ],
+        [
+          "Foreign national without a residence permit",
+          "90 days in any 180, the same as the personal stay"
+        ],
+        [
+          "Foreign national with a Turkish residence permit",
+          "The period on the residence permit, never more than 730 days"
+        ],
+        [
+          "Company-owned car brought in under a power of attorney",
+          "Up to 90 days"
+        ],
+        [
+          "Rented car",
+          "No longer than the rental contract, within the limits above"
+        ]
+      ]
     },
     {
       "type": "p",
-      "text": "Once the 730-day allowance is exhausted, both the vehicle and the owner must physically remain outside Türkiye for at least 185 days before bringing a foreign-plated car back under the same exemption. Leaving the car in Türkiye while you fly abroad requires notifying customs in advance and committing that no unauthorized person will drive it, or leaving it under customs supervision. If you are planning seasonal stays, our [Türkiye winter travel guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide) covers road conditions and regional driving logistics across colder months."
+      "text": "The 185 days do not have to be continuous, and living abroad means having an actual residence there, not only time spent outside Türkiye. You can check your own count in the e-Devlet service \"yurtdışı yerleşiklik sorgulama\", and the car's expiry date in the Ministry's [Foreign-Plated Vehicle Transactions service](https://ypti.ticaret.gov.tr), which also sends reminder emails. People who retired abroad are exempt from the 185-day condition for the first car they bring in after retirement."
+    },
+    {
+      "type": "p",
+      "text": "Once the full allowance is used, the owner must spend 185 days abroad before bringing the same car or another one; crossing the border and coming straight back does not reset it. To fly out and leave the car behind, either hand it to customs supervision or give an undertaking that nobody else will drive it, at a customs office or online in the same Ministry service. A car brought in this way cannot be sold in Türkiye, and valid traffic insurance must be shown at entry or bought at the border. If you are planning seasonal stays, our [Türkiye winter travel guide](https://itineraryofturkiye.com/blog/turkey-in-winter-premium-travel-guide) covers road conditions and regional driving logistics across colder months."
     },
     {
       "type": "h2",
@@ -135,7 +168,7 @@
     },
     {
       "q": "Do foreign-plated cars need Turkish vehicle inspection (TÜVTÜRK)?",
-      "a": "Foreign-plated cars operating under the 730-day tourist allowance follow their home country's registration validity, whereas MA–MZ and local-plate vehicles registered in Türkiye must pass periodic Turkish TÜVTÜRK safety inspections."
+      "a": "Foreign-plated cars operating under the temporary import allowance follow their home country's registration validity, whereas MA–MZ and local-plate vehicles registered in Türkiye must pass periodic Turkish TÜVTÜRK safety inspections."
     },
     {
       "q": "How is the TURING deposit refunded when I sell an MA–MZ car?",
@@ -147,7 +180,7 @@
     },
     {
       "q": "Can I keep a foreign-plated car in Türkiye while I fly home for a month?",
-      "a": "Yes, provided you submit a formal customs undertaking confirming the vehicle will remain parked and unused during your absence, or store it in a customs-supervised lot as outlined by the Ministry of Trade."
+      "a": "Yes, if you first leave it under customs supervision or give customs an undertaking that nobody else will drive it. The Ministry of Trade accepts the undertaking at a customs office or online in its Foreign-Plated Vehicle Transactions service."
     }
   ],
   "sources": [
@@ -180,5 +213,6 @@
       "url": "https://www.sbm.org.tr/tr/uygulama/trafik-prim-karsilastirmasi-3"
     }
   ],
-  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import."
+  "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
+  "updatedISO": "2026-12-26"
 }
