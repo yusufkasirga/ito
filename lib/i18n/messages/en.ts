@@ -6,6 +6,8 @@ import type { EnquiryMessages, HeaderMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Plan your visit', language: 'Language', navigation: 'Main navigation', open: 'Open menu', close: 'Close menu', menu: 'Explore ITO', search: 'Search guides', guideTopics: 'Blog and guide topics', help: 'Urgent help',
+  cardText: 'Tell us your dates and what you have in mind. A person replies within one working day.',
+  points: ['Paid only by the traveller', 'A person reads every enquiry'],
   groups: [
     {
       id: 'first', label: 'First visit', href: '/#first-visit',
@@ -36,6 +38,7 @@ export const header: HeaderMessages = {
       description: 'Use independent guides to prepare questions, find official registers and read a quote.',
       overview: 'Browse health tourism guides',
       links: [
+        { label: 'The ITO List', description: 'Clinics, hotels and restaurants we have checked.', href: '/the-ito-list' },
         { label: 'Check a clinic', description: 'Know which provider details to verify.', href: '/blog/verify-clinic-in-turkey' },
         { label: 'Read a written quote', description: 'Review the costs and what they include.', href: '/services/reading-medical-quote-turkey' },
         { label: 'Plan for follow-up at home', description: 'Know what to discuss before you travel.', href: '/blog/medical-aftercare-abroad-turkey' },

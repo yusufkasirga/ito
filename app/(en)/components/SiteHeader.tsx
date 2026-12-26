@@ -6,11 +6,10 @@ import SiteHeaderClient from './SiteHeaderClient';
  * client part; the text of any other language is read here, on the server,
  * and handed down, so no visitor downloads a menu they do not read.
  */
-export default function SiteHeader({ locale = 'en', overlay, planningLink }: {
+export default function SiteHeader({ locale = 'en', planningLink }: {
   locale?: string;
-  overlay?: boolean;
   planningLink?: { href: string; label: string };
 }) {
   const messages = locale === 'en' ? undefined : getMessages(locale)?.header;
-  return <SiteHeaderClient locale={messages ? locale : 'en'} messages={messages} overlay={overlay} planningLink={planningLink} />;
+  return <SiteHeaderClient locale={messages ? locale : 'en'} messages={messages} planningLink={planningLink} />;
 }

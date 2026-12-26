@@ -26,6 +26,10 @@ export type HeaderMessages = {
   contactHref?: string;
   /** Where "search guides" goes. Default: the guide index of the language. */
   searchHref?: string;
+  /** One sentence under the title of the contact card in the wide menu. */
+  cardText?: string;
+  /** Short facts in the strip under the wide menu. Only what we can show to be true. */
+  points?: string[];
   /** Links outside the language's own prefix are marked "English" automatically. */
   groups: NavigationGroup[];
 };
