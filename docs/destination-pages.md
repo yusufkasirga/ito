@@ -18,7 +18,7 @@ One file per place in `app/destinations/entries/<slug>.ts`, exported as a `Desti
 
 ## Gallery
 
-The image-led template tells the place section by section, so each entry also carries `gallery`: five or six verified photos (`public/images/dest/<slug>/<nn>-<subject>.jpg`, 1920 px wide), the first being the establishing shot. Each has `alt`, the `subject` it illustrates and a `credit`. Checked and rejected so far: photos titled Uzuncaburç or "Roman columns, Mersin" on Pexels that actually show the Temple of Apollo at Side, and ski photos with fir forest (Erciyes has no trees). Still missing: Kültepe, Soğanlı and food for Kayseri; the sinkholes, Tarsus, Kanlıdivane and Anamur for Mersin.
+The image-led template tells the place section by section, so each entry also carries `gallery`: five or six verified photos (`public/images/dest/<slug>/<nn>-<subject>.jpg`, 1920 px wide), the first being the establishing shot. Each has `alt`, the `subject` it illustrates and a `credit`. Aim for six to eight landscape frames at least 1920 px wide; portrait frames only suit district cards. The first frame opens the page full-screen, so prefer one with sky or a plain area on the left. The template matches a photo to a section when `subject` appears inside an attraction or district name, so write `subject` exactly as that name (for example `Mount Erciyes`, `Talas`). Checked and rejected so far: photos titled Uzuncaburç or "Roman columns, Mersin" on Pexels that actually show the Temple of Apollo at Side, and ski photos with fir forest (Erciyes has no trees). Still missing: Kültepe, Soğanlı and food for Kayseri; the sinkholes, Tarsus, Kanlıdivane and Anamur for Mersin.
 
 ## Rules
 
