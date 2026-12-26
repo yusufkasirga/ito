@@ -26,6 +26,10 @@ const nextConfig: NextConfig = {
       ...getBlogAliasRedirects(),
       ...getGuideMergeRedirects(),
       { source: "/blogs/:path*", destination: "/blog/:path*", permanent: true },
+      // The design preview became the home page; its sample pages are gone.
+      { source: "/preview", destination: "/", permanent: false },
+      { source: "/preview/destinations/:slug", destination: "/destinations/:slug", permanent: false },
+      { source: "/preview/:path*", destination: "/", permanent: false },
       // The destination index lives at /all-turkiye-destinations; the bare folder address had no page.
       { source: "/destinations", destination: "/all-turkiye-destinations", permanent: true },
       { source: "/de/blogs/:path*", destination: "/de/blog/:path*", permanent: true },

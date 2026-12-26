@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { SHORTLIST_EVENT } from './CompareTool';
+import { SHORTLIST_EVENT } from './events';
 import styles from './Preview.module.css';
 
 const questions = [
