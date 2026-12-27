@@ -84,6 +84,7 @@
 .header a.stripWhatsapp { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; margin-inline-start: auto; color: #fff; font-family: var(--head); font-size: 16px; font-weight: 600; text-decoration: none; }
 .stripWhatsapp svg { color: var(--mint); }
 .mobile { pointer-events: auto; position: fixed; inset: 0; width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: clamp(22px, 5vw, 40px) max(26px, calc((100vw - 610px) / 2)) max(35px, env(safe-area-inset-bottom)); overflow-y: auto; overscroll-behavior: contain; border: 0; color: var(--ivory); background: var(--navy); }
+.mobile, .mobile * { box-sizing: border-box; }
 .mobile::backdrop { background: var(--navy); }
 .mobileTop { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-bottom: 20px; }
 .mobileTop h2 { margin: 0; font-family: var(--head); font-size: clamp(28px, 6vw, 42px); font-weight: 500; letter-spacing: -.035em; line-height: 1.1; }
@@ -111,7 +112,7 @@
 .mobileFeature { margin-top: 8px; padding: 10px 12px; border: 1px solid rgb(143 227 212 / 24%); border-radius: 99px; color: var(--mint); background: rgb(143 227 212 / 8%); }
 .mobileOverview::after, .mobileFeature::after { content: '→'; }
 .mobile :is(.mobileLink, .mobileOverview, .mobileFeature):hover .linkCopy > span:first-child { text-decoration: underline; text-underline-offset: 4px; }
-.mobileContact { width: 100%; margin-top: 22px; min-height: 49px; font-size: 15px; }
+.header a.mobileContact { width: 100%; margin-top: 22px; min-height: 49px; font-size: 15px; }
 .mobileLanguages { display: flex; flex-wrap: wrap; gap: 5px 24px; margin: 24px 0 12px; }
 .mobileLanguages a { display: inline-flex; align-items: center; min-height: 44px; color: var(--stone); font-size: 14px; text-decoration: none; }
 .mobileLanguages a[aria-current] { color: var(--mint); text-decoration: underline; text-underline-offset: 6px; }
@@ -121,11 +122,11 @@
   .bar { gap: 6px; padding-inline: 8px; }
   .navButton { gap: 6px; padding-inline: 9px; font-size: 13.5px; }
   .brandDescriptor, .contactArrow { display: none; }
-  .contact { padding-inline: 14px; font-size: 13.5px; }
+  .header a.contact { padding-inline: 14px; font-size: 13.5px; }
   .language summary { padding-inline: 6px; }
 }
 @media (max-width: 1279px) {
-  .desktopNav, .contact, .panel { display: none; }
+  .desktopNav, .header a.contact, .panel { display: none; }
   .toggle { display: inline-flex; }
   .header { padding: 10px 12px 0; }
   .bar { min-height: 56px; padding: 0 7px; }
