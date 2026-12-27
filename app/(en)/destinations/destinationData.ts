@@ -1085,7 +1085,7 @@ const coreDestinations: Destination[] = [
       howLong: '1–2 days.',
       gettingThere: 'Amasya Merzifon Airport (MZH) is about 45 minutes away; Samsun is about two hours by road.',
     },
-    pairWith: ['safranbolu', 'sinop', 'ankara', 'sivas'],
+    pairWith: ['safranbolu', 'sinop', 'ankara', 'sivas', 'samsun'],
     faq: [
       { q: 'Is Amasya worth visiting?', a: 'Yes, for its setting: the riverside houses under the rock tombs are one of the most memorable townscapes in Türkiye.' },
       { q: 'How long do you need in Amasya?', a: 'One full day covers the main sights; an overnight stay lets you see the houses lit up at night.' },
@@ -1115,7 +1115,7 @@ const coreDestinations: Destination[] = [
       howLong: '2–3 days.',
       gettingThere: 'Sinop Airport (NOP) has flights from Istanbul; Samsun is about 2.5 hours by road.',
     },
-    pairWith: ['amasya', 'trabzon'],
+    pairWith: ['amasya', 'trabzon', 'samsun'],
     faq: [
       { q: 'Is Sinop good for a beach holiday?', a: 'Yes, in summer. The water is cooler than on the Mediterranean, and the beaches are much quieter.' },
       { q: 'What is Sinop known for?', a: 'Its historic prison, its natural harbour, and as the birthplace of Diogenes.' },

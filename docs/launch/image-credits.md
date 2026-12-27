@@ -108,6 +108,7 @@ Pexels License. Her kare o ile ait olduğu görsel olarak kontrol edilerek seçi
 - `public/images/dest/kayseri.jpg`: https://www.pexels.com/photo/welcome-billboard-of-mount-erciyes-kayseri-turkey-19271759/ (Ahmed)
 - `public/images/dest/mersin.jpg`: https://www.pexels.com/photo/a-view-of-the-maiden-s-castle-in-turkey-13434044/ (Berfin Bilkay)
 - `public/images/dest/sivas.jpg`: https://www.pexels.com/photo/aerial-view-of-gok-medrese-in-sivas-turkey-36884065/ (Yunuscan Zeybek)
+- `public/images/dest/samsun.jpg`: https://www.pexels.com/photo/scenic-view-of-kizilirmak-river-canyon-in-samsun-38877420/ (Nrlh Semiz)
 
 ## İl sayfaları galeri kareleri (26 Ara 2026, Pexels)
 Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
@@ -123,6 +124,14 @@ Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
 - `public/images/dest/sivas/04-city-square-sifaiye.jpg`: https://www.pexels.com/photo/aerial-view-of-sivas-city-center-turkey-36884058/ (Yunuscan Zeybek)
 - `public/images/dest/sivas/05-divrigi-great-mosque.jpg`: https://www.pexels.com/photo/aerial-view-of-ancient-mosque-in-turkey-39551089/ (Murat Köse)
 - `public/images/dest/sivas/06-railway-station.jpg`: https://www.pexels.com/photo/historic-steam-locomotive-at-sivas-railway-station-36884062/ (Yunuscan Zeybek)
+- `public/images/dest/samsun/01-samsun-sunset.jpg`: https://www.pexels.com/photo/gun-batimi-27978377/ (Lensloji)
+- `public/images/dest/samsun/02-bandirma-ship.jpg` (cropped): https://www.pexels.com/photo/historic-bandirma-ship-with-turkish-flag-39740348/ (irembeyzay)
+- `public/images/dest/samsun/03-statue-of-honour.jpg` (cropped): https://www.pexels.com/photo/ataturk-monument-in-samsun-at-dusk-39430234/ (Tolga Osman Tunca)
+- `public/images/dest/samsun/04-samsun-harbour.jpg`: https://www.pexels.com/photo/serene-view-of-samsun-harbor-overlooking-the-black-sea-38915664/ (Nrlh Semiz)
+- `public/images/dest/samsun/05-atakum-beach.jpg`: https://www.pexels.com/photo/beach-and-pier-in-samsun-turkiye-on-a-sunny-day-37817184/ (tiredtraveller)
+- `public/images/dest/samsun/06-kizilirmak-delta.jpg`: https://www.pexels.com/photo/buffalo-relaxing-in-wetlands-of-samsun-turkiye-38612295/ (syd.trgt)
+- `public/images/dest/samsun/07-sahinkaya-canyon.jpg`: https://www.pexels.com/photo/scenic-view-of-kizilirmak-river-canyon-in-samsun-38877420/ (Nrlh Semiz)
+- `public/images/dest/samsun/08-vezirkopru-lake.jpg`: https://www.pexels.com/photo/vezirkopru-sahinkaya-kanyonu-18730506/ (Fatma Özel)
 
 ## Home page loops (Pexels videos, Pexels licence)
 

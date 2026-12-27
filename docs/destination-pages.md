@@ -1,10 +1,10 @@
 # Destination pages: provinces and districts
 
-Goal: a guide page under `/destinations/<slug>` for each of Türkiye's 81 provinces, plus the districts that are travel destinations in their own right. Two new pages a day at most. Publishing fewer is expected when a place cannot be verified.
+Goal: a guide page under `/destinations/<slug>` for each of Türkiye's 81 provinces, plus the districts that are travel destinations in their own right. One new page a day at most. Publishing fewer is expected when a place cannot be verified.
 
 ## Where a page lives
 
-One file per place in `app/(en)/destinations/entries/<slug>.ts`, exported as a `Destination` and added to the array in `app/(en)/destinations/entries/index.ts`. Add the place to `DESTINATIONS` in `app/all-turkiye-destinations/page.tsx`. Sitemap, FAQ and breadcrumb schema, related guides and the pairing links are generated from the entry. The entry is plain data, so it can move to a new page template without rewriting.
+One file per place in `app/(en)/destinations/entries/<slug>.ts`, exported as a `Destination` and added to the array in `app/(en)/destinations/entries/index.ts`. Add the place to `DESTINATIONS` in `app/(en)/all-turkiye-destinations/page.tsx`. Sitemap, FAQ and breadcrumb schema, related guides and the pairing links are generated from the entry. The entry is plain data, so it can move to a new page template without rewriting.
 
 ## What every page must carry
 
@@ -22,7 +22,7 @@ Each entry ends with `plans`: short itineraries for 1, 3 and 7 days (`{ days, ti
 
 ## Gallery
 
-The image-led template tells the place section by section, so each entry also carries `gallery`: five or six verified photos (`public/images/dest/<slug>/<nn>-<subject>.jpg`, 1920 px wide), the first being the establishing shot. Each has `alt`, the `subject` it illustrates and a `credit`. Aim for six to eight landscape frames at least 1920 px wide; portrait frames only suit district cards. The first frame opens the page full-screen, so prefer one whose upper half is calm or dark (sky, sea, a plain wall), because the city name is set over it. The template matches a photo to a section when `subject` appears inside an attraction or district name, so write `subject` exactly as that name (for example `Mount Erciyes`, `Talas`). Checked and rejected so far: photos titled Uzuncaburç or "Roman columns, Mersin" on Pexels that actually show the Temple of Apollo at Side, and ski photos with fir forest (Erciyes has no trees). Still missing: Kültepe, Soğanlı and food for Kayseri; the sinkholes, Tarsus, Kanlıdivane and Anamur for Mersin; a close view of the Buruciye, Kangal and Şarkışla for Sivas. Gökpınar Lake in Gürün was left off the Sivas page because no source for it could be opened on the day (the unlabelled Pexels aerial 36884069 probably shows it).
+The image-led template tells the place section by section, so each entry also carries `gallery`: five or six verified photos (`public/images/dest/<slug>/<nn>-<subject>.jpg`, 1920 px wide), the first being the establishing shot. Each has `alt`, the `subject` it illustrates and a `credit`. Aim for six to eight landscape frames at least 1920 px wide; portrait frames only suit district cards. The first frame opens the page full-screen, so prefer one whose upper half is calm or dark (sky, sea, a plain wall), because the city name is set over it. The template matches a photo to a section when `subject` appears inside an attraction or district name, so write `subject` exactly as that name (for example `Mount Erciyes`, `Talas`). Checked and rejected so far: photos titled Uzuncaburç or "Roman columns, Mersin" on Pexels that actually show the Temple of Apollo at Side, and ski photos with fir forest (Erciyes has no trees). Still missing: Kültepe, Soğanlı and food for Kayseri; the sinkholes, Tarsus, Kanlıdivane and Anamur for Mersin; a close view of the Buruciye, Kangal and Şarkışla for Sivas; Göğceli Mosque, the Samsun and Gazi museums, Amisos Hill, Havza and Ladik for Samsun. Gökpınar Lake in Gürün was left off the Sivas page because no source for it could be opened on the day (the unlabelled Pexels aerial 36884069 probably shows it).
 
 ## Rules
 
@@ -38,7 +38,7 @@ The image-led template tells the place section by section, so each entry also ca
 
 By foreign visitor demand, not alphabet.
 
-Provinces with no page yet (46): Samsun, Kastamonu, Bolu, Isparta, Çorum, Aksaray, Niğde, Kütahya, Manisa, Tokat, Ordu, Giresun, Malatya, Elazığ, Batman, Ağrı, Tekirdağ, Kırklareli, Kocaeli, Sakarya, Yalova, Bartın, Zonguldak, Burdur, Kahramanmaraş, Erzincan, Tunceli, Iğdır, Ardahan, Uşak, Karaman, Bilecik, Düzce, Gümüşhane, Bayburt, Çankırı, Yozgat, Kırşehir, Kırıkkale, Siirt, Muş, Bingöl, Hakkâri, Şırnak, Kilis, Osmaniye.
+Provinces with no page yet (45): Kastamonu, Bolu, Isparta, Çorum, Aksaray, Niğde, Kütahya, Manisa, Tokat, Ordu, Giresun, Malatya, Elazığ, Batman, Ağrı, Tekirdağ, Kırklareli, Kocaeli, Sakarya, Yalova, Bartın, Zonguldak, Burdur, Kahramanmaraş, Erzincan, Tunceli, Iğdır, Ardahan, Uşak, Karaman, Bilecik, Düzce, Gümüşhane, Bayburt, Çankırı, Yozgat, Kırşehir, Kırıkkale, Siirt, Muş, Bingöl, Hakkâri, Şırnak, Kilis, Osmaniye.
 
 Provinces covered only through a district or site page, to get a province page later (7): Muğla, Aydın, Balıkesir, Denizli, Nevşehir, Karabük, Adıyaman.
 
