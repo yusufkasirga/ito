@@ -34,7 +34,7 @@ export default function WhatsAppTracker() {
       const source = explicit || floating || section || landmark || 'other';
 
       const path = window.location.pathname;
-      const locale = path.startsWith('/de') ? 'de' : path.startsWith('/ru') ? 'ru' : 'en';
+      const locale = document.documentElement.lang || 'en';
 
       track('whatsapp_click', { source, locale, path });
       pushDataLayer('whatsapp_click', { wa_source: source, locale });
