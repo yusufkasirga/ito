@@ -28,10 +28,6 @@
     },
     {
       "type": "p",
-      "text": "Prices change on 1 April 2027, when the new foreign-visitor tariff starts: Ephesus €45 and Hierapolis–Pamukkale €35. Until 31 March 2027 the prices above still apply. Our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027) has the full list; check [muze.gov.tr](https://muze.gov.tr/) for your visit date before buying."
-    },
-    {
-      "type": "p",
       "text": "Ten days is the threshold where Türkiye stops feeling like a checklist. On a [7-day Türkiye itinerary](https://itineraryofturkiye.com/blog/7-day-turkey-itinerary), every afternoon is tightly scripted. Adding three extra days lets you walk Istanbul's Asian side in Kadıköy, hike Red Valley in Cappadocia after the tour vans leave, and wake up by the sea or thermal springs without sprinting for an airport transfer."
     },
     {
@@ -89,6 +85,10 @@
           "For a slower stay with time for a swim or a boat trip when conditions permit."
         ]
       ]
+    },
+    {
+      "type": "p",
+      "text": "Travelling on or after 1 April 2027? The ticket prices on this page run until 31 March 2027. The announced foreign-visitor tariff from 1 April is €45 for Ephesus and €35 for Hierapolis–Pamukkale. Our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027) has the full list; check [muze.gov.tr](https://muze.gov.tr/) for your visit date before buying."
     },
     {
       "type": "p",
@@ -192,5 +192,5 @@
     }
   ],
   "provenance": "Owner-supplied manuscript imported from .docx; structure checked automatically, not independently fact-checked by the import.",
-  "updatedISO": "2026-12-16"
+  "updatedISO": "2026-12-28"
 }
