@@ -1,0 +1,198 @@
+import type { BlogLocale } from './blogCatalog';
+
+/**
+ * Offers that continue the question of one guide, instead of a general "contact us".
+ * A guide listed here gets the offer box and one suggested next read inside the
+ * text, a WhatsApp bar on small screens, and (in English) a side form that asks
+ * for the same thing. All WhatsApp links open with `whatsapp` already written.
+ *
+ * What an offer may promise: a free first reply from a person, within one working
+ * day. No booking, transfer, payment or clinic arrangement until the licence
+ * numbers are published, and no request for medical details in a health guide.
+ */
+export type ArticleOffer = {
+  /** The box stands before this h2 (1 is the first h2 of the guide). */
+  beforeSection: number;
+  label: string;
+  title: string;
+  text: string;
+  /** A limit the reader should know before writing. */
+  note?: string;
+  button: string;
+  /** One short line for the bar on small screens. */
+  bar: string;
+  /** The message the visitor starts with; "…" marks what they fill in. */
+  whatsapp: string;
+  /** English guides show a form beside the text; these are its words. */
+  form?: { title: string; sub?: string; note: string; submit: string };
+  next: { beforeSection: number; slug: string; href?: string; title: string; reason: string };
+};
+
+export const offerUI: Record<BlogLocale, {
+  /** The site answers in all of its languages; a translated guide names its own. */
+  language: string; form: string; next: string; bar: string; close: string;
+}> = {
+  en: { language: 'Write in your own language. We reply in 20.', form: 'Or send a short form', next: 'Read next', bar: 'Write in your own language', close: 'Hide the WhatsApp bar' },
+  de: { language: 'Schreiben Sie auf Deutsch. Wir antworten auf Deutsch.', form: 'Oder kurz per Formular', next: 'Als Nächstes lesen', bar: 'Auf Deutsch schreiben', close: 'WhatsApp-Leiste ausblenden' },
+  es: { language: 'Escríbenos en español. Te respondemos en español.', form: 'O envía un formulario breve', next: 'Sigue leyendo', bar: 'Escríbenos en español', close: 'Ocultar la barra de WhatsApp' },
+  ko: { language: '한국어로 보내 주세요. 한국어로 답해 드립니다.', form: '간단한 양식으로 보내기', next: '이어서 읽기', bar: '한국어로 문의하세요', close: 'WhatsApp 막대 숨기기' },
+  'zh-CN': { language: '请用中文留言，我们用中文回复。', form: '或填写简短表单', next: '接着读', bar: '可以用中文咨询', close: '隐藏 WhatsApp 栏' },
+  ru: { language: 'Пишите по-русски. Мы ответим по-русски.', form: 'Или отправьте короткую форму', next: 'Читайте дальше', bar: 'Пишите по-русски', close: 'Скрыть панель WhatsApp' },
+};
+
+type Entry = {
+  /** Last day (Istanbul) the offer makes sense. Later builds leave it out. */
+  until?: string;
+  text: Partial<Record<BlogLocale, ArticleOffer>>;
+};
+
+const FREE_EVENTS = 'istanbul-free-new-years-eve-2026-confirmed-events';
+const FIRST_JANUARY = 'istanbul-1-january-2027-open-closed';
+
+export const offers: Record<string, Entry> = {
+  'istanbul-new-years-eve-2027-transport': {
+    until: '2026-12-31',
+    text: {
+      en: {
+        beforeSection: 4,
+        label: 'Your night, your route',
+        title: 'Which line gets you back to your hotel?',
+        text: 'Tell us where you are staying and where you want to be at midnight. A person in Istanbul checks it against the latest city notice and writes back with your way home and a second option. Free.',
+        note: 'We reply within one working day, so write before the 31st if you can.',
+        button: 'Ask about my route',
+        bar: 'Ask about your way home',
+        whatsapp: 'Hello, I read your New Year\'s Eve transport guide.\nMy hotel is in: …\nAt midnight I would like to be in: …\nWe are … people.',
+        form: { title: 'Ask about your way home', sub: 'Free reply from a person in Istanbul, within one working day.', note: 'Your hotel area, and where you want to be at midnight', submit: 'Ask about my route' },
+        next: { beforeSection: 5, slug: FREE_EVENTS, title: 'Free New Year\'s Eve in Istanbul: what is confirmed', reason: 'Not sure where to be at midnight yet?' },
+      },
+      de: {
+        beforeSection: 4,
+        label: 'Ihr Abend, Ihr Heimweg',
+        title: 'Mit welcher Linie kommen Sie zurück ins Hotel?',
+        text: 'Schreiben Sie uns, wo Sie wohnen und wo Sie um Mitternacht sein möchten. Jemand aus unserem Team in Istanbul gleicht das mit der aktuellen Mitteilung der Stadt ab und nennt Ihnen Ihren Heimweg und eine Alternative. Kostenlos.',
+        note: 'Wir antworten innerhalb eines Werktags. Schreiben Sie uns möglichst vor dem 31.',
+        button: 'Heimweg erfragen',
+        bar: 'Ihr Heimweg an Silvester',
+        whatsapp: 'Hallo, ich habe Ihren Ratgeber zum Nahverkehr an Silvester gelesen.\nMein Hotel liegt in: …\nUm Mitternacht möchte ich hier sein: …\nWir sind … Personen.',
+        next: { beforeSection: 5, slug: FREE_EVENTS, title: 'Silvester in Istanbul kostenlos: Was feststeht', reason: 'Sie wissen noch nicht, wo Sie um Mitternacht sein möchten?' },
+      },
+      es: {
+        beforeSection: 4,
+        label: 'Tu noche, tu camino de vuelta',
+        title: '¿Qué línea te lleva de vuelta al hotel?',
+        text: 'Dinos dónde te alojas y dónde quieres estar a medianoche. Una persona en Estambul lo comprueba con el último aviso de la ciudad y te escribe con tu camino de vuelta y una segunda opción. Gratis.',
+        note: 'Respondemos en un día laborable. Si puedes, escríbenos antes del 31.',
+        button: 'Preguntar por mi ruta',
+        bar: 'Pregunta cómo volver al hotel',
+        whatsapp: 'Hola, he leído la guía de ITO sobre el transporte en Nochevieja.\nMi hotel está en: …\nA medianoche me gustaría estar en: …\nSomos … personas.',
+        next: { beforeSection: 5, slug: FREE_EVENTS, title: 'Nochevieja gratis en Estambul: lo confirmado', reason: '¿Aún no sabes dónde estar a medianoche?' },
+      },
+      ko: {
+        beforeSection: 4,
+        label: '나에게 맞는 귀갓길',
+        title: '숙소까지 어떤 노선으로 돌아갈 수 있을까요?',
+        text: '숙소 위치와 자정에 있고 싶은 곳을 알려 주세요. 이스탄불에 있는 담당자가 시의 최신 공지를 확인한 뒤 돌아가는 길과 대안을 하나 더 적어 보내 드립니다. 무료입니다.',
+        note: '영업일 기준 하루 안에 답해 드립니다. 가능하면 31일 전에 보내 주세요.',
+        button: '귀갓길 문의하기',
+        bar: '숙소로 돌아가는 길 문의',
+        whatsapp: '안녕하세요, 새해 전야 교통 가이드를 읽었습니다.\n숙소 위치: …\n자정에 있고 싶은 곳: …\n인원: …명',
+        next: { beforeSection: 5, slug: FREE_EVENTS, title: '이스탄불 무료 새해맞이: 확정된 행사', reason: '자정에 어디에 있을지 아직 정하지 못하셨나요?' },
+      },
+      'zh-CN': {
+        beforeSection: 4,
+        label: '您的跨年夜，您的回程',
+        title: '哪条线路能送您回酒店？',
+        text: '告诉我们您住在哪里、零点想在哪里。我们在伊斯坦布尔的工作人员会对照市政府的最新通知，写信告诉您回程路线和一个备选方案。免费。',
+        note: '我们在一个工作日内回复，请尽量在 31 日之前留言。',
+        button: '咨询我的回程路线',
+        bar: '咨询回酒店的路线',
+        whatsapp: '您好，我读了你们的跨年夜交通指南。\n我的酒店在：…\n零点想在：…\n我们一共 … 人。',
+        next: { beforeSection: 5, slug: FREE_EVENTS, title: '伊斯坦布尔免费跨年：已确认的活动', reason: '还没决定零点去哪里？' },
+      },
+    },
+  },
+  'christmas-istanbul-2026-services-concerts-markets': {
+    until: '2027-01-06',
+    text: {
+      en: {
+        beforeSection: 5,
+        label: 'Still in Istanbul?',
+        title: 'What fits the days you have left?',
+        text: 'Tell us your dates, your area and what you enjoy. A person in Istanbul writes back with what is worth your time and what will be closed around 1 January. The first reply is free.',
+        note: 'We reply within one working day.',
+        button: 'Ask about my dates',
+        bar: 'Ask what fits your dates',
+        whatsapp: 'Hello, I read your Christmas in Istanbul guide.\nI am in Istanbul from … to …\nMy hotel is in: …\nI enjoy: …',
+        form: { title: 'Ask what fits your dates', sub: 'Free first reply from a person in Istanbul, within one working day.', note: 'Your dates in Istanbul, your area and what you enjoy', submit: 'Ask about my dates' },
+        next: { beforeSection: 6, slug: FIRST_JANUARY, title: 'What is open in Istanbul on 1 January 2027', reason: 'Staying past New Year\'s Eve?' },
+      },
+      de: {
+        beforeSection: 5,
+        label: 'Noch in Istanbul?',
+        title: 'Was passt in Ihre verbleibenden Tage?',
+        text: 'Nennen Sie uns Ihre Reisedaten, Ihr Viertel und was Ihnen Freude macht. Jemand aus unserem Team in Istanbul schreibt Ihnen, was sich lohnt und was um den 1. Januar geschlossen ist. Die erste Antwort ist kostenlos.',
+        note: 'Wir antworten innerhalb eines Werktags.',
+        button: 'Zu meinen Tagen fragen',
+        bar: 'Was passt in Ihre Tage?',
+        whatsapp: 'Hallo, ich habe Ihren Ratgeber zu Weihnachten in Istanbul gelesen.\nIch bin in Istanbul vom … bis …\nMein Hotel liegt in: …\nMir gefällt: …',
+        next: { beforeSection: 6, slug: FIRST_JANUARY, title: 'Istanbul am 1. Januar 2027: Was geöffnet ist und was nicht', reason: 'Bleiben Sie über Silvester hinaus?' },
+      },
+      es: {
+        beforeSection: 5,
+        label: '¿Sigues en Estambul?',
+        title: '¿Qué encaja en los días que te quedan?',
+        text: 'Dinos tus fechas, tu zona y qué te gusta. Una persona en Estambul te escribe con lo que merece la pena y lo que estará cerrado en torno al 1 de enero. La primera respuesta es gratis.',
+        note: 'Respondemos en un día laborable.',
+        button: 'Preguntar por mis fechas',
+        bar: '¿Qué hacer en tus fechas?',
+        whatsapp: 'Hola, he leído la guía de ITO de Navidad en Estambul.\nEstoy en Estambul del … al …\nMi hotel está en: …\nMe gusta: …',
+        next: { beforeSection: 6, slug: FIRST_JANUARY, title: 'Estambul el 1 de enero de 2027: qué abre y qué cierra', reason: '¿Te quedas después de Nochevieja?' },
+      },
+      ko: {
+        beforeSection: 5,
+        label: '아직 이스탄불에 계신가요?',
+        title: '남은 일정에 무엇이 잘 맞을까요?',
+        text: '여행 날짜와 숙소 지역, 좋아하시는 것을 알려 주세요. 이스탄불에 있는 담당자가 가 볼 만한 곳과 1월 1일 전후로 문을 닫는 곳을 적어 보내 드립니다. 첫 답변은 무료입니다.',
+        note: '영업일 기준 하루 안에 답해 드립니다.',
+        button: '내 일정 문의하기',
+        bar: '남은 일정, 무엇을 할까요?',
+        whatsapp: '안녕하세요, 이스탄불 크리스마스 가이드를 읽었습니다.\n이스탄불 체류 기간: … ~ …\n숙소 위치: …\n좋아하는 것: …',
+        next: { beforeSection: 6, slug: FIRST_JANUARY, title: '2027년 1월 1일 이스탄불: 문 여는 곳과 닫는 곳', reason: '새해 첫날에도 이스탄불에 계신가요?' },
+      },
+      'zh-CN': {
+        beforeSection: 5,
+        label: '还在伊斯坦布尔？',
+        title: '剩下的几天，怎么安排？',
+        text: '告诉我们您的日期、住宿区域和喜好。我们在伊斯坦布尔的工作人员会写信告诉您哪些值得去，以及 1 月 1 日前后哪些地方关门。首次回复免费。',
+        note: '我们在一个工作日内回复。',
+        button: '咨询我的日期',
+        bar: '剩下几天怎么安排？',
+        whatsapp: '您好，我读了你们的伊斯坦布尔圣诞指南。\n我在伊斯坦布尔的日期：… 至 …\n我的酒店在：…\n我喜欢：…',
+        next: { beforeSection: 6, slug: FIRST_JANUARY, title: '2027年1月1日的伊斯坦布尔：哪些开放，哪些关闭', reason: '元旦当天还在伊斯坦布尔？' },
+      },
+    },
+  },
+  'verify-turkish-doctor-license': {
+    text: {
+      en: {
+        beforeSection: 3,
+        label: 'Already have an offer?',
+        title: 'Send it to us. We read it for free.',
+        text: 'Paste the price and what the clinic says is included. A person writes back within one working day with what is missing, what is unclear and what to ask the clinic in writing.',
+        note: 'Please leave out medical reports, photos and ID numbers. This is a reading of an offer, not medical advice.',
+        button: 'Send my offer',
+        bar: 'Have a clinic\'s offer? We read it',
+        whatsapp: 'Hello, I read your guide on checking a doctor\'s licence in Türkiye.\nI have an offer from a clinic.\nPrice: …\nWhat they say is included: …',
+        form: { title: 'Send the offer you received', sub: 'Free. A written reading within one working day.', note: 'Paste the offer: the price and what it says is included', submit: 'Read my offer' },
+        next: { beforeSection: 5, slug: 'compare-clinics-turkey-unbiased', href: '/services/compare-clinics-turkey-unbiased', title: 'How to compare clinics in Türkiye without sales pressure', reason: 'Choosing between two or three clinics?' },
+      },
+    },
+  },
+};
+
+export function articleOffer(slug: string, locale: BlogLocale, now = new Date()): ArticleOffer | undefined {
+  const entry = offers[slug];
+  if (!entry) return undefined;
+  const today = now.toLocaleDateString('en-CA', { timeZone: 'Europe/Istanbul' });
+  return entry.until && today > entry.until ? undefined : entry.text[locale];
+}

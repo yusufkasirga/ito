@@ -10,6 +10,8 @@ import shell from '../preview/Preview.module.css';
 import EditorialPhoto from '../components/EditorialPhoto';
 import { blogPath, getBlogLanguages, type BlogEntry, type BlogLocale } from './blogCatalog';
 import BlogLanguageLinks from './BlogLanguageLinks';
+import { NextRead, OfferBox, StickyOffer } from './ArticleOffer';
+import { articleOffer } from './articleOffers';
 import { articleCopy } from './articleCopy';
 import { articleUI, articleOpening, articleOutline, articleSources, articleIllustration, articlePhotoDescription, type ArticleSource, type ArticleBlock } from './articlePresentation';
 import styles from './ArticleLayout.module.css';
@@ -131,7 +133,15 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
     if (position !== undefined && !imageAfter.has(position)) imageAfter.set(position, image);
   });
 
+  const offer = articleOffer(view.slug, locale);
+  const sections = opening.blocks.flatMap((block, index) => block.type === 'h2' ? [index] : []);
+
   const body = opening.blocks.flatMap((block, index): ReactNode[] => {
+    const section = sections.indexOf(index) + 1;
+    const lead = offer && section ? [
+      ...(offer.beforeSection === section ? [<OfferBox key="offer" offer={offer} locale={locale} />] : []),
+      ...(offer.next.beforeSection === section ? [<NextRead key="next-read" offer={offer} locale={locale} />] : []),
+    ] : [];
     let node: ReactNode;
     if (block.type === 'h2') node = <h2 id={headingIds.get(index)} key={index}>{inline(block.text)}</h2>;
     else if (block.type === 'h3') node = <h3 id={headingIds.get(index)} key={index}>{inline(block.text)}</h3>;
@@ -146,9 +156,9 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
     </figure>;
     else node = <p key={index}>{inline(block.text)}</p>;
     const image = imageAfter.get(index);
-    if (!image) return [node];
+    if (!image) return [...lead, node];
     const photo = articlePhotoDescription(image);
-    return [node, <EditorialPhoto
+    return [...lead, node, <EditorialPhoto
       key={`illustration-${index}`} src={image} alt={photo.alt} position={photo.position}
       caption={photo.place ? `${ui.illustration} · ${photo.place}` : ui.illustration}
       sizes={articlePhotoSizes} className={styles.bodyPhoto}
@@ -159,10 +169,11 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
   const chapters = outline.filter((heading) => heading.level === 2).slice(0, 5);
   const dir = /^(ar|fa|he|ur)\b/.test(locale) ? 'rtl' : undefined;
 
-  return <Shell live locale={locale}>
+  // The menu is filed under the route code (zh-cn), the guides under the language tag (zh-CN).
+  return <Shell live locale={locale.toLowerCase()}>
     <JsonLd data={jsonLd} />
     <div id="article-main" className={styles.story} lang={locale} dir={dir}>
-      <header className={styles.open}>
+      <header className={styles.open} data-offer-quiet>
         {visual && <Image src={visual.src} alt={view.heroAlt ?? visual.alt} fill priority sizes="100vw" style={visual.position ? { objectPosition: visual.position } : undefined} />}
         <div className={styles.openShade} />
         <div className={`${styles.wrap} ${styles.openInner}`}>
@@ -211,7 +222,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
         </article>
         <aside className={styles.sidebar}>
           {form
-            ? <div className={shell.sideForm} id="advisor"><AdvisorForm compact title={isHealth ? 'Planning treatment in Türkiye?' : 'Planning this trip?'} context={`Guide: ${view.title}`} page={`${section.path}/${view.slug}`} submitLabel="Ask an advisor" /></div>
+            ? <div className={shell.sideForm} id="advisor"><AdvisorForm compact title={offer?.form?.title ?? (isHealth ? 'Planning treatment in Türkiye?' : 'Planning this trip?')} sub={offer?.form?.sub} noteLabel={offer?.form?.note} noteRows={offer?.form && 3} noteMax={offer?.form && 700} context={`Guide: ${view.title}`} page={`${section.path}/${view.slug}`} submitLabel={offer?.form?.submit ?? 'Ask an advisor'} /></div>
             : <div className={styles.sidebarInner}>
               {toc.length > 0 && <nav className={styles.desktopToc} aria-label={ui.onThisPage}><p className={styles.eyebrow}>{ui.onThisPage}</p>{tocLinks}</nav>}
               <div className={styles.topicCard}><p>{category}</p><Link href={guideIndex}>{ui.exploreTopic}</Link></div>
@@ -260,6 +271,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
           </nav>
         </div>
       </footer>}
+      {offer && <StickyOffer offer={offer} locale={locale} />}
     </div>
   </Shell>;
 }

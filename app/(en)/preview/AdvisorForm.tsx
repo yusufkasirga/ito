@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect, useId, useRef, useState } from 'react';
+import { track } from '@vercel/analytics';
+import { pushDataLayer } from '@/lib/gtm';
 import { LEAD_TIMELINES, sendLead } from '@/lib/lead-form.mjs';
 import { SHORTLIST_EVENT } from './events';
 import { homeText, type HomeText } from '@/lib/i18n/home/en';
@@ -77,6 +79,14 @@ export default function AdvisorForm({ context = '', page, submitLabel, compact =
       setState('done');
     } catch {
       setState('failed');
+      return;
+    }
+    // The same two events as the full form (LeadForm), so every recorded enquiry is counted.
+    try {
+      track('lead_submit', { source: 'advisor_form', result: 'recorded', locale, path: window.location.pathname });
+      pushDataLayer('generate_lead', { form_source: 'advisor_form', locale });
+    } catch {
+      // Analytics availability must not change a confirmed intake result.
     }
   }
 
