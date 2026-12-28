@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-20261228-istanbul-sofia-night-train",
+  "slug": "istanbul-sofia-night-train-winter-2026-27",
+  "locale": "zh-CN",
+  "status": "published",
+  "title": "伊斯坦布尔到索非亚夜行列车（2026—27冬季）：时刻、票价和半夜过境流程",
+  "excerpt": "从哈尔卡勒站每晚发车的卧铺列车公布了新时刻表，有效期到2027年3月18日。本文说明铺位价格、半夜在哪里下车查护照，以及索非亚和普罗夫迪夫的施工对订票有什么影响。",
+  "category": "旅行",
+  "cover": "/images/library/edirne-travel-guide.jpg",
+  "dateISO": "2026-12-28",
+  "readTime": "5分钟阅读",
+  "body": [
+    {
+      "type": "p",
+      "text": "从伊斯坦布尔坐火车直达欧盟，只有一趟车可选：伊斯坦布尔—索非亚快车。它每晚双向对开，全列都是铺位，没有座席。土耳其铁路公布了[2026年12月23日至2027年3月18日的时刻和票价](https://adminapi.tcddtasimacilik.gov.tr/files/public/32d6fbdc-d92b-4718-8082-a9d704749ae3-%C4%B0stanbul%20Sofya%20Tren%20Saatleri%2023.12.2026%20-18.03.2027.pdf)。我们把它和[保加利亚铁路的时刻表](https://p.bdz.bg/www/s/f/sf-xl-ot-13122026-gxlsx-kor-5643.pdf)对照了一遍，发现两边并不完全一致。"
+    },
+    {
+      "type": "h2",
+      "text": "2027年3月18日前的时刻和票价"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "伊斯坦布尔→索非亚：21:35从哈尔卡勒（Halkalı）发车，次日早上到达。土方时刻表写10:04，保方写10:08。",
+        "索非亚→伊斯坦布尔：18:45发车。到达哈尔卡勒的时间，土方写08:19，保方写07:21。请按08:19安排，不要照着较早的时间订上午的航班。",
+        "四人间简易卧铺：单程每人36.40欧元。",
+        "双人卧铺包厢：每人41.40欧元。",
+        "一人独用卧铺包厢：74.60欧元。"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "冬季保加利亚比土耳其晚一小时。保方的票价是车票和铺位分开列的，加起来金额相同。[保加利亚铁路（BDZ）还列出了儿童票](https://www.bdz.bg/en/a/sofia-istanbul-sofia)：7至12岁13.20欧元，4至7岁6.20欧元，铺位费另计。4岁以下不单独占铺则免费。"
+    },
+    {
+      "type": "h2",
+      "text": "选哪种铺位"
+    },
+    {
+      "type": "p",
+      "text": "多花5欧元坐卧铺包厢是划算的。据[铁路旅行网站Seat 61](https://www.seat61.com/trains-and-routes/bucharest-and-sofia-to-istanbul-by-train)介绍，卧铺包厢的床已经铺好，还有洗手池、小冰箱和插座。简易卧铺要自己铺床单，四个人共用一间。"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "两人同行：选双人卧铺包厢。",
+        "一个人：要么睡四人间，要么花74.60欧元包下整间。不能只买双人间的一个铺位与陌生人拼住。",
+        "一男一女想坐四人间：除非把四个铺位全部买下，否则男女分开安排。"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "车上没有餐车，晚饭、早饭和水都要自己带。"
+    },
+    {
+      "type": "h2",
+      "text": "过境时要起来两次"
+    },
+    {
+      "type": "p",
+      "text": "无论去程还是返程，夜里都要下车两次。去索非亚的过程是这样的："
+    },
+    {
+      "type": "ul",
+      "items": [
+        "埃迪尔内（Edirne）：土方时刻表上停车00:52至02:22。据Seat 61介绍，从2025年8月起，土耳其的出境检查改在这里办理，不再在卡皮库莱（Kapıkule）。带上护照和贵重物品，到站台上的窗口盖章，行李可以留在车上。",
+        "斯维伦格勒（Svilengrad）：保加利亚时间02:15至03:10。所有人再次下车，接受保方检查。持中国护照等非欧盟证件的旅客要在[出入境系统（EES）](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en)登记，采集指纹并拍照。"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "返程更累。过了斯维伦格勒（保加利亚时间23:53至00:50），列车在土耳其时间03:25至04:55停靠埃迪尔内。这一次要把全部行李搬下车过X光机。收拾行李时，请控制在一趟能拿完的分量，外套放在手边。1月的半夜，这两站都要在室外等。"
+    },
+    {
+      "type": "h2",
+      "text": "付款前先核对证件"
+    },
+    {
+      "type": "p",
+      "text": "[保加利亚已于2025年1月1日加入申根区](https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en)。坐这趟车再回伊斯坦布尔，等于第二次入境土耳其。两国的入境规定因护照而异，本文不展开，买票前请分别向两国官方渠道核实。另外，保加利亚[从2026年1月1日起使用欧元](https://economy-finance.ec.europa.eu/euro/eu-countries-and-euro/bulgaria-and-euro_en)，旧攻略里的列弗价格已经过时。"
+    },
+    {
+      "type": "h2",
+      "text": "怎么买票"
+    },
+    {
+      "type": "p",
+      "text": "2026年2月起，这趟车可以在土耳其铁路官网ebilet.tcddtasimacilik.gov.tr购买。Seat 61给出的步骤是：把语言切换成英文，点开“International tickets”，出发站选ISTANBUL(HALKALI)，到达站选SOFYA(SOFiA)，勾选“非土耳其公民”，再填护照号码。通常提前八周左右开售。"
+    },
+    {
+      "type": "p",
+      "text": "今年冬天可能会晚一些。保加利亚铁路提醒，[普罗夫迪夫枢纽即将施工](https://www.bdz.bg/en/a/sofia-istanbul-sofia)，线路和时刻都会调整，在日期确定之前，预售期会受到限制。3月18日以后的时刻表，我们没有查到。如果出行日期更晚，请等新时刻表公布，在那之前只订可以取消的酒店。"
+    },
+    {
+      "type": "h2",
+      "text": "怎么去哈尔卡勒，到索非亚要注意什么"
+    },
+    {
+      "type": "p",
+      "text": "列车不从锡尔凯吉老火车站出发。哈尔卡勒是马尔马雷线的西端终点，离苏丹艾哈迈德和塔克西姆都很远。2026年6月20日起，[地铁M11线](https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation)也通到了哈尔卡勒，从伊斯坦布尔机场可以直接过去，不必穿过市中心。上车前行李要过安检，换作我们会在21:00左右到站。如果降落在另一座机场，可以先看[两座机场的比较](/zh-cn/blog/istanbul-airport-or-sabiha-gokcen)。"
+    },
+    {
+      "type": "p",
+      "text": "索非亚中央火车站的[1至11道封闭到2027年3月18日](https://www.novinite.com/view_news.php?id=241391)，不少列车改在其他车站始发。开往伊斯坦布尔的这趟车在[仍从中央火车站发车的名单](https://dnes.dir.bg/obshtestvo/mashtaben-remont-na-tsentralna-gara-sofiya-zatvarya-11-kolovoza-desetki-vlakove-s-novo-razpisanie)里。当天请再确认站台，18:45的车要早点到。"
+    },
+    {
+      "type": "h2",
+      "text": "两种玩法"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "周末往返：周五晚上出发，周六早上到索非亚，周日乘18:45的车，周一早上回到哈尔卡勒。在市区约有32小时，只需住一晚酒店。",
+        "继续去布加勒斯特：冬季没有直通车厢。按[保方时刻表](https://p.bdz.bg/www/s/o/sofia-bucuresti-ot-13122026-gxlsx-kor-5647.pdf)，要在03:47于季米特洛夫格勒下车，等到07:20，再到上奥里亚霍维察和鲁塞换车，16:53抵达。我们更愿意在索非亚住一晚，第二天坐07:00的火车。据Seat 61消息，鲁塞至久尔久之间的线路预计2027年4月至12月停运施工。"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "如果只想体验土耳其的火车，不打算出境，可以坐[高铁去埃迪尔内](/zh-cn/blog/istanbul-edirne-train-cerkezkoy-transfer)，当天往返，走的是同一方向的一段线路。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "İstanbul Sofya Ekspresi: times and fares, 23 December 2026–18 March 2027 (PDF)",
+      "url": "https://adminapi.tcddtasimacilik.gov.tr/files/public/32d6fbdc-d92b-4718-8082-a9d704749ae3-%C4%B0stanbul%20Sofya%20Tren%20Saatleri%2023.12.2026%20-18.03.2027.pdf",
+      "publisher": "TCDD Taşımacılık",
+      "accessedISO": "2026-12-28"
+    },
+    {
+      "title": "Sofia–Halkali–Sofia timetable, 13 December 2026–18 March 2027 (PDF)",
+      "url": "https://p.bdz.bg/www/s/f/sf-xl-ot-13122026-gxlsx-kor-5643.pdf",
+      "publisher": "BDZ Passenger Services",
+      "accessedISO": "2026-12-28"
+    },
+    {
+      "title": "Sofia – Halkali – Sofia: prices, reservations and notices",
+      "url": "https://www.bdz.bg/en/a/sofia-istanbul-sofia",
+      "publisher": "BDZ Passenger Services",
+      "accessedISO": "2026-12-28"
+    },
+    {
+      "title": "Sofia–Bucuresti–Sofia timetable, 13 December 2026–18 March 2027 (PDF)",
+      "url": "https://p.bdz.bg/www/s/o/sofia-bucuresti-ot-13122026-gxlsx-kor-5647.pdf",
+      "publisher": "BDZ Passenger Services",
+      "accessedISO": "2026-12-28"
+    },
+    {
+      "title": "Bucharest & Sofia to Istanbul by train",
+      "url": "https://www.seat61.com/trains-and-routes/bucharest-and-sofia-to-istanbul-by-train",
+      "publisher": "The Man in Seat 61",
+      "accessedISO": "2026-12-28"
+    },
+    {
+      "title": "Sofia Central Station repairs: 11 tracks closed, new timetables (in Bulgarian)",
+      "url": "https://dnes.dir.bg/obshtestvo/mashtaben-remont-na-tsentralna-gara-sofiya-zatvarya-11-kolovoza-desetki-vlakove-s-novo-razpisanie",
+      "publisher": "Dir.bg",
+      "accessedISO": "2026-12-28"
+    },
+    {
+      "title": "Sofia train services rerouted as Central Station undergoes reconstruction",
+      "url": "https://www.novinite.com/view_news.php?id=241391",
+      "publisher": "Novinite",
+      "accessedISO": "2026-12-28"
+    },
+    {
+      "title": "Public transportation to Istanbul Airport: M11 metro",
+      "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+      "publisher": "iGA Istanbul Airport",
+      "accessedISO": "2026-12-28"
+    },
+    {
+      "title": "Entry/Exit System (EES)",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en",
+      "publisher": "European Commission",
+      "accessedISO": "2026-12-28"
+    },
+    {
+      "title": "Schengen area",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+      "publisher": "European Commission",
+      "accessedISO": "2026-12-28"
+    },
+    {
+      "title": "Bulgaria and the euro",
+      "url": "https://economy-finance.ec.europa.eu/euro/eu-countries-and-euro/bulgaria-and-euro_en",
+      "publisher": "European Commission",
+      "accessedISO": "2026-12-28"
+    }
+  ],
+  "seo": {
+    "intent": "判断2026—27年冬季是否乘坐伊斯坦布尔—索非亚夜行列车，选择铺位，并为过境检查和返程做好准备。",
+    "keywords": [
+      "伊斯坦布尔到索非亚火车",
+      "伊斯坦布尔索非亚夜车",
+      "土耳其保加利亚火车",
+      "哈尔卡勒 索非亚 卧铺票价",
+      "土耳其保加利亚过境 火车"
+    ],
+    "uniqueValue": "把土耳其和保加利亚两家铁路的时刻表放在一起核对，指出不一致之处，并把过境停车和车站施工落实到订票安排上。",
+    "topicKey": "istanbul-sofia-night-train-winter-2026-27"
+  },
+  "quality": {
+    "score": 88,
+    "factChecked": true,
+    "semanticReviewed": true,
+    "localizationReviewed": true,
+    "risk": "low",
+    "reviewNotes": "Prepared 2026-12-28. Times and fares were read from the operators' own PDFs: TCDD Taşımacılık (valid 23 December 2026 to 18 March 2027) and BDZ (13 December 2026 to 18 March 2027). The two disagree by almost an hour on the return arrival at Halkalı (08:19 and 07:21) and the text says so and advises planning on the later one. TCDD's table does not state its time zone; border times are therefore given as TCDD prints them for the Turkish side and as BDZ prints them for the Bulgarian side. TCDD fares match BDZ ticket plus reservation prices. Border procedure, carriage details, online booking steps and the 2027 Giurgiu–Ruse closure come from The Man in Seat 61 and are attributed; no timetable after 18 March 2027 was found. Sofia Central Station works from Dir.bg and Novinite. Arrival advice at Halkalı, the weekend plan and the choice of berth are editorial. Entry-document rules are deliberately not covered; readers are sent to official sources. No live fare or seat availability was checked in the booking system. The author made a second pass over claims and all localizations; no separate reviewer was used. Cover shows the Selimiye Mosque in Edirne, where the train stops; it does not show the train. No first-hand journey claimed."
+  }
+}
