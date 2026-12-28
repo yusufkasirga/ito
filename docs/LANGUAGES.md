@@ -106,6 +106,10 @@ served by Russian first.
   `lib/i18n/home/index.ts` on the server. The comparison on the home page
   uses The ITO List records, whose notes exist in English only; translated
   pages say so and mark links to English pages with a small "English" tag.
+- Which language our people speak: `TEAM_LANGUAGES` in `lib/i18n/home/index.ts`.
+  Only those home pages promise a call and replies in the reader's language. The
+  others say English, with the sentences in `lib/i18n/home/english-replies.ts`,
+  so a new language needs an entry there too.
 - Arabic and Persian read right to left. The document sets `dir="rtl"` for
   them and puts Noto Sans Arabic and Noto Naskh Arabic at the head of the two
   font variables (`app/_root/RootDocument.tsx`); the base rules are at the

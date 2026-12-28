@@ -21,6 +21,13 @@ import { homeText as sv } from './sv';
 import { homeText as uk } from './uk';
 import { homeText as zhCn } from './zh-cn';
 import { homeText, type HomeText } from './en';
+import { withEnglishReplies } from './english-replies';
+
+/**
+ * Languages, besides English, in which someone on the team can hold the call and
+ * write the replies. Only these pages promise it; the others say English.
+ */
+const TEAM_LANGUAGES: readonly string[] = [];
 
 const TEXT: Record<string, HomeText> = {
   en: homeText,
@@ -47,7 +54,9 @@ const TEXT: Record<string, HomeText> = {
 
 /** The home page text of a language, or undefined when it has none yet. */
 export function getHomeText(code: string): HomeText | undefined {
-  return Object.hasOwn(TEXT, code) ? TEXT[code] : undefined;
+  if (!Object.hasOwn(TEXT, code)) return undefined;
+  const text = TEXT[code];
+  return code === 'en' || TEAM_LANGUAGES.includes(code) ? text : withEnglishReplies(code, text);
 }
 
 export type { HomeText };
