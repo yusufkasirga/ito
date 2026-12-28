@@ -6,8 +6,8 @@
   "plannedPath": "/blog/7-day-turkey-itinerary",
   "status": "published",
   "title": "7-Day Türkiye Itinerary: Istanbul, Cappadocia & Ephesus",
-  "seoTitle": "7-Day Türkiye Itinerary: Istanbul, Cappadocia & Ephesus",
-  "metaDescription": "A seven-day Türkiye itinerary covers Istanbul, Cappadocia and Ephesus only if you fly both domestic legs and leave Pamukkale out.",
+  "seoTitle": "7-Day Turkey Itinerary: Istanbul, Cappadocia, Ephesus",
+  "metaDescription": "Seven days in Turkey, day by day: 3 nights in Istanbul, 2 in Cappadocia, 1 near Ephesus, which flight to book first and what a private trip costs.",
   "imageIdeas": [],
   "quickAnswer": "A seven-day Türkiye itinerary comfortably covers Istanbul, Cappadocia, and Ephesus only if you fly both domestic legs and keep Pamukkale off the schedule. Allocate three nights to Istanbul, two nights to Cappadocia, and one night near Selçuk or Şirince, returning to Istanbul on Day 7 for your international departure.",
   "category": "Türkiye Trip Planning & Multi-Day Itineraries",
@@ -15,7 +15,7 @@
   "cover": "",
   "images": [],
   "dateISO": "2026-11-21",
-  "updatedISO": "2026-12-26",
+  "updatedISO": "2026-12-28",
   "readTime": "5 min read",
   "medical": false,
   "body": [
@@ -26,10 +26,6 @@
     {
       "type": "p",
       "text": "Yes, you can see Istanbul, Cappadocia, and Ephesus in seven days without turning the trip into a forced march, provided you accept two strict limits. You must fly every intercity segment and drop secondary detours like Pamukkale, Troy, or the Mediterranean coast. Adding a fourth region breaks the schedule immediately."
-    },
-    {
-      "type": "p",
-      "text": "Prices change on 1 April 2027, when the new foreign-visitor tariff starts: Ephesus €45, Hierapolis–Pamukkale €35 and MuseumPass Türkiye €185. Until 31 March 2027 the prices above still apply. Our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027) has the full list; check [muze.gov.tr](https://muze.gov.tr/) for your visit date before buying."
     },
     {
       "type": "p",
@@ -134,6 +130,27 @@
     },
     {
       "type": "h2",
+      "text": "Which parts of a 7-day trip are worth booking privately?"
+    },
+    {
+      "type": "p",
+      "text": "You do not need a guide and driver for all seven days. On a route this short, pay for private help where a delay would cost you a sight, and move around on your own where public transport already works well."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Worth it: one guided day in Sultanahmet. Topkapı Palace, Hagia Sophia and the Basilica Cistern have separate tickets and entrances, and a guide sets the order for you.",
+        "Worth it: a driver and guide for Ephesus. You land in Izmir, visit the site and sleep in Selçuk on the same day, so waiting for a shared van can cost you the Terrace Houses.",
+        "Worth it: airport transfers in Cappadocia, because the ride to Göreme or Uçhisar takes 40 to 75 minutes depending on the airport.",
+        "Usually not needed: the day in Karaköy, Galata and Kadıköy. The tram and the ferry cover it."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Ask for the guide, the vehicle and the entrance tickets as separate lines in any quote. Our guide to [hiring a licensed private guide](https://itineraryofturkiye.com/blog/private-tour-guide-turkey) explains the badge to ask for and how daily rates work."
+    },
+    {
+      "type": "h2",
       "text": "How much does a private 7-day trip cost?"
     },
     {
@@ -146,7 +163,11 @@
     },
     {
       "type": "p",
-      "text": "Plan this route without commission bias: [Itinerary of Türkiye](https://itineraryofturkiye.com/about) is an independent, client-paid, flat-fee travel and medical travel advisory run by its two founders in Türkiye."
+      "text": "Travelling on or after 1 April 2027? The ticket prices on this page run until 31 March 2027. The announced foreign-visitor tariff from 1 April is €45 for Ephesus, €35 for Hierapolis–Pamukkale and €185 for MuseumPass Türkiye. Our [2027 museum fees guide](https://itineraryofturkiye.com/blog/turkiye-museum-site-fees-2027) has the full list; check [muze.gov.tr](https://muze.gov.tr/) for your visit date before buying."
+    },
+    {
+      "type": "p",
+      "text": "[Itinerary of Türkiye](https://itineraryofturkiye.com/about) plans private trips for a flat fee paid by the traveller, and takes no commission from the providers it recommends. If you want this route built around your dates, [send us](https://itineraryofturkiye.com/contact) your travel month, the number of people and the one place you do not want to miss."
     }
   ],
   "faq": [
