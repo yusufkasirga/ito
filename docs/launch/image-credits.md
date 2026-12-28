@@ -109,6 +109,7 @@ Pexels License. Her kare o ile ait olduğu görsel olarak kontrol edilerek seçi
 - `public/images/dest/mersin.jpg`: https://www.pexels.com/photo/a-view-of-the-maiden-s-castle-in-turkey-13434044/ (Berfin Bilkay)
 - `public/images/dest/sivas.jpg`: https://www.pexels.com/photo/aerial-view-of-gok-medrese-in-sivas-turkey-36884065/ (Yunuscan Zeybek)
 - `public/images/dest/samsun.jpg`: https://www.pexels.com/photo/scenic-view-of-kizilirmak-river-canyon-in-samsun-38877420/ (Nrlh Semiz)
+- `public/images/dest/kastamonu.jpg`: https://www.pexels.com/photo/an-aerial-view-of-a-city-with-many-buildings-28251171/ (Sururi Ballıdağ)
 
 ## İl sayfaları galeri kareleri (26 Ara 2026, Pexels)
 Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
@@ -132,6 +133,14 @@ Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
 - `public/images/dest/samsun/06-kizilirmak-delta.jpg`: https://www.pexels.com/photo/buffalo-relaxing-in-wetlands-of-samsun-turkiye-38612295/ (syd.trgt)
 - `public/images/dest/samsun/07-sahinkaya-canyon.jpg`: https://www.pexels.com/photo/scenic-view-of-kizilirmak-river-canyon-in-samsun-38877420/ (Nrlh Semiz)
 - `public/images/dest/samsun/08-vezirkopru-lake.jpg`: https://www.pexels.com/photo/vezirkopru-sahinkaya-kanyonu-18730506/ (Fatma Özel)
+- `public/images/dest/kastamonu/01-black-sea-dusk.jpg` (cropped): https://www.pexels.com/photo/sunset-over-inebolu-kastamonu-turkiye-38026432/ (zeynepshoots)
+- `public/images/dest/kastamonu/02-nasrullah-mosque.jpg`: https://www.pexels.com/photo/an-aerial-view-of-a-city-with-many-buildings-28251171/ (Sururi Ballıdağ)
+- `public/images/dest/kastamonu/03-kastamonu-castle.jpg` (cropped): https://www.pexels.com/photo/historic-kastamonu-castle-with-turkish-flag-34539509/ (Nazmiye Kırık)
+- `public/images/dest/kastamonu/04-old-town-mansion.jpg` (cropped): https://www.pexels.com/photo/traditional-ottoman-house-in-kastamonu-turkiye-39569519/ (Nrlh Semiz)
+- `public/images/dest/kastamonu/05-ilgaz-mountain.jpg`: https://www.pexels.com/photo/snowy-mountain-landscape-in-ilgaz-turkiye-30542062/ (Mehmet Pişirgen)
+- `public/images/dest/kastamonu/06-inebolu-houses.jpg` (cropped): https://www.pexels.com/photo/scenic-view-of-inebolu-s-hillside-homes-at-dusk-38026433/ (zeynepshoots)
+- `public/images/dest/kastamonu/07-seyh-saban-i-veli.jpg`: https://www.pexels.com/photo/historic-mosque-in-kastamonu-turkiye-38218485/ (zeynepshoots)
+- `public/images/dest/kastamonu/08-horma-canyon.jpg`: https://www.pexels.com/photo/scenic-wooden-walkway-in-valla-canyon-turkiye-30712917/ (Ne Hayaldesin)
 
 ## Home page loops (Pexels videos, Pexels licence)
 

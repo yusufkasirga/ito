@@ -665,7 +665,7 @@ const coreDestinations: Destination[] = [
       howLong: '1–2 nights.',
       gettingThere: 'About 3 hours by road from Ankara and 5–6 hours from Istanbul.',
     },
-    pairWith: ['ankara', 'istanbul'],
+    pairWith: ['ankara', 'istanbul', 'kastamonu'],
     faq: [
       { q: 'Is Safranbolu worth an overnight stay?', a: 'Yes. Day-trippers leave by late afternoon, and the town is at its most beautiful in the evening and early morning.' },
       { q: 'Why is it called Safranbolu?', a: 'The name comes from saffron, which was historically grown in the area; you will find it in local sweets and tea.' },
@@ -1115,7 +1115,7 @@ const coreDestinations: Destination[] = [
       howLong: '2–3 days.',
       gettingThere: 'Sinop Airport (NOP) has flights from Istanbul; Samsun is about 2.5 hours by road.',
     },
-    pairWith: ['amasya', 'trabzon', 'samsun'],
+    pairWith: ['amasya', 'trabzon', 'samsun', 'kastamonu'],
     faq: [
       { q: 'Is Sinop good for a beach holiday?', a: 'Yes, in summer. The water is cooler than on the Mediterranean, and the beaches are much quieter.' },
       { q: 'What is Sinop known for?', a: 'Its historic prison, its natural harbour, and as the birthplace of Diogenes.' },
