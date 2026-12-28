@@ -269,8 +269,8 @@
       ]
     },
     {
-      "slug": "alix-earle-rylan-clark-veneers-own-words",
-      "topicKey": "own-words-alix-earle-rylan-clark-veneers",
+      "slug": "alix-earle-rylan-clark-dental-veneers-own-words",
+      "topicKey": "own-words-alix-earle-rylan-clark-dental-veneers",
       "decision": "publish",
       "intent": "Compare what Alix Earle and Rylan Clark each said publicly about their own veneers.",
       "reason": "Second article of the owner-approved People in their own words series (config ownerApprovedSeries: people-own-words), on the Monday, Wednesday and Friday schedule the owner set. Dental this time, after hair transplants on 2026-12-26. Both people spoke first-hand and their statements were read in this run. Outside the source scan: the topic comes from the series brief, not from the collected feed.",
@@ -420,7 +420,7 @@
   "publishedSlugs": [
     "istanbul-sofia-night-train-winter-2026-27",
     "istanbul-with-kids-new-year-week-2026-27",
-    "alix-earle-rylan-clark-veneers-own-words"
+    "alix-earle-rylan-clark-dental-veneers-own-words"
   ],
   "state": "prepared"
 }
