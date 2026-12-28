@@ -1044,6 +1044,7 @@
 .quoteGets b { font-family: var(--display); font-size: 22px; letter-spacing: -0.02em; }
 .quoteGets span { color: var(--muted); font-size: 15.5px; }
 .quoteSafe { border-left: 2px solid var(--petrol); color: var(--muted); font-size: 14px; margin-top: 12px; max-width: 58ch; padding-left: 16px; }
+.quoteExample { border-bottom: 1px solid currentColor; color: var(--petrol); display: inline-block; font-weight: 600; margin-top: 26px; padding: 8px 0 4px; text-decoration: none; }
 .quote .form { border: 1px solid var(--line); box-shadow: 0 40px 90px -50px rgb(16 36 58 / 0.45); position: sticky; top: 100px; }
 
 /* ---------- What the list leaves out ---------- */

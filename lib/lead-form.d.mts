@@ -25,6 +25,7 @@ export const TRIP_DETAILS: Readonly<Record<'groupSize' | 'destination' | 'suppor
 export const TRIP_STYLES: readonly TripStyle[];
 export const LEAD_DETAIL_FIELDS: readonly ('groupSize' | 'destination' | 'support' | 'question' | 'tripStyles' | 'tripSample' | 'tripNote')[];
 export const QUESTION_LIMIT: number;
+export const NOTE_LIMIT: number;
 export function readTripContext(search: string): Pick<LeadData, 'tripStyles' | 'tripSample'>;
 export function normalizeLead(data: LeadInput): LeadData;
 export function contactRequirements(contact: string): { email: boolean; phone: boolean };

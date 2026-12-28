@@ -6,7 +6,7 @@ import type { EnquiryMessages, HeaderMessages } from './types';
 
 export const header: HeaderMessages = {
   contact: 'Plan your visit', language: 'Language', navigation: 'Main navigation', open: 'Open menu', close: 'Close menu', menu: 'Explore ITO', search: 'Search guides', guideTopics: 'Blog and guide topics', help: 'Urgent help',
-  cardTitle: 'Already have an offer from a clinic?', cardText: 'Send it to us. A person reads it and writes back within one working day. Free.', cardAction: 'Send your offer', cardHref: '/#quote',
+  cardTitle: 'Already have an offer from a clinic?', cardText: 'Send it to us. A person reads it and writes back within one working day. Free.', cardAction: 'Send your offer', cardHref: '/clinic-quote-check',
   points: ['Paid only by the traveller', 'A person reads every enquiry'],
   groups: [
     {
@@ -55,6 +55,7 @@ export const header: HeaderMessages = {
       links: [
         { label: 'Check a clinic', description: 'Know which provider details to verify.', href: '/blog/verify-clinic-in-turkey' },
         { label: 'Read a written quote', description: 'Review the costs and what they include.', href: '/services/reading-medical-quote-turkey' },
+        { label: 'Send us your offer', description: 'We read it for free and write back.', href: '/clinic-quote-check' },
         { label: 'Plan for follow-up at home', description: 'Know what to discuss before you travel.', href: '/blog/medical-aftercare-abroad-turkey' },
         { label: 'Patient rights & privacy', description: 'Find guides on rights and records.', href: '/blog?topic=health&focus=rights' },
       ],

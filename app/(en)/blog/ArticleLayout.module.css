@@ -41,6 +41,7 @@
 .briefLead { color: var(--ink); font-family: var(--display); font-size: clamp(23px, 2.7vw, 40px); letter-spacing: -0.03em; line-height: 1.2; max-width: 30ch; text-wrap: pretty; }
 .briefLead a { color: var(--petrol); text-decoration-thickness: 1px; text-underline-offset: 6px; }
 .healthScope { color: var(--muted); font-size: 14px; line-height: 1.65; margin-top: 22px; max-width: 60ch; }
+.brief a.offerLink { border-bottom: 1px solid currentColor; color: var(--petrol); display: inline-block; font-size: 16px; font-weight: 600; margin-top: 18px; padding: 8px 0 4px; text-decoration: none; }
 
 /* Reading */
 .readingGrid { align-items: start; display: grid; gap: clamp(36px, 6vw, 88px); grid-template-columns: minmax(0, 1fr) minmax(300px, 400px); padding-block: clamp(28px, 4vw, 56px) clamp(72px, 9vw, 130px); }

@@ -140,9 +140,10 @@ export default function HomeView({ locale = 'en' }: { locale?: string }) {
               {t.quote.gets.map((item) => <li key={item.title}><b>{item.title}</b><span>{item.text}</span></li>)}
             </ol>
             <p className={styles.quoteSafe}>{t.quote.safe}</p>
+            {!translated && <Link className={styles.quoteExample} href="/clinic-quote-check">See a whole example reading <span aria-hidden="true">{t.arrow}</span></Link>}
           </div>
           <div data-reveal style={{ '--d': '120ms' } as React.CSSProperties}>
-            <AdvisorForm compact listen={false} page={`${base}/#quote`} context="Quote review request" title={t.quote.form.title} sub={t.quote.form.sub} noteLabel={t.quote.form.note} noteRows={6} noteMax={700} submitLabel={t.quote.form.submit} {...form} />
+            <AdvisorForm compact listen={false} page={`${base}/#quote`} context="Quote review request" title={t.quote.form.title} sub={t.quote.form.sub} noteLabel={t.quote.form.note} noteRows={6} noteMax={3500} submitLabel={t.quote.form.submit} {...form} />
           </div>
         </div>
       </section>

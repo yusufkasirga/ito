@@ -11,7 +11,7 @@ import LeadForm from './LeadForm';
 // Pages that are not content pages, or that already carry their own enquiry form:
 // the home page of every language among them.
 const homes = liveLocales().map((language) => language.code).filter((code) => code !== DEFAULT_LOCALE).join('|');
-const EXCLUDED = new RegExp(`^/(?:$|admin|preview|contact|urgent-help|links|(?:${homes})/?$|de/links)`);
+const EXCLUDED = new RegExp(`^/(?:$|admin|preview|contact|clinic-quote-check|urgent-help|links|(?:${homes})/?$|de/links)`);
 
 /**
  * Adds a short "ask ITO" enquiry section above the footer of every inner page.

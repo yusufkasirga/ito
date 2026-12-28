@@ -3,7 +3,7 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { track } from '@vercel/analytics';
 import { pushDataLayer } from '@/lib/gtm';
-import { LEAD_TIMELINES, sendLead } from '@/lib/lead-form.mjs';
+import { LEAD_TIMELINES, NOTE_LIMIT, sendLead } from '@/lib/lead-form.mjs';
 import { SHORTLIST_EVENT } from './events';
 import { homeText, type HomeText } from '@/lib/i18n/home/en';
 import styles from './Preview.module.css';
@@ -11,7 +11,6 @@ import styles from './Preview.module.css';
 // What the team reads in the enquiry stays English; the visitor sees the words of the page.
 const needs = homeText.form.needs;
 const levels = [...homeText.service.levels.map((item) => item.name), homeText.form.unsure];
-const NOTE_LIMIT = 800;
 
 type Props = {
   /** Text the page already knows, such as a generated plan. */

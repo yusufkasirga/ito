@@ -21,6 +21,7 @@ const directory = [
     links: [
       { label: 'Private journeys', href: '/services/tourism' },
       { label: 'Scope and service fees', href: '/how-we-work' },
+      { label: 'Free clinic offer reading', href: '/clinic-quote-check' },
     ],
   },
   {

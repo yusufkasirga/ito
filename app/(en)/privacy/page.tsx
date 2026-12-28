@@ -27,7 +27,7 @@ export default function PrivacyPage() {
       <div style={S.wrap}>
         <Link href="/" style={S.back}>← Back to home</Link>
         <h1 style={S.h1}>Privacy Policy</h1>
-        <p style={S.meta}>Last updated: 18 December 2026</p>
+        <p style={S.meta}>Last updated: 28 December 2026</p>
         <EditorialPhoto className={photoStyles.band} src="/images/dest/antalya.jpg" alt="" sizes="(max-width: 920px) calc(100vw - 56px), 820px" position="center 54%" />
 
         <h2 style={S.h2}>Who we are</h2>
@@ -36,6 +36,7 @@ export default function PrivacyPage() {
         <h2 style={S.h2}>Enquiry forms</h2>
         <p style={S.p}>You can enquire about a private trip or ask a general question without creating an account. When you submit the form, we collect your name, country if provided, email address and/or phone number, enquiry category and preferred contact method. For a private trip, we receive your travel timing and any details you share about your group, places, interests, sample itinerary, requested support and planning note. For a general enquiry, we receive the text of your question. We receive the form language and the page where you submitted it. We use these details to respond and discuss the next steps you request.</p>
         <p style={S.p}>Enquiry records, their follow-up status and internal team notes are stored in private Vercel Blob storage. Authorised team members can view and update these records through a password-protected administration area. After saving an enquiry, the site uses Web3Forms to email it to our team mailbox, so that we can reply to you directly. That email contains the details you entered in the form.</p>
+        <p style={S.p}>You can also send us the text of an offer you received from a clinic. We use that text, your name and your email address only to write our reading of the offer and reply to you. The text can show which treatment you are considering, so please leave out medical reports, photos and identity details. You can ask us to delete it at any time.</p>
 
         <h2 style={S.h2}>Administration and security</h2>
         <p style={S.p}>The administration area uses an essential sign-in cookie lasting up to eight hours. It is HttpOnly, so browser scripts cannot read it, and contains no enquiry details. This cookie is used for team access, not for visitor accounts. To limit abusive submissions and sign-in attempts, the application uses rate-limit identifiers; where an IP address is used, only a keyed hash is stored for this purpose, not the raw address in an enquiry record.</p>
