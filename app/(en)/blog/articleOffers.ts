@@ -188,6 +188,70 @@ export const offers: Record<string, Entry> = {
       },
     },
   },
+  'hair-transplant-uk-vs-turkey': {
+    text: {
+      en: {
+        beforeSection: 3,
+        label: 'Two prices, one decision',
+        title: 'Not sure the two offers cover the same thing?',
+        text: 'Send us the price you were given at home and the one from Türkiye, with what each says is included. A person writes back within one working day with what is missing from each and what to ask. Free.',
+        note: 'Please leave out medical reports, photos and ID numbers. We compare offers. We do not give medical advice or choose a clinic for you.',
+        button: 'Send my two offers',
+        bar: 'Compare your two offers',
+        whatsapp: 'Hello, I read your guide on hair transplant costs in the US, the UK and Turkey.\nPrice at home: …\nPrice in Türkiye: …\nWhat the Türkiye offer includes: …\nI would fly from: …',
+        form: { title: 'Send the offers you are comparing', sub: 'Free. A written reply within one working day.', note: 'Both prices, what each includes and where you would fly from', submit: 'Compare my offers' },
+        next: { beforeSection: 7, slug: 'how-many-days-istanbul-hair-transplant', href: '/blog/how-many-days-istanbul-hair-transplant', title: 'How many days do you need in Istanbul for a hair transplant?', reason: 'Working out flights and leave?' },
+      },
+    },
+  },
+  'dental-tourism-turkey-2026': {
+    text: {
+      en: {
+        beforeSection: 3,
+        label: 'Have a dental offer?',
+        title: 'We read it for free and tell you what is missing.',
+        text: 'Paste the price, the number of teeth and what the clinic says is included. A person writes back within one working day with the gaps, the unclear items and the questions to send to the clinic.',
+        note: 'Please leave out X-rays, photos and ID numbers. This is a reading of an offer, not dental advice.',
+        button: 'Send my dental offer',
+        bar: 'Have a dental offer? We read it',
+        whatsapp: 'Hello, I read your guide on dental tourism in Turkey.\nI have an offer from a clinic.\nTreatment and number of teeth: …\nPrice: …\nWhat they say is included: …',
+        form: { title: 'Send the dental offer you received', sub: 'Free. A written reading within one working day.', note: 'Paste the offer: teeth, price and what it says is included', submit: 'Read my dental offer' },
+        next: { beforeSection: 7, slug: 'verify-dentist-turkey', href: '/blog/verify-dentist-turkey', title: 'How to verify a dentist in Türkiye', reason: 'Have a dentist’s name already?' },
+      },
+    },
+  },
+  'istanbul-airport-fast-track-vip': {
+    text: {
+      en: {
+        beforeSection: 3,
+        label: 'Your flight, your people',
+        title: 'Which level is worth paying for on your flight?',
+        text: 'Tell us your flight, who is travelling and what worries you: the queue, the walk or privacy. A person in Istanbul writes back within one working day with the level that fits and the official place to buy it. Free.',
+        note: 'We advise only. You book and pay with the provider yourself.',
+        button: 'Ask about my flight',
+        bar: 'Which VIP level fits your flight?',
+        whatsapp: 'Hello, I read your Istanbul Airport VIP guide.\nMy flight and date: …\nArriving, departing or connecting: …\nWe are … people.\nWhat matters most to us: …',
+        form: { title: 'Ask which level fits your flight', sub: 'Free reply from a person in Istanbul, within one working day.', note: 'Flight and date, who is travelling and what matters most', submit: 'Ask about my flight' },
+        next: { beforeSection: 5, slug: 'istanbul-airport-transfer', href: '/blog/istanbul-airport-transfer', title: 'Istanbul Airport transfers: times and options', reason: 'Still need a way into the city?' },
+      },
+    },
+  },
+  'how-many-days-istanbul-hair-transplant': {
+    text: {
+      en: {
+        beforeSection: 3,
+        label: 'Have dates in mind?',
+        title: 'Let us check your day plan before you book the flight.',
+        text: 'Send the clinic’s schedule and the flights you are looking at. A person in Istanbul writes back within one working day with where the plan is tight and what to confirm with the clinic. Free.',
+        note: 'Please leave out medical reports and photos. When you are fit to fly is your doctor’s decision.',
+        button: 'Check my dates',
+        bar: 'Let us check your dates',
+        whatsapp: 'Hello, I read your guide on how many days to stay in Istanbul for a hair transplant.\nI would arrive on: …\nSurgery date: …\nI would fly home on: …\nI would fly from: …',
+        form: { title: 'Have your day plan checked', sub: 'Free. A written reply within one working day.', note: 'Arrival, surgery date, first wash and flight home', submit: 'Check my dates' },
+        next: { beforeSection: 5, slug: 'hair-transplant-uk-vs-turkey', href: '/blog/hair-transplant-uk-vs-turkey', title: 'Hair transplant cost: US and UK vs Turkey, with flights', reason: 'Still comparing the total cost?' },
+      },
+    },
+  },
 };
 
 export function articleOffer(slug: string, locale: BlogLocale, now = new Date()): ArticleOffer | undefined {
