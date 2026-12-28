@@ -21,6 +21,7 @@ const FOCUS: Record<string, string> = {
   kayseri: '70% 45%', // Erciyes zirvesi ve teleferik sağda
   mersin: '55% 48%', // kale ufuk çizgisinde, ortanın hafif sağında
   sivas: '45% 45%', // Gök Medrese minareleri ortanın hafif solunda
+  kastamonu: '55% 45%', // Nasrullah Camii ve şadırvan ortanın hafif sağında
   samsun: '45% 70%', // tekne ve kanyon ağzı altta, ortanın hafif solunda
 };
 

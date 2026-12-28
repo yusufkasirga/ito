@@ -39,6 +39,7 @@ const scenes: Record<string, string> = {
   kayseri: 'Mount Erciyes and the ski lifts above Kayseri',
   mersin: 'The sea castle at Kızkalesi, Mersin',
   sivas: 'Gök Medrese and its twin minarets in Sivas',
+  kastamonu: 'Nasrullah Mosque and its square in Kastamonu, from the air',
   samsun: 'A boat between the cliffs of Şahinkaya Canyon, Samsun',
 };
 
