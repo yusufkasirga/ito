@@ -21,6 +21,7 @@ test('weeks run Monday to Sunday on Istanbul time', () => {
 
 test('each entry point is recognised from what the form saved', () => {
   assert.equal(leadGate({ page: '/#quote', tripNote: 'Need: A trip.\nQuote review request' }), 'quote');
+  assert.equal(leadGate({ page: '/clinic-quote-check', tripNote: 'Quote review request. Travel date not asked.\n\nPrice: 1,990' }), 'quote');
   assert.equal(leadGate({ page: '/#call', tripNote: '15-minute video call request' }), 'call');
   assert.equal(leadGate({ page: '/', tripNote: 'Fit check: two travellers. Suggested level: Planned.' }), 'fit-check');
   assert.equal(leadGate({ page: '/the-ito-list/compare', tripNote: 'I am comparing these on the ITO List: A, B.' }), 'compare');

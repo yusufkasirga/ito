@@ -29,12 +29,13 @@ export default function MedicalTravelGuidesPage() {
               <p className={s.lede}>Use our guides to check official directories, compare written quotes and prepare questions about follow-up after you return home.</p>
               <div className={s.heroActions}>
                 <Link className={s.primary} href="/blog?topic=health">Browse health travel guides</Link>
+                <Link className={s.textLink} href="/clinic-quote-check">Have an offer? We read it for free</Link>
                 <a className={s.textLink} href="#enquire">Open official directories</a>
               </div>
             </div>
             <EditorialPhoto className={s.heroPhoto} src="/images/home/aesthetic-clinic.jpg" alt="An empty blue examination bed in a clinic room" caption="Illustrative healthcare setting" sizes="(max-width: 480px) calc(100vw - 40px), (max-width: 760px) calc(100vw - 64px), (max-width: 1380px) 42vw, 528px" priority />
           </div>
-          <p className={s.healthScope}>ITO currently offers health travel information and guides only. Discuss treatment, suitability and recovery directly with your licensed medical team.</p>
+          <p className={s.healthScope}>ITO offers health travel information, and can read the text of an offer you already have. We do not arrange treatment. Discuss treatment, suitability and recovery directly with your licensed medical team.</p>
         </div>
       </section>
 

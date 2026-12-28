@@ -209,6 +209,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
           <div data-reveal>
             <p className={styles.briefLead}>{inline(opening.answer)}</p>
             {isHealth && <p className={styles.healthScope}>{ui.healthScope}</p>}
+            {isHealth && form && <Link className={styles.offerLink} href="/clinic-quote-check">Already have a clinic&apos;s offer? We read it for free <span aria-hidden="true">→</span></Link>}
           </div>
         </div>
       </section>}
@@ -222,7 +223,7 @@ export default function ArticleLayout({ view }: { view: ArticleView }) {
         </article>
         <aside className={styles.sidebar}>
           {form
-            ? <div className={shell.sideForm} id="advisor"><AdvisorForm compact title={offer?.form?.title ?? (isHealth ? 'Planning treatment in Türkiye?' : 'Planning this trip?')} sub={offer?.form?.sub} noteLabel={offer?.form?.note} noteRows={offer?.form && 3} noteMax={offer?.form && 700} context={`Guide: ${view.title}`} page={`${section.path}/${view.slug}`} submitLabel={offer?.form?.submit ?? 'Ask an advisor'} /></div>
+            ? <div className={shell.sideForm} id="advisor"><AdvisorForm compact title={offer?.form?.title ?? (isHealth ? 'Planning treatment in Türkiye?' : 'Planning this trip?')} sub={offer?.form?.sub} noteLabel={offer?.form?.note} noteRows={offer?.form && 3} noteMax={offer?.form && 3500} context={`Guide: ${view.title}`} page={`${section.path}/${view.slug}`} submitLabel={offer?.form?.submit ?? 'Ask an advisor'} /></div>
             : <div className={styles.sidebarInner}>
               {toc.length > 0 && <nav className={styles.desktopToc} aria-label={ui.onThisPage}><p className={styles.eyebrow}>{ui.onThisPage}</p>{tocLinks}</nav>}
               <div className={styles.topicCard}><p>{category}</p><Link href={guideIndex}>{ui.exploreTopic}</Link></div>
