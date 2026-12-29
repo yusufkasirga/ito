@@ -34,6 +34,11 @@ const planningGuides: Partial<Record<string, { label: string; href: string }[]>>
     { label: 'Visit Çatalhöyük without hiring a car', href: '/destinations/can-you-visit-catalhoyuk-without-renting-a-car' },
     { label: 'Plan a day in Sille', href: '/destinations/how-do-you-plan-a-visit-to-sille-from-central-konya' },
   ],
+  bolu: [
+    { label: 'Time a Yedigöller and Abant trip', href: '/destinations/yedigoller-abant-guide' },
+    { label: 'See Mudurnu and Göynük in two days', href: '/destinations/mudurnu-goynuk-guide' },
+    { label: 'Compare Kartalkaya with other ski resorts', href: '/blog/turkiye-ski-resort-choice-winter-2026-27' },
+  ],
   gaziantep: [
     { label: 'Plan meals around dietary requirements', href: '/blog/how-should-you-plan-a-gaziantep-food-trip-with-dietary-restrictions' },
   ],

@@ -110,6 +110,7 @@ Pexels License. Her kare o ile ait olduğu görsel olarak kontrol edilerek seçi
 - `public/images/dest/sivas.jpg`: https://www.pexels.com/photo/aerial-view-of-gok-medrese-in-sivas-turkey-36884065/ (Yunuscan Zeybek)
 - `public/images/dest/samsun.jpg`: https://www.pexels.com/photo/scenic-view-of-kizilirmak-river-canyon-in-samsun-38877420/ (Nrlh Semiz)
 - `public/images/dest/kastamonu.jpg`: https://www.pexels.com/photo/an-aerial-view-of-a-city-with-many-buildings-28251171/ (Sururi Ballıdağ)
+- `public/images/dest/bolu.jpg` (cropped): https://www.pexels.com/photo/aerial-view-of-a-house-on-the-shore-of-lake-golcuk-bolu-turkey-16500910/ (Kenan Turguç)
 
 ## İl sayfaları galeri kareleri (26 Ara 2026, Pexels)
 Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
@@ -141,6 +142,15 @@ Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
 - `public/images/dest/kastamonu/06-inebolu-houses.jpg` (cropped): https://www.pexels.com/photo/scenic-view-of-inebolu-s-hillside-homes-at-dusk-38026433/ (zeynepshoots)
 - `public/images/dest/kastamonu/07-seyh-saban-i-veli.jpg`: https://www.pexels.com/photo/historic-mosque-in-kastamonu-turkiye-38218485/ (zeynepshoots)
 - `public/images/dest/kastamonu/08-horma-canyon.jpg`: https://www.pexels.com/photo/scenic-wooden-walkway-in-valla-canyon-turkiye-30712917/ (Ne Hayaldesin)
+- `public/images/dest/bolu/01-yedigoller.jpg`: https://www.pexels.com/photo/scenic-autumn-lake-reflection-in-bolu-turkiye-34576892/ (Funda Dilek)
+- `public/images/dest/bolu/02-lake-abant.jpg`: https://www.pexels.com/photo/dag-ve-gol-manzarasi-28160192/ (Recep Çelik)
+- `public/images/dest/bolu/03-golcuk.jpg` (cropped): https://www.pexels.com/photo/aerial-view-of-a-house-on-the-shore-of-lake-golcuk-bolu-turkey-16500910/ (Kenan Turguç)
+- `public/images/dest/bolu/04-mudurnu-old-town.jpg` (cropped): https://www.pexels.com/photo/picturesque-ottoman-architecture-in-mudurnu-33091925/ (caffeine)
+- `public/images/dest/bolu/05-mudurnu-bazaar.jpg` (cropped): https://www.pexels.com/photo/charming-street-in-mudurnu-bolu-turkiye-33091643/ (caffeine)
+- `public/images/dest/bolu/06-victory-tower.jpg` (cropped): https://www.pexels.com/photo/historic-watchtower-overlooking-bolu-village-33116375/ (caffeine)
+- `public/images/dest/bolu/07-goynuk.jpg` (cropped): https://www.pexels.com/photo/scenic-view-of-bolu-turkiye-with-red-roofs-33116334/ (caffeine)
+- `public/images/dest/bolu/08-lake-sunnet.jpg` (cropped): https://www.pexels.com/photo/jetty-on-sunnet-lake-18313226/ (Dilara Hazıroğlu)
+- `public/images/dest/bolu/09-golcuk-winter.jpg`: https://www.pexels.com/photo/scenic-winter-landscape-at-golcuk-nature-park-32640727/ (Julia Çarı)
 
 ## Home page loops (Pexels videos, Pexels licence)
 
