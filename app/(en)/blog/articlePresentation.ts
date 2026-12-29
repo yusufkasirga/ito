@@ -163,6 +163,7 @@ const destinationDescriptions: Record<DestinationPhoto, [place: string, alt: str
   mersin: ['Kızkalesi, Mersin', 'The sea castle at Kızkalesi off the Mersin coast'],
   sivas: ['Gök Medrese, Sivas', 'Gök Medrese and its twin brick minarets in Sivas at dusk'],
   kastamonu: ['Nasrullah Square, Kastamonu', 'Nasrullah Mosque and its twin-domed fountain house in Kastamonu, seen from the air'],
+  bolu: ['Gölcük, Bolu', 'The timber guesthouse on the shore of Gölcük lake near Bolu, seen from the air'],
   samsun: ['Şahinkaya Canyon, Samsun', 'A tour boat between the cliffs of Şahinkaya Canyon in Samsun province'],
 };
 

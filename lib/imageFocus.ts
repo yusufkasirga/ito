@@ -22,6 +22,7 @@ const FOCUS: Record<string, string> = {
   mersin: '55% 48%', // kale ufuk çizgisinde, ortanın hafif sağında
   sivas: '45% 45%', // Gök Medrese minareleri ortanın hafif solunda
   kastamonu: '55% 45%', // Nasrullah Camii ve şadırvan ortanın hafif sağında
+  bolu: '58% 42%', // Gölcük konukevi ortanın sağında
   samsun: '45% 70%', // tekne ve kanyon ağzı altta, ortanın hafif solunda
 };
 

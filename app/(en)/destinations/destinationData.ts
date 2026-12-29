@@ -365,7 +365,7 @@ const coreDestinations: Destination[] = [
       howLong: '1–2 days.',
       gettingThere: 'Ankara Esenboğa Airport (ESB), or the high-speed train from Istanbul (about 4.5 hours) and from Konya.',
     },
-    pairWith: ['cappadocia', 'konya', 'safranbolu', 'eskisehir', 'amasya'],
+    pairWith: ['cappadocia', 'konya', 'safranbolu', 'eskisehir', 'amasya', 'bolu'],
     faq: [
       { q: 'Is Ankara worth visiting as a tourist?', a: 'For history lovers, yes: the Museum of Anatolian Civilizations and Anıtkabir alone justify a day, and Ankara sits between Istanbul and Cappadocia.' },
       { q: 'How do you get from Ankara to Cappadocia?', a: 'About three hours by road; we often combine the two with a private driver.' },
@@ -665,7 +665,7 @@ const coreDestinations: Destination[] = [
       howLong: '1–2 nights.',
       gettingThere: 'About 3 hours by road from Ankara and 5–6 hours from Istanbul.',
     },
-    pairWith: ['ankara', 'istanbul', 'kastamonu'],
+    pairWith: ['ankara', 'istanbul', 'kastamonu', 'bolu'],
     faq: [
       { q: 'Is Safranbolu worth an overnight stay?', a: 'Yes. Day-trippers leave by late afternoon, and the town is at its most beautiful in the evening and early morning.' },
       { q: 'Why is it called Safranbolu?', a: 'The name comes from saffron, which was historically grown in the area; you will find it in local sweets and tea.' },
