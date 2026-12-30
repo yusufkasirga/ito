@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-20261230-jan1-free-transport",
+  "slug": "turkiye-free-public-transport-1-january-2027",
+  "locale": "es",
+  "status": "published",
+  "title": "Transporte gratis en Türkiye el 1 de enero de 2027, ciudad por ciudad",
+  "excerpt": "Marmaray, el metro del aeropuerto de Estambul, Başkentray en Ankara e İZBAN en Esmirna son gratis el viernes 1 de enero de 2027. Las líneas municipales de Estambul, solo con İstanbulkart personalizada. Qué esperar en cada ciudad.",
+  "category": "Viajes",
+  "cover": "/images/istanbul/golden-horn-metro-bridge.jpg",
+  "dateISO": "2026-12-30",
+  "readTime": "5 min de lectura",
+  "body": [
+    {
+      "type": "p",
+      "text": "El viernes 1 de enero de 2027 parte del transporte urbano de Türkiye es gratis, pero ni mucho menos todo. Cinco líneas ferroviarias estatales de Estambul, Ankara y Esmirna no cobrarán billete. También son gratuitos el metro, los tranvías, los autobuses y los ferris del Ayuntamiento de Estambul, aunque solo con una İstanbulkart personalizada, que la mayoría de los visitantes no tiene. En las demás ciudades que hemos consultado no se había anunciado gratuidad. La información recoge lo publicado hasta la tarde del 30 de diciembre."
+    },
+    {
+      "type": "h2",
+      "text": "Ciudad por ciudad"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Estambul, gratis para todos los pasajeros: Marmaray, la línea Sirkeci–Kazlıçeşme y el metro Gayrettepe–Aeropuerto de Estambul–Halkalı (M11).",
+        "Estambul, gratis solo con İstanbulkart personalizada: metro, tranvías, funiculares, metrobús, autobuses de İETT y ferris de Şehir Hatları, todos municipales.",
+        "Ankara, gratis: Başkentray. Con tarifa normal, salvo que el Ayuntamiento anuncie otra cosa: autobuses de EGO, metro de Ankara y ANKARAY.",
+        "Esmirna (İzmir), gratis: İZBAN. Con tarifa normal: autobuses de ESHOT, metro, tranvías y ferris de İZDENİZ.",
+        "Kocaeli: Marmaray también es gratis desde Gebze y Darıca. Los autobuses urbanos y el tranvía Akçaray no están incluidos.",
+        "Antalya, Bursa, Konya y Eskişehir: sin gratuidad anunciada. Cuente con pagar la tarifa normal."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Las cinco líneas gratuitas"
+    },
+    {
+      "type": "p",
+      "text": "La medida procede de la decisión presidencial n.º 12173, publicada en el [Boletín Oficial del 30 de diciembre](https://www.resmigazete.gov.tr/30.12.2026). El [Ministerio de Transporte enumera las líneas](https://www.uab.gov.tr/haberler/yeni-yilin-ilk-gunu-5-rayli-sistem-hatti-ucretsiz/): Marmaray, Sirkeci–Kazlıçeşme y Gayrettepe–Aeropuerto de Estambul–Halkalı en Estambul, Başkentray en Ankara e İZBAN en Esmirna."
+    },
+    {
+      "type": "p",
+      "text": "Se aplica [solo el 1 de enero](https://www.milligazete.com.tr/31-aralik-ve-2-ocak-ucretli-mi-marmaray-ve-izban-bedava-mi-iett-ve-ego-ucretli-mi). Quien pase el torno antes de la medianoche del 31 de diciembre paga como siempre, y el sábado 2 de enero vuelven las tarifas normales. La decisión no habla de trenes adicionales ni de ampliación de horarios, así que compruebe la primera y la última salida de su estación."
+    },
+    {
+      "type": "h2",
+      "text": "Estambul: dos reglas distintas"
+    },
+    {
+      "type": "p",
+      "text": "En las tres líneas estatales, la decisión no fija condiciones de edad, profesión ni tarjeta. En todo lo que gestiona el Ayuntamiento sí hay una: la İBB comunicó el 30 de diciembre que sus transportes son [gratuitos el 1 de enero para titulares de una İstanbulkart personalizada](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b), es decir, registrada a nombre de su titular. La tarjeta que se compra en las máquinas es anónima y con ella se paga la tarifa normal."
+    },
+    {
+      "type": "p",
+      "text": "La diferencia se nota en los transbordos. El trayecto en M11 del aeropuerto a Gayrettepe es gratis, pero si allí cambia a la M2 hacia Taksim entra en una línea municipal. Lo mismo ocurre al pasar de Marmaray al metro en Yenikapı o al tranvía en Sirkeci."
+    },
+    {
+      "type": "p",
+      "text": "Además, el tranvía se interrumpe en la ciudad antigua. Según el mismo aviso, la T1 no circula entre Kabataş y Beyazıt, ni la T5 entre Eminönü y Küçükpazar, hasta las 14:00 del 1 de enero. Nuestra [guía de transporte de Nochevieja en Estambul](/es/blog/istanbul-new-years-eve-2027-transport) trata la noche y los cortes de calles."
+    },
+    {
+      "type": "h2",
+      "text": "Ankara: solo Başkentray"
+    },
+    {
+      "type": "p",
+      "text": "Başkentray, el tren de cercanías entre Sincan y Kayaş que pasa por la estación central de Ankara, es gratis todo el día. Para la red municipal, EGO ha publicado [horarios ampliados y autobuses adicionales](https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi): los últimos metros salen de Kızılay a las 03:00 o a las 03:15 en Nochevieja. El aviso no menciona viajes gratuitos. El 1 de enero los autobuses de EGO siguen el horario de sábado con algunas salidas extra."
+    },
+    {
+      "type": "h2",
+      "text": "Esmirna: İZBAN gratis, lo demás no"
+    },
+    {
+      "type": "p",
+      "text": "İZBAN va de Aliağa, al norte, a Selçuk, al sur, y para en el aeropuerto Adnan Menderes, por lo que es la línea gratuita más útil del país para un visitante. Los [autobuses de ESHOT, el metro, los tranvías y los ferris cobran la tarifa normal](https://www.milligazete.com.tr/izmir-1-ocak-ulasim-ucretleri-ne-kadar-izban-bedava-mi-eshot-ve-metro-ucretli-mi-2027-yilbasi-izmir-ulasim-tarifesi). Los autobuses siguen el horario de domingo. Los ferris de pasajeros empiezan a las 07:20 y los de vehículos a las 11:00."
+    },
+    {
+      "type": "h2",
+      "text": "Antalya, Bursa, Konya, Eskişehir y otras ciudades"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Antalya: los autobuses y demás transportes públicos [circulan con horario de domingo](https://www.antalyaekspres.com.tr/1-ocakta-toplu-ulasim-seferleri-devam-edecek-mi). La gratuidad depende del Ayuntamiento y no constaba ninguna decisión.",
+        "Bursa: a 30 de diciembre el Ayuntamiento [no había anunciado viajes gratis](https://www.bursahakimiyet.com.tr/bursa/bursa-da-yilbasinda-ulasim-ucretsiz-mi-31-aralik-2026-ve-1-ocak-2027-de-metro-ve-otobusler-ucretsiz-olacak-mi-1785332) en BursaRay, tranvías ni autobuses.",
+        "Konya: autobuses y tranvías [siguen el horario de sábado](https://konyaimza.com/konya/konyada-1-ocak-ulasim-plani-degisti-otobus-ve-tramvay-kullanacaklar-dikkat-45638h). El anuncio no menciona viajes gratuitos.",
+        "Eskişehir: aquí el día trae una subida. El billete completo de tranvía o autobús [pasa a 50 TL el 1 de enero](https://www.eskisehirekspres.net/eskisehirde-1-ocak-oncesi-zam-hareketliligi)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "También buscamos en Gaziantep, Mersin, Kayseri, Samsun, Diyarbakır, Adana y Trabzon y no encontramos ningún anuncio para el 1 de enero de 2027. Algunos ayuntamientos deciden en el último momento, así que mire la web o la aplicación de la ciudad el 31 de diciembre. Que un año anterior fuera gratis no garantiza que este lo sea."
+    },
+    {
+      "type": "h2",
+      "text": "¿Hace falta llevar tarjeta de transporte?"
+    },
+    {
+      "type": "p",
+      "text": "Sí, lleve una con algo de saldo. Los textos publicados no explican cómo funcionarán los tornos en las líneas gratuitas, y [la recomendación local es tener la tarjeta a mano](https://www.sporx.com/1-ocak-marmaray-ucretsiz-mi-1-ocak-2027-de-izban-baskentray-havalimani-metrosu-iett-ve-metrobus-icin-son-durum-SXHBQ1189295SXQ). También la necesitará en cuanto cambie a una línea de pago."
+    },
+    {
+      "type": "h2",
+      "text": "Trayectos gratuitos que conviene conocer"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Del aeropuerto de Estambul a la ciudad antigua sin la M2: tome la M11 hasta [Halkalı, abierta desde junio de 2026](https://www.istairport.com/en/airport/airport-transportation), y cambie allí a Marmaray hacia Yenikapı, Sirkeci o Üsküdar. Ambas líneas son gratis con cualquier tarjeta. El viaje es largo; si lleva equipaje, compárelo con el autobús o el taxi.",
+        "De Europa a Asia bajo el Bósforo: Marmaray une Sirkeci y Üsküdar en pocos minutos. Para Kadıköy, baje en Söğütlüçeşme.",
+        "Por el borde de la ciudad antigua: la línea Sirkeci–Kazlıçeşme [para en Cankurtaran, Kumkapı, Yenikapı y Yedikule](https://www.haberturk.com/ankara-haberleri/40670763-istanbuldaki-sirkeci-kazlicesme-rayli-sistem-hatti-iki-yilda-8-milyonda-fazla-yolcuyu). Cankurtaran queda justo debajo de Sultanahmet.",
+        "De Esmirna a Selçuk: İZBAN cubre todo el recorrido, normalmente con cambio en Tepeköy. Lea nuestro [plan de invierno para Éfeso](/es/blog/ephesus-winter-day-trip-izmir-selcuk) y confirme antes de salir a qué hora abre el recinto en el día festivo."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Antes de salir"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Vuelva a consultar el anuncio de su ciudad la tarde del 31 de diciembre.",
+        "Cuente con horarios de fin de semana o festivo y más espera entre salidas.",
+        "Reserve tiempo extra en las estaciones cercanas a plazas y paseos marítimos, sobre todo en las primeras horas tras la medianoche.",
+        "No todo abre. En Estambul, consulte [qué palacios, museos y bazares abren el 1 de enero](/es/blog/istanbul-1-january-2027-open-closed) antes de organizar el día."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Five rail lines free on the first day of the new year (30 December 2026)",
+      "url": "https://www.uab.gov.tr/haberler/yeni-yilin-ilk-gunu-5-rayli-sistem-hatti-ucretsiz/",
+      "publisher": "Ministry of Transport and Infrastructure",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Official Gazette, 30 December 2026: Decision No. 12173",
+      "url": "https://www.resmigazete.gov.tr/30.12.2026",
+      "publisher": "Resmî Gazete",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "İBB: metro through the night, free travel on 1 January with a personalised İstanbulkart",
+      "url": "https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b",
+      "publisher": "ANKA",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "New Year transport programme for buses, metro and ANKARAY",
+      "url": "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
+      "publisher": "EGO, Ankara Metropolitan Municipality",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "İzmir transport on 1 January 2027: İZBAN free, other operators at normal fares",
+      "url": "https://www.milligazete.com.tr/izmir-1-ocak-ulasim-ucretleri-ne-kadar-izban-bedava-mi-eshot-ve-metro-ucretli-mi-2027-yilbasi-izmir-ulasim-tarifesi",
+      "publisher": "Milli Gazete",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Which lines Decision No. 12173 covers, and on which day",
+      "url": "https://www.milligazete.com.tr/31-aralik-ve-2-ocak-ucretli-mi-marmaray-ve-izban-bedava-mi-iett-ve-ego-ucretli-mi",
+      "publisher": "Milli Gazete",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "1 January 2027: Marmaray, İZBAN, Başkentray, airport metro, İETT and metrobus",
+      "url": "https://www.sporx.com/1-ocak-marmaray-ucretsiz-mi-1-ocak-2027-de-izban-baskentray-havalimani-metrosu-iett-ve-metrobus-icin-son-durum-SXHBQ1189295SXQ",
+      "publisher": "Sporx",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Antalya public transport on 1 January 2027: Sunday timetable",
+      "url": "https://www.antalyaekspres.com.tr/1-ocakta-toplu-ulasim-seferleri-devam-edecek-mi",
+      "publisher": "Antalya Ekspres",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Bursa: is transport free at New Year 2026–27?",
+      "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-yilbasinda-ulasim-ucretsiz-mi-31-aralik-2026-ve-1-ocak-2027-de-metro-ve-otobusler-ucretsiz-olacak-mi-1785332",
+      "publisher": "Bursa Hakimiyet",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Konya: buses and trams on the Saturday timetable on 1 January 2027",
+      "url": "https://konyaimza.com/konya/konyada-1-ocak-ulasim-plani-degisti-otobus-ve-tramvay-kullanacaklar-dikkat-45638h",
+      "publisher": "Konya İmza",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Eskişehir: new tram and bus fares from 1 January 2027",
+      "url": "https://www.eskisehirekspres.net/eskisehirde-1-ocak-oncesi-zam-hareketliligi",
+      "publisher": "Eskişehir Ekspres",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Airport transportation: M11 metro",
+      "url": "https://www.istairport.com/en/airport/airport-transportation",
+      "publisher": "Istanbul Airport",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Sirkeci–Kazlıçeşme line: stations and ridership",
+      "url": "https://www.haberturk.com/ankara-haberleri/40670763-istanbuldaki-sirkeci-kazlicesme-rayli-sistem-hatti-iki-yilda-8-milyonda-fazla-yolcuyu",
+      "publisher": "Habertürk",
+      "accessedISO": "2026-12-30"
+    }
+  ],
+  "seo": {
+    "intent": "Saber qué transporte público es gratis el viernes 1 de enero de 2027 en Estambul, Ankara, Esmirna y otras ciudades turcas, y si sirve la tarjeta de un visitante.",
+    "keywords": [
+      "transporte gratis Türkiye 1 de enero 2027",
+      "Marmaray gratis 1 de enero",
+      "İZBAN gratis Año Nuevo",
+      "metro aeropuerto Estambul gratis"
+    ],
+    "uniqueValue": "Clasifica las líneas de cada ciudad en gratis para todos, gratis solo con tarjeta personalizada y tarifa normal, y propone trayectos gratuitos útiles para visitantes, como el del aeropuerto de Estambul a la ciudad antigua.",
+    "topicKey": "turkiye-free-public-transport-1-january-2027-by-city",
+    "title": "Transporte gratis en Türkiye el 1 de enero de 2027",
+    "description": "Qué trenes, metros y autobuses son gratis el 1 de enero de 2027 en Estambul, Ankara, Esmirna y otras ciudades, y con qué tarjeta."
+  },
+  "quality": {
+    "score": 88,
+    "factChecked": true,
+    "semanticReviewed": true,
+    "localizationReviewed": true,
+    "risk": "low",
+    "reviewNotes": "Versión española traducida íntegramente del máster inglés y comparada sección por sección: se conservan ciudades, horas, precios, condición de la tarjeta y avisos sobre lo que no se ha anunciado. Los enlaces internos llevan a las versiones en español."
+  }
+}
