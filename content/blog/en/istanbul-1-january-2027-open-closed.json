@@ -87,6 +87,26 @@
     },
     {
       "type": "h2",
+      "text": "Galata Bridge and Eminönü: closures in the morning"
+    },
+    {
+      "type": "p",
+      "text": "A march for Gaza starts on Galata Bridge at 08:30 on 1 January. The [Governorate's closure list](https://www.ntv.com.tr/gundem/istanbulda-yilbasi-onlemleri-ve-gazze-yuruyusu-bu-ilcelerde-yollar-trafige-kapatilacak-1757902) shuts the bridge to vehicles from 22:00 the night before. From 03:00 it adds the coast road between Çatladıkapı and Sirkeci, Divanyolu, Alemdar and Ankara streets in the old city, and Bankalar, Kemeraltı and Necatibey streets in Karaköy. They reopen when the event ends, with no hour given."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Trams: from 03:00 [T1 does not run between Kabataş and Beyazıt, and T5 does not run between Küçükpazar and Eminönü](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591). Coming from the west, get off at Beyazıt and walk about 15 to 20 minutes to Sultanahmet.",
+        "Boats: [sea traffic around the bridge is closed from 04:00 to 12:00](https://anlatilaninotesi.com.tr/20261229/galata-koprusunde-gazze-yuruyusu-yollar-ne-zaman-kapatilacak-1111331832.html). Do not count on a morning ferry or tour from Eminönü or Karaköy.",
+        "Airport cars: if your hotel is inside this area, ask the driver in advance where they can pick you up."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For Topkapı this makes the afternoon the easier choice, unless you are staying within walking distance."
+    },
+    {
+      "type": "h2",
       "text": "Money, shops and getting around"
     },
     {
@@ -94,7 +114,7 @@
       "items": [
         "Bank branches are [closed from Friday to Sunday](https://www.haberturk.com/bilgi/foto/31-aralik-tatil-mi-yarim-gun-mu-2027-yilbasi-tatili-kac-gun-1-ocak-resmi-tatil-mi-okullar-ve-bankalar-acik-mi-3935283) and reopen on Monday 4 January. Cash machines and card payments work as usual. Thursday 31 December is a normal working day.",
         "Shopping centres and high-street shops usually open around midday on 1 January. Cafés and restaurants in Sultanahmet, Karaköy and Kadıköy mostly open late morning.",
-        "Public transport runs on a holiday timetable. The official notices are published in the last days of December; see [our New Year's Eve transport page](/blog/istanbul-new-years-eve-2027-transport) for the routes home after midnight."
+        "Public transport runs on a holiday timetable. [Marmaray and the Gayrettepe–Istanbul Airport–Halkalı metro are free on 1 January](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864); no such decision had been announced for the city's other lines by the morning of 30 December. See [our New Year's Eve transport page](/blog/istanbul-new-years-eve-2027-transport) for the routes home after midnight."
       ]
     },
     {
@@ -103,7 +123,7 @@
     },
     {
       "type": "p",
-      "text": "Sleep in, have a late breakfast, and be at Topkapı either at 10:00 or after the midday rush. Leave Hagia Sophia for mid-afternoon, once the prayer has finished. Finish at Galata Tower or on a Bosphorus ferry at dusk. Keep the Grand Bazaar and Dolmabahçe for Saturday. Winter markets are another option: several run into January, and [our list by closing date](/blog/istanbul-new-year-markets-closing-dates-2026-27) shows which ones."
+      "text": "Sleep in, have a late breakfast, and be at Topkapı after the midday rush, or at 10:00 if you can walk there. Leave Hagia Sophia for mid-afternoon, once the prayer has finished. Finish at Galata Tower or on a Bosphorus ferry at dusk. Keep the Grand Bazaar and Dolmabahçe for Saturday. Winter markets are another option: several run into January, and [our list by closing date](/blog/istanbul-new-year-markets-closing-dates-2026-27) shows which ones."
     }
   ],
   "sources": [
@@ -154,6 +174,30 @@
       "url": "https://www.haberturk.com/bilgi/foto/31-aralik-tatil-mi-yarim-gun-mu-2027-yilbasi-tatili-kac-gun-1-ocak-resmi-tatil-mi-okullar-ve-bankalar-acik-mi-3935283",
       "publisher": "Habertürk",
       "accessedISO": "2026-12-26"
+    },
+    {
+      "title": "Governorate of Istanbul: roads closed on 31 December 2026 and 1 January 2027",
+      "url": "https://www.ntv.com.tr/gundem/istanbulda-yilbasi-onlemleri-ve-gazze-yuruyusu-bu-ilcelerde-yollar-trafige-kapatilacak-1757902",
+      "publisher": "NTV / Anadolu Ajansı",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Governorate notice: closed roads and T1/T5 tram changes",
+      "url": "https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591",
+      "publisher": "Sabah / İHA",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Galata Bridge march: road and sea traffic closures",
+      "url": "https://anlatilaninotesi.com.tr/20261229/galata-koprusunde-gazze-yuruyusu-yollar-ne-zaman-kapatilacak-1111331832.html",
+      "publisher": "Anlatılanın Ötesi",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Presidential decision: Marmaray and airport metro free on 1 January 2027",
+      "url": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
+      "publisher": "NTV",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -174,6 +218,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Topkapı hours for 1 January 2027 come from the National Palaces letter relayed by TÜRSAB on 25 December 2026; Dolmabahçe and Pera closures from their own visitor pages; new palace ticket prices from the official table attached to the 21 December notice. Grand Bazaar and the 13:00 museum opening are labelled as last year's pattern, not confirmed for 2027."
-  }
+    "reviewNotes": "Topkapı hours for 1 January 2027 come from the National Palaces letter relayed by TÜRSAB on 25 December 2026; Dolmabahçe and Pera closures from their own visitor pages; new palace ticket prices from the official table attached to the 21 December notice. Grand Bazaar and the 13:00 museum opening are labelled as last year's pattern, not confirmed for 2027. Updated 2026-12-30: morning closures around Galata Bridge, tram suspensions, sea closure and free rail lines added from reports of 29–30 December. Walking time from Beyazıt is an estimate."
+  },
+  "updatedISO": "2026-12-30"
 }

@@ -114,11 +114,15 @@
       },
       "sourceUrls": [
         "https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim",
-        "https://www.cumhuriyet.com.tr/turkiye/ibbden-yilbasi-gecesi-tedbirleri-metro-hatlari-24-saat-hizmet-2283767",
         "https://www.haberturk.com/31-aralik-2025-1-ocak-2026-yilbasi-toplu-tasima-saatleri-yilbasinda-metro-metrobus-otobus-vapur-saatleri-uzatildi-mi-3849256",
         "https://www.karar.com/guncel-haberler/metro-istanbulda-yilbasi-duzenlemesi-2018333",
-        "https://www.ntv.com.tr/ntvpara/1-ocakta-istanbulda-ulasim-ucretsiz-1704978"
-      ]
+        "https://www.ntv.com.tr/ntvpara/1-ocakta-istanbulda-ulasim-ucretsiz-1704978",
+        "https://www.cumhuriyet.com.tr/turkiye/ibbden-yilbasi-gecesi-tedbirleri-metro-hatlari-24-saat-hizmet-2283767",
+        "https://www.ntv.com.tr/gundem/istanbulda-yilbasi-onlemleri-ve-gazze-yuruyusu-bu-ilcelerde-yollar-trafige-kapatilacak-1757902",
+        "https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591",
+        "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864"
+      ],
+      "updateNote": "Sources extended on 2026-12-30 when the article was updated with the Governorate closure notice."
     }
   ],
   "rejected": [

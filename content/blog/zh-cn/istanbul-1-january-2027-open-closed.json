@@ -87,6 +87,26 @@
     },
     {
       "type": "h2",
+      "text": "加拉塔桥与艾米诺努：上午的封闭安排"
+    },
+    {
+      "type": "p",
+      "text": "1月1日08:30，声援加沙的游行将在加拉塔桥开始。根据[省政府公布的封路名单](https://www.ntv.com.tr/gundem/istanbulda-yilbasi-onlemleri-ve-gazze-yuruyusu-bu-ilcelerde-yollar-trafige-kapatilacak-1757902)，大桥从前一晚22:00起对车辆封闭。03:00起，封闭范围扩大到Çatladıkapı至锡尔凯吉的海岸公路，老城的Divanyolu、Alemdar和Ankara街，以及卡拉柯伊的Bankalar、Kemeraltı和Necatibey街。活动结束后恢复通行，通知没有写明时间。"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "电车：03:00起[T1在卡巴塔什与贝亚泽特之间停运，T5在Küçükpazar与艾米诺努之间停运](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591)。从西边过来，可在贝亚泽特下车，步行约15至20分钟到苏丹艾哈迈德。",
+        "船只：[大桥周边水上交通04:00至12:00关闭](https://anlatilaninotesi.com.tr/20261229/galata-koprusunde-gazze-yuruyusu-yollar-ne-zaman-kapatilacak-1111331832.html)。上午不要指望从艾米诺努或卡拉柯伊乘渡轮或游船。",
+        "机场接送：如果酒店在封闭区域内，请提前问清司机可以在哪里接您。"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "因此，除非您住在步行可到的地方，否则下午去托普卡帕宫更方便。"
+    },
+    {
+      "type": "h2",
       "text": "银行、商店和交通"
     },
     {
@@ -94,7 +114,7 @@
       "items": [
         "银行网点[周五至周日休息](https://www.haberturk.com/bilgi/foto/31-aralik-tatil-mi-yarim-gun-mu-2027-yilbasi-tatili-kac-gun-1-ocak-resmi-tatil-mi-okullar-ve-bankalar-acik-mi-3935283)，1月4日周一恢复营业。自动取款机和刷卡支付照常。12月31日周四是正常工作日。",
         "购物中心和街边商店1月1日通常中午前后开门。苏丹艾哈迈德、卡拉柯伊和卡德柯伊的咖啡馆和餐厅大多上午晚些时候营业。",
-        "公共交通按假日时刻表运行，官方通知一般在12月最后几天发布。午夜之后怎样回酒店，请看[跨年夜交通指南](/zh-cn/blog/istanbul-new-years-eve-2027-transport)。"
+        "公共交通按假日时刻表运行。[Marmaray和Gayrettepe–伊斯坦布尔机场–Halkalı地铁1月1日免费](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864)；截至12月30日上午，市内其他线路没有公布类似决定。午夜之后怎样回酒店，请看[跨年夜交通指南](/zh-cn/blog/istanbul-new-years-eve-2027-transport)。"
       ]
     },
     {
@@ -103,7 +123,7 @@
     },
     {
       "type": "p",
-      "text": "睡个懒觉，晚一点吃早餐，10点整或者避开中午高峰后到托普卡帕宫。圣索菲亚放到下午聚礼结束之后，傍晚去加拉塔塔或乘博斯普鲁斯渡轮收尾。大巴扎和多尔玛巴赫切宫留到周六。冬季市集也是一个选择：有几处一直开到1月，[按结束日期排列的清单](/zh-cn/blog/istanbul-new-year-markets-closing-dates-2026-27)里可以查到。"
+      "text": "睡个懒觉，晚一点吃早餐，避开中午高峰后再到托普卡帕宫，如果步行可到，也可以10点整去。圣索菲亚放到下午聚礼结束之后，傍晚去加拉塔塔或乘博斯普鲁斯渡轮收尾。大巴扎和多尔玛巴赫切宫留到周六。冬季市集也是一个选择：有几处一直开到1月，[按结束日期排列的清单](/zh-cn/blog/istanbul-new-year-markets-closing-dates-2026-27)里可以查到。"
     }
   ],
   "sources": [
@@ -154,6 +174,30 @@
       "url": "https://www.haberturk.com/bilgi/foto/31-aralik-tatil-mi-yarim-gun-mu-2027-yilbasi-tatili-kac-gun-1-ocak-resmi-tatil-mi-okullar-ve-bankalar-acik-mi-3935283",
       "publisher": "Habertürk",
       "accessedISO": "2026-12-26"
+    },
+    {
+      "title": "Governorate of Istanbul: roads closed on 31 December 2026 and 1 January 2027",
+      "url": "https://www.ntv.com.tr/gundem/istanbulda-yilbasi-onlemleri-ve-gazze-yuruyusu-bu-ilcelerde-yollar-trafige-kapatilacak-1757902",
+      "publisher": "NTV / Anadolu Ajansı",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Governorate notice: closed roads and T1/T5 tram changes",
+      "url": "https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591",
+      "publisher": "Sabah / İHA",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Galata Bridge march: road and sea traffic closures",
+      "url": "https://anlatilaninotesi.com.tr/20261229/galata-koprusunde-gazze-yuruyusu-yollar-ne-zaman-kapatilacak-1111331832.html",
+      "publisher": "Anlatılanın Ötesi",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Presidential decision: Marmaray and airport metro free on 1 January 2027",
+      "url": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
+      "publisher": "NTV",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -174,6 +218,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Topkapı hours for 1 January 2027 come from the National Palaces letter relayed by TÜRSAB on 25 December 2026; Dolmabahçe and Pera closures from their own visitor pages; new palace ticket prices from the official table attached to the 21 December notice. Grand Bazaar and the 13:00 museum opening are labelled as last year's pattern, not confirmed for 2027."
-  }
+    "reviewNotes": "Topkapı hours for 1 January 2027 come from the National Palaces letter relayed by TÜRSAB on 25 December 2026; Dolmabahçe and Pera closures from their own visitor pages; new palace ticket prices from the official table attached to the 21 December notice. Grand Bazaar and the 13:00 museum opening are labelled as last year's pattern, not confirmed for 2027. Updated 2026-12-30: morning closures around Galata Bridge, tram suspensions, sea closure and free rail lines added from reports of 29–30 December. Walking time from Beyazıt is an estimate."
+  },
+  "updatedISO": "2026-12-30"
 }

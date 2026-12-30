@@ -5,7 +5,7 @@
   "locale": "en",
   "status": "published",
   "title": "New Year's Eve in Istanbul 2026–27: How to Get Back to Your Hotel",
-  "excerpt": "What Istanbul's metro, trams, buses and ferries have done on recent New Year's Eves, who really rides free on 1 January, and how to choose a midnight spot with a realistic route home.",
+  "excerpt": "Confirmed for 2026–27: which roads close, where the T1 tram stops after 22:00 and which lines are free on 1 January. Plus the usual night metro pattern and how to choose a midnight spot with a way home.",
   "category": "Travel",
   "cover": "/images/home/galata-tower.jpg",
   "dateISO": "2026-12-16",
@@ -17,11 +17,31 @@
     },
     {
       "type": "h2",
+      "text": "Confirmed for this year (updated 30 December)"
+    },
+    {
+      "type": "p",
+      "text": "The Governorate of Istanbul published its [road closures for 31 December and 1 January](https://www.ntv.com.tr/gundem/istanbulda-yilbasi-onlemleri-ve-gazze-yuruyusu-bu-ilcelerde-yollar-trafige-kapatilacak-1757902) on 30 December. The same notice [cuts part of the T1 tram line](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591), which matters most if you are staying in the old city."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "31 December from 14:00: İstiklal, Sıraselviler, Mete and Meşrutiyet streets and the roads around Taksim and Şişhane close to vehicles. So do Abdi İpekçi Street in Nişantaşı and Bahariye, Mühürdar and nearby streets in Kadıköy. Caddebostan İskele Street closes from 18:00.",
+        "31 December from 22:00: Galata Bridge closes to traffic, and T1 trams stop running between Kabataş and Sultanahmet.",
+        "1 January from 03:00: no T1 trams between Kabataş and Beyazıt, and no T5 trams between Küçükpazar and Eminönü. Many roads in Eminönü, Sirkeci, Sultanahmet and Karaköy close until a march on Galata Bridge, starting at 08:30, is over. No end time is given."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Night hours for the metro, buses and ferries had still not been announced when we checked on the morning of 30 December. The section below is the pattern of earlier years, not this year's timetable."
+    },
+    {
+      "type": "h2",
       "text": "What the city has done in previous years"
     },
     {
       "type": "p",
-      "text": "Istanbul Metropolitan Municipality (İBB) normally publishes its New Year arrangements only in the last days of December, so the 2026–27 details are not out yet. The pattern has been consistent, though. On the night of 31 December 2025, [Habertürk reported](https://www.haberturk.com/31-aralik-2025-1-ocak-2026-yilbasi-toplu-tasima-saatleri-yilbasinda-metro-metrobus-otobus-vapur-saatleri-uzatildi-mi-3849256) that metro lines M1A, M1B, M2, M3, M4, M5, M6, M7, M8 and M9 ran through the night, with 370 extra bus trips and 310 extra metrobus trips. A year earlier, Anadolu Ajansı described the same 24-hour metro service plus extra ferry sailings decided on the night according to demand."
+      "text": "Istanbul Metropolitan Municipality (İBB) normally publishes its New Year arrangements only in the last days of December, and on the morning of 30 December the 2026–27 metro and ferry hours were still missing. The pattern has been consistent, though. On the night of 31 December 2025, [Habertürk reported](https://www.haberturk.com/31-aralik-2025-1-ocak-2026-yilbasi-toplu-tasima-saatleri-yilbasinda-metro-metrobus-otobus-vapur-saatleri-uzatildi-mi-3849256) that metro lines M1A, M1B, M2, M3, M4, M5, M6, M7, M8 and M9 ran through the night, with 370 extra bus trips and 310 extra metrobus trips. A year earlier, Anadolu Ajansı described the same 24-hour metro service plus extra ferry sailings decided on the night according to demand."
     },
     {
       "type": "ul",
@@ -38,7 +58,7 @@
     },
     {
       "type": "p",
-      "text": "Headlines every year say public transport is free on 1 January. Read the small print. İETT's own [notice for 1 January 2023](https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim) limited free travel to holders of a personalised İstanbulkart, the card registered to a resident's ID. Most visitors carry an anonymous İstanbulkart or pay by single-use ticket, and pay the normal fare. NTV reported that Marmaray and the Gayrettepe–Istanbul Airport line were also free on 1 January 2026, but did not say which cards qualified. Keep credit on your card and treat any free ride as a bonus."
+      "text": "Headlines every year say public transport is free on 1 January. Read the small print. İETT's own [notice for 1 January 2023](https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim) limited free travel to holders of a personalised İstanbulkart, the card registered to a resident's ID. Most visitors carry an anonymous İstanbulkart or pay by single-use ticket, and pay the normal fare. NTV reported that Marmaray and the Gayrettepe–Istanbul Airport line were also free on 1 January 2026, but did not say which cards qualified. Keep credit on your card and treat any free ride as a bonus. For 2027, a presidential decision makes [Marmaray, the Sirkeci–Kazlıçeşme line and the Gayrettepe–Istanbul Airport–Halkalı metro free on Friday 1 January](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864). It does not cover the city's own metro lines, trams, buses or ferries, and we found no city decision on those."
     },
     {
       "type": "h2",
@@ -53,8 +73,8 @@
       "items": [
         "Taksim and Beyoğlu: M2 runs all night from Taksim and Şişhane, so a hotel anywhere along M2 is straightforward. The F1 funicular down to Kabataş has stopped around 02:00.",
         "Kadıköy: M4 runs all night along the Asian side, and the ferry piers are right there if extra sailings are running. Good for anyone staying on the Asian side.",
-        "Karaköy and Galata: walkable to Şişhane (M2). The T1 tram along the shore is the limit here.",
-        "Sultanahmet and the old city: the T1 tram is the main link and has not run all night. In 2025–26 Karar also reported that T1 would not run between Kabataş and Sultanahmet after 22:00 because of a planned event. If your hotel is in the old city, celebrate nearby or plan to walk.",
+        "Karaköy and Galata: walkable to Şişhane (M2). There is no T1 tram here after 22:00 this year, and Galata Bridge is closed to vehicles.",
+        "Sultanahmet and the old city: this year T1 does not run between Kabataş and Sultanahmet after 22:00, so you cannot ride back from Karaköy or Kabataş after midnight. Celebrate nearby or plan to walk.",
         "Ortaköy and the Bosphorus shore: popular and very crowded, with no metro station on the waterfront. Expect a long walk or a long wait for buses and taxis."
       ]
     },
@@ -77,7 +97,7 @@
     {
       "type": "ul",
       "items": [
-        "From 28 December, check the official İBB, Metro İstanbul and İETT announcements for the 2026–27 arrangements.",
+        "On 31 December, check the İBB, Metro İstanbul and İETT announcements once more for the night hours.",
         "Write down your station, the line and its last tram or funicular time before you go out.",
         "Top up your İstanbulkart during the day. Ticket machines have queues around midnight.",
         "Agree on a meeting point in case your group gets separated in the crowd.",
@@ -120,6 +140,24 @@
       "url": "https://www.cumhuriyet.com.tr/turkiye/ibbden-yilbasi-gecesi-tedbirleri-metro-hatlari-24-saat-hizmet-2283767",
       "publisher": "Cumhuriyet / Anadolu Ajansı",
       "accessedISO": "2026-12-16"
+    },
+    {
+      "title": "Governorate of Istanbul: roads closed on 31 December 2026 and 1 January 2027",
+      "url": "https://www.ntv.com.tr/gundem/istanbulda-yilbasi-onlemleri-ve-gazze-yuruyusu-bu-ilcelerde-yollar-trafige-kapatilacak-1757902",
+      "publisher": "NTV / Anadolu Ajansı",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Governorate notice: closed roads and T1/T5 tram changes",
+      "url": "https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591",
+      "publisher": "Sabah / İHA",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Presidential decision: Marmaray and airport metro free on 1 January 2027",
+      "url": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
+      "publisher": "NTV",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -139,6 +177,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "İETT notice for 1 Jan 2023 read in full on 2026-12-16 (personalised İstanbulkart condition, trams to 02:00, metros all night). 2025–26 Habertürk, Karar/ANKA and NTV and 2024–25 Cumhuriyet/AA reports read; tram hours differed between reports and are presented as a 02:00 cut-off with that caveat. The 2026–27 İBB notice was not yet published; the article says so and gives no 2026–27 figures. metro.istanbul notice URLs redirected to the homepage and were not cited. Closest existing articles (Istanbul public transport guide, ferry cancellations, airport choice) reviewed; this is a one-night route-home plan, not a general transport guide. Cover is an existing licensed Galata photo, not taken on New Year's Eve."
-  }
+    "reviewNotes": "İETT notice for 1 Jan 2023 read in full on 2026-12-16 (personalised İstanbulkart condition, trams to 02:00, metros all night). 2025–26 Habertürk, Karar/ANKA and NTV and 2024–25 Cumhuriyet/AA reports read; tram hours differed between reports and are presented as a 02:00 cut-off with that caveat. The 2026–27 İBB notice was not yet published; the article says so and gives no 2026–27 figures. metro.istanbul notice URLs redirected to the homepage and were not cited. Closest existing articles (Istanbul public transport guide, ferry cancellations, airport choice) reviewed; this is a one-night route-home plan, not a general transport guide. Cover is an existing licensed Galata photo, not taken on New Year's Eve. Updated 2026-12-30: Governorate road closures and T1/T5 suspensions read in NTV/AA, Sabah/İHA and Milliyet/DHA reports of the 30 December notice; free rail lines from the presidential decision reported by NTV. Night metro, bus and ferry hours were still unpublished and are labelled so."
+  },
+  "updatedISO": "2026-12-30"
 }

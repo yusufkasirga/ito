@@ -5,7 +5,7 @@
   "locale": "zh-CN",
   "status": "published",
   "title": "2026–27 伊斯坦布尔跨年夜：如何顺利回到酒店",
-  "excerpt": "近几年跨年夜伊斯坦布尔地铁、有轨电车、公交和渡轮如何运营，1 月 1 日究竟谁能免费乘车，以及如何按回程路线选择零点地点。",
+  "excerpt": "2026–27 年已确认的安排：哪些道路封闭、T1 有轨电车 22 点后哪一段停运、1 月 1 日哪些线路免费。另附往年地铁通宵运行的规律，以及如何按回程路线选择零点地点。",
   "category": "旅行",
   "cover": "/images/home/galata-tower.jpg",
   "dateISO": "2026-12-16",
@@ -17,11 +17,31 @@
     },
     {
       "type": "h2",
+      "text": "今年已确认的安排（12 月 30 日更新）"
+    },
+    {
+      "type": "p",
+      "text": "伊斯坦布尔省政府于 12 月 30 日公布了 [12 月 31 日和 1 月 1 日的封路名单](https://www.ntv.com.tr/gundem/istanbulda-yilbasi-onlemleri-ve-gazze-yuruyusu-bu-ilcelerde-yollar-trafige-kapatilacak-1757902)。同一通知还[暂停 T1 有轨电车的部分区段](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591)，对住在老城的游客影响最大。"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "12 月 31 日 14:00 起：独立大街、Sıraselviler、Mete、Meşrutiyet 以及塔克西姆和希沙内周边道路禁止车辆通行；尼尚塔什的 Abdi İpekçi 街，以及卡德柯伊的 Bahariye、Mühürdar 和附近街道同样封闭。Caddebostan İskele 街从 18:00 起封闭。",
+        "12 月 31 日 22:00 起：加拉塔桥对车辆封闭，T1 在卡巴塔什与苏丹艾哈迈德之间停运。",
+        "1 月 1 日 3:00 起：T1 在卡巴塔什与贝亚泽特之间停运，T5 在 Küçükpazar 与艾米诺努之间停运。艾米诺努、锡尔凯吉、苏丹艾哈迈德和卡拉柯伊的多条道路封闭，直到 8:30 开始的加拉塔桥游行结束。通知没有写明结束时间。"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "截至 12 月 30 日上午，地铁、公交和渡轮的跨年夜运营时间仍未公布。下一节介绍的是往年规律，不是今年的时刻表。"
+    },
+    {
+      "type": "h2",
       "text": "往年市政府的安排"
     },
     {
       "type": "p",
-      "text": "伊斯坦布尔大都市市政府（İBB）通常在 12 月最后几天才公布跨年交通安排，因此 2026–27 年的细节尚未发布。不过往年的规律很稳定。据 [Habertürk 报道](https://www.haberturk.com/31-aralik-2025-1-ocak-2026-yilbasi-toplu-tasima-saatleri-yilbasinda-metro-metrobus-otobus-vapur-saatleri-uzatildi-mi-3849256)，2025 年 12 月 31 日夜间，地铁 M1A、M1B、M2、M3、M4、M5、M6、M7、M8 和 M9 通宵运行，另加开公交 370 班、快速公交（Metrobüs）310 班。再往前一年，阿纳多卢通讯社也报道了同样的 24 小时地铁运营，以及视客流加开的渡轮。"
+      "text": "伊斯坦布尔大都市市政府（İBB）通常在 12 月最后几天才公布跨年交通安排，截至 12 月 30 日上午，2026–27 年的地铁和渡轮时间仍未发布。不过往年的规律很稳定。据 [Habertürk 报道](https://www.haberturk.com/31-aralik-2025-1-ocak-2026-yilbasi-toplu-tasima-saatleri-yilbasinda-metro-metrobus-otobus-vapur-saatleri-uzatildi-mi-3849256)，2025 年 12 月 31 日夜间，地铁 M1A、M1B、M2、M3、M4、M5、M6、M7、M8 和 M9 通宵运行，另加开公交 370 班、快速公交（Metrobüs）310 班。再往前一年，阿纳多卢通讯社也报道了同样的 24 小时地铁运营，以及视客流加开的渡轮。"
     },
     {
       "type": "ul",
@@ -38,7 +58,7 @@
     },
     {
       "type": "p",
-      "text": "每年都有“1 月 1 日公共交通免费”的新闻标题，但要看清条件。[İETT 关于 2023 年 1 月 1 日的公告](https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim) 将免费乘车限定为持有个人实名 İstanbulkart（用居民身份证登记的交通卡）的乘客。大多数游客使用不记名 İstanbulkart 或单程票，需按正常票价付费。NTV 报道称 2026 年 1 月 1 日 Marmaray 和 Gayrettepe–伊斯坦布尔机场线也免费，但没有说明适用哪些卡。请保持卡内有余额，把免费乘车当作意外之喜。"
+      "text": "每年都有“1 月 1 日公共交通免费”的新闻标题，但要看清条件。[İETT 关于 2023 年 1 月 1 日的公告](https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim) 将免费乘车限定为持有个人实名 İstanbulkart（用居民身份证登记的交通卡）的乘客。大多数游客使用不记名 İstanbulkart 或单程票，需按正常票价付费。NTV 报道称 2026 年 1 月 1 日 Marmaray 和 Gayrettepe–伊斯坦布尔机场线也免费，但没有说明适用哪些卡。请保持卡内有余额，把免费乘车当作意外之喜。2027 年方面，总统令规定 [Marmaray、锡尔凯吉–Kazlıçeşme 线和 Gayrettepe–伊斯坦布尔机场–Halkalı 地铁在 1 月 1 日（周五）免费](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864)。市属地铁、有轨电车、公交和渡轮不在其中，我们也没有查到市政府的相关决定。"
     },
     {
       "type": "h2",
@@ -53,8 +73,8 @@
       "items": [
         "塔克西姆与贝伊奥卢：M2 从塔克西姆和希沙内通宵运行，住在 M2 沿线最方便。下到卡巴塔什的 F1 缆索铁路往年在凌晨 2 点左右停运。",
         "卡德柯伊：M4 在亚洲区通宵运行，若有加开渡轮，码头就在旁边。住在亚洲区的游客很适合。",
-        "卡拉柯伊与加拉塔：可步行到希沙内站（M2）。沿岸的 T1 有轨电车是这里的限制因素。",
-        "苏丹艾哈迈德与老城：T1 是主要交通，往年并未通宵运行。Karar 还报道，2025–26 年因一项活动，T1 卡巴塔什至苏丹艾哈迈德区间 22 点后无法运行。若住在老城，建议就近庆祝或计划步行回去。",
+        "卡拉柯伊与加拉塔：可步行到希沙内站（M2）。今年 22 点后这里没有 T1 有轨电车，加拉塔桥也对车辆封闭。",
+        "苏丹艾哈迈德与老城：今年 22 点后 T1 在卡巴塔什与苏丹艾哈迈德之间停运，零点后无法从卡拉柯伊或卡巴塔什乘电车回来。建议就近庆祝，或计划步行回去。",
         "奥塔柯伊与博斯普鲁斯海岸：热门且极度拥挤，海边没有地铁站。要做好长距离步行或久等公交、出租车的准备。"
       ]
     },
@@ -77,7 +97,7 @@
     {
       "type": "ul",
       "items": [
-        "从 12 月 28 日起，查看 İBB、Metro İstanbul 和 İETT 发布的 2026–27 年官方通知。",
+        "12 月 31 日再查看一次 İBB、Metro İstanbul 和 İETT 关于夜间运营时间的通知。",
         "出门前记下车站、线路以及末班有轨电车或缆索铁路的时间。",
         "白天给 İstanbulkart 充值，零点前后售票机前会排队。",
         "约好集合地点，以防在人群中走散。",
@@ -120,6 +140,24 @@
       "url": "https://www.cumhuriyet.com.tr/turkiye/ibbden-yilbasi-gecesi-tedbirleri-metro-hatlari-24-saat-hizmet-2283767",
       "publisher": "Cumhuriyet / Anadolu Ajansı",
       "accessedISO": "2026-12-16"
+    },
+    {
+      "title": "Governorate of Istanbul: roads closed on 31 December 2026 and 1 January 2027",
+      "url": "https://www.ntv.com.tr/gundem/istanbulda-yilbasi-onlemleri-ve-gazze-yuruyusu-bu-ilcelerde-yollar-trafige-kapatilacak-1757902",
+      "publisher": "NTV / Anadolu Ajansı",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Governorate notice: closed roads and T1/T5 tram changes",
+      "url": "https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591",
+      "publisher": "Sabah / İHA",
+      "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "Presidential decision: Marmaray and airport metro free on 1 January 2027",
+      "url": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
+      "publisher": "NTV",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -139,6 +177,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "简体中文版完整译自英文主稿，保留全部章节、列表、来源和限定说明（凌晨 2 点时限、实名卡条件、2026–27 通知尚未发布）。内部链接已核对为现有中文文章及英文参考文章。"
-  }
+    "reviewNotes": "简体中文版完整译自英文主稿，保留全部章节、列表、来源和限定说明（凌晨 2 点时限、实名卡条件、2026–27 通知尚未发布）。内部链接已核对为现有中文文章及英文参考文章。 Updated 2026-12-30: Governorate road closures and T1/T5 suspensions read in NTV/AA, Sabah/İHA and Milliyet/DHA reports of the 30 December notice; free rail lines from the presidential decision reported by NTV. Night metro, bus and ferry hours were still unpublished and are labelled so."
+  },
+  "updatedISO": "2026-12-30"
 }
