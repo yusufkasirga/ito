@@ -252,6 +252,22 @@ export const offers: Record<string, Entry> = {
       },
     },
   },
+  'turkish-airlines-stopover-2026': {
+    text: {
+      en: {
+        beforeSection: 3,
+        label: 'Your hours in Istanbul',
+        title: 'What can you really do between your two flights?',
+        text: 'Send us your landing and departure times. A person in Istanbul writes back within one working day with how many hours you will have in the city, what fits into them, and whether the free hotel or a central one suits your times better. Free.',
+        note: 'Turkish Airlines decides on the free hotel, and you apply to them yourself at least 72 hours before departure. We do not need your ticket or passport number.',
+        button: 'Send my flight times',
+        bar: 'Ask about your stopover',
+        whatsapp: 'Hello, I read your Turkish Airlines stopover guide.\nI land in Istanbul on (date and time): …\nI fly out on (date and time): …\nWe are … people.\nWhat we would most like to do: …',
+        form: { title: 'Planning this stopover?', sub: 'Free reply from a person in Istanbul, within one working day.', note: 'When you land, when you fly out and what you would like to do', submit: 'Ask about my stopover' },
+        next: { beforeSection: 5, slug: '3-days-in-istanbul-itinerary', href: '/blog/3-days-in-istanbul-itinerary', title: '3 days in Istanbul: a plan for short visits', reason: 'Staying two or three nights?' },
+      },
+    },
+  },
 };
 
 export function articleOffer(slug: string, locale: BlogLocale, now = new Date()): ArticleOffer | undefined {
