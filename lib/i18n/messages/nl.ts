@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: 'Planning van privéreizen',
-      text: 'We stellen een privéroute samen rond jouw interesses en data. Hoeveel hulp je krijgt bij verblijf, gidsen en transfers en wat de service kost, leggen we schriftelijk vast voordat betaald werk begint.',
+      text: 'We stellen een privéroute samen rond jouw interesses en data. Hoeveel hulp je krijgt bij verblijf, gidsen en transfers en het vaste honorarium voor het serviceniveau dat je kiest, leggen we schriftelijk vast voordat betaald werk begint.',
       photo: { src: '/images/dest/kas.jpg', alt: 'Boten in een baai bij Kaş aan de Lycische kust', caption: 'Kaş, Lycische kust' },
       href: '/nl#contact',
       action: 'Vraag een reisplanning aan',

@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: 'Plánování soukromých cest',
-      text: 'Sestavíme soukromý itinerář podle vašich zájmů a termínů. Rozsah pomoci s ubytováním, průvodci a transfery i cenu služby dohodneme písemně před jakoukoli placenou prací.',
+      text: 'Sestavíme soukromý itinerář podle vašich zájmů a termínů. Rozsah pomoci s ubytováním, průvodci a transfery i pevný poplatek za zvolenou úroveň služby dohodneme písemně před jakoukoli placenou prací.',
       photo: { src: '/images/dest/kas.jpg', alt: 'Lodě v zátoce u Kaşe na lýkijském pobřeží', caption: 'Kaş, lýkijské pobřeží' },
       href: '/cs#contact',
       action: 'Požádat o plánování',

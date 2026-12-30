@@ -25,7 +25,7 @@ export function ServiceEnquiry() {
       <h2 id="enquiry-title">Plan your private trip</h2>
       <p>Share your approximate dates, the kind of trip you have in mind and anything you want us to consider.</p>
       <p className={s.enquiryNote}><strong>After you get in touch.</strong> We use your priorities to discuss a route and the kinds of planning support that could suit your trip.</p>
-      <p className={s.enquiryNote}>The ITO service fee and scope are agreed in writing before paid work begins. Accommodation, guides and transport are separate provider costs.</p>
+      <p className={s.enquiryNote}>ITO charges a fixed fee for the service level you choose. Scope and fee are agreed in writing before paid work begins. Accommodation, guides and transport are separate provider costs.</p>
       <Link className={s.textLink} href="/how-we-work">Read about our process and fees</Link>
       <Link className={s.enquiryHealthLink} href="/services/medical-tourism" prefetch={false}
         aria-labelledby="enquiry-health-title" aria-describedby="enquiry-health-description">

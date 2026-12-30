@@ -26,7 +26,7 @@ export default function StandardPage() {
         <ol className={s.principles}>
           <li>
             <h2>We are paid by you — and only you.</h2>
-            <p>Our revenue is our clients&apos; advisory fee. We do not accept commissions, referral payments or hidden margins from the hotels, guides, restaurants or others we recommend for private trips. No provider can pay us to appear in your plan. We explain the information considered and the questions that still need confirmation so you can assess the proposed options. Our health travel guides are general information. ITO does not accept clinic referrals or arrange medical care.</p>
+            <p>Our revenue is the fixed fee each client pays for the service level they choose. We do not accept commissions, referral payments or hidden margins from the hotels, guides, restaurants or others we recommend for private trips. No provider can pay us to appear in your plan. We explain the information considered and the questions that still need confirmation so you can assess the proposed options. Our health travel guides are general information. ITO does not accept clinic referrals or arrange medical care.</p>
           </li>
           <li>
             <h2>We explain options, limits and open questions.</h2>
@@ -38,7 +38,7 @@ export default function StandardPage() {
           </li>
           <li>
             <h2>We agree the work and responsibilities in writing.</h2>
-            <p>The proposal sets out the agreed work, service fee, delivery and communication arrangements before paid work begins. Provider charges are separate. ITO provides private trip planning and coordination within the written scope.</p>
+            <p>The proposal sets out the agreed work, the fixed fee for your service level, delivery and communication arrangements before paid work begins. Provider charges are separate. ITO provides private trip planning and coordination within the written scope.</p>
           </li>
           <li>
             <h2>Your privacy is handled like it matters.</h2>

@@ -17,7 +17,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Get in touch"
         title={<>Let’s plan <em>your Türkiye.</em></>}
-        lede="Tell us about your private trip to Türkiye or ask a general question. For private trip planning, we agree the scope and service fee in writing before paid work begins."
+        lede="Tell us about your private trip to Türkiye or ask a general question. For private trip planning, we agree the scope and the fixed fee for the service level you choose in writing before paid work begins."
       />
       <div className={`${s.wrap} ${s.contactGrid}`}>
         <section aria-labelledby="contact-direct-title">

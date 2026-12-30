@@ -49,7 +49,7 @@ export const homeTaskGroups = [
     id: 'costs-and-private-planning',
     title: 'Costs and private planning',
     links: [
-      { label: 'Understand how the ITO fee is set', href: '/how-we-work#service-fee' },
+      { label: 'See the fixed ITO fee for each service level', href: '/how-we-work#service-fee' },
       { label: 'See a sample private planning brief', href: '/services/tourism#example-plan' },
       { label: 'Compare private, group and DIY travel', href: '/blog/private-tour-vs-group-tour-turkey' },
       { label: 'Compare Istanbul Museum Pass with single tickets', href: '/blog/istanbul-museum-pass-or-single-tickets' },

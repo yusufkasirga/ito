@@ -263,7 +263,7 @@ export default async function BlogIndex({ searchParams }: GuideIndexProps) {
           <div>
             <p className={styles.eyebrow}>From reading to a plan</p>
             <h2 id="planning-help-title">Make room for your kind of Türkiye.</h2>
-            <p>Tell us why you’re coming and what matters to you. We’ll explain how our planning service can help, including the service fee.</p>
+            <p>Tell us why you’re coming and what matters to you. We’ll explain how our planning service can help, including the fixed fee for each service level.</p>
           </div>
           <Link href="/contact" className={styles.primaryLink}>Tell us about your visit</Link>
         </section>

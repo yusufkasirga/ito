@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: 'Planering av privata resor',
-      text: 'Vi lägger upp en privat resplan efter dina intressen och datum. Hur mycket hjälp du får med boende, guider och transfer, och vad tjänsten kostar, bestäms skriftligt innan något betalt arbete börjar.',
+      text: 'Vi lägger upp en privat resplan efter dina intressen och datum. Hur mycket hjälp du får med boende, guider och transfer, och det fasta arvodet för den servicenivå du väljer, bestäms skriftligt innan något betalt arbete börjar.',
       photo: { src: '/images/dest/kas.jpg', alt: 'Båtar i en vik nära Kaş på den lykiska kusten', caption: 'Kaş, lykiska kusten' },
       href: '/sv#contact',
       action: 'Be om planering',

@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: 'Planificación de viajes privados',
-      text: 'Diseñamos una ruta privada según tus intereses y fechas. El alcance de la ayuda con el alojamiento, los guías y los traslados, y la tarifa del servicio, se acuerdan por escrito antes de cualquier trabajo de pago.',
+      text: 'Diseñamos una ruta privada según tus intereses y fechas. El alcance de la ayuda con el alojamiento, los guías y los traslados, y los honorarios fijos del nivel de servicio que elijas, se acuerdan por escrito antes de cualquier trabajo de pago.',
       photo: { src: '/images/dest/kas.jpg', alt: 'Barcos en una bahía junto a Kaş, en la costa licia', caption: 'Kaş, costa licia' },
       href: '/es#contact',
       action: 'Solicitar la planificación',
