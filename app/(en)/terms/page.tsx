@@ -27,11 +27,11 @@ export default function TermsPage() {
       <div style={S.wrap}>
         <Link href="/" style={S.back}>← Back to home</Link>
         <h1 style={S.h1}>Terms of Service</h1>
-        <p style={S.meta}>Last updated: 30 November 2026</p>
+        <p style={S.meta}>Last updated: 30 December 2026</p>
         <EditorialPhoto className={photoStyles.band} src="/images/dest/datca.jpg" alt="" sizes="(max-width: 920px) calc(100vw - 56px), 820px" position="center 58%" />
 
         <h2 style={S.h2}>1. Who we are</h2>
-        <p style={S.p}>Itinerary of Türkiye (Yenibosna Tax Office, Tax No. 76003842, Istanbul, Türkiye) publishes guides for visitors to Türkiye and offers paid planning and coordination for private trips. We agree the scope and service fee in writing.</p>
+        <p style={S.p}>Itinerary of Türkiye (Yenibosna Tax Office, Tax No. 76003842, Istanbul, Türkiye) publishes guides for visitors to Türkiye and offers paid planning and coordination for private trips. We agree the scope and the fixed fee for the service level you choose in writing.</p>
 
         <h2 style={S.h2}>2. Health guides</h2>
         <p style={S.p}>The health guides give general information to help you prepare questions for a healthcare professional. Discuss medical advice, diagnosis, treatment and individual care decisions directly with your chosen licensed healthcare professional.</p>

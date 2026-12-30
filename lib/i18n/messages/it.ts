@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: 'Pianificazione di viaggi privati',
-      text: 'Progettiamo un itinerario privato secondo i tuoi interessi e le tue date. L\'ambito dell\'aiuto per alloggi, guide e trasferimenti e la tariffa del servizio vengono concordati per iscritto prima di qualsiasi lavoro a pagamento.',
+      text: 'Progettiamo un itinerario privato secondo i tuoi interessi e le tue date. L\'ambito dell\'aiuto per alloggi, guide e trasferimenti e il compenso fisso del livello di servizio che scegli vengono concordati per iscritto prima di qualsiasi lavoro a pagamento.',
       photo: { src: '/images/dest/kas.jpg', alt: 'Barche in una baia vicino a Kaş, sulla costa licia', caption: 'Kaş, costa licia' },
       href: '/it#contact',
       action: 'Richiedi la pianificazione',

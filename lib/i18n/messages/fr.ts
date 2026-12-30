@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: 'Planification de voyages privés',
-      text: 'Nous construisons un itinéraire privé selon vos envies et vos dates. L’étendue de l’aide pour l’hébergement, les guides et les transferts, ainsi que les frais de service, sont convenus par écrit avant tout travail payant.',
+      text: 'Nous construisons un itinéraire privé selon vos envies et vos dates. L’étendue de l’aide pour l’hébergement, les guides et les transferts, ainsi que les honoraires fixes de la formule choisie, sont convenus par écrit avant tout travail payant.',
       photo: { src: '/images/dest/kas.jpg', alt: 'Des bateaux dans une baie près de Kaş, sur la côte lycienne', caption: 'Kaş, côte lycienne' },
       href: '/fr#contact',
       action: 'Demander une planification',

@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: '프라이빗 여행 계획',
-      text: '관심사와 일정에 맞춰 프라이빗 일정을 설계합니다. 숙소, 가이드, 이동에 대한 지원 범위와 서비스 요금은 유료 작업을 시작하기 전에 서면으로 합의합니다.',
+      text: '관심사와 일정에 맞춰 프라이빗 일정을 설계합니다. 숙소, 가이드, 이동에 대한 지원 범위와 선택하신 서비스 단계의 고정 수수료는 유료 작업을 시작하기 전에 서면으로 합의합니다.',
       photo: { src: '/images/dest/kas.jpg', alt: '리키아 해안 카쉬 근처 만에 떠 있는 배들', caption: '리키아 해안의 카쉬' },
       href: '/ko#contact',
       action: '여행 계획 신청하기',

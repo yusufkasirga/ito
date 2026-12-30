@@ -28,7 +28,7 @@ export default function TermsPageDe() {
       <div style={S.wrap}>
         <Link href="/de" style={S.back}>← Zur Startseite</Link>
         <h1 style={S.h1}>Nutzungsbedingungen</h1>
-        <p style={S.meta}>Zuletzt aktualisiert: 30. November 2026</p>
+        <p style={S.meta}>Zuletzt aktualisiert: 30. Dezember 2026</p>
         <p style={S.note}>Diese Übersetzung dient Ihrer Information. Rechtlich maßgeblich ist die <Link href="/terms" style={{color:'#8a6d33'}}>englische Fassung</Link>.</p>
 
         <EditorialPhoto
@@ -38,7 +38,7 @@ export default function TermsPageDe() {
           className={photoStyles.band}
         />
         <h2 style={S.h2}>1. Wer wir sind</h2>
-        <p style={S.p}>Itinerary of Türkiye (Finanzamt Yenibosna, Steuernr. 76003842, Istanbul, Türkei) veröffentlicht Reiseratgeber und bietet kostenpflichtige Planung und Koordination für private Reisen an. Leistungsumfang und Servicegebühr vereinbaren wir schriftlich.</p>
+        <p style={S.p}>Itinerary of Türkiye (Finanzamt Yenibosna, Steuernr. 76003842, Istanbul, Türkei) veröffentlicht Reiseratgeber und bietet kostenpflichtige Planung und Koordination für private Reisen an. Den Leistungsumfang und das feste Honorar für die gewählte Leistungsstufe vereinbaren wir schriftlich.</p>
 
         <h2 style={S.h2}>2. Ratgeber zu Gesundheitsreisen</h2>
         <p style={S.p}>Die Ratgeber vermitteln allgemeine Informationen, mit denen Sie Fragen für Ihr Behandlungsteam vorbereiten können. Fragen zur Beratung, Diagnose, Behandlung und individuellen Betreuung besprechen Sie direkt mit zugelassenen medizinischen Fachkräften Ihrer Wahl.</p>

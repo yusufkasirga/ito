@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: 'Fərdi səfərlərin planlanması',
-      text: 'Maraqlarınıza və tarixlərinizə görə fərdi marşrut qururuq. Qalacaq yer, bələdçi və transferdə köməyin həcmi və xidmət haqqı hər hansı ödənişli işdən əvvəl yazılı razılaşdırılır.',
+      text: 'Maraqlarınıza və tarixlərinizə görə fərdi marşrut qururuq. Qalacaq yer, bələdçi və transferdə köməyin həcmi və seçdiyiniz xidmət səviyyəsinin sabit haqqı hər hansı ödənişli işdən əvvəl yazılı razılaşdırılır.',
       photo: { src: '/images/dest/kas.jpg', alt: 'Likiya sahilində, Kaş yaxınlığındakı körfəzdə qayıqlar', caption: 'Kaş, Likiya sahili' },
       href: '/az#contact',
       action: 'Planlama istəyin',

@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: 'Planowanie podróży prywatnych',
-      text: 'Układamy prywatną trasę według Twoich zainteresowań i terminów. Zakres pomocy przy noclegach, przewodnikach i transferach oraz opłatę za usługę ustalamy na piśmie, zanim zacznie się płatna praca.',
+      text: 'Układamy prywatną trasę według Twoich zainteresowań i terminów. Zakres pomocy przy noclegach, przewodnikach i transferach oraz stałą opłatę za wybrany poziom usługi ustalamy na piśmie, zanim zacznie się płatna praca.',
       photo: { src: '/images/dest/kas.jpg', alt: 'Łodzie w zatoce koło miasta Kaş na Wybrzeżu Licyjskim', caption: 'Kaş, Wybrzeże Licyjskie' },
       href: '/pl#contact',
       action: 'Zapytaj o planowanie podróży',

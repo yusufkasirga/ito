@@ -9,7 +9,7 @@ export default function AboutPage() {
     lede: 'Itinerary of Türkiye veröffentlicht Reiseratgeber und bietet individuelle Planung für private Reisen an.',
     heroPhoto: { src: '/images/home/galata-tower.jpg', alt: 'Der Galataturm über den Dächern von Istanbul', caption: 'Galata, Istanbul' },
     paragraphs: [
-      'Für die private Reise besprechen wir Ihre Interessen und Reisezeit. Leistungsumfang und Servicegebühr werden vorab schriftlich vereinbart.',
+      'Für die private Reise besprechen wir Ihre Interessen und Reisezeit. Der Leistungsumfang und das feste Honorar für die gewählte Leistungsstufe werden vorab schriftlich vereinbart.',
       'Unsere Ratgeber zu Reisezielen, Anreise und Unterkünften helfen Ihnen, den Besuch selbst vorzubereiten.',
       <>Die <Link className={s.inline} href="/services/medical-tourism" hrefLang="en">Ratgeber zu Gesundheitsreisen (auf Englisch)</Link> enthalten allgemeine Informationen. Ihre Behandlung besprechen Sie mit medizinischen Fachkräften.</>,
     ],
@@ -17,7 +17,7 @@ export default function AboutPage() {
     offerEyebrow: 'Was wir bieten',
     offerTitle: <>Private Reiseplanung <em>und Ratgeber.</em></>,
     offers: [
-      { title: 'Private Reisen', text: 'Route, Unterkünfte und praktische Organisation nach Ihren Interessen. Umfang und Gebühr vereinbaren wir schriftlich.', href: '/de/services', action: 'Leistungen ansehen' },
+      { title: 'Private Reisen', text: 'Route, Unterkünfte und praktische Organisation nach Ihren Interessen. Umfang und festes Honorar vereinbaren wir schriftlich.', href: '/de/services', action: 'Leistungen ansehen' },
       { title: 'Reiseorganisation', text: 'Informationen zu Anreise, Verkehr und Unterkünften.', href: '/de/blog', action: 'Ratgeber lesen' },
       { title: 'Gesundheitsreisen', text: 'Allgemeine Informationen zur Vorbereitung, zu schriftlichen Angeboten und zu Fragen für das Behandlungsteam.', href: '/services/medical-tourism', hrefLang: 'en', action: 'Zu den Ratgebern (Englisch)' },
       { title: 'Deutschsprachige Ratgeber', text: 'Artikel zu Reisezielen und zur Reisevorbereitung.', href: '/de/blog', action: 'Alle Artikel' },

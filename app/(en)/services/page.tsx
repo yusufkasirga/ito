@@ -9,7 +9,7 @@ export default function ServicesPage() {
     services: [
       {
         title: 'Private trip planning',
-        text: 'Shape a private itinerary around your dates, interests and pace. We agree what to research or coordinate, the planning fee and what each provider is responsible for in writing.',
+        text: 'Shape a private itinerary around your dates, interests and pace. We agree what to research or coordinate, the fixed fee for the service level you choose and what each provider is responsible for in writing.',
         photo: { src: '/images/pexels-2325446-1920x1080.jpg', alt: 'Hot-air balloons above the valleys of Cappadocia', caption: 'Cappadocia' },
         href: '/services/tourism',
         action: 'See private trip planning',

@@ -9,7 +9,7 @@ export default function ServicesPage() {
     services: [
       {
         title: 'Private Reiseplanung',
-        text: 'Wir planen private Routen nach Ihren Interessen und Reisedaten. Den Umfang der Unterstützung, etwa bei Unterkunft, Guides oder Transfer, und die Servicegebühr vereinbaren wir vorab schriftlich.',
+        text: 'Wir planen private Routen nach Ihren Interessen und Reisedaten. Den Umfang der Unterstützung, etwa bei Unterkunft, Guides oder Transfer, und das feste Honorar für die gewählte Leistungsstufe vereinbaren wir vorab schriftlich.',
         photo: { src: '/images/dest/kas.jpg', alt: 'Boote in der Bucht von Kaş an der lykischen Küste', caption: 'Kaş, lykische Küste' },
         href: '/de#tourism',
         action: 'Private Reiseplanung ansehen',

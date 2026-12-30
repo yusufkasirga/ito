@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: 'Planificarea călătoriilor private',
-      text: 'Construim un traseu privat după interesele și datele tale. Ce cuprinde ajutorul la cazare, ghizi și transferuri, precum și tariful serviciului, se stabilesc în scris înainte de orice muncă plătită.',
+      text: 'Construim un traseu privat după interesele și datele tale. Ce cuprinde ajutorul la cazare, ghizi și transferuri, precum și onorariul fix pentru nivelul de serviciu ales, se stabilesc în scris înainte de orice muncă plătită.',
       photo: { src: '/images/dest/kas.jpg', alt: 'Bărci într-un golf de lângă Kaș, pe coasta Liciei', caption: 'Kaș, coasta Liciei' },
       href: '/ro#contact',
       action: 'Cere planificarea călătoriei',

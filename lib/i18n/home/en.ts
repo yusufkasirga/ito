@@ -85,10 +85,10 @@ export const homeText = {
     label: 'Who we are',
     title: ['We work for one side.', 'Yours.'],
     lede: 'Itinerary of Türkiye is a small advisory team in Istanbul. We research clinics, hotels and tables against published checks, plan the visit around your dates, and stay with you in your own language while you are here.',
-    flowAria: 'You pay us one written fee. You pay clinics, hotels and restaurants directly. They pay us nothing.',
+    flowAria: 'You pay us a fixed fee, agreed in writing. You pay clinics, hotels and restaurants directly. They pay us nothing.',
     bridge: 'Treatment, hotel and tables: paid by you, directly to them',
     you: 'You', youSub: 'The only one who pays us',
-    fee: 'One written fee',
+    fee: 'A fixed fee',
     us: 'Your advisor',
     no: 'No commission. No listing fee.',
     them: 'Clinics, hotels, tables', themSub: 'Cannot buy a place',
@@ -197,7 +197,7 @@ export const homeText = {
     moments: ['Before you book', 'The plan', 'Landing', 'Appointment and big days', 'After you are home'],
     /** Guidance, Planned, Private, in this order. An empty line in `days` means the guest handles that moment. */
     levels: [
-      { name: 'Guidance', cabin: 'You fly the same route', price: '$390', who: 'You book everything yourself and want an expert to check it first.', days: ['A one-hour call with an advisor. Your plan or quotes are read against our entry questions.', 'A written shortlist from the ITO List, with our notes on each name.', '', '', ''] },
+      { name: 'Guidance', cabin: 'You fly the same route', price: '$250', who: 'You book everything yourself and want an expert to check it first.', days: ['A one-hour call with an advisor. Your plan or quotes are read against our entry questions.', 'A written shortlist from the ITO List, with our notes on each name.', '', '', ''] },
       { name: 'Planned', cabin: 'The journey is arranged', price: '$1,900', who: 'You want the whole stay designed and reserved before you fly.', days: ['Everything in Guidance: the call, the checks and the written shortlist.', 'A day-by-day plan with hotels, tables and transfers reserved, and your appointment dates fitted into it.', 'A driver we chose is waiting with your name.', 'The day is built around your appointment times. Changes are handled before you travel.', ''] },
       { name: 'Private', cabin: 'Someone is with you', price: 'from $4,900', who: 'You want a person in Istanbul on your side from landing to take-off.', days: ['Everything in Planned, with one named advisor from the first message.', 'Your plan, kept current by the same person if anything moves.', 'An airport welcome and a private driver for the stay.', 'An interpreter beside you at clinic visits, and your advisor reachable throughout.', 'A follow-up after you are home, from the advisor you already know.'] },
     ],

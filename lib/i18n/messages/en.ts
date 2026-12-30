@@ -41,7 +41,7 @@ export const header: HeaderMessages = {
       overview: 'Explore private planning',
       links: [
         { label: 'Service levels & fees', description: 'Guidance, Planned or Private, at a fixed fee.', href: '/#service' },
-        { label: 'Service fee & scope', description: 'See how ITO charges for planning.', href: '/how-we-work' },
+        { label: 'Service fee & scope', description: 'See the fixed fee for each service level.', href: '/how-we-work' },
         { label: 'Where to stay', description: 'Compare the main bases in Cappadocia.', href: '/blog/cappadocia-where-to-stay-base-town' },
         { label: 'When to visit', description: 'Find a season that fits your trip.', href: '/blog?topic=seasons' },
         { label: 'Food & experiences', description: 'Explore the things you could plan around.', href: '/blog?topic=experiences' },

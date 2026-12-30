@@ -198,7 +198,7 @@ export const services: ServicesMessages = {
   services: [
     {
       title: '私人旅行规划',
-      text: '我们根据您的兴趣和日期设计私人路线。住宿、导游和交通方面的协助范围以及服务费，都会在任何收费工作开始前以书面形式确认。',
+      text: '我们根据您的兴趣和日期设计私人路线。住宿、导游和交通方面的协助范围，以及您所选服务档次的固定费用，都会在任何收费工作开始前以书面形式确认。',
       photo: { src: '/images/dest/kas.jpg', alt: '利西亚海岸卡什附近海湾中的船只', caption: '利西亚海岸的卡什' },
       href: '/zh-cn#contact',
       action: '申请行程规划',
