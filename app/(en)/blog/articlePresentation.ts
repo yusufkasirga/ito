@@ -181,6 +181,7 @@ const stockDescriptions: Readonly<Record<string, PhotoDescription>> = {
   '/images/istanbul/ortakoy-mosque.jpg': { alt: 'Ortaköy Mosque on the waterfront with the Bosphorus Bridge behind it', place: 'Ortaköy, Istanbul' },
   '/images/istanbul/maidens-tower.jpg': { alt: 'The Maiden’s Tower on its islet with the Istanbul skyline behind', place: 'Üsküdar, Istanbul' },
   '/images/istanbul/moda-pier.jpg': { alt: 'The historic Moda pier building standing over the sea', place: 'Moda, Istanbul' },
+  '/images/istanbul/golden-horn-metro-bridge.jpg': { alt: 'A metro train crossing the Golden Horn Metro Bridge at sunset, with Süleymaniye Mosque on the skyline', place: 'Golden Horn, Istanbul' },
   '/images/istanbul/golden-horn-rooftops.jpg': { alt: 'Rooftops running down to the Golden Horn and Galata Bridge', place: 'Istanbul' },
   '/images/home/uchisar-guide.webp': { alt: 'Uçhisar Castle and the surrounding rock formations', place: 'Uçhisar, Cappadocia' },
   '/images/hero-galata-1000x1250.jpg': { alt: 'Galata Tower beyond buildings on the Istanbul waterfront', place: 'Galata, Istanbul' },

@@ -102,6 +102,7 @@ Pexels License. İstanbul konulu rehberlerin çoğunda aynı gün batımı kares
 - `public/images/istanbul/maidens-tower.jpg`: https://www.pexels.com/photo/8236866/ (ibookrt)
 - `public/images/istanbul/moda-pier.jpg`: https://www.pexels.com/photo/39308529/ (Little Prince Photography)
 - `public/images/istanbul/golden-horn-rooftops.jpg`: https://www.pexels.com/photo/16549145/ (Mehmet Turgut Kirkgoz)
+- `public/images/istanbul/golden-horn-metro-bridge.jpg`: https://www.pexels.com/photo/34962534/ (Zeynep Sude Emek), 30 Ara 2026'da eklendi
 
 ## İl sayfaları (26 Ara 2026, Pexels)
 Pexels License. Her kare o ile ait olduğu görsel olarak kontrol edilerek seçildi (bkz. docs/destination-pages.md).
