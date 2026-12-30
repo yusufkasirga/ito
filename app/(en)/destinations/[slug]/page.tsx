@@ -39,6 +39,11 @@ const planningGuides: Partial<Record<string, { label: string; href: string }[]>>
     { label: 'See Mudurnu and Göynük in two days', href: '/destinations/mudurnu-goynuk-guide' },
     { label: 'Compare Kartalkaya with other ski resorts', href: '/blog/turkiye-ski-resort-choice-winter-2026-27' },
   ],
+  isparta: [
+    { label: 'Time the rose harvest around Lake Eğirdir', href: '/destinations/isparta-rose-harvest-egirdir' },
+    { label: 'Compare Sagalassos with Termessos', href: '/blog/termessos-sagalassos-guide' },
+    { label: 'Compare ski resorts for this winter', href: '/blog/turkiye-ski-resort-choice-winter-2026-27' },
+  ],
   gaziantep: [
     { label: 'Plan meals around dietary requirements', href: '/blog/how-should-you-plan-a-gaziantep-food-trip-with-dietary-restrictions' },
   ],

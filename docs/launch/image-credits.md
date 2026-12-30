@@ -111,6 +111,7 @@ Pexels License. Her kare o ile ait olduğu görsel olarak kontrol edilerek seçi
 - `public/images/dest/samsun.jpg`: https://www.pexels.com/photo/scenic-view-of-kizilirmak-river-canyon-in-samsun-38877420/ (Nrlh Semiz)
 - `public/images/dest/kastamonu.jpg`: https://www.pexels.com/photo/an-aerial-view-of-a-city-with-many-buildings-28251171/ (Sururi Ballıdağ)
 - `public/images/dest/bolu.jpg` (cropped): https://www.pexels.com/photo/aerial-view-of-a-house-on-the-shore-of-lake-golcuk-bolu-turkey-16500910/ (Kenan Turguç)
+- `public/images/dest/isparta.jpg`: https://www.pexels.com/photo/scenic-aerial-view-of-egirdir-lake-in-isparta-33333127/ (Sinan Aslan)
 
 ## İl sayfaları galeri kareleri (26 Ara 2026, Pexels)
 Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
@@ -151,6 +152,17 @@ Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
 - `public/images/dest/bolu/07-goynuk.jpg` (cropped): https://www.pexels.com/photo/scenic-view-of-bolu-turkiye-with-red-roofs-33116334/ (caffeine)
 - `public/images/dest/bolu/08-lake-sunnet.jpg` (cropped): https://www.pexels.com/photo/jetty-on-sunnet-lake-18313226/ (Dilara Hazıroğlu)
 - `public/images/dest/bolu/09-golcuk-winter.jpg`: https://www.pexels.com/photo/scenic-winter-landscape-at-golcuk-nature-park-32640727/ (Julia Çarı)
+- `public/images/dest/isparta/01-lake-egirdir.jpg`: https://www.pexels.com/photo/scenic-aerial-view-of-egirdir-lake-in-isparta-33333127/ (Sinan Aslan)
+- `public/images/dest/isparta/02-isparta-city.jpg`: https://www.pexels.com/photo/panoramic-view-of-isparta-with-snow-capped-mountains-36481020/ (Konevi)
+- `public/images/dest/isparta/03-yesilada.jpg` (cropped): https://www.pexels.com/photo/buildings-on-an-island-11368010/ (Ender Vardar)
+- `public/images/dest/isparta/04-kovada-lake.jpg`: https://www.pexels.com/photo/stunning-aerial-view-of-lake-egirdir-isparta-32569410/ (Ahmet Arıkaya)
+- `public/images/dest/isparta/05-isparta-roses.jpg` (cropped): https://www.pexels.com/photo/colorful-roses-floating-in-a-rustic-bowl-32503496/ (syd.trgt)
+- `public/images/dest/isparta/06-lavender.jpg`: https://www.pexels.com/photo/back-view-of-a-person-holding-a-colorful-umbrella-in-a-lavender-field-7479043/ (Emrullah Karaca)
+- `public/images/dest/isparta/07-davraz.jpg`: https://www.pexels.com/photo/winter-fun-at-davraz-ski-center-isparta-39784534/ (Fatih Özkan)
+- `public/images/dest/isparta/08-adada.jpg` (cropped): https://www.pexels.com/photo/antik-kent-27289593/ (Rumeysa Özdemir)
+- `public/images/dest/isparta/09-barla.jpg` (cropped): https://www.pexels.com/photo/the-village-of-barla-in-turkey-16680872/ (Adem Albayrak)
+- `public/images/dest/isparta/10-atabey.jpg` (cropped): https://www.pexels.com/photo/historic-stone-archway-in-isparta-turkiye-38747890/ (Büşra Nur Toptaş)
+- `public/images/dest/isparta/11-sagalassos.jpg` (cropped): https://www.pexels.com/photo/ruins-of-sagalassos-near-isparta-in-turkey-18043430/ (Merve)
 
 ## Home page loops (Pexels videos, Pexels licence)
 

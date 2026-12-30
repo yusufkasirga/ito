@@ -45,6 +45,7 @@ const DESTINATIONS: { name: string; note?: string }[] = [
   { name: 'Kayseri', note: 'Erciyes & Kültepe' }, { name: 'Mersin', note: 'Sea castles & sinkholes' },
   { name: 'Sivas', note: 'Seljuk portals & Divriği' }, { name: 'Samsun', note: 'Delta, canyon & 1919' },
   { name: 'Kastamonu', note: 'Canyons & a painted mosque' }, { name: 'Bolu', note: 'Forest lakes & Ottoman towns' },
+  { name: 'Isparta', note: 'Lake Eğirdir, roses & lavender' },
 ];
 
 export default function DestinationsPage() {
