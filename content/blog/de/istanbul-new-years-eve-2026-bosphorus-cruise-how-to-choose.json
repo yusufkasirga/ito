@@ -102,6 +102,10 @@
     },
     {
       "type": "p",
+      "text": "Seit dem 30. Dezember steht eines fest: [Die Tram T1 fährt ab 22 Uhr nicht zwischen Kabataş und Sultanahmet](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591), und zur selben Zeit wird die Galatabrücke für Fahrzeuge gesperrt. Kehrt Ihr Schiff nach Kabataş zurück und liegt Ihr Hotel in der Altstadt, fragen Sie nach einem Transfer oder wählen Sie Eminönü. Rund um Eminönü und Karaköy folgen ab 3 Uhr weitere Sperrungen."
+    },
+    {
+      "type": "p",
       "text": "Die Nachtfahrpläne für dieses Jahr waren bei Redaktionsschluss nicht veröffentlicht. Das übliche Muster steht in [unserem Artikel zum Nahverkehr](/de/blog/istanbul-new-years-eve-2027-transport)."
     },
     {
@@ -173,6 +177,12 @@
       "url": "https://www.milligazete.com.tr/31-aralikta-hangi-illerde-kar-yagacak-istanbul-ve-ankara-icin-son-tahmin",
       "publisher": "Milli Gazete",
       "accessedISO": "2026-12-29"
+    },
+    {
+      "title": "Governorate notice: closed roads and T1/T5 tram changes",
+      "url": "https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591",
+      "publisher": "Sabah / İHA",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -193,6 +203,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Boat rules come from the Istanbul Governorate marine tourism board decision of 17 September 2025, read in full. Prices, times and terms were read on each seller's page on 29 December 2026 and are labelled as advertised; no operator was tested or recommended. One seller was already sold out. Fireworks are described only through the Governorate statement."
-  }
+    "reviewNotes": "Boat rules come from the Istanbul Governorate marine tourism board decision of 17 September 2025, read in full. Prices, times and terms were read on each seller's page on 29 December 2026 and are labelled as advertised; no operator was tested or recommended. One seller was already sold out. Fireworks are described only through the Governorate statement. Updated 2026-12-30: T1 suspension after 22:00 and Galata Bridge closure added."
+  },
+  "updatedISO": "2026-12-30"
 }

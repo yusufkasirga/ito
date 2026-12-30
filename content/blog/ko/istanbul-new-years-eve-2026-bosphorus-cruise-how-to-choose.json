@@ -102,6 +102,10 @@
     },
     {
       "type": "p",
+      "text": "12월 30일에 한 가지가 확정됐습니다. [T1 트램은 22:00 이후 카바타쉬–술탄아흐메트 구간을 운행하지 않으며](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591), 갈라타 다리도 같은 시각부터 차량이 통제됩니다. 배가 카바타쉬로 돌아오고 숙소가 구시가지라면 픽업을 요청하거나 에미뇌뉘 출발 배를 고르세요. 에미뇌뉘와 카라쾨이 주변은 03:00부터 더 많은 도로가 통제됩니다."
+    },
+    {
+      "type": "p",
       "text": "글을 쓰는 시점에 올해 심야 교통 시간은 아직 발표되지 않았습니다. 예년의 흐름은 [새해 전야 교통 안내](/ko/blog/istanbul-new-years-eve-2027-transport)에서 볼 수 있습니다."
     },
     {
@@ -173,6 +177,12 @@
       "url": "https://www.milligazete.com.tr/31-aralikta-hangi-illerde-kar-yagacak-istanbul-ve-ankara-icin-son-tahmin",
       "publisher": "Milli Gazete",
       "accessedISO": "2026-12-29"
+    },
+    {
+      "title": "Governorate notice: closed roads and T1/T5 tram changes",
+      "url": "https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591",
+      "publisher": "Sabah / İHA",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -193,6 +203,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Boat rules come from the Istanbul Governorate marine tourism board decision of 17 September 2025, read in full. Prices, times and terms were read on each seller's page on 29 December 2026 and are labelled as advertised; no operator was tested or recommended. One seller was already sold out. Fireworks are described only through the Governorate statement."
-  }
+    "reviewNotes": "Boat rules come from the Istanbul Governorate marine tourism board decision of 17 September 2025, read in full. Prices, times and terms were read on each seller's page on 29 December 2026 and are labelled as advertised; no operator was tested or recommended. One seller was already sold out. Fireworks are described only through the Governorate statement. Updated 2026-12-30: T1 suspension after 22:00 and Galata Bridge closure added."
+  },
+  "updatedISO": "2026-12-30"
 }

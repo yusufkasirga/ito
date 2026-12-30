@@ -102,6 +102,10 @@
     },
     {
       "type": "p",
+      "text": "12月30日已经确定一点：[T1电车22:00后在Kabataş与苏丹艾哈迈德之间停运](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591)，加拉塔桥也在同一时间对车辆封闭。如果您的船返回Kabataş，而酒店在老城，请预订接送，或者改选Eminönü。Eminönü和卡拉柯伊周边从凌晨3:00起还会封闭更多道路。"
+    },
+    {
+      "type": "p",
       "text": "截至发稿，今年的夜间交通时间还没有公布。往年的规律见[跨年夜交通指南](/zh-cn/blog/istanbul-new-years-eve-2027-transport)。"
     },
     {
@@ -173,6 +177,12 @@
       "url": "https://www.milligazete.com.tr/31-aralikta-hangi-illerde-kar-yagacak-istanbul-ve-ankara-icin-son-tahmin",
       "publisher": "Milli Gazete",
       "accessedISO": "2026-12-29"
+    },
+    {
+      "title": "Governorate notice: closed roads and T1/T5 tram changes",
+      "url": "https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591",
+      "publisher": "Sabah / İHA",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -193,6 +203,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Boat rules come from the Istanbul Governorate marine tourism board decision of 17 September 2025, read in full. Prices, times and terms were read on each seller's page on 29 December 2026 and are labelled as advertised; no operator was tested or recommended. One seller was already sold out. Fireworks are described only through the Governorate statement."
-  }
+    "reviewNotes": "Boat rules come from the Istanbul Governorate marine tourism board decision of 17 September 2025, read in full. Prices, times and terms were read on each seller's page on 29 December 2026 and are labelled as advertised; no operator was tested or recommended. One seller was already sold out. Fireworks are described only through the Governorate statement. Updated 2026-12-30: T1 suspension after 22:00 and Galata Bridge closure added."
+  },
+  "updatedISO": "2026-12-30"
 }
