@@ -106,6 +106,13 @@ test('the actual redirect config sends both /blog and /blogs aliases directly to
   assert.equal(redirects.find((entry) => entry.source === '/de/blogs/:path*').destination, '/de/blog/:path*');
 });
 
+test('a page written under the destination index address redirects to its real address', async () => {
+  const redirects = await loadTs('next.config.ts').default.redirects();
+  const rule = redirects.find((entry) => entry.source === '/all-turkiye-destinations/:slug');
+  assert.equal(rule?.destination, '/destinations/:slug');
+  assert.equal(rule.permanent, true);
+});
+
 test('sitemap and alternate metadata contain canonical URLs and only real translation pairs', () => {
   const pages = loadTs('app/sitemap.ts').default();
   const urls = new Set(pages.map((page) => page.url));

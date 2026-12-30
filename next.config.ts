@@ -32,6 +32,8 @@ const nextConfig: NextConfig = {
       { source: "/preview/:path*", destination: "/", permanent: false },
       // The destination index lives at /all-turkiye-destinations; the bare folder address had no page.
       { source: "/destinations", destination: "/all-turkiye-destinations", permanent: true },
+      // The breadcrumb reads "All Türkiye Destinations / <page>", so people write the page under that address.
+      { source: "/all-turkiye-destinations/:slug", destination: "/destinations/:slug", permanent: true },
       { source: "/de/blogs/:path*", destination: "/de/blog/:path*", permanent: true },
       // Rusça hukuk sayfası yok; Google'ın bildiği eski adresler İngilizce sürüme gider.
       { source: "/ru/privacy", destination: "/privacy", permanent: true },
