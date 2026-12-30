@@ -13,20 +13,20 @@ export const homeText = {
   english: '',
   dock: { label: 'Quick contact', whatsapp: 'Hello, I am planning a trip to Türkiye.', email: 'Email', enquiry: 'Send enquiry' },
   hero: {
-    title: ['Türkiye, chosen', 'with evidence.'],
+    title: ['Your visit to Türkiye,', 'checked before you pay.'],
     aria: 'What brings you to Türkiye',
     noteStrong: 'Pick what brings you.',
-    note: 'The place changes. The questions we ask stay the same.',
+    note: 'We will show you where to start.',
     cta: 'Talk to an advisor',
     looks: {
-      istanbul: { name: 'Istanbul', line: 'Four days between two continents, planned hour by hour.', open: 'Open the Istanbul page' },
+      istanbul: { name: 'Istanbul', line: 'Four days on both sides of the Bosphorus, crossing by ferry.', open: 'Open the Istanbul page' },
       hair: { name: 'Hair restoration', line: 'Clinics compared on who operates, what is quoted and what follows.', open: 'Compare clinics' },
       cappadocia: { name: 'Cappadocia', line: 'Balloons at dawn, valleys on foot, a cave room that is worth it.', open: 'Open Cappadocia' },
-      smile: { name: 'A new smile', line: 'Dental work planned around healing days, not around a sales call.', open: 'Compare clinics' },
+      smile: { name: 'A new smile', line: 'Which dentist treats you, what the price covers, and who fixes a problem later.', open: 'Compare clinics' },
       bodrum: { name: 'The Aegean', line: 'Bodrum and the coast, for recovery or for no reason at all.', open: 'Open Bodrum' },
-      table: { name: 'A table', line: 'Restaurants that locals book twice, with honest price bands.', open: 'See the tables' },
+      table: { name: 'Restaurants', line: 'Pandeli, Yanyalı Fehmi and Karaköy Lokantası, and what we could confirm about each.', open: 'See the restaurants' },
       antalya: { name: 'Antalya', line: 'Old town mornings and a sea you can swim in until November.', open: 'Open Antalya' },
-      stay: { name: 'A stay', line: 'Hotels judged on quiet, access and what happens when plans change.', open: 'See the hotels' },
+      stay: { name: 'A stay', line: 'The Peninsula, Four Seasons Sultanahmet and Museum Hotel, and what we could confirm about each.', open: 'See the hotels' },
     },
   },
   paths: {
@@ -39,7 +39,7 @@ export const homeText = {
   },
   why: {
     label: 'Why people write to us',
-    title: ['The price is rarely the problem.', 'Choosing blind is.'],
+    title: ['Every clinic offer looks complete', 'until you ask.'],
     frontTag: 'Illustrative offer · not a real clinic',
     kind: 'Hair transplant in Istanbul',
     price: '$1,990',
@@ -47,7 +47,7 @@ export const homeText = {
       { text: 'Performed by our expert medical team', flag: 'No name. No registration number.' },
       { text: 'All inclusive package', flag: 'Medication? A second night? Graft count in writing?' },
       { text: 'Lifetime guarantee', flag: 'Guaranteed by whom, and in which country?' },
-      { text: 'Only 3 places left this month', flag: 'Pressure is not information.' },
+      { text: 'Only 3 places left this month', flag: 'What happens if you book next week?' },
     ],
     reserve: 'Reserve now',
     backTag: 'The same offer after our checks · illustrative',
@@ -60,10 +60,10 @@ export const homeText = {
     ],
     backCta: 'Now you can compare it',
     steps: [
-      { kicker: 'The offer', title: 'It arrives within minutes, and it looks complete.', text: 'Ask one clinic for a price and ten will write to you. Most are honest. Some are not. From abroad they look exactly the same.', ours: '' },
+      { kicker: 'The offer', title: 'It arrives within minutes.', text: 'You ask for one price and your phone fills up with offers. Most come from honest clinics. From another country it is hard to tell which ones.', ours: '' },
       { kicker: 'Question 1', title: 'Who will actually do the procedure?', text: 'In high-volume clinics the doctor on the website is not always the person in the room.', ours: 'We ask in writing who performs each stage, and check that person is registered.' },
       { kicker: 'Question 2', title: 'What does the price leave out?', text: 'Packages count different things: grafts, crowns, nights, medication, a second visit.', ours: 'We put itemised quotes side by side, so you see the real total before any deposit.' },
-      { kicker: 'Question 3', title: 'Who answers once you are home?', text: 'Results show months later, when the sales contact has moved on to the next patient.', ours: 'We check how follow-up works before you travel, and stay reachable after you leave.' },
+      { kicker: 'Question 3', title: 'Who answers once you are home?', text: 'Results show months later, when the sales contact has moved on to the next patient.', ours: 'We check how follow-up works before you travel.' },
       { kicker: 'What you get from us', title: 'The same offer, read by someone on your side.', text: 'One page per place: what we could verify, where we looked, and what is still open. Then you decide.', ours: '' },
     ],
     oursLabel: 'What we do',
@@ -72,7 +72,7 @@ export const homeText = {
   quote: {
     label: 'Already have an offer?',
     title: ['Send it to us.', 'We read it for free.'],
-    lede: 'Paste the offer a clinic sent you. Within one working day a person writes back with three things.',
+    lede: 'Paste the offer a clinic sent you. Within one working day we write back with three things.',
     gets: [
       { title: 'What is missing', text: 'The lines a complete offer should have, and yours does not.' },
       { title: 'What is unclear', text: 'Words such as “all inclusive” and “guarantee”, turned into plain questions.' },
@@ -83,32 +83,32 @@ export const homeText = {
   },
   about: {
     label: 'Who we are',
-    title: ['We work for one side.', 'Yours.'],
-    lede: 'Itinerary of Türkiye is a small advisory team in Istanbul. We research clinics, hotels and tables against published checks, plan the visit around your dates, and stay with you in your own language while you are here.',
-    flowAria: 'You pay us a fixed fee, agreed in writing. You pay clinics, hotels and restaurants directly. They pay us nothing.',
-    bridge: 'Treatment, hotel and tables: paid by you, directly to them',
-    you: 'You', youSub: 'The only one who pays us',
+    title: ['You are the only one', 'who pays us.'],
+    lede: 'We are a small team in Istanbul. We look into clinics, hotels and restaurants and plan the visit around your dates. If you want company while you are here, that is the Private level.',
+    flowAria: 'You pay us a fixed fee. You pay clinics, hotels and restaurants directly. They pay us nothing.',
+    bridge: 'Treatment, hotel and restaurants: paid by you, directly to them',
+    you: 'You', youSub: 'Our client',
     fee: 'A fixed fee',
     us: 'Your advisor',
     no: 'No commission. No listing fee.',
-    them: 'Clinics, hotels, tables', themSub: 'Cannot buy a place',
-    note: 'That is why a place can leave the ITO List the day it stops passing, and why we can tell you when we are not the right help.',
+    them: 'Clinics, hotels, restaurants', themSub: 'Cannot buy a place',
+    note: 'So if a place stops meeting the criteria, we take it off the list. And if you do not need us, we will tell you.',
     check: 'Check us yourself. We do not publish testimonials we cannot trace, so here is what can be counted.',
     proof: {
       paid: { label: 'Paid listings', text: 'No clinic, hotel or restaurant can buy a place or a higher position.' },
       examined: { label: 'Places examined so far', text: '{onList} on the ITO List, {reviewed} reviewed with open questions, {out} left out. Every statement carries its source.' },
       guides: { label: 'Guides in our library', text: 'Written by the ITO Editorial Team, with official sources linked.' },
-      reply: { suffix: ' day', label: 'To a first reply', text: 'From a person, on working days. If we cannot help, we say so.' },
+      reply: { suffix: ' day', label: 'To a first reply', text: 'On working days, from someone on our team.' },
     },
   },
   method: {
     label: 'How we choose',
-    title: ['The same questions.', 'For every place.'],
+    title: ['What we check before', 'a name goes on the list.'],
     lede: 'A place is on the ITO List only when every entry question is confirmed from a source we can cite. Until then it is shown as Reviewed, with what is still open.',
     tabsAria: 'What is being checked',
     stand: 'Where the {n} entries stand today',
     standText: 'Confirmed independently for {verified}. Stated by the place itself for {stated}. Still open for {open}.',
-    endTitle: 'Two layers. Nothing for sale.',
+    endTitle: 'Nobody can buy a way onto the list.',
     endText: 'On the ITO List: every entry question confirmed. Reviewed: a place we have read that still has an open question, shown with the reason.',
     endProofLabel: 'Dated and sourced',
     endProof: 'Each entry shows the date its record was read and where each statement comes from.',
@@ -134,15 +134,15 @@ export const homeText = {
   },
   out: {
     label: 'Not on the list',
-    title: ['A list is defined by', 'what it leaves out.'],
-    text: 'We do not name the places we pass over. We do publish why. These are the reasons a clinic does not reach the ITO List, however well it advertises.',
+    title: ['What keeps a clinic', 'off the list.'],
+    text: 'We keep the names to ourselves, but these are the reasons a clinic does not reach the ITO List, however well it advertises.',
     countStrong: 'So far: {examined} places examined.',
     count: '{onList} on the ITO List, {reviewed} shown as Reviewed with their open questions, {pending} still being read, {out} left out. Updated {date}.',
     /** '{reasons}' is the list of real reasons, which are recorded in English. Leave empty to hide the line. */
     real: 'Left out so far: {reasons}.',
     reasons: [
       { reason: 'Would not name the operating doctor in writing', note: 'If we cannot learn who performs the procedure, neither can you.' },
-      { reason: 'No itemised quote after two requests', note: 'A single package price hides what is counted and what is extra.' },
+      { reason: 'No itemised quote in writing', note: 'A single package price hides what is counted and what is extra.' },
       { reason: 'Authorisation we could not verify', note: 'We check the public registers ourselves. A certificate on a wall is not enough.' },
       { reason: 'Reviews that lead nowhere', note: 'Praise that cannot be traced to a dated, independent source does not count.' },
       { reason: 'Pressure to pay before questions are answered', note: 'Countdowns and “last places” are sales tools. They tell you nothing about care.' },
@@ -151,7 +151,7 @@ export const homeText = {
   },
   selection: {
     label: 'The ITO List',
-    title: ['Compare before', 'you commit.'],
+    title: ['Put two of them', 'side by side.'],
     lede: 'Pick two places and read how each answers the same entry questions. The full comparison opens on its own page.',
     tabsAria: 'List categories',
     live: 'Real entries, read from public records',
@@ -166,12 +166,12 @@ export const homeText = {
   },
   call: {
     label: 'Prefer to talk first?',
-    title: ['Fifteen minutes.', 'A person, on video.'],
-    lede: 'An advisor in Istanbul calls you at a time that works where you live. Free, and not a sales call.',
+    title: ['Fifteen minutes on video', 'with our Istanbul team.'],
+    lede: 'Tell us when you are free and we will call you then. It costs nothing.',
     request: 'Request a call',
     after: 'See what happens after',
     cards: [
-      { title: 'You speak to an advisor, in English', text: 'Not a form, not a bot. A person who knows the places.' },
+      { title: 'You speak to an advisor, in English', text: 'Someone from our team who has read your note before calling.' },
       { title: 'Nothing to pay and nothing to sign', text: 'We answer what we can and say what we cannot.' },
     ],
     live: 'On the call · 15 min',
@@ -180,13 +180,13 @@ export const homeText = {
   },
   steps: {
     label: 'How it works',
-    title: ['Four steps.', 'No commitment in the first two.'],
-    lede: 'You always know what happens next, what it costs and who is responsible for it.',
+    title: ['The first two steps', 'are free.'],
+    lede: 'After that it is up to you. You only pay once you have picked a level, and you know the fee before we start.',
     items: [
-      { title: 'Tell us the dates and the reason', text: 'Three fields and a note. No documents, photos or medical reports at this stage.', cost: 'Free', get: 'You get: a confirmation that a person has it.' },
-      { title: 'A person replies within one working day', text: 'Honest first thoughts: what is realistic, what to ask, and whether we can help at all.', cost: 'Free', get: 'You get: a first reading of your plan or quotes.' },
-      { title: 'Choose how much we should arrange', text: 'Guidance, a fully planned stay, or someone beside you. The fee is written down before work begins.', cost: 'Fixed fee, in writing', get: 'You get: a one-page scope with the price.' },
-      { title: 'Travel with someone on your side', text: 'A day-by-day plan, a contact who speaks your language, and a follow-up after you are home.', cost: 'Included in your level', get: 'You get: the trip, and a name to call.' },
+      { title: 'Tell us the dates and the reason', text: 'Three fields and a note. No documents, photos or medical reports at this stage.', cost: 'Free', get: 'You get: a confirmation that we have it.' },
+      { title: 'We reply within one working day', text: 'We tell you what looks realistic, what to ask the clinic, and whether you need us.', cost: 'Free', get: 'You get: a first reading of your plan or quotes.' },
+      { title: 'Choose how much we should arrange', text: 'Pick Guidance, Planned or Private. Each has its own fixed fee, starting at $250.', cost: 'Fixed fee per level', get: 'You get: a one-page scope with the price.' },
+      { title: 'You travel', text: 'With Planned you have a day-by-day plan and a driver at the airport. With Private there is also an interpreter at clinic visits and an advisor you can call.', cost: 'Included in your level', get: 'You get: as much help as you picked.' },
     ],
   },
   service: {
@@ -197,19 +197,19 @@ export const homeText = {
     moments: ['Before you book', 'The plan', 'Landing', 'Appointment and big days', 'After you are home'],
     /** Guidance, Planned, Private, in this order. An empty line in `days` means the guest handles that moment. */
     levels: [
-      { name: 'Guidance', cabin: 'You fly the same route', price: '$250', who: 'You book everything yourself and want an expert to check it first.', days: ['A one-hour call with an advisor. Your plan or quotes are read against our entry questions.', 'A written shortlist from the ITO List, with our notes on each name.', '', '', ''] },
-      { name: 'Planned', cabin: 'The journey is arranged', price: '$1,900', who: 'You want the whole stay designed and reserved before you fly.', days: ['Everything in Guidance: the call, the checks and the written shortlist.', 'A day-by-day plan with hotels, tables and transfers reserved, and your appointment dates fitted into it.', 'A driver we chose is waiting with your name.', 'The day is built around your appointment times. Changes are handled before you travel.', ''] },
+      { name: 'Guidance', cabin: 'You fly the same route', price: '$250', who: 'You book everything yourself and want an expert to check it first.', days: ['A one-hour call with an advisor. Your plan or quotes are read against our entry questions.', 'A written shortlist of places we have looked into, with what we confirmed and what is still open.', '', '', ''] },
+      { name: 'Planned', cabin: 'The journey is arranged', price: '$1,900', who: 'You want the whole stay designed and reserved before you fly.', days: ['Everything in Guidance: the call, the checks and the written shortlist.', 'A day-by-day plan with hotels, restaurants and transfers reserved, and your appointment dates fitted into it.', 'A driver we chose is waiting with your name.', 'The day is built around your appointment times. Changes are handled before you travel.', ''] },
       { name: 'Private', cabin: 'Someone is with you', price: 'from $4,900', who: 'You want a person in Istanbul on your side from landing to take-off.', days: ['Everything in Planned, with one named advisor from the first message.', 'Your plan, kept current by the same person if anything moves.', 'An airport welcome and a private driver for the stay.', 'An interpreter beside you at clinic visits, and your advisor reachable throughout.', 'A follow-up after you are home, from the advisor you already know.'] },
     ],
     tripWith: 'Your trip with',
     yourself: 'You handle this yourself.',
-    fee: 'fixed fee, agreed in writing before any work starts.',
+    fee: 'as a fixed fee, set before we start.',
     ask: 'Ask about {level}',
-    note: 'A fixed fee, never a percentage, so we gain nothing from a more expensive choice. Treatment, hotels and tables are paid by you directly to the provider. Something larger than Private is quoted individually.',
+    note: 'A fixed fee, never a percentage, so we gain nothing from a more expensive choice. Treatment, hotels and restaurants are paid by you directly to the provider. Something larger than Private is quoted individually.',
   },
   fit: {
     label: 'Not sure which level?',
-    title: ['Sixty seconds.', 'Four questions.'],
+    title: ['Four questions', 'to find your level.'],
     lede: 'Answer them and we show the level that fits and the first step to take. Nothing is sent until you choose to send it.',
     count: 'Question {step} of {total}',
     questions: [
@@ -225,7 +225,7 @@ export const homeText = {
     again: 'Start again',
     why: {
       guidance: 'At this budget the best use of our time is checking your plan and quotes before you commit, while you book directly.',
-      plannedJourney: 'A designed and reserved trip fits this budget well, with room left for the hotels and tables worth paying for.',
+      plannedJourney: 'A designed and reserved trip fits this budget well, with room left for the hotels and restaurants worth paying for.',
       planned: 'This budget covers the visit comfortably when the stay is planned around your appointment dates from the start.',
       privateGroup: 'With three or more travelling, one named advisor and a private driver keep the days simple for everyone.',
       private: 'At this level it makes sense to have one person in Istanbul on your side from landing to take-off.',
@@ -241,10 +241,10 @@ export const homeText = {
   week: {
     label: 'A week as our guest, from the US, the UK or Canada',
     title: ['From the arrivals hall', 'to your own front door.'],
-    flag: 'Illustrative',
-    lede: 'A hair restoration week at the Private level, as we plan it. Real guest stories will replace this once our first guests have travelled.',
+    flag: 'Example',
+    lede: 'A week built around a hair transplant at the Private level. Yours will follow the clinic’s schedule.',
     days: [
-      { day: 'Day 1', title: 'Landing', text: 'Your name on a card at arrivals. Twenty minutes later you are watching the city from the back seat.' },
+      { day: 'Day 1', title: 'Landing', text: 'Someone is waiting at arrivals with your name. The drive in is long enough to go over tomorrow.' },
       { day: 'Day 2', title: 'The consultation', text: 'Your interpreter sits beside you. Every question from your list gets a written answer.' },
       { day: 'Day 3', title: 'The day itself', text: 'Nothing else is planned. Your advisor waits, and drives back to the hotel with you.' },
       { day: 'Day 4', title: 'Rest', text: 'A quiet room on the water, meals that suit recovery, and a phone that someone answers.' },
@@ -254,7 +254,7 @@ export const homeText = {
     ],
   },
   abroad: {
-    title: ['Far enough to matter.', 'Close enough to plan.'],
+    title: ['One direct flight from', 'New York, London or Toronto.'],
     /** Cities the readers of this language fly from. `hours` is shown large; leave the list empty where no direct flight can be named. */
     origins: [
       { city: 'New York', hours: '10', note: 'Nonstop to Istanbul, about ten hours. Istanbul is seven or eight hours ahead of you.' },
@@ -264,14 +264,14 @@ export const homeText = {
     to: 'Istanbul',
     unit: 'h',
     assurances: [
-      { title: 'Everything in English', text: 'Your advisor, your plan and every document we send are in English, written by people, not translated at the last minute.' },
+      { title: 'Everything in English', text: 'Your advisor speaks English, and your plan and documents come in English.' },
       { title: 'Your money never passes through us', text: 'You pay the clinic, the hotel and the restaurant yourself. Our fee is the only invoice you receive from us.' },
-      { title: 'Someone answers after you fly home', text: 'The same contact stays reachable in your time zone, when the questions that matter usually begin.' },
+      { title: 'After you fly home', text: 'With Private, your advisor follows up once you are home.' },
     ],
   },
   cities: {
     label: 'Cities',
-    title: ['Start with', 'a place.'],
+    title: ['Or start with', 'a city.'],
     lede: 'Each city page tells the place in pictures, then gives you plans for one, three and seven days: what to do and what to eat.',
     items: [
       { name: 'Istanbul', line: 'Clinics, palaces on the water and two continents of food.' },
@@ -281,7 +281,7 @@ export const homeText = {
       { name: 'İzmir', line: 'Ephesus, the Urla wine route and an easy pace.' },
       { name: 'Kaş', line: 'A small harbour town on the Lycian coast.' },
     ],
-    hint: 'The row moves on its own. Hover, touch or drag to take over.',
+    hint: 'Drag to see more cities.',
   },
   guides: {
     label: 'Guides',
@@ -296,9 +296,9 @@ export const homeText = {
   },
   advisor: {
     label: 'Talk to an advisor',
-    title: ['Tell us the dates.', 'We tell you what is realistic.'],
-    lede: 'The first reply is free and comes from a person. If we are not the right help, we will say so.',
-    after: ['Your note reaches an advisor in Istanbul', 'A person replies within one working day', 'You decide whether to go further. No charge until then'],
+    title: ['When are you', 'thinking of coming?'],
+    lede: 'A rough date is enough. We reply within one working day, and the first reply is free.',
+    after: ['Your note reaches an advisor in Istanbul', 'We write back with what looks realistic', 'You decide whether to go further. No charge until then'],
   },
   form: {
     need: 'What are you planning?',
@@ -309,7 +309,7 @@ export const homeText = {
     when: 'When would you travel?',
     choose: 'Choose',
     /** In the order of LEAD_TIMELINES in lib/lead-form.mjs. */
-    timelines: ['Within 2 weeks', '2–4 weeks', '1–2 months', '2–3 months', '3–6 months', 'More than 6 months', 'Exploratory only'],
+    timelines: ['Within 2 weeks', '2–4 weeks', '1–2 months', '2–3 months', '3–6 months', 'More than 6 months', 'Just looking for now'],
     email: 'Email',
     phone: 'WhatsApp (optional)',
     phonePlaceholder: '+44 …',
@@ -321,7 +321,7 @@ export const homeText = {
     failed: 'We could not send this just now. Please try again in a moment.',
     foot: 'A person in Istanbul reads every message. We are paid only by you, never by a clinic, hotel or restaurant.',
     thanks: 'Thank you, {name}.',
-    done: 'Your message is with our team in Istanbul. A person will reply to {email} within one working day.',
+    done: 'Your message is with our team in Istanbul. We will reply to {email} within one working day.',
   },
 };
 
