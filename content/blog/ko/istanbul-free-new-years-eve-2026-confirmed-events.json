@@ -79,7 +79,7 @@
     },
     {
       "type": "p",
-      "text": "12월 30일까지 올해 새해 전야의 지하철 시간은 발표되지 않았습니다. 확실한 것은 [T1 트램이 22:00 이후 카바타쉬–술탄아흐메트 구간을 운행하지 않는다](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591)는 점입니다. 예년에는 주요 지하철이 밤새 다녔고 [트램은 02:00 무렵까지](https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim) 운행했습니다. 노선별 내용은 [새해 전야 교통 안내](/ko/blog/istanbul-new-years-eve-2027-transport)를 참고하세요."
+      "text": "올해는 [주요 지하철이 밤새 운행](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b)하며 오스만베이, 탁심, 시샤네를 지나는 M2도 포함됩니다. 중단 구간을 제외한 트램과 탁심–카바타쉬 푸니쿨라는 02:00까지 다닙니다. 도심에서 주의할 것은 [주정부 공지에 따라 T1 트램이 22:00부터 카바타쉬–술탄아흐메트 구간을 운행하지 않는다](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591)는 점입니다. 예년에는 주요 지하철이 밤새 다녔고 [트램은 02:00 무렵까지](https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim) 운행했습니다. 노선별 내용은 [새해 전야 교통 안내](/ko/blog/istanbul-new-years-eve-2027-transport)를 참고하세요."
     },
     {
       "type": "p",
@@ -95,7 +95,7 @@
     },
     {
       "type": "p",
-      "text": "지하철 심야 시간은 마지막 날에 발표될 수도 있습니다. 12월 31일에 시와 구청의 공식 계정을 다시 한번 확인하세요."
+      "text": "계획은 당일에도 바뀔 수 있습니다. 12월 31일에 시와 구청의 공식 계정을 다시 한번 확인하세요."
     }
   ],
   "sources": [
@@ -152,6 +152,12 @@
       "url": "https://www.haberturk.com/gundem/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-3938540",
       "publisher": "Habertürk",
       "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "İBB New Year transport plan: night metro lines, tram hours and free travel on 1 January 2027",
+      "url": "https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b",
+      "publisher": "ANKA Haber Ajansı",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -172,7 +178,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Şişli programme cross-checked in three reports; the absence of a city concert or fireworks show is reported by Milli Gazete (24 Dec) and Sporx (updated 26 Dec) and is dated in the text. Road closures and tram hours are labelled as earlier years' arrangements. The Galata Bridge march and sea closure come from GZT, 26 December 2026. Updated 2026-12-30: Şişli timetable, this year's closures and T1 suspension replace last year's pattern; no city concert or fireworks announcement found in a search on 30 December."
+    "reviewNotes": "Şişli programme cross-checked in three reports; the absence of a city concert or fireworks show is reported by Milli Gazete (24 Dec) and Sporx (updated 26 Dec) and is dated in the text. Road closures and tram hours are labelled as earlier years' arrangements. The Galata Bridge march and sea closure come from GZT, 26 December 2026. Updated 2026-12-30: Şişli timetable, this year's closures and T1 suspension replace last year's pattern; no city concert or fireworks announcement found in a search on 30 December. Updated 2026-12-30: İBB night timetable of 30 December (ANKA) added. Its T1/T5 hours differ from the Governorate notice; both are given and the earlier hour is advised."
   },
   "updatedISO": "2026-12-30"
 }

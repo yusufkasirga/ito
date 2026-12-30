@@ -79,7 +79,7 @@
     },
     {
       "type": "p",
-      "text": "Die Metrozeiten für dieses Silvester waren am 30. Dezember noch nicht veröffentlicht. Sicher ist: [Die Tram T1 fährt ab 22 Uhr nicht zwischen Kabataş und Sultanahmet](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591). In früheren Jahren fuhren die wichtigsten Metrolinien die ganze Nacht, [Straßenbahnen nur bis etwa 2 Uhr](https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim). Einzelheiten je Linie stehen im [Beitrag zum Silvesterverkehr](/de/blog/istanbul-new-years-eve-2027-transport)."
+      "text": "Die [wichtigsten Metrolinien fahren dieses Jahr die ganze Nacht](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b), auch die M2 ab Osmanbey, Taksim und Şişhane. Trams außerhalb des gesperrten Abschnitts und die Standseilbahn Taksim–Kabataş fahren bis 2 Uhr. Im Zentrum [stoppt das Gouverneursamt die T1 zwischen Kabataş und Sultanahmet ab 22 Uhr](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591). In früheren Jahren fuhren die wichtigsten Metrolinien die ganze Nacht, [Straßenbahnen nur bis etwa 2 Uhr](https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim). Einzelheiten je Linie stehen im [Beitrag zum Silvesterverkehr](/de/blog/istanbul-new-years-eve-2027-transport)."
     },
     {
       "type": "p",
@@ -95,7 +95,7 @@
     },
     {
       "type": "p",
-      "text": "Die Nachtzeiten der Metro können noch am letzten Tag kommen. Prüfen Sie am 31. Dezember noch einmal die Kanäle der Stadt und der Gemeinden."
+      "text": "Pläne können sich am Tag selbst noch ändern. Prüfen Sie am 31. Dezember noch einmal die Kanäle der Stadt und der Gemeinden."
     }
   ],
   "sources": [
@@ -152,6 +152,12 @@
       "url": "https://www.haberturk.com/gundem/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-3938540",
       "publisher": "Habertürk",
       "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "İBB New Year transport plan: night metro lines, tram hours and free travel on 1 January 2027",
+      "url": "https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b",
+      "publisher": "ANKA Haber Ajansı",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -172,7 +178,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Şişli programme cross-checked in three reports; the absence of a city concert or fireworks show is reported by Milli Gazete (24 Dec) and Sporx (updated 26 Dec) and is dated in the text. Road closures and tram hours are labelled as earlier years' arrangements. The Galata Bridge march and sea closure come from GZT, 26 December 2026. Updated 2026-12-30: Şişli timetable, this year's closures and T1 suspension replace last year's pattern; no city concert or fireworks announcement found in a search on 30 December."
+    "reviewNotes": "Şişli programme cross-checked in three reports; the absence of a city concert or fireworks show is reported by Milli Gazete (24 Dec) and Sporx (updated 26 Dec) and is dated in the text. Road closures and tram hours are labelled as earlier years' arrangements. The Galata Bridge march and sea closure come from GZT, 26 December 2026. Updated 2026-12-30: Şişli timetable, this year's closures and T1 suspension replace last year's pattern; no city concert or fireworks announcement found in a search on 30 December. Updated 2026-12-30: İBB night timetable of 30 December (ANKA) added. Its T1/T5 hours differ from the Governorate notice; both are given and the earlier hour is advised."
   },
   "updatedISO": "2026-12-30"
 }

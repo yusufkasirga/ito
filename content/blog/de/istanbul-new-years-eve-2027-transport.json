@@ -5,7 +5,7 @@
   "locale": "de",
   "status": "published",
   "title": "Silvester in Istanbul 2026/27: So kommen Sie zurück ins Hotel",
-  "excerpt": "Für 2026/27 bestätigt: welche Straßen gesperrt sind, wo die Tram T1 ab 22 Uhr nicht fährt und was am 1. Januar kostenlos ist. Dazu das übliche Nachtangebot der Metro und Orte mit realistischem Heimweg.",
+  "excerpt": "Für 2026/27 bestätigt: welche Metrolinien die ganze Nacht fahren, wann die Trams enden, welche Straßen gesperrt sind und wer am 1. Januar gratis fährt. Dazu Orte für Mitternacht mit realistischem Heimweg.",
   "category": "Reisen",
   "cover": "/images/home/galata-tower.jpg",
   "dateISO": "2026-12-16",
@@ -33,7 +33,16 @@
     },
     {
       "type": "p",
-      "text": "Nachtzeiten für Metro, Busse und Fähren waren am Morgen des 30. Dezember noch nicht angekündigt. Der nächste Abschnitt zeigt das Muster früherer Jahre, nicht den Fahrplan dieses Jahres."
+      "text": "Im Lauf des 30. Dezember hat die Stadt (İBB) ihren [Nachtfahrplan veröffentlicht](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b):"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Die ganze Nacht: die Metrolinien M1A, M1B, M2, M3, M4, M5, M6, M8 und M9. Die M7 steht anders als im Vorjahr nicht auf der Liste.",
+        "Bis 02:00 Uhr: die Trams T1, T4 und T5, die Standseilbahn F1 zwischen Taksim und Kabataş sowie die F4.",
+        "385 zusätzliche Bus- und 310 zusätzliche Metrobus-Fahrten. Fähren fahren bei Bedarf öfter, Zeiten sind nicht veröffentlicht.",
+        "Lücke bei T1 und T5: Die İBB nennt andere Zeiten als das Gouverneursamt. Laut İBB fährt von 23:59 Uhr am 31. Dezember bis 14:00 Uhr am 1. Januar keine T1 zwischen Kabataş und Beyazıt und keine T5 zwischen Eminönü und Küçükpazar. Das Gouverneursamt nennt schon 22:00 Uhr. Planen Sie sicherheitshalber damit."
+      ]
     },
     {
       "type": "h2",
@@ -41,13 +50,13 @@
     },
     {
       "type": "p",
-      "text": "Die Stadtverwaltung Istanbul (İBB) veröffentlicht ihre Silvesterregelungen meist erst in den letzten Dezembertagen. Die Metro- und Fährzeiten für 2026/27 fehlten auch am Morgen des 30. Dezember noch. Das Muster war aber stabil: In der Nacht zum 1. Januar 2026 fuhren laut [Habertürk](https://www.haberturk.com/31-aralik-2025-1-ocak-2026-yilbasi-toplu-tasima-saatleri-yilbasinda-metro-metrobus-otobus-vapur-saatleri-uzatildi-mi-3849256) die Metrolinien M1A, M1B, M2, M3, M4, M5, M6, M7, M8 und M9 die ganze Nacht, dazu kamen 370 zusätzliche Bus- und 310 zusätzliche Metrobus-Fahrten. Ein Jahr zuvor meldete Anadolu Ajansı denselben 24-Stunden-Metrobetrieb und zusätzliche Fähren je nach Andrang."
+      "text": "Die Stadtverwaltung Istanbul (İBB) veröffentlicht ihre Silvesterregelungen meist erst in den letzten Dezembertagen. In diesem Jahr kamen sie am 30. Dezember. Das Muster war aber stabil: In der Nacht zum 1. Januar 2026 fuhren laut [Habertürk](https://www.haberturk.com/31-aralik-2025-1-ocak-2026-yilbasi-toplu-tasima-saatleri-yilbasinda-metro-metrobus-otobus-vapur-saatleri-uzatildi-mi-3849256) die Metrolinien M1A, M1B, M2, M3, M4, M5, M6, M7, M8 und M9 die ganze Nacht, dazu kamen 370 zusätzliche Bus- und 310 zusätzliche Metrobus-Fahrten. Ein Jahr zuvor meldete Anadolu Ajansı denselben 24-Stunden-Metrobetrieb und zusätzliche Fähren je nach Andrang."
     },
     {
       "type": "ul",
       "items": [
         "Metro: in den letzten Jahren jeweils die ganze Nacht. Für Besucher sind vor allem M2 (Taksim, Şişhane, Levent) und M4 (Kadıköy Richtung Sabiha Gökçen) wichtig.",
-        "Straßenbahnen und Standseilbahnen: meist bis etwa 02:00 verlängert, nicht durchgehend. Die Berichte für 2025/26 wichen je nach Linie voneinander ab. Rechnen Sie mit 02:00 als Grenze, bis die neue Mitteilung etwas anderes sagt.",
+        "Straßenbahnen und Standseilbahnen: meist bis etwa 02:00 verlängert, nicht durchgehend. Die Berichte für 2025/26 wichen je nach Linie voneinander ab. Auch die Mitteilung für dieses Jahr nennt 02:00 Uhr.",
         "Metrobus und Nachtbusse: zusätzliche Fahrten zum normalen Nachtverkehr. Nützlich, aber voll und ohne Ortskenntnis schwer zu nutzen.",
         "Şehir-Hatları-Fähren: zusätzliche Abfahrten „nach Bedarf“, ohne vorab veröffentlichten Fahrplan. Planen Sie nicht mit einer bestimmten Überfahrtszeit."
       ]
@@ -58,7 +67,7 @@
     },
     {
       "type": "p",
-      "text": "Jedes Jahr heißt es in Schlagzeilen, der Nahverkehr sei am 1. Januar kostenlos. Das Kleingedruckte zählt. Die eigene [Mitteilung von İETT zum 1. Januar 2023](https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim) beschränkte die Gratisfahrt auf Inhaber einer personalisierten İstanbulkart, also einer auf einen Einwohner registrierten Karte. Die meisten Reisenden nutzen eine anonyme İstanbulkart oder Einzeltickets und zahlen den normalen Preis. NTV berichtete, dass auch Marmaray und die Linie Gayrettepe–Flughafen Istanbul am 1. Januar 2026 kostenlos waren, nannte aber keine Kartenbedingungen. Laden Sie Guthaben auf und betrachten Sie eine Gratisfahrt als Zugabe. Für 2027 gilt laut Präsidialbeschluss: [Marmaray, die Linie Sirkeci–Kazlıçeşme und die Metro Gayrettepe–Flughafen Istanbul–Halkalı sind am Freitag, 1. Januar, kostenlos](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864). Die städtischen Metrolinien, Trams, Busse und Fähren gehören nicht dazu; einen Beschluss der Stadt haben wir nicht gefunden."
+      "text": "Jedes Jahr heißt es in Schlagzeilen, der Nahverkehr sei am 1. Januar kostenlos. Das Kleingedruckte zählt. Die eigene [Mitteilung von İETT zum 1. Januar 2023](https://iett.istanbul/arsiv/38024/yilbasinda-kesintisiz-ulasim) beschränkte die Gratisfahrt auf Inhaber einer personalisierten İstanbulkart, also einer auf einen Einwohner registrierten Karte. Die meisten Reisenden nutzen eine anonyme İstanbulkart oder Einzeltickets und zahlen den normalen Preis. NTV berichtete, dass auch Marmaray und die Linie Gayrettepe–Flughafen Istanbul am 1. Januar 2026 kostenlos waren, nannte aber keine Kartenbedingungen. Laden Sie Guthaben auf und betrachten Sie eine Gratisfahrt als Zugabe. Für 2027 gilt laut Präsidialbeschluss: [Marmaray, die Linie Sirkeci–Kazlıçeşme und die Metro Gayrettepe–Flughafen Istanbul–Halkalı sind am Freitag, 1. Januar, kostenlos](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864). In den städtischen Metros, Trams, Bussen und Fähren [fahren am 1. Januar wieder nur Inhaber einer personalisierten İstanbulkart gratis](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b)."
     },
     {
       "type": "h2",
@@ -97,7 +106,7 @@
     {
       "type": "ul",
       "items": [
-        "Am 31. Dezember die Mitteilungen von İBB, Metro İstanbul und İETT zu den Nachtzeiten noch einmal prüfen.",
+        "Vor dem Losgehen noch einmal die Kanäle von İBB, Metro İstanbul und İETT prüfen, vor allem wegen der T1.",
         "Station, Linie und letzte Straßenbahn- oder Standseilbahnfahrt notieren, bevor Sie losgehen.",
         "İstanbulkart tagsüber aufladen. Um Mitternacht bilden sich an den Automaten Schlangen.",
         "Einen Treffpunkt vereinbaren, falls die Gruppe im Gedränge getrennt wird.",
@@ -107,7 +116,7 @@
     },
     {
       "type": "p",
-      "text": "Nichts davon ersetzt die offizielle Mitteilung, die Details wie Straßenbahnzeiten oder Sperrungen für Veranstaltungen ändern kann. Wählen Sie Ihren Ort anhand des Musters oben und bestätigen Sie die endgültigen Zeiten, sobald die İBB sie veröffentlicht."
+      "text": "Offizielle Angaben können sich am Tag selbst noch ändern. Schauen Sie vor dem Verlassen des Hotels noch einmal in die Kanäle von İBB und Metro İstanbul."
     }
   ],
   "sources": [
@@ -158,6 +167,12 @@
       "url": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
       "publisher": "NTV",
       "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "İBB New Year transport plan: night metro lines, tram hours and free travel on 1 January 2027",
+      "url": "https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b",
+      "publisher": "ANKA Haber Ajansı",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -177,7 +192,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Deutsche Fassung vollständig aus dem englischen Master übertragen, alle Abschnitte, Listen, Quellen und Einschränkungen (02:00-Grenze, personalisierte Karte, 2026/27-Mitteilung noch nicht veröffentlicht) erhalten. Interne Links auf vorhandene deutsche Artikel geprüft. Updated 2026-12-30: Governorate road closures and T1/T5 suspensions read in NTV/AA, Sabah/İHA and Milliyet/DHA reports of the 30 December notice; free rail lines from the presidential decision reported by NTV. Night metro, bus and ferry hours were still unpublished and are labelled so."
+    "reviewNotes": "Deutsche Fassung vollständig aus dem englischen Master übertragen, alle Abschnitte, Listen, Quellen und Einschränkungen (02:00-Grenze, personalisierte Karte, 2026/27-Mitteilung noch nicht veröffentlicht) erhalten. Interne Links auf vorhandene deutsche Artikel geprüft. Updated 2026-12-30: Governorate road closures and T1/T5 suspensions read in NTV/AA, Sabah/İHA and Milliyet/DHA reports of the 30 December notice; free rail lines from the presidential decision reported by NTV. Night metro, bus and ferry hours were still unpublished and are labelled so. Updated 2026-12-30: İBB night timetable of 30 December (ANKA) added. Its T1/T5 hours differ from the Governorate notice; both are given and the earlier hour is advised."
   },
   "updatedISO": "2026-12-30"
 }
