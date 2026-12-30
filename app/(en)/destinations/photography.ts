@@ -41,6 +41,7 @@ const scenes: Record<string, string> = {
   sivas: 'Gök Medrese and its twin minarets in Sivas',
   kastamonu: 'Nasrullah Mosque and its square in Kastamonu, from the air',
   bolu: 'The timber guesthouse on Gölcük lake in Bolu, from the air',
+  isparta: 'The Eğirdir peninsula in Lake Eğirdir, Isparta',
   samsun: 'A boat between the cliffs of Şahinkaya Canyon, Samsun',
 };
 

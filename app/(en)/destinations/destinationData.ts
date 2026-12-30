@@ -155,7 +155,7 @@ const coreDestinations: Destination[] = [
       howLong: '3–4 days to combine the old town, one or two ancient cities and a day on the water.',
       gettingThere: 'Antalya Airport (AYT) has direct flights from most of Europe; the old town (Kaleiçi) is about 25 minutes away.',
     },
-    pairWith: ['side', 'alanya', 'kas', 'olympos'],
+    pairWith: ['side', 'alanya', 'kas', 'olympos', 'isparta'],
     faq: [
       { q: 'Is Antalya only a beach resort?', a: 'No. Kaleiçi old town, Perge, Aspendos and Termessos make it one of the best bases for Roman sites in the Mediterranean.' },
       { q: 'When is the sea warm enough to swim in Antalya?', a: 'Roughly from late May to late October, with the warmest water in August and September.' },
@@ -1475,7 +1475,7 @@ const coreDestinations: Destination[] = [
       howLong: '1–2 days.',
       gettingThere: 'About 3 hours by road from Ankara and 2.5 hours from Eskişehir; Zafer Airport (KZR) is nearby.',
     },
-    pairWith: ['eskisehir', 'pamukkale', 'konya'],
+    pairWith: ['eskisehir', 'pamukkale', 'konya', 'isparta'],
     faq: [
       { q: 'What is Afyon famous for?', a: 'Thermal spas, clotted cream (kaymak), sucuk and its castle on a volcanic rock.' },
       { q: 'Is Afyon good for a spa break?', a: 'Yes. It has many thermal hotels and is popular with Turkish families for wellness weekends.' },
