@@ -96,7 +96,7 @@
     {
       "type": "ul",
       "items": [
-        "Trams: from 03:00 [T1 does not run between Kabataş and Beyazıt, and T5 does not run between Küçükpazar and Eminönü](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591). Coming from the west, get off at Beyazıt and walk about 15 to 20 minutes to Sultanahmet.",
+        "Trams: from 03:00 [T1 does not run between Kabataş and Beyazıt, and T5 does not run between Küçükpazar and Eminönü](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591). According to [İBB](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b), trams return at 14:00. Coming from the west, get off at Beyazıt and walk about 15 to 20 minutes to Sultanahmet.",
         "Boats: [sea traffic around the bridge is closed from 04:00 to 12:00](https://anlatilaninotesi.com.tr/20261229/galata-koprusunde-gazze-yuruyusu-yollar-ne-zaman-kapatilacak-1111331832.html). Do not count on a morning ferry or tour from Eminönü or Karaköy.",
         "Airport cars: if your hotel is inside this area, ask the driver in advance where they can pick you up."
       ]
@@ -114,7 +114,7 @@
       "items": [
         "Bank branches are [closed from Friday to Sunday](https://www.haberturk.com/bilgi/foto/31-aralik-tatil-mi-yarim-gun-mu-2027-yilbasi-tatili-kac-gun-1-ocak-resmi-tatil-mi-okullar-ve-bankalar-acik-mi-3935283) and reopen on Monday 4 January. Cash machines and card payments work as usual. Thursday 31 December is a normal working day.",
         "Shopping centres and high-street shops usually open around midday on 1 January. Cafés and restaurants in Sultanahmet, Karaköy and Kadıköy mostly open late morning.",
-        "Public transport runs on a holiday timetable. [Marmaray and the Gayrettepe–Istanbul Airport–Halkalı metro are free on 1 January](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864); no such decision had been announced for the city's other lines by the morning of 30 December. See [our New Year's Eve transport page](/blog/istanbul-new-years-eve-2027-transport) for the routes home after midnight."
+        "Public transport runs on a holiday timetable. [Marmaray and the Gayrettepe–Istanbul Airport–Halkalı metro are free on 1 January](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864); on the city's own lines [only personalised İstanbulkart holders ride free](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b), so most visitors pay as usual. See [our New Year's Eve transport page](/blog/istanbul-new-years-eve-2027-transport) for the routes home after midnight."
       ]
     },
     {
@@ -198,6 +198,12 @@
       "url": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
       "publisher": "NTV",
       "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "İBB New Year transport plan: night metro lines, tram hours and free travel on 1 January 2027",
+      "url": "https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b",
+      "publisher": "ANKA Haber Ajansı",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -218,7 +224,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Topkapı hours for 1 January 2027 come from the National Palaces letter relayed by TÜRSAB on 25 December 2026; Dolmabahçe and Pera closures from their own visitor pages; new palace ticket prices from the official table attached to the 21 December notice. Grand Bazaar and the 13:00 museum opening are labelled as last year's pattern, not confirmed for 2027. Updated 2026-12-30: morning closures around Galata Bridge, tram suspensions, sea closure and free rail lines added from reports of 29–30 December. Walking time from Beyazıt is an estimate."
+    "reviewNotes": "Topkapı hours for 1 January 2027 come from the National Palaces letter relayed by TÜRSAB on 25 December 2026; Dolmabahçe and Pera closures from their own visitor pages; new palace ticket prices from the official table attached to the 21 December notice. Grand Bazaar and the 13:00 museum opening are labelled as last year's pattern, not confirmed for 2027. Updated 2026-12-30: morning closures around Galata Bridge, tram suspensions, sea closure and free rail lines added from reports of 29–30 December. Walking time from Beyazıt is an estimate. Updated 2026-12-30: İBB night timetable of 30 December (ANKA) added. Its T1/T5 hours differ from the Governorate notice; both are given and the earlier hour is advised."
   },
   "updatedISO": "2026-12-30"
 }

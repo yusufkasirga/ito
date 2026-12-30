@@ -96,7 +96,7 @@
     {
       "type": "ul",
       "items": [
-        "트램: 03:00부터 [T1은 카바타쉬–베야즈트, T5는 퀴췩파자르–에미뇌뉘 구간을 운행하지 않습니다](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591). 서쪽에서 온다면 베야즈트에서 내려 술탄아흐메트까지 15~20분쯤 걸으세요.",
+        "트램: 03:00부터 [T1은 카바타쉬–베야즈트, T5는 퀴췩파자르–에미뇌뉘 구간을 운행하지 않습니다](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591). [시 발표](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b)에 따르면 트램은 14:00에 다시 운행합니다. 서쪽에서 온다면 베야즈트에서 내려 술탄아흐메트까지 15~20분쯤 걸으세요.",
         "배: [다리 주변 해상 교통은 04:00부터 12:00까지 중단됩니다](https://anlatilaninotesi.com.tr/20261229/galata-koprusunde-gazze-yuruyusu-yollar-ne-zaman-kapatilacak-1111331832.html). 오전에 에미뇌뉘나 카라쾨이에서 페리나 투어를 탈 계획은 세우지 마세요.",
         "공항 차량: 호텔이 통제 구역 안에 있다면 어디에서 탈 수 있는지 미리 기사에게 확인하세요."
       ]
@@ -114,7 +114,7 @@
       "items": [
         "은행 지점은 [금요일부터 일요일까지 휴무](https://www.haberturk.com/bilgi/foto/31-aralik-tatil-mi-yarim-gun-mu-2027-yilbasi-tatili-kac-gun-1-ocak-resmi-tatil-mi-okullar-ve-bankalar-acik-mi-3935283)이고 1월 4일 월요일에 다시 엽니다. 현금인출기와 카드 결제는 평소처럼 됩니다. 12월 31일 목요일은 평일입니다.",
         "쇼핑몰과 거리 상점은 1월 1일 정오 무렵에 여는 경우가 많습니다. 술탄아흐메트, 카라쾨이, 카드쾨이의 카페와 식당은 대체로 늦은 오전에 엽니다.",
-        "대중교통은 공휴일 시간표로 운행합니다. [마르마라이와 가이레테페–이스탄불 공항–할칼르 지하철은 1월 1일 무료](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864)이며, 시의 다른 노선에 대해서는 12월 30일 오전까지 같은 발표가 없었습니다. 자정 이후 귀가 경로는 [새해 전야 교통 안내](/ko/blog/istanbul-new-years-eve-2027-transport)를 참고하세요."
+        "대중교통은 공휴일 시간표로 운행합니다. [마르마라이와 가이레테페–이스탄불 공항–할칼르 지하철은 1월 1일 무료](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864)이며, 시가 운영하는 노선은 [개인 등록 이스탄불카르트 소지자만 무료](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b)라서 여행자 대부분은 평소처럼 요금을 냅니다. 자정 이후 귀가 경로는 [새해 전야 교통 안내](/ko/blog/istanbul-new-years-eve-2027-transport)를 참고하세요."
       ]
     },
     {
@@ -198,6 +198,12 @@
       "url": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
       "publisher": "NTV",
       "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "İBB New Year transport plan: night metro lines, tram hours and free travel on 1 January 2027",
+      "url": "https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b",
+      "publisher": "ANKA Haber Ajansı",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -218,7 +224,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Topkapı hours for 1 January 2027 come from the National Palaces letter relayed by TÜRSAB on 25 December 2026; Dolmabahçe and Pera closures from their own visitor pages; new palace ticket prices from the official table attached to the 21 December notice. Grand Bazaar and the 13:00 museum opening are labelled as last year's pattern, not confirmed for 2027. Updated 2026-12-30: morning closures around Galata Bridge, tram suspensions, sea closure and free rail lines added from reports of 29–30 December. Walking time from Beyazıt is an estimate."
+    "reviewNotes": "Topkapı hours for 1 January 2027 come from the National Palaces letter relayed by TÜRSAB on 25 December 2026; Dolmabahçe and Pera closures from their own visitor pages; new palace ticket prices from the official table attached to the 21 December notice. Grand Bazaar and the 13:00 museum opening are labelled as last year's pattern, not confirmed for 2027. Updated 2026-12-30: morning closures around Galata Bridge, tram suspensions, sea closure and free rail lines added from reports of 29–30 December. Walking time from Beyazıt is an estimate. Updated 2026-12-30: İBB night timetable of 30 December (ANKA) added. Its T1/T5 hours differ from the Governorate notice; both are given and the earlier hour is advised."
   },
   "updatedISO": "2026-12-30"
 }

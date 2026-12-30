@@ -96,7 +96,7 @@
     {
       "type": "ul",
       "items": [
-        "电车：03:00起[T1在卡巴塔什与贝亚泽特之间停运，T5在Küçükpazar与艾米诺努之间停运](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591)。从西边过来，可在贝亚泽特下车，步行约15至20分钟到苏丹艾哈迈德。",
+        "电车：03:00起[T1在卡巴塔什与贝亚泽特之间停运，T5在Küçükpazar与艾米诺努之间停运](https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591)。据[İBB](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b)，电车14:00恢复运行。从西边过来，可在贝亚泽特下车，步行约15至20分钟到苏丹艾哈迈德。",
         "船只：[大桥周边水上交通04:00至12:00关闭](https://anlatilaninotesi.com.tr/20261229/galata-koprusunde-gazze-yuruyusu-yollar-ne-zaman-kapatilacak-1111331832.html)。上午不要指望从艾米诺努或卡拉柯伊乘渡轮或游船。",
         "机场接送：如果酒店在封闭区域内，请提前问清司机可以在哪里接您。"
       ]
@@ -114,7 +114,7 @@
       "items": [
         "银行网点[周五至周日休息](https://www.haberturk.com/bilgi/foto/31-aralik-tatil-mi-yarim-gun-mu-2027-yilbasi-tatili-kac-gun-1-ocak-resmi-tatil-mi-okullar-ve-bankalar-acik-mi-3935283)，1月4日周一恢复营业。自动取款机和刷卡支付照常。12月31日周四是正常工作日。",
         "购物中心和街边商店1月1日通常中午前后开门。苏丹艾哈迈德、卡拉柯伊和卡德柯伊的咖啡馆和餐厅大多上午晚些时候营业。",
-        "公共交通按假日时刻表运行。[Marmaray和Gayrettepe–伊斯坦布尔机场–Halkalı地铁1月1日免费](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864)；截至12月30日上午，市内其他线路没有公布类似决定。午夜之后怎样回酒店，请看[跨年夜交通指南](/zh-cn/blog/istanbul-new-years-eve-2027-transport)。"
+        "公共交通按假日时刻表运行。[Marmaray和Gayrettepe–伊斯坦布尔机场–Halkalı地铁1月1日免费](https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864)；市属线路[只对持有实名İstanbulkart的乘客免费](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b)，大多数游客仍需照常付费。午夜之后怎样回酒店，请看[跨年夜交通指南](/zh-cn/blog/istanbul-new-years-eve-2027-transport)。"
       ]
     },
     {
@@ -198,6 +198,12 @@
       "url": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
       "publisher": "NTV",
       "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "İBB New Year transport plan: night metro lines, tram hours and free travel on 1 January 2027",
+      "url": "https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b",
+      "publisher": "ANKA Haber Ajansı",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -218,7 +224,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Topkapı hours for 1 January 2027 come from the National Palaces letter relayed by TÜRSAB on 25 December 2026; Dolmabahçe and Pera closures from their own visitor pages; new palace ticket prices from the official table attached to the 21 December notice. Grand Bazaar and the 13:00 museum opening are labelled as last year's pattern, not confirmed for 2027. Updated 2026-12-30: morning closures around Galata Bridge, tram suspensions, sea closure and free rail lines added from reports of 29–30 December. Walking time from Beyazıt is an estimate."
+    "reviewNotes": "Topkapı hours for 1 January 2027 come from the National Palaces letter relayed by TÜRSAB on 25 December 2026; Dolmabahçe and Pera closures from their own visitor pages; new palace ticket prices from the official table attached to the 21 December notice. Grand Bazaar and the 13:00 museum opening are labelled as last year's pattern, not confirmed for 2027. Updated 2026-12-30: morning closures around Galata Bridge, tram suspensions, sea closure and free rail lines added from reports of 29–30 December. Walking time from Beyazıt is an estimate. Updated 2026-12-30: İBB night timetable of 30 December (ANKA) added. Its T1/T5 hours differ from the Governorate notice; both are given and the earlier hour is advised."
   },
   "updatedISO": "2026-12-30"
 }

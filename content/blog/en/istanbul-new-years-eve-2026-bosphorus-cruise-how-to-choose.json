@@ -110,7 +110,7 @@
     },
     {
       "type": "p",
-      "text": "This year's night transport hours were not published when we wrote this. [Our transport guide](/blog/istanbul-new-years-eve-2027-transport) shows the usual pattern."
+      "text": "The city's [night timetable](https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b) came out later on 30 December. The funicular from Kabataş up to Taksim runs until 02:00, which may be too early for a boat that docks at 02:00. The M2 metro from Taksim and the M4 from Kadıköy run all night. [Our transport guide](/blog/istanbul-new-years-eve-2027-transport) has the full list."
     },
     {
       "type": "h2",
@@ -187,6 +187,12 @@
       "url": "https://www.sabah.com.tr/yasam/istanbul-valiligi-duyurdu-yilbasi-ve-gazze-yuruyusu-icin-kapanacak-yollar-belli-oldu-7732591",
       "publisher": "Sabah / İHA",
       "accessedISO": "2026-12-30"
+    },
+    {
+      "title": "İBB New Year transport plan: night metro lines, tram hours and free travel on 1 January 2027",
+      "url": "https://ankahaber.net/haber/yilbasi-gecesi-metro-hatlarinda-seferler-sabaha-kadar-devam-edecek-1-ocak-ta-ibb-ye-bagli-toplu-ulasim-araclari-ucretsiz-hizmet-verecek-98b7b71b",
+      "publisher": "ANKA Haber Ajansı",
+      "accessedISO": "2026-12-30"
     }
   ],
   "seo": {
@@ -207,7 +213,7 @@
     "semanticReviewed": true,
     "localizationReviewed": true,
     "risk": "low",
-    "reviewNotes": "Boat rules come from the Istanbul Governorate marine tourism board decision of 17 September 2025, read in full. Prices, times and terms were read on each seller's page on 29 December 2026 and are labelled as advertised; no operator was tested or recommended. One seller was already sold out. Fireworks are described only through the Governorate statement. Updated 2026-12-30: T1 suspension after 22:00 and Galata Bridge closure added."
+    "reviewNotes": "Boat rules come from the Istanbul Governorate marine tourism board decision of 17 September 2025, read in full. Prices, times and terms were read on each seller's page on 29 December 2026 and are labelled as advertised; no operator was tested or recommended. One seller was already sold out. Fireworks are described only through the Governorate statement. Updated 2026-12-30: T1 suspension after 22:00 and Galata Bridge closure added. Updated 2026-12-30: İBB night timetable of 30 December (ANKA) added. Its T1/T5 hours differ from the Governorate notice; both are given and the earlier hour is advised."
   },
   "updatedISO": "2026-12-30"
 }
