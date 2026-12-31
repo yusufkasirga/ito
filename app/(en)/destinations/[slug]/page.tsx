@@ -39,6 +39,11 @@ const planningGuides: Partial<Record<string, { label: string; href: string }[]>>
     { label: 'See Mudurnu and Göynük in two days', href: '/destinations/mudurnu-goynuk-guide' },
     { label: 'Compare Kartalkaya with other ski resorts', href: '/blog/turkiye-ski-resort-choice-winter-2026-27' },
   ],
+  corum: [
+    { label: 'Plan the Hattusa excursion', href: '/blog/hattusa-turkey-guide' },
+    { label: 'Continue to Amasya', href: '/blog/amasya-turkey-guide' },
+    { label: 'Spend a day or two in Ankara first', href: '/blog/ankara-travel-guide' },
+  ],
   isparta: [
     { label: 'Time the rose harvest around Lake Eğirdir', href: '/destinations/isparta-rose-harvest-egirdir' },
     { label: 'Compare Sagalassos with Termessos', href: '/blog/termessos-sagalassos-guide' },

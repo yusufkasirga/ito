@@ -365,7 +365,7 @@ const coreDestinations: Destination[] = [
       howLong: '1–2 days.',
       gettingThere: 'Ankara Esenboğa Airport (ESB), or the high-speed train from Istanbul (about 4.5 hours) and from Konya.',
     },
-    pairWith: ['cappadocia', 'konya', 'safranbolu', 'eskisehir', 'amasya', 'bolu'],
+    pairWith: ['cappadocia', 'konya', 'safranbolu', 'eskisehir', 'amasya', 'bolu', 'corum'],
     faq: [
       { q: 'Is Ankara worth visiting as a tourist?', a: 'For history lovers, yes: the Museum of Anatolian Civilizations and Anıtkabir alone justify a day, and Ankara sits between Istanbul and Cappadocia.' },
       { q: 'How do you get from Ankara to Cappadocia?', a: 'About three hours by road; we often combine the two with a private driver.' },
@@ -1085,7 +1085,7 @@ const coreDestinations: Destination[] = [
       howLong: '1–2 days.',
       gettingThere: 'Amasya Merzifon Airport (MZH) is about 45 minutes away; Samsun is about two hours by road.',
     },
-    pairWith: ['safranbolu', 'sinop', 'ankara', 'sivas', 'samsun'],
+    pairWith: ['safranbolu', 'sinop', 'ankara', 'sivas', 'samsun', 'corum'],
     faq: [
       { q: 'Is Amasya worth visiting?', a: 'Yes, for its setting: the riverside houses under the rock tombs are one of the most memorable townscapes in Türkiye.' },
       { q: 'How long do you need in Amasya?', a: 'One full day covers the main sights; an overnight stay lets you see the houses lit up at night.' },
