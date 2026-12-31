@@ -114,6 +114,7 @@ Pexels License. Her kare o ile ait olduğu görsel olarak kontrol edilerek seçi
 - `public/images/dest/kastamonu.jpg`: https://www.pexels.com/photo/an-aerial-view-of-a-city-with-many-buildings-28251171/ (Sururi Ballıdağ)
 - `public/images/dest/bolu.jpg` (cropped): https://www.pexels.com/photo/aerial-view-of-a-house-on-the-shore-of-lake-golcuk-bolu-turkey-16500910/ (Kenan Turguç)
 - `public/images/dest/isparta.jpg`: https://www.pexels.com/photo/scenic-aerial-view-of-egirdir-lake-in-isparta-33333127/ (Sinan Aslan)
+- `public/images/dest/corum.jpg`: https://www.pexels.com/photo/historic-lion-gate-at-hattusa-entrance-38328300/ (Kürşad Ç.)
 
 ## İl sayfaları galeri kareleri (26 Ara 2026, Pexels)
 Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
@@ -165,6 +166,20 @@ Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
 - `public/images/dest/isparta/09-barla.jpg` (cropped): https://www.pexels.com/photo/the-village-of-barla-in-turkey-16680872/ (Adem Albayrak)
 - `public/images/dest/isparta/10-atabey.jpg` (cropped): https://www.pexels.com/photo/historic-stone-archway-in-isparta-turkiye-38747890/ (Büşra Nur Toptaş)
 - `public/images/dest/isparta/11-sagalassos.jpg` (cropped): https://www.pexels.com/photo/ruins-of-sagalassos-near-isparta-in-turkey-18043430/ (Merve)
+- `public/images/dest/corum/01-hattusa-dusk.jpg` (cropped): https://www.pexels.com/photo/lion-gate-in-hattusa-turkey-8778165/ (özhan Hazırlar)
+- `public/images/dest/corum/02-hattusa-city-wall.jpg`: https://www.pexels.com/photo/ancient-hittite-walls-in-bogazkoy-landscape-38346194/ (Kürşad Ç.)
+- `public/images/dest/corum/03-lion-gate.jpg`: https://www.pexels.com/photo/historic-lion-gate-at-hattusa-entrance-38328300/ (Kürşad Ç.)
+- `public/images/dest/corum/04-hittite-lion.jpg` (cropped): https://www.pexels.com/photo/ancient-stone-lion-sculpture-under-clear-sky-38527376/ (Kürşad Ç.)
+- `public/images/dest/corum/05-leblebi.jpg`: https://www.pexels.com/photo/close-up-view-of-roasted-chickpeas-background-34298622/ (Mustafa Akın)
+- `public/images/dest/corum/06-thistles.jpg` (cropped): https://www.pexels.com/photo/vibrant-thistles-in-sungurlu-s-lush-landscape-38052023/ (Kürşad Ç.)
+- `public/images/dest/corum/07-yerkapi.jpg` (cropped): https://www.pexels.com/photo/stone-entrance-to-underground-shelter-8778106/ (özhan Hazırlar)
+- `public/images/dest/corum/08-great-temple.jpg`: https://www.pexels.com/photo/ancient-hittite-ruins-in-alacahoyuk-turkey-38328302/ (Kürşad Ç.)
+- `public/images/dest/corum/09-osmancik.jpg`: https://www.pexels.com/photo/historical-arch-bridge-in-turkey-14552694/ (Emre Ünal)
+- `public/images/dest/corum/10-koyunbaba-bridge.jpg`: https://www.pexels.com/photo/koyunbaba-bridge-in-osmancik-24380188/ (azra irem Topcu)
+- `public/images/dest/corum/11-alacahoyuk.jpg`: https://www.pexels.com/photo/human-skeleton-with-golden-crown-on-head-12952873/ (Yunus Emre Ilıca)
+- `public/images/dest/corum/12-corum-museum.jpg` (cropped): https://www.pexels.com/photo/building-of-corum-archaeological-museum-18718712/ (Berna)
+- `public/images/dest/corum/13-bogazkale.jpg` (cropped): https://www.pexels.com/photo/winding-road-with-hills-in-the-background-24380185/ (azra irem Topcu)
+- `public/images/dest/corum/14-sungurlu.jpg`: https://www.pexels.com/photo/illuminated-tower-in-sungurlu-at-night-38052060/ (Kürşad Ç.)
 
 ## Home page loops (Pexels videos, Pexels licence)
 
