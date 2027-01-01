@@ -44,6 +44,11 @@ const planningGuides: Partial<Record<string, { label: string; href: string }[]>>
     { label: 'Continue to Amasya', href: '/blog/amasya-turkey-guide' },
     { label: 'Spend a day or two in Ankara first', href: '/blog/ankara-travel-guide' },
   ],
+  aksaray: [
+    { label: 'Plan the Ihlara walk and Selime', href: '/services/ihlara-valley-selime-monastery' },
+    { label: 'Time a stop at Lake Tuz', href: '/blog/tuz-golu-turkey' },
+    { label: 'Add three days in Cappadocia', href: '/blog/3-days-in-cappadocia' },
+  ],
   isparta: [
     { label: 'Time the rose harvest around Lake Eğirdir', href: '/destinations/isparta-rose-harvest-egirdir' },
     { label: 'Compare Sagalassos with Termessos', href: '/blog/termessos-sagalassos-guide' },

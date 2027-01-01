@@ -115,6 +115,7 @@ Pexels License. Her kare o ile ait olduğu görsel olarak kontrol edilerek seçi
 - `public/images/dest/bolu.jpg` (cropped): https://www.pexels.com/photo/aerial-view-of-a-house-on-the-shore-of-lake-golcuk-bolu-turkey-16500910/ (Kenan Turguç)
 - `public/images/dest/isparta.jpg`: https://www.pexels.com/photo/scenic-aerial-view-of-egirdir-lake-in-isparta-33333127/ (Sinan Aslan)
 - `public/images/dest/corum.jpg`: https://www.pexels.com/photo/historic-lion-gate-at-hattusa-entrance-38328300/ (Kürşad Ç.)
+- `public/images/dest/aksaray.jpg`: https://www.pexels.com/photo/scenic-view-of-ihlara-canyon-in-aksaray-turkiye-38279971/ (Yasin Onuş)
 
 ## İl sayfaları galeri kareleri (26 Ara 2026, Pexels)
 Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
@@ -180,6 +181,20 @@ Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
 - `public/images/dest/corum/12-corum-museum.jpg` (cropped): https://www.pexels.com/photo/building-of-corum-archaeological-museum-18718712/ (Berna)
 - `public/images/dest/corum/13-bogazkale.jpg` (cropped): https://www.pexels.com/photo/winding-road-with-hills-in-the-background-24380185/ (azra irem Topcu)
 - `public/images/dest/corum/14-sungurlu.jpg`: https://www.pexels.com/photo/illuminated-tower-in-sungurlu-at-night-38052060/ (Kürşad Ç.)
+- `public/images/dest/aksaray/01-aksaray-evening.jpg`: https://www.pexels.com/photo/snow-capped-mountain-covered-with-white-clouds-13163646/ (Rumeysa Akbaş)
+- `public/images/dest/aksaray/02-melendiz-river.jpg`: https://www.pexels.com/photo/scenic-aksaray-valley-with-lush-greenery-38279974/ (Yasin Onuş)
+- `public/images/dest/aksaray/03-ihlara-valley.jpg`: https://www.pexels.com/photo/scenic-view-of-ihlara-canyon-in-aksaray-turkiye-38279971/ (Yasin Onuş)
+- `public/images/dest/aksaray/04-wheat-steppe.jpg`: https://www.pexels.com/photo/scenic-wheat-field-in-aksaray-turkiye-landscape-38445708/ (Kaan Keskin)
+- `public/images/dest/aksaray/05-selime.jpg` (cropped): https://www.pexels.com/photo/ancient-rock-caves-of-aksaray-turkey-40664728/ (dogaruhlugezgin)
+- `public/images/dest/aksaray/06-salt-lake-sunrise.jpg`: https://www.pexels.com/photo/golden-sunrise-over-salt-lake-in-aksaray-turkiye-38445707/ (Kaan Keskin)
+- `public/images/dest/aksaray/07-mount-hasan.jpg`: https://www.pexels.com/photo/snow-capped-mount-hasan-in-aksaray-turkey-30272518/ (Hobi Photography)
+- `public/images/dest/aksaray/08-lake-tuz.jpg`: https://www.pexels.com/photo/solitary-chair-on-pink-lake-in-turkiye-39123888/ (Mehmet Yasin Kabaklı)
+- `public/images/dest/aksaray/09-red-church.jpg` (cropped): https://www.pexels.com/photo/ancient-church-ruins-in-aksaray-turkiye-40875028/ (Çağrı)
+- `public/images/dest/aksaray/10-church-mosque.jpg` (cropped): https://www.pexels.com/photo/historic-church-in-aksaray-turkiye-under-blue-sky-40874943/ (Çağrı)
+- `public/images/dest/aksaray/11-zinciriye.jpg` (cropped): https://www.pexels.com/photo/chandelier-made-of-steel-hanging-over-the-courtyard-8147697/ (Sümeyye Alkan)
+- `public/images/dest/aksaray/12-high-church.jpg` (cropped): https://www.pexels.com/photo/ancient-stone-structure-in-aksaray-turkiye-40874937/ (Çağrı)
+- `public/images/dest/aksaray/13-yaprakhisar.jpg`: https://www.pexels.com/photo/aerial-view-of-aksaray-s-expansive-landscape-35582877/ (Mustafa KILIÇ)
+- `public/images/dest/aksaray/14-nora.jpg` (cropped): https://www.pexels.com/photo/ancient-stone-arch-with-hasan-mountain-in-aksaray-28450379/ (syd.trgt)
 
 ## Home page loops (Pexels videos, Pexels licence)
 
