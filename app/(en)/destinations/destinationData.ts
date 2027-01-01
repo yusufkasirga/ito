@@ -124,7 +124,7 @@ const coreDestinations: Destination[] = [
       howLong: '2–3 nights. Balloons are weather-dependent, so a spare morning matters more than an extra sight.',
       gettingThere: 'Fly to Kayseri (ASR) or Nevşehir Kapadokya (NAV) from Istanbul, then about an hour by road to Göreme or Uçhisar.',
     },
-    pairWith: ['kayseri', 'konya', 'ankara', 'istanbul'],
+    pairWith: ['kayseri', 'konya', 'ankara', 'istanbul', 'aksaray'],
     faq: [
       { q: 'What happens if my balloon flight is cancelled?', a: 'Flights are cancelled when wind or visibility is unsafe, which is why we plan at least two possible mornings. Reputable operators rebook or refund; we confirm the policy in writing before you pay.' },
       { q: 'Is Cappadocia worth it without a balloon ride?', a: 'Yes. Sunrise from the viewpoints, the valley walks, the underground cities and the rock-cut churches of Göreme are the substance of the region; the balloons are the headline.' },
@@ -425,7 +425,7 @@ const coreDestinations: Destination[] = [
       howLong: '1–2 days.',
       gettingThere: 'Konya Airport (KYA), or the high-speed train from Ankara and Istanbul. By road it is about three hours from Cappadocia.',
     },
-    pairWith: ['cappadocia', 'ankara', 'antalya'],
+    pairWith: ['cappadocia', 'ankara', 'antalya', 'aksaray'],
     faq: [
       { q: 'When can you see the whirling dervishes in Konya?', a: 'Ceremonies are held regularly at the Mevlana Cultural Centre, with the largest programme during the Şeb-i Arus commemoration each December. Schedules change, so we confirm dates before you travel.' },
       { q: 'What should I wear in Konya?', a: 'Konya is more conservative than the coast. Covered shoulders and knees are appropriate, and women need a headscarf inside mosques and the tomb.' },

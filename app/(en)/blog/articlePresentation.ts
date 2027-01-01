@@ -166,6 +166,7 @@ const destinationDescriptions: Record<DestinationPhoto, [place: string, alt: str
   bolu: ['Gölcük, Bolu', 'The timber guesthouse on the shore of Gölcük lake near Bolu, seen from the air'],
   isparta: ['Lake Eğirdir, Isparta', 'The red roofs of Eğirdir on a peninsula reaching into Lake Eğirdir'],
   corum: ['Lion Gate, Hattusa', 'Two lions carved from the stone blocks of the Lion Gate at Hattusa in Çorum province'],
+  aksaray: ['Ihlara Valley, Aksaray', 'The brown cliffs and tree-filled floor of the Ihlara canyon in Aksaray province'],
   samsun: ['Şahinkaya Canyon, Samsun', 'A tour boat between the cliffs of Şahinkaya Canyon in Samsun province'],
 };
 
