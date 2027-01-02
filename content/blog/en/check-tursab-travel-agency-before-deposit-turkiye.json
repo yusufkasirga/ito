@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-20270102-tursab-check",
+  "slug": "check-tursab-travel-agency-before-deposit-turkiye",
+  "locale": "en",
+  "status": "published",
+  "title": "How to Check a Turkish Travel Agency's TÜRSAB Number Before You Pay a Deposit",
+  "excerpt": "A number at the foot of a website can be copied. Six steps to look it up yourself, how to read a 'not verified' result, and when to pay, pause or walk away.",
+  "category": "Travel",
+  "cover": "/images/dest/kas.jpg",
+  "dateISO": "2027-01-02",
+  "readTime": "7 min read",
+  "body": [
+    {
+      "type": "p",
+      "text": "Ask for the agency's TÜRSAB registration number, look it up yourself in [TÜRSAB's free online search](https://online.tursab.org.tr/publicpages/embedded/agencysearch/en/), and pay only if the search result, the contract and the bank account all lead to the same company. If the number is missing, or belongs to someone else, do not send the deposit. The search page is available in English, and you can do the whole check before you reply to the quote."
+    },
+    {
+      "type": "h2",
+      "text": "What the number stands for"
+    },
+    {
+      "type": "p",
+      "text": "A company needs an operating certificate from the Ministry of Culture and Tourism to work as a travel agency in Türkiye, and it must belong to TÜRSAB, the Association of Turkish Travel Agencies. Both rules are in [Law No. 1618](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.1618.htm) (in Turkish). People call this a 'TÜRSAB licence' for short. The certificate has a number, and the English search page calls it the registration number. It is now issued only to companies, so a freelance organiser who says 'I am licensed' still needs to tell you which agency is selling the tour."
+    },
+    {
+      "type": "p",
+      "text": "On 28 December 2026 TÜRSAB's chairman, Firuz Bağlıkaya, [asked customers to check](https://www.haberler.com/ekonomi/tursab-baskani-baglikaya-acentalarin-dijital-20568291-haberi/) that the agency they buy from is registered. It is worth doing because anyone can paste a number or a logo onto a website."
+    },
+    {
+      "type": "h2",
+      "text": "Check it in six steps"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Get the full agency name and the number in writing. The [Travel Agencies Regulation](https://www.tursab.org.tr/assets/assets/uploads/yonetmelikler/seyahat-acentalari-yonetmeligi.pdf) requires agencies that sell online to show both on the first page of the website and at the foot of the other pages.",
+        "Open the TÜRSAB search yourself. Do not use a link the seller sends you.",
+        "Choose 'Search by name or registration id' and enter the number. If you search by name instead, pick the agency from the list that appears as you type; when we typed a name without picking it, the page returned an error.",
+        "Compare the name, address, phone and email with the quote. Branches appear under the same number.",
+        "Choose 'Search by website' and enter the address of the site you are buying from.",
+        "Call or email the agency with the contact details in the directory, not the ones in the quote. Ask whether the quote, and the person who sent it, are theirs."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "We tried the search on 2 January 2027 with the number of a large agency. It returned the agency's name, phone, email, address, branches and verified website. A made-up number returned 'No records were found'."
+    },
+    {
+      "type": "h2",
+      "text": "A 'not verified' website is a question, not a verdict"
+    },
+    {
+      "type": "p",
+      "text": "The website search only recognises sites that have passed TÜRSAB's [Digital Verification System](https://www.tursab.org.tr/digital-verification-system). Agencies have to apply for it, so a real agency can have a site that is not verified. Search for its number as well, then rely on step six. The search page also has a warning about the verification logo: it should take you to www.tursab.org.tr, and the letters in that address should have no added accents or marks."
+    },
+    {
+      "type": "h2",
+      "text": "Pay, pause or do not pay"
+    },
+    {
+      "type": "p",
+      "text": "The directory shows the name the agency trades under. The bank account may be in the name of the company behind it, and the two can differ. The contract is what connects them: under the regulation it must state the certificate number, the agency name, the company's registered name and the address."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pay as agreed when the number is in the directory, the contract gives the same number and names the company that holds the account, and the agency confirms the quote through the directory's contact details.",
+        "Pause when the account belongs to a company the contract does not mention, the website is not verified and the agency has not yet confirmed the quote, or the tour belongs to another agency. In that last case the contract must name the other agency. Look up that one too, and get the explanation in writing.",
+        "Do not pay when there is no record, when the number belongs to a different agency or is on TÜRSAB's list of cancelled certificates (see below), or when the money is to go to a private person and the agency does not confirm it."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ask for the group, and check two Turkish lists"
+    },
+    {
+      "type": "p",
+      "text": "Certificates come in three groups. Group A agencies may offer every travel agency service. Group B agencies sell transport tickets and the tours of Group A agencies. Group C agencies run domestic tours for Turkish citizens only. If you are visiting from abroad and buying a private tour of Türkiye, the agency that runs it should therefore be in Group A. The result we saw did not show the group, so ask for it, with a copy of the certificate."
+    },
+    {
+      "type": "p",
+      "text": "TÜRSAB also publishes two lists in Turkish: [agencies whose certificates were cancelled](https://www.tursab.org.tr/isletme-belgesi-iptal-olanlar), by year, and [agencies it has reported to the ministry](https://www.tursab.org.tr/bakanliga-idari-islem-tesisi-amaciyla-bildirilen-seyahat-acentalari-listesi). Open the recent years in the first and look for the number in both. The second page has two parts: agencies TÜRSAB has penalised with temporary expulsion, and agencies whose certificate it has asked the ministry to cancel. Entries carry a date, and some are from 2025. If you find the number there, do not pay until the agency shows you in writing that its certificate is valid now."
+    },
+    {
+      "type": "h2",
+      "text": "What a valid number does not tell you"
+    },
+    {
+      "type": "p",
+      "text": "It does not tell you whether the hotels are good, the price is fair or the guide is right for you. Our guide to [comparing two private tour quotes](/blog/private-tour-quotes-turkiye-how-to-compare) covers those lines."
+    },
+    {
+      "type": "p",
+      "text": "It does lead to one more useful question. For package tours sold in Türkiye, the law requires the agency to insure what it has promised you, including if it becomes insolvent, for at least the price of the package, and lets you claim directly from the insurer. Ask for the insurer's name now. You should receive the policy certificate and the contract before the tour starts. This rule is for package tours. The law treats a tour of under 24 hours as a separate product, so do not assume a day trip has the same cover."
+    },
+    {
+      "type": "h2",
+      "text": "When the seller is not a Turkish agency"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "A tour operator in your own country: check it under that country's rules. Then ask which Turkish agency runs the trip on the ground, and look that one up.",
+        "A hotel selling its own rooms: it does not need a travel agency number for that.",
+        "A guide: guides have their own licence, and their professional union keeps a [guide database](https://www.tureb.org.tr/RehberVeritabani) (in Turkish). A guide's licence does not make the guide a travel agency.",
+        "An airport transfer: the regulation counts transfers among travel agency services, so ask for the number here too. Vehicles used for an agency's tours and transfers must carry TÜRSAB's [QR-coded plate](https://www.tursab.org.tr/vehicle-certification-qr-coded-plate)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A message you can send before you pay"
+    },
+    {
+      "type": "p",
+      "text": "'Before we pay the deposit, please send us your agency name as registered with TÜRSAB, your registration number and group, a copy of your certificate, the company's registered name and address, and the name on the bank account. If this is a package tour, please also tell us who insures it. We will look up the number and confirm the quote through the contact details in the TÜRSAB directory.' A working agency can answer this from its own files."
+    },
+    {
+      "type": "h2",
+      "text": "If you have already paid and something looks wrong"
+    },
+    {
+      "type": "p",
+      "text": "Keep the quote, the messages and the payment receipt, and ask your bank or card company straight away what it can still do. The Ministry of Culture and Tourism's [Alo 176 line](https://basin.ktb.gov.tr/TR-202691/alo-176-iletisim-hatti-burosu.html) (page in Turkish) takes complaints about travel agencies and passes them to the responsible department. It is open day and night in Turkish, English, Russian, Arabic and German. Dial 176 in Türkiye or +90 312 176 11 22 from abroad."
+    },
+    {
+      "type": "h2",
+      "text": "When you do not need paid help"
+    },
+    {
+      "type": "p",
+      "text": "If you are buying one tour from one agency, and the directory, contract and account match, you can finish this check yourself. Help is more useful when a trip involves several companies and it is not clear who is responsible for which part."
+    },
+    {
+      "type": "p",
+      "text": "ITO plans private trips for a fixed fee that depends on the service level you choose, agreed in writing and paid by the client, and takes no commission from the providers it recommends. You pay hotels, guides and transport providers directly, as [how ITO works](/how-we-work) explains, so use the same check on any agency in your plan. If you would like us to look at your trip, [send us your travel month, group size and the one thing that matters most to you](/contact)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TÜRSAB Travel Agency Search",
+      "url": "https://online.tursab.org.tr/publicpages/embedded/agencysearch/en/",
+      "publisher": "Association of Turkish Travel Agencies (TÜRSAB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Seyahat Acentaları ve Seyahat Acentaları Birliği Kanunu (Law No. 1618 on Travel Agencies)",
+      "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.1618.htm",
+      "publisher": "Republic of Türkiye, Mevzuat Bilgi Sistemi",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Seyahat Acentaları Yönetmeliği (Travel Agencies Regulation)",
+      "url": "https://www.tursab.org.tr/assets/assets/uploads/yonetmelikler/seyahat-acentalari-yonetmeligi.pdf",
+      "publisher": "TÜRSAB (copy of the regulation)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Digital Verification System",
+      "url": "https://www.tursab.org.tr/digital-verification-system",
+      "publisher": "Association of Turkish Travel Agencies (TÜRSAB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "İşletme Belgesi İptal Olan Seyahat Acentaları (agencies whose certificate was cancelled)",
+      "url": "https://www.tursab.org.tr/isletme-belgesi-iptal-olanlar",
+      "publisher": "Association of Turkish Travel Agencies (TÜRSAB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Bakanlığa İdari İşlem Tesisi Amacıyla Bildirilen Seyahat Acentaları Listesi (agencies reported to the ministry)",
+      "url": "https://www.tursab.org.tr/bakanliga-idari-islem-tesisi-amaciyla-bildirilen-seyahat-acentalari-listesi",
+      "publisher": "Association of Turkish Travel Agencies (TÜRSAB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Vehicle Certification (QR-Coded Plate)",
+      "url": "https://www.tursab.org.tr/vehicle-certification-qr-coded-plate",
+      "publisher": "Association of Turkish Travel Agencies (TÜRSAB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Rehber Veritabanı (tourist guide database)",
+      "url": "https://www.tureb.org.tr/RehberVeritabani",
+      "publisher": "Turist Rehberleri Odaları Birliği (TUREB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Alo 176 İletişim Hattı",
+      "url": "https://basin.ktb.gov.tr/TR-202691/alo-176-iletisim-hatti-burosu.html",
+      "publisher": "Republic of Türkiye Ministry of Culture and Tourism",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "TÜRSAB Başkanı Bağlıkaya, acentaların dijital sistemden doğrulanmasını istedi",
+      "url": "https://www.haberler.com/ekonomi/tursab-baskani-baglikaya-acentalarin-dijital-20568291-haberi/",
+      "publisher": "Haberler.com (Anadolu Agency interview)",
+      "accessedISO": "2027-01-02",
+      "publishedISO": "2026-12-28"
+    }
+  ],
+  "seo": {
+    "title": "TÜRSAB Check: Is Your Turkey Travel Agency Licensed?",
+    "description": "Look up a Turkish travel agency in the TÜRSAB search before you pay a deposit: six steps, what the result shows, and when to pay, pause or stop.",
+    "intent": "Check whether a Turkish travel agency is licensed and is really the company asking for the money, before paying a deposit.",
+    "keywords": [
+      "TÜRSAB licence check",
+      "is my Turkey travel agency legit",
+      "Turkish travel agency registration number",
+      "verify Turkey tour company",
+      "Turkey tour deposit safety"
+    ],
+    "uniqueValue": "Walks through the TÜRSAB search as it behaved on 2 January 2027, explains why 'not verified' is not the same as unlicensed, and turns the result into a pay, pause or do-not-pay rule that links the directory entry, the contract and the bank account.",
+    "topicKey": "verifying-tursab-agency-number-before-deposit"
+  },
+  "quality": {
+    "score": 88,
+    "factChecked": true,
+    "semanticReviewed": true,
+    "localizationReviewed": true,
+    "risk": "low",
+    "reviewNotes": "All ten sources opened on 2027-01-02. The TÜRSAB search was tested the same day: a registration number search, a name search (the name has to be picked from the suggestion list), and a website search on one verified and three unverified domains; the fields described are the ones it returned, and it did not show the certificate group. Certificate and membership duty, groups A/B/C and package tour insurance read in Articles 3, 4, 12 and 32 of Law 1618; website display, contract contents, transfers and hotels' own sales in Articles 5, 6, 7, 17, 40, 41 and 44 of the Travel Agencies Regulation (copy on tursab.org.tr). A December 2026 tourism bill is still at committee stage and is not used. Alo 176 scope, languages and numbers read on the ministry press office page. Fine amounts are left out because the current figure could not be confirmed. The pay, pause and do-not-pay rule is ITO's editorial judgement. ITO's fee is described as on /how-we-work. Two independent review agents checked the English text against saved source copies and all four translations on 2027-01-02; their corrections were applied. No human reviewer. Cover is an existing photo of Kaş harbour and does not show an agency."
+  }
+}

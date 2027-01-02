@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "id": "ito-20270102-tursab-check",
+  "slug": "check-tursab-travel-agency-before-deposit-turkiye",
+  "locale": "zh-CN",
+  "status": "published",
+  "title": "付定金之前，怎样用TÜRSAB编号核实土耳其旅行社",
+  "excerpt": "网站底部的编号谁都可以复制。本文用六个步骤教你自己查询，说明“网站未认证”是什么意思，以及什么时候可以付款、什么时候先等等、什么时候不要付。",
+  "category": "旅行",
+  "cover": "/images/dest/kas.jpg",
+  "dateISO": "2027-01-02",
+  "readTime": "7分钟阅读",
+  "body": [
+    {
+      "type": "p",
+      "text": "先向旅行社要TÜRSAB注册编号，再到[TÜRSAB的免费查询页面（英语）](https://online.tursab.org.tr/publicpages/embedded/agencysearch/en/)自己查一遍。只有查询结果、合同和收款账户都指向同一家公司时才付款。如果对方没有编号，或者编号属于别的旅行社，就不要付定金。整个核实过程在回复报价之前就可以完成。"
+    },
+    {
+      "type": "h2",
+      "text": "这个编号代表什么"
+    },
+    {
+      "type": "p",
+      "text": "在土耳其经营旅行社，公司必须取得文化和旅游部颁发的经营证书，还必须加入土耳其旅行社协会（TÜRSAB）。这两项要求都写在[第1618号法律（土耳其语）](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.1618.htm)中。人们平时把这种证书简称为“TÜRSAB执照”。证书上有编号，英语查询页面上写作“Registration No”。现在证书只发给公司。所以，如果一位自由职业的行程策划人说“我有执照”，你仍然要问清楚，这趟行程究竟由哪家旅行社销售。"
+    },
+    {
+      "type": "p",
+      "text": "2026年12月28日，TÜRSAB主席菲鲁兹·巴厄勒卡亚（Firuz Bağlıkaya）[提醒消费者（土耳其语）](https://www.haberler.com/ekonomi/tursab-baskani-baglikaya-acentalarin-dijital-20568291-haberi/)，购买之前一定要确认旅行社已经注册。这一步值得做，因为编号和标志谁都可以贴到自己的网站上。"
+    },
+    {
+      "type": "h2",
+      "text": "六个步骤完成核实"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "请对方书面提供旅行社全称和编号。按照土耳其[旅行社管理条例（土耳其语）](https://www.tursab.org.tr/assets/assets/uploads/yonetmelikler/seyahat-acentalari-yonetmeligi.pdf)，在网上销售的旅行社必须在网站首页和其他页面底部写明这两项。",
+        "自己打开TÜRSAB查询页面，不要点卖家发来的链接。",
+        "选择“Search by name or registration id”，输入编号。如果按名称查询，要从输入时出现的列表中选中那家旅行社。我们只输入名称、没有从列表中选择时，页面提示出错。",
+        "把名称、地址、电话和邮箱与报价单对照。分社会显示在同一个编号下面。",
+        "选择“Search by website”，输入你准备下单的那个网站的网址。",
+        "用查询结果里的联系方式，而不是报价单上的联系方式，给旅行社打电话或发邮件，问清楚这份报价是不是他们出的，发报价的人是不是他们的员工。"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "2027年1月2日，我们用一家大型旅行社的编号试了一次，页面显示了名称、电话、邮箱、地址、分社和已认证的网站。输入一个编造的编号时，页面显示“No records were found”。"
+    },
+    {
+      "type": "h2",
+      "text": "“网站未认证”说明还要再问一步"
+    },
+    {
+      "type": "p",
+      "text": "按网站查询时，只能查到通过[TÜRSAB数字认证系统（英语）](https://www.tursab.org.tr/digital-verification-system)审核的网站。这项认证要由旅行社自己申请，所以正规旅行社的网站也可能没有认证。遇到这种情况，再用编号查一次，并以第六步得到的答复为准。查询页面还提醒大家注意认证标志：点击标志后应当进入www.tursab.org.tr，而且这个网址的字母上不应有多出来的点或其他符号。"
+    },
+    {
+      "type": "h2",
+      "text": "付款、暂缓，还是不付"
+    },
+    {
+      "type": "p",
+      "text": "查询结果显示的是旅行社对外使用的名称，而银行账户可能开在背后的公司名下，两个名称不一定相同。把它们联系起来的是合同：按照条例，合同必须写明证书编号、旅行社名称、公司商号和地址。"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "可以按约定付款：编号能查到，合同上是同一个编号，并写明了账户所属的公司，而且旅行社通过查询结果里的联系方式确认了这份报价。",
+        "先暂缓：账户所属的公司没有出现在合同里，网站未认证而旅行社还没有确认报价，或者行程属于另一家旅行社。如果是最后一种情况，合同必须写明那家旅行社。把那一家也查一遍，并请对方书面说明。",
+        "不要付款：查不到记录，编号属于别的旅行社，编号出现在TÜRSAB的证书取消名单上（见下文），或者对方要求把钱转给个人，而旅行社又不予确认。"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "问清类别，再看两份土耳其语名单"
+    },
+    {
+      "type": "p",
+      "text": "经营证书分为三类。A类旅行社可以提供全部旅行社服务。B类旅行社销售机票、车票等交通票，以及A类旅行社的行程。C类旅行社只为土耳其公民组织国内游。因此，如果你从国外来，购买的是土耳其私人定制游，实际承办的旅行社应当属于A类。我们看到的查询结果没有显示类别，所以要直接问对方，并索取证书复印件或扫描件。"
+    },
+    {
+      "type": "p",
+      "text": "TÜRSAB还公布了两份土耳其语名单：一份是按年份排列的[证书已被取消的旅行社](https://www.tursab.org.tr/isletme-belgesi-iptal-olanlar)，另一份是[协会已上报文化和旅游部的旅行社](https://www.tursab.org.tr/bakanliga-idari-islem-tesisi-amaciyla-bildirilen-seyahat-acentalari-listesi)。第一份名单先打开最近几年的，然后在两份名单里都查一下编号。第二个页面分两部分：一部分是被TÜRSAB处以暂时取消会员资格的旅行社，另一部分是TÜRSAB已请求文化和旅游部取消证书的旅行社。每条记录都有日期，有些是2025年的。如果在这里找到了对方的编号，在旅行社书面证明证书目前有效之前，不要付款。"
+    },
+    {
+      "type": "h2",
+      "text": "编号有效，也说明不了这些事"
+    },
+    {
+      "type": "p",
+      "text": "编号不能告诉你酒店好不好、价格合不合理、导游适不适合你。这些内容可以看我们的[两份私人定制游报价怎样比较](/zh-cn/blog/private-tour-quotes-turkiye-how-to-compare)。"
+    },
+    {
+      "type": "p",
+      "text": "不过，还有一个问题值得问。对于在土耳其销售的包价旅游，法律要求旅行社为自己承诺的服务投保，保额不低于行程总价，旅行社破产的情况也包括在内，客户可以直接向保险公司索赔。现在就问清楚是哪家保险公司。保险凭证和合同应当在行程开始前交给你。这项规定适用于包价旅游。法律把不足24小时的游览算作另一种产品，所以不要以为一日游也有同样的保障。"
+    },
+    {
+      "type": "h2",
+      "text": "如果卖家不是土耳其旅行社"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "你所在国家或地区的旅行社：按当地的规定核实。然后问清楚在土耳其负责接待的是哪家旅行社，再去查那一家。",
+        "直接销售自家客房的酒店：不需要旅行社编号。",
+        "导游：导游有单独的执照，导游行业协会设有[导游数据库（土耳其语）](https://www.tureb.org.tr/RehberVeritabani)。有导游执照，并不等于就是旅行社。",
+        "机场接送：条例把接送列为旅行社服务，所以同样要问编号。旅行社用于游览和接送的车辆，必须带有[TÜRSAB二维码标牌（英语）](https://www.tursab.org.tr/vehicle-certification-qr-coded-plate)。"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "付款前，可以把这段话发给对方"
+    },
+    {
+      "type": "p",
+      "text": "“在支付定金之前，请提供以下信息：贵社在TÜRSAB登记的名称、注册编号和类别、证书复印件或扫描件、公司商号和地址，以及收款账户的户名。如果是包价旅游，也请告诉我们承保的保险公司。我们会查询编号，并通过TÜRSAB查询结果里的联系方式确认这份报价。”正常经营的旅行社手边就有这些资料。"
+    },
+    {
+      "type": "h2",
+      "text": "如果已经付款，却发现不对劲"
+    },
+    {
+      "type": "p",
+      "text": "保存好报价单、聊天记录和付款凭证，马上问银行或发卡机构还能做什么。文化和旅游部的[Alo 176热线（土耳其语页面）](https://basin.ktb.gov.tr/TR-202691/alo-176-iletisim-hatti-burosu.html)受理对旅行社的投诉，并转给负责的部门。热线24小时开通，提供土耳其语、英语、俄语、阿拉伯语和德语服务，没有中文。在土耳其境内拨176，从国外拨+90 312 176 11 22。"
+    },
+    {
+      "type": "h2",
+      "text": "什么时候不需要付费帮助"
+    },
+    {
+      "type": "p",
+      "text": "如果你只向一家旅行社购买一个行程，而且查询结果、合同和账户都对得上，这项核实自己就能完成。如果一趟旅行涉及好几家公司，又说不清哪一部分由谁负责，找人帮忙会更有用。"
+    },
+    {
+      "type": "p",
+      "text": "ITO为客户规划私人行程，按所选服务档次收取固定费用，事先书面约定，由客户支付，不从推荐的服务商那里拿佣金。酒店、导游和交通费用由你直接付给对方（详见[ITO的工作方式（英语）](/how-we-work)）。所以，行程里的任何一家旅行社，你都可以用同样的方法核实。如果希望我们看看你的行程，请[告诉我们出行月份、人数和你最看重的一点](/contact)。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TÜRSAB Travel Agency Search",
+      "url": "https://online.tursab.org.tr/publicpages/embedded/agencysearch/en/",
+      "publisher": "Association of Turkish Travel Agencies (TÜRSAB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Seyahat Acentaları ve Seyahat Acentaları Birliği Kanunu (Law No. 1618 on Travel Agencies)",
+      "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.1618.htm",
+      "publisher": "Republic of Türkiye, Mevzuat Bilgi Sistemi",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Seyahat Acentaları Yönetmeliği (Travel Agencies Regulation)",
+      "url": "https://www.tursab.org.tr/assets/assets/uploads/yonetmelikler/seyahat-acentalari-yonetmeligi.pdf",
+      "publisher": "TÜRSAB (copy of the regulation)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Digital Verification System",
+      "url": "https://www.tursab.org.tr/digital-verification-system",
+      "publisher": "Association of Turkish Travel Agencies (TÜRSAB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "İşletme Belgesi İptal Olan Seyahat Acentaları (agencies whose certificate was cancelled)",
+      "url": "https://www.tursab.org.tr/isletme-belgesi-iptal-olanlar",
+      "publisher": "Association of Turkish Travel Agencies (TÜRSAB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Bakanlığa İdari İşlem Tesisi Amacıyla Bildirilen Seyahat Acentaları Listesi (agencies reported to the ministry)",
+      "url": "https://www.tursab.org.tr/bakanliga-idari-islem-tesisi-amaciyla-bildirilen-seyahat-acentalari-listesi",
+      "publisher": "Association of Turkish Travel Agencies (TÜRSAB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Vehicle Certification (QR-Coded Plate)",
+      "url": "https://www.tursab.org.tr/vehicle-certification-qr-coded-plate",
+      "publisher": "Association of Turkish Travel Agencies (TÜRSAB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Rehber Veritabanı (tourist guide database)",
+      "url": "https://www.tureb.org.tr/RehberVeritabani",
+      "publisher": "Turist Rehberleri Odaları Birliği (TUREB)",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "Alo 176 İletişim Hattı",
+      "url": "https://basin.ktb.gov.tr/TR-202691/alo-176-iletisim-hatti-burosu.html",
+      "publisher": "Republic of Türkiye Ministry of Culture and Tourism",
+      "accessedISO": "2027-01-02"
+    },
+    {
+      "title": "TÜRSAB Başkanı Bağlıkaya, acentaların dijital sistemden doğrulanmasını istedi",
+      "url": "https://www.haberler.com/ekonomi/tursab-baskani-baglikaya-acentalarin-dijital-20568291-haberi/",
+      "publisher": "Haberler.com (Anadolu Agency interview)",
+      "accessedISO": "2027-01-02",
+      "publishedISO": "2026-12-28"
+    }
+  ],
+  "seo": {
+    "title": "土耳其旅行社正规吗？付定金前查TÜRSAB编号",
+    "description": "付定金前，用TÜRSAB官网查询土耳其旅行社：六个步骤、查询结果包含哪些信息，以及什么情况下不要付款。",
+    "intent": "在付定金之前，确认土耳其旅行社是否有正式资质，以及收款方是否真的是这家公司。",
+    "keywords": [
+      "土耳其旅行社 正规",
+      "TÜRSAB 查询",
+      "土耳其旅行社资质",
+      "土耳其地接社 核实",
+      "土耳其旅游 定金 防骗"
+    ],
+    "uniqueValue": "按2027年1月2日实际使用的情况逐步说明TÜRSAB查询页面，解释“网站未认证”为什么不等于没有资质，并把查询结果、合同和收款账户对照起来，得出付款、暂缓或不付款的判断标准。",
+    "topicKey": "verifying-tursab-agency-number-before-deposit"
+  },
+  "quality": {
+    "score": 88,
+    "factChecked": true,
+    "semanticReviewed": true,
+    "localizationReviewed": true,
+    "risk": "low",
+    "reviewNotes": "All ten sources opened on 2027-01-02. The TÜRSAB search was tested the same day: a registration number search, a name search (the name has to be picked from the suggestion list), and a website search on one verified and three unverified domains; the fields described are the ones it returned, and it did not show the certificate group. Certificate and membership duty, groups A/B/C and package tour insurance read in Articles 3, 4, 12 and 32 of Law 1618; website display, contract contents, transfers and hotels' own sales in Articles 5, 6, 7, 17, 40, 41 and 44 of the Travel Agencies Regulation (copy on tursab.org.tr). A December 2026 tourism bill is still at committee stage and is not used. Alo 176 scope, languages and numbers read on the ministry press office page. Fine amounts are left out because the current figure could not be confirmed. The pay, pause and do-not-pay rule is ITO's editorial judgement. ITO's fee is described as on /how-we-work. Two independent review agents checked the English text against saved source copies and all four translations on 2027-01-02; their corrections were applied. No human reviewer. Cover is an existing photo of Kaş harbour and does not show an agency."
+  }
+}
