@@ -47,6 +47,7 @@ const DESTINATIONS: { name: string; note?: string }[] = [
   { name: 'Kastamonu', note: 'Canyons & a painted mosque' }, { name: 'Bolu', note: 'Forest lakes & Ottoman towns' },
   { name: 'Isparta', note: 'Lake Eğirdir, roses & lavender' },
   { name: 'Çorum', note: 'Hattusa & the Hittites' }, { name: 'Aksaray', note: 'Ihlara Valley & Sultanhanı' },
+  { name: 'Niğde', note: 'Gümüşler & the Aladağlar' },
 ];
 
 export default function DestinationsPage() {

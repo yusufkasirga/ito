@@ -1565,7 +1565,7 @@ const coreDestinations: Destination[] = [
       howLong: '1–2 days.',
       gettingThere: 'Çukurova International Airport, which serves Adana and Mersin.',
     },
-    pairWith: ['mersin', 'hatay', 'gaziantep'],
+    pairWith: ['mersin', 'hatay', 'gaziantep', 'nigde'],
     faq: [
       { q: 'What is the difference between Adana kebab and Urfa kebab?', a: 'Adana kebab is spicy; Urfa kebab is made the same way but without the chilli heat.' },
       { q: 'Is Adana worth visiting?', a: 'For food lovers and as a base for the eastern Mediterranean, yes.' },

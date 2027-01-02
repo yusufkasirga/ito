@@ -49,6 +49,11 @@ const planningGuides: Partial<Record<string, { label: string; href: string }[]>>
     { label: 'Time a stop at Lake Tuz', href: '/blog/tuz-golu-turkey' },
     { label: 'Add three days in Cappadocia', href: '/blog/3-days-in-cappadocia' },
   ],
+  nigde: [
+    { label: 'Add three days in Cappadocia', href: '/blog/3-days-in-cappadocia' },
+    { label: 'Choose a Cappadocia base town', href: '/blog/cappadocia-where-to-stay-base-town' },
+    { label: 'Walk the Cappadocia valleys', href: '/blog/cappadocia-hiking-trails' },
+  ],
   isparta: [
     { label: 'Time the rose harvest around Lake Eğirdir', href: '/destinations/isparta-rose-harvest-egirdir' },
     { label: 'Compare Sagalassos with Termessos', href: '/blog/termessos-sagalassos-guide' },
