@@ -26,6 +26,7 @@ const FOCUS: Record<string, string> = {
   isparta: '50% 80%', // Eğirdir yarımadası altta ortada, üst yarı gökyüzü
   corum: '50% 40%', // Aslanlı Kapı'nın iki aslanı ortada, hafif yukarıda
   aksaray: '50% 45%', // kanyon duvarları ortada, vadi tabanı altta
+  nigde: '45% 50%', // Demirkazık zirvesi ortanın hafif solunda, köy altta
   samsun: '45% 70%', // tekne ve kanyon ağzı altta, ortanın hafif solunda
 };
 

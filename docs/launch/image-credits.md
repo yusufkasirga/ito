@@ -116,6 +116,7 @@ Pexels License. Her kare o ile ait olduğu görsel olarak kontrol edilerek seçi
 - `public/images/dest/isparta.jpg`: https://www.pexels.com/photo/scenic-aerial-view-of-egirdir-lake-in-isparta-33333127/ (Sinan Aslan)
 - `public/images/dest/corum.jpg`: https://www.pexels.com/photo/historic-lion-gate-at-hattusa-entrance-38328300/ (Kürşad Ç.)
 - `public/images/dest/aksaray.jpg`: https://www.pexels.com/photo/scenic-view-of-ihlara-canyon-in-aksaray-turkiye-38279971/ (Yasin Onuş)
+- `public/images/dest/nigde.jpg`: https://www.pexels.com/photo/breathtaking-snowy-mountains-of-nigde-turkiye-37364864/ (mehmetography)
 
 ## İl sayfaları galeri kareleri (26 Ara 2026, Pexels)
 Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
@@ -195,6 +196,18 @@ Yeni görsel odaklı şablon için; her kare açılıp yer doğrulandı.
 - `public/images/dest/aksaray/12-high-church.jpg` (cropped): https://www.pexels.com/photo/ancient-stone-structure-in-aksaray-turkiye-40874937/ (Çağrı)
 - `public/images/dest/aksaray/13-yaprakhisar.jpg`: https://www.pexels.com/photo/aerial-view-of-aksaray-s-expansive-landscape-35582877/ (Mustafa KILIÇ)
 - `public/images/dest/aksaray/14-nora.jpg` (cropped): https://www.pexels.com/photo/ancient-stone-arch-with-hasan-mountain-in-aksaray-28450379/ (syd.trgt)
+- `public/images/dest/nigde/01-aladaglar-evening.jpg`: https://www.pexels.com/photo/40758096/ (mehmetography)
+- `public/images/dest/nigde/02-yesilgolcuk-snow.jpg`: https://www.pexels.com/photo/an-aerial-view-of-a-snowy-field-with-trees-27910269/ (akın akdağ)
+- `public/images/dest/nigde/03-alaeddin-mosque.jpg` (cropped): https://www.pexels.com/photo/alaaddin-cami-26443299/ (Hacı Hüseyin Erol)
+- `public/images/dest/nigde/04-autumn-field.jpg`: https://www.pexels.com/photo/solitary-tree-in-autumn-field-nigde-turkiye-40895572/ (mehmetography)
+- `public/images/dest/nigde/05-spring-snow.jpg`: https://www.pexels.com/photo/36495316/ (mehmetography)
+- `public/images/dest/nigde/06-sunset-field.jpg` (cropped): https://www.pexels.com/photo/birds-flying-over-the-tree-10330049/ (Fatih Doğrul)
+- `public/images/dest/nigde/07-clock-tower.jpg` (cropped): https://www.pexels.com/photo/saat-kulesi-26443303/ (Hacı Hüseyin Erol)
+- `public/images/dest/nigde/08-demirkazik.jpg`: https://www.pexels.com/photo/breathtaking-snowy-mountains-of-nigde-turkiye-37364864/ (mehmetography)
+- `public/images/dest/nigde/09-demirkazik-gorge.jpg`: https://www.pexels.com/photo/majestic-view-of-demirkazik-mountain-in-turkey-37321810/ (mehmetography)
+- `public/images/dest/nigde/10-karagol.jpg`: https://www.pexels.com/photo/lake-among-gray-barren-mountains-and-green-pastures-25942336/ (Fatih Paç)
+- `public/images/dest/nigde/11-camardi-apples.jpg` (cropped): https://www.pexels.com/photo/apple-harvest-in-nigde-turkiye-orchard-40848013/ (mehmetography)
+- `public/images/dest/nigde/12-ulukisla-station.jpg` (cropped): https://www.pexels.com/photo/view-of-a-train-with-snow-11646316/ (Mehmet Ali Kaya)
 
 ## Home page loops (Pexels videos, Pexels licence)
 

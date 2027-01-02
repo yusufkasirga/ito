@@ -15,7 +15,7 @@ export const aksaray: Destination = {
     howLong: 'One full day covers the canyon, Selime and Güzelyurt. Two nights add Sultanhanı, the city museum and Aşıklı Höyük. Four days see the province without hurry, with time for the lake and the ruins under Mount Hasan.',
     gettingThere: 'Aksaray has no airport and no railway. The nearest airport is Nevşehir Kapadokya (NAV), 74 km away, with direct flights from Istanbul. By road it is 225 km from Ankara, 148 km from Konya and 75 km from Nevşehir. Coaches take about 2 hours 50 minutes from Ankara and a little under two hours from Konya.',
   },
-  pairWith: ['cappadocia', 'konya', 'kayseri', 'ankara'],
+  pairWith: ['cappadocia', 'konya', 'kayseri', 'ankara', 'nigde'],
   faq: [
     { q: 'Is the Ihlara Valley in Cappadocia or in Aksaray?', a: 'Both. Cappadocia is the historical region, and Aksaray is the modern province that holds its south-western part. The valley is 38 km from Aksaray city, so it is closer to there than to Göreme. Staying a night in Güzelyurt, 12 km from the valley, lets you walk before the day tours arrive.' },
     { q: 'Which entrance to the Ihlara Valley should you use?', a: 'The main gate at Vadibaşı leads down 382 steps to the best-known painted churches. On 1 January 2027 the ministry’s page still carried a notice that this gate is closed for works, first posted in January 2023, and sent visitors to Belisırma or Ihlara village. News reports from January 2026 describe people using the stairs. Ask on the day. Belisırma is the easy choice if it is shut, because you reach the river there without stairs.' },

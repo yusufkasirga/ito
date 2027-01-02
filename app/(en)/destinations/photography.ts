@@ -44,6 +44,7 @@ const scenes: Record<string, string> = {
   isparta: 'The Eğirdir peninsula in Lake Eğirdir, Isparta',
   corum: 'The Lion Gate at Hattusa, Çorum',
   aksaray: 'The Ihlara canyon seen from its rim, Aksaray',
+  nigde: 'Mount Demirkazık in the Aladağlar, Niğde',
   samsun: 'A boat between the cliffs of Şahinkaya Canyon, Samsun',
 };
 
